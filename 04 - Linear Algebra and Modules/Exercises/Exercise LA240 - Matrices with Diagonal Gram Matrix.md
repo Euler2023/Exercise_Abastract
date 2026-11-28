@@ -56,3 +56,4 @@ created: 2026-08-24
 - This is a special polar or singular-value factorization in which no right-hand change of basis is needed.
 - **Source status:** Verified at [S1, Ch. 8, §6, Ex. 6.4, printed p. 256, PDF p. 268]. The interpretation is independent.
 
+
