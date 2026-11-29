@@ -82,6 +82,12 @@ Each exercise includes:
 
 [Full change history](CHANGELOG.md)
 
+### 2026-11-29 (Weekly Review Deck 2026-11-23 to 11-29)
+
+- Added: `Attachments/daily-exercise-weekly-review-2026-11-23-to-29.tex/.pdf` — a ~36-page self-contained Beamer deck covering all 42 unique exercises from the seven daily lists of 2026-11-23 to 11-29 (Random Review 21; Systematic LA244–LA258 finishing Artin Ch. 8 §6, plus LA11–LA16 covering §7 quadrics and §8 skew forms). Every exercise gets its exact statement with printed/PDF locators, a one-line strategy, a step-by-step derivation, and a concrete verification or counterexample; plus overview, quick-reference tables, method cards, pitfall notes, a self-test, and per-exercise PDF bookmarks. LA249's stray printed "5." artifact is recorded, not silently removed.
+- Verified: All seven lists re-read before authoring; no note, status, list content, or plugin state touched (pre-existing [x] marks on LA250/LA252 are user actions, reported only). Computational claims re-checked with NumPy (30 checks, all passing; three initial FAILs were script errors — noncommuting B, shift direction, sign of the center equation — not note errors). xelatex 3+ passes: zero errors/Overfull/Underfull/missing characters, no undefined references or `??`; content presence checked programmatically. Visual page inspection was not possible (model lacks image input); a quick visual skim is recommended.
+- Cleanup: Scratch files lived only in the system temp directory and were removed; temp path confirmed absent.
+
 ### 2026-11-27 (Gram Determinants)
 
 - Added a linear algebra concept note on Gram matrices and determinants, including the independence criterion, the Gram-Schmidt product, volume and distance formulas, the sum of squared minors, and the induced exterior-power norm.
@@ -94,9 +100,3 @@ Each exercise includes:
 - Rechecked printed pp. 73–75 / PDF pp. 85–87 and the Chapter 4 boundary at 200 dpi. The one-to-one audit found zero missing, duplicate, unexpected, or unparsed Chapter 3 mappings. Whole-book coverage is 51/170. The next target is Chapter 4, §4.9, Exercises 1–14.
 - Clarified Hall's lower-central-series terminology and the wording of the printed hint to Exercise 15. Expanded the existing Lie Algebras and Matrix Logarithms concepts with the series, complexification, and the local subgroup logarithm. Linked the latter to the orthogonal complement used in Hall's proof.
 - Completed non-author proof review, exact symbolic checks, and metadata, provenance, Wikilink, MathJax, and study-tracker validation. Removed task-owned page renders and confirmed their scratch paths are absent.
-
-### 2026-11-25 (Artin Orthogonal Complements)
-
-- Expanded the existing Orthogonal Complement section with searchable aliases, Artin's notation for a subspace or a vector, the hypotheses for double complements and orthogonal sums, and a worked example comparing two forms.
-- Linked LA220, LA232, LA233, LA251, LA258, LA279, Bilinear and Hermitian Forms, and the Linear Algebra and Modules hub directly to the section. The Dataview exercise list matches both section and whole-note links.
-- Checked the definition, results, and exercise anchors against Artin's original rendered pages. Removed the task's page renders and confirmed both scratch paths were absent.

@@ -1,0 +1,938 @@
+% !TEX program = xelatex
+% weekly review deck 2026-11-23 to 11-29, self-contained
+\documentclass[aspectratio=169,10pt,fontset=none]{ctexbeamer}
+\usepackage{fontspec}
+\setCJKmainfont{Microsoft YaHei}
+\setCJKsansfont{Microsoft YaHei}
+
+\usepackage{amsmath,amssymb}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{graphicx}
+\graphicspath{{./}{Attachments/}{../Attachments/}{../../Attachments/}{../../../Attachments/}}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+% ---------- 配色（沿用库内讲义配色） ----------
+\definecolor{ink}{HTML}{1F3864}
+\definecolor{accent}{HTML}{C00000}
+\definecolor{gold}{HTML}{BF8F00}
+\definecolor{greenink}{HTML}{2E6B2E}
+\definecolor{paper}{HTML}{F5F7FA}
+
+\usetheme{default}
+\usecolortheme[named=ink]{structure}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+\setbeamercolor{structure}{fg=ink}
+\setbeamercolor{frametitle}{fg=ink}
+\setbeamercolor{block title}{bg=ink!12,fg=ink}
+\setbeamercolor{block body}{bg=ink!4,fg=black}
+\setbeamercolor{block title alerted}{bg=accent!12,fg=accent}
+\setbeamercolor{block body alerted}{bg=accent!4,fg=black}
+\setbeamercolor{block title example}{bg=greenink!14,fg=greenink}
+\setbeamercolor{block body example}{bg=greenink!5,fg=black}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamerfont{footline}{size=\scriptsize}
+\addtobeamertemplate{block begin}{\vspace{-2.5pt}}{}
+\addtobeamertemplate{block end}{}{\vspace{-2.5pt}}
+\addtobeamertemplate{block alerted begin}{\vspace{-2.5pt}}{}
+\addtobeamertemplate{block alerted end}{}{\vspace{-2.5pt}}
+\addtobeamertemplate{block example begin}{\vspace{-2.5pt}}{}
+\addtobeamertemplate{block example end}{}{\vspace{-2.5pt}}
+\setbeamertemplate{frametitle}{\vskip3pt\insertframetitle\par\vskip1.5pt%
+  \textcolor{accent}{\rule{\textwidth}{0.7pt}}\vskip-3pt}
+\setbeamertemplate{footline}{%
+  \hbox to \paperwidth{\hspace{8pt}%
+    \textcolor{ink!55}{本周 Daily Exercise 回顾\ \ ·\ \ 11-23 -- 11-29\ \ ·\ \ 42 题详解版}\hfill
+    \textcolor{ink!55}{\insertframenumber\,/\,\inserttotalframenumber}\hspace{9pt}}\vskip5pt}
+\setbeamersize{text margin left=0.75cm,text margin right=0.75cm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\AtBeginDocument{%
+  \setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}%
+  \setlength{\abovedisplayshortskip}{2pt}\setlength{\belowdisplayshortskip}{2pt}}
+
+% 题号标记
+\newcommand{\ex}[1]{\textcolor{accent}{\footnotesize\bfseries #1}}
+\newcommand{\key}[1]{\textcolor{ink}{\bfseries #1}}
+
+\hypersetup{pdftitle={本周 Daily Exercise 回顾（2026-11-23 至 11-29，42 题详解版）},
+  pdfsubject={Artin Algebra 2e, Ch. 3-6 random review and Ch. 8 Sections 6-8: 42 exercises weekly review},
+  pdfauthor={exercise\_abstract}}
+\title{本周 Daily Exercise 回顾（2026-11-23 至 11-29，42 题详解版）}
+\author{exercise\_abstract}
+
+\begin{document}
+% ============================================================ 1 标题页
+\begin{frame}[plain]
+\pdfbookmark[1]{封面}{bm:cover}
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[ink] (current page.north west) rectangle ([yshift=-4.75cm]current page.north east);
+    \node[anchor=north west,text=white,font=\fontsize{25}{29}\selectfont\bfseries]
+      at ([xshift=1.0cm,yshift=-0.92cm]current page.north west) {本周 Daily Exercise 回顾};
+    \node[anchor=north west,text=white!90]
+      at ([xshift=1.02cm,yshift=-2.08cm]current page.north west)
+      {\large 覆盖 2026-11-23 -- 11-29（7 份清单，42 题）\quad·\quad 逐题详解版};
+    \node[anchor=north west,text=white!75]
+      at ([xshift=1.02cm,yshift=-2.86cm]current page.north west)
+      {\small Artin \textit{Algebra} 2e：Ch.~3--6 复习抽查 + Ch.~8 \S6--\S8 系统推进\quad·\quad 线代 41 + 群论 1\quad·\quad 难度 11/19/12};
+    \node[anchor=north east,text=white!60,font=\small]
+      at ([xshift=-1.0cm,yshift=-0.92cm]current page.north east) {exercise\_abstract};
+    \node[anchor=west,text=white!55,font=\tiny]
+      at ([xshift=1.02cm,yshift=-4.45cm]current page.north west)
+      {数据来源：\texttt{10 - Daily Exercise Lists} 的 7 份清单；题面取自 42 篇习题笔记并经原书 PDF 核对；数学结论经独立复核与程序验算；快照 2026-11-29};
+  \end{tikzpicture}
+  \vspace*{4.9cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.50\textwidth}
+      \begin{block}{两条主线（本周清单的两区）}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{0.5pt}
+          \item \key{Random Review（21 题，Ch.~3--6 复习抽查）}\\
+                有限域可逆性、维数公式与广义特征空间、特征多项式与换基、Cayley--Hamilton 求逆、矩阵指数与正弦、微分系统与友阵、壁纸图案面积
+          \item \key{Systematic Progress（21 题，Ch.~8 \S6--\S8）}\\
+                Fourier 模与 Fourier 矩阵、Hermite 谱与同时对角化、循环阵正规性、对称谱定理、正定平方根、二次曲面分类、反对称投影
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.47\textwidth}
+      \begin{block}{这一版的用法与边界}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{0.5pt}
+          \item 每题：完整题面 → 一句思路 → \textbf{显示中间式的推导} → 具体验算/反例
+          \item 7 份清单齐全，共 42 题，互不重复
+          \item 这是\textbf{快照}：题单若变化，以库内文件为准
+          \item 计算型结论经 NumPy 独立验算（30 项全部通过）
+          \item 第 \pageref{sec:answers} 页起是速查表、方法卡、易错点与自测
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ============================================================ 2 本周概览
+\begin{frame}[t]{一、本周概览：7 份题单、42 题、两个独立队列}
+  \label{sec:overview}
+\pdfbookmark[1]{一、本周概览}{bm:sec-overview}
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{3pt}
+  \renewcommand{\arraystretch}{1.12}
+  \begin{tabular}{@{}l l l@{}}
+    \toprule
+    日期 & Random Review（3 题） & Systematic Progress（3 题）\\
+    \midrule
+    11-23（一） & LA74，LA132，LA141 & LA244，LA245，LA246\\
+    11-24（二） & LA181，LA112，LA124 & LA250，LA251，LA252\\
+    11-25（三） & LA80，LA133，LA95 & LA247，LA248，LA249\\
+    11-26（四） & LA161，LA88，LA168 & LA253，LA254，LA255\\
+    11-27（五） & LA176，LA172，LA109 & LA256，LA257，LA258\\
+    \rowcolor{ink!7} 11-28（六） & LA174，LA129，G191 & LA11，LA12，LA13\\
+    \rowcolor{ink!7} 11-29（日） & LA107，LA173，LA151 & LA14，LA15，LA16\\
+    \midrule
+    合计 & \textbf{21} 题（Ch.~3--6） & \textbf{21} 题（Ch.~8 \S6--\S8）\\
+    \bottomrule
+  \end{tabular}
+  \vspace{0.35em}
+  \raggedright
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.49\textwidth}
+      \begin{exampleblock}{\footnotesize 数据观察}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item \textbf{7 天题单齐全}：11-23 至 11-29 每天两区各 3 题；42 题互不重复。
+          \item 系统区本周走完 Ch.~8 \S6 收尾（Ex.~6.8--6.22，LA244--LA258）并进入 \S7 二次曲面（Ex.~7.1--7.4）与 \S8 反对称形式（Ex.~8.1--8.2）；随机区为 Ch.~3--6 分层抽查。
+          \item 11-24 题单中 LA250、LA252 复选框已勾选（用户操作），本讲义不改动任何学习状态。
+        \end{itemize}
+      \end{exampleblock}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{block}{\footnotesize 难度、来源与快照}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item 难度分布：beginner 11 / intermediate 19 / advanced 12；题材：线代 41、群论 1（G191）。
+          \item 全部 42 题源自 Artin \textit{Algebra} 2e（LA107 另附 Lang 对应题）；本讲义逐帧标注 printed/PDF 页码。
+          \item 快照读取于 2026-11-29；笔记 \texttt{status} 未被本任务改动。
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ============================================================ Random Review
+\begin{frame}[t]{二、Random Review 逐题详解：LA74 与 LA112}
+\pdfbookmark[1]{二、Random Review}{bm:sec-random}
+  \pdfbookmark[2]{LA74 · Ch.3 §1 Ex.1.5}{bm:la74}
+  \pdfbookmark[2]{LA112 · Ch.4 §3 Ex.3.1}{bm:la112}
+  \leavevmode\ex{LA74 · Ch.~3 §1 Ex.~1.5 · printed p.~98 / PDF p.~110 · beginner}\quad
+  \ex{LA112 · Ch.~4 §3 Ex.~3.1 · printed p.~126 / PDF p.~138 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize \textbf{LA74：}Determine the primes $p$ for which $A=\begin{pmatrix}1&2&0\\0&3&-1\\-2&0&2\end{pmatrix}$ is invertible over $\mathbb F_p$.\\
+    \textbf{LA112：}Determine the dimensions of the kernel and image of $T(x_1,\ldots,x_n)^t=(x_1+x_n,x_2+x_{n-1},\ldots,x_n+x_1)^t$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \textbf{LA74：}整数行列式模 $p$ 化零即奇异。按第一行展开：
+    $$\det A=1\cdot(3\cdot2-0)-2\cdot(0\cdot2-(-1)(-2))+0=6-4=10.$$
+    故可逆当且仅当 $10\not\equiv0\pmod p$，即除 $p=2,5$ 外的一切素数。$\square$\\[2pt]
+    \textbf{LA112（对称/反对称分解）：}写 $T=I+J$（$J$ 反转坐标）。核由反对称向量 $x_i=-x_{n+1-i}$ 组成，像是对称子空间 $y_i=y_{n+1-i}$；每对对称坐标各贡献一个自由参数，$n$ 奇时中位坐标在核中必为零、在像中自由：
+    $$\dim\ker T=\Big\lfloor\frac n2\Big\rfloor,\qquad \dim\operatorname{im}T=\Big\lceil\frac n2\Big\rceil.\ \square$$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算（NumPy 通过）}
+    \scriptsize LA74：$\det A=10$。LA112：$n=2,\ldots,6$ 时 $\dim\ker$ 为 $1,1,2,2,3$，与 $\lfloor n/2\rfloor$ 一致。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA124}
+  \pdfbookmark[2]{LA124 · Ch.4 §5 Ex.5.1}{bm:la124}
+  \leavevmode\ex{LA124 · Ch.~4 §5 Ex.~5.1 · printed p.~127 / PDF p.~139 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize Compute the characteristic polynomials and complex eigenvalues and eigenvectors of
+    $\text{(a) }\bigl(\begin{smallmatrix}-2&2\\-2&3\end{smallmatrix}\bigr)$，$\text{(b) }\bigl(\begin{smallmatrix}1&i\\-i&1\end{smallmatrix}\bigr)$，$\text{(c) }\bigl(\begin{smallmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{smallmatrix}\bigr)$。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：逐个计算 $\det(tI-A)$，解 $(A-\lambda I)v=0$}
+    \scriptsize
+    \textbf{(a)} $p(t)=(t-2)(t+1)$：特征对 $2\leftrightarrow(1,2)^t$，$-1\leftrightarrow(2,1)^t$。\\
+    \textbf{(b)} $p(t)=t(t-2)$：$0\leftrightarrow(1,i)^t$，$2\leftrightarrow(1,-i)^t$。\\
+    \textbf{(c)} $p(t)=t^2-2(\cos\theta)t+1$，根为 $e^{\pm i\theta}$，特征向量分别为 $(1,-i)^t$（$e^{i\theta}$）与 $(1,i)^t$（$e^{-i\theta}$）。若 $\sin\theta=0$ 则矩阵为 $\pm I$，任何非零向量都是单重特征值 $\pm1$ 的特征向量。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算（NumPy 通过）与呼应}
+    \scriptsize 三组矩阵的特征值数值全部吻合。(b) 的矩阵与 LA248、LA174(b) 相同——它将作为 Hermite 阵在本周系统区被酉对角化。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA132 与 LA109（左右乘的表示矩阵）}
+  \pdfbookmark[2]{LA132 · Ch.4 §5 Ex.5.9}{bm:la132}
+  \pdfbookmark[2]{LA109 · Ch.4 §2 Ex.2.2}{bm:la109}
+  \leavevmode\ex{LA132 · Ch.~4 §5 Ex.~5.9 · printed p.~128 / PDF p.~140 · intermediate}\quad
+  \ex{LA109 · Ch.~4 §2 Ex.~2.2 · printed p.~126 / PDF p.~138 · beginner}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize \textbf{LA132：}For an $m\times m$ matrix $A$, determine the trace and determinant of left multiplication by $A$ on $F^{m\times m}$.\\
+    \textbf{LA109：}What is the matrix of right multiplication by $A$ on the space of $n$-dimensional row vectors?
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \textbf{LA132（按列分组）：}左乘对每列独立地作用 $A$；按列分组的基下表示矩阵是 $m$ 个 $A$ 的块对角，故
+    $$\operatorname{tr}L_A=m\operatorname{tr}A,\qquad \det L_A=(\det A)^m.\ \square$$
+    \textbf{LA109（行向量的坐标列）：}第 $i$ 个标准行向量 $e_i^tA$ 的坐标列是 $A$ 的第 $i$ 行的转置——恰为 $A^t$ 的各列。故表示矩阵为 $A^t$。（约定：行向量的坐标仍写成列。）$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与定位}
+    \scriptsize LA132 用块对角即可，也可三角化后数特征值乘积；LA109 是「右乘 = 转置表示」的规范实例，与 LA133 的 Kronecker 公式衔接。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA141 与 LA151（幂零与幂等的对偶）}
+  \pdfbookmark[2]{LA141 · Ch.4 §6 Ex.6.8}{bm:la141}
+  \pdfbookmark[2]{LA151 · Ch.4 §7 Ex.7.7}{bm:la151}
+  \leavevmode\ex{LA141 · Ch.~4 §6 Ex.~6.8 · printed p.~129 / PDF p.~141 · advanced}\quad
+  \ex{LA151 · Ch.~4 §7 Ex.~7.7 · printed p.~129 / PDF p.~141 · beginner}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize \textbf{LA141：}Prove that $T$ is nilpotent iff some basis makes its matrix upper triangular with all diagonal entries zero.\\
+    \textbf{LA151：}Is every complex square matrix $A$ satisfying $A^2=A$ diagonalizable?
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \textbf{LA141（核塔滤过）：}若 $T^N=0$，把 $\ker T$ 的基逐步扩充为 $\ker T^2,\ker T^3,\ldots,V$ 的基。由 $T(\ker T^j)\subseteq\ker T^{j-1}$，每个基向量被映到更早基向量的张成中，矩阵为对角线全零的上三角。反之，严格上三角 $n\times n$ 阵满足 $T^n=0$（每乘一次，非零元至少上移一条对角线）。$\square$\\[2pt]
+    \textbf{LA151：}是。$A(A-I)=0$ 使最小多项式整除 $t(t-1)$（无重根），故可对角化，对角元只能取 $0,1$；等价地 $V=\ker A\oplus\operatorname{im}A$。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 呼应}
+    \scriptsize 幂零「严格三角化 + $t^n$ 杀死」与幂等「分裂直和」恰为对偶；两者合起来即本周 LA161 广义特征空间分解的两块积木。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA181}
+  \pdfbookmark[2]{LA181 · Ch.5 §4 Ex.4.6}{bm:la181}
+  \leavevmode\ex{LA181 · Ch.~5 §4 Ex.~4.6 · printed p.~152 / PDF p.~164 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize For an $n\times n$ matrix $A$, define $\sin A$ and $\cos A$ by the Taylor series. (a)~Prove convergence for all $A$; (b)~prove $\frac d{dt}\sin(tA)=A\cos(tA)$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：次乘范数比较 + 逐项求导}
+    \scriptsize
+    定义 $\sin A=\sum_k\frac{(-1)^kA^{2k+1}}{(2k+1)!}$、$\cos A=\sum_k\frac{(-1)^kA^{2k}}{(2k)!}$。对次乘范数
+    $$\Big\|\frac{A^r}{r!}\Big\|\le\frac{\lVert A\rVert^r}{r!},$$
+    与标量指数级数比较得绝对收敛。在每个有界 $t$ 区间上，$\sin(tA)$ 及其逐项导数一致收敛（外部标准输入：逐项求导判据，Artin \S5.4 亦发展），故
+    $$\frac d{dt}\sin(tA)=\sum_k\frac{(-1)^k(2k+1)t^{2k}A^{2k+1}}{(2k+1)!}=A\sum_k\frac{(-1)^kt^{2k}A^{2k}}{(2k)!}=A\cos(tA).\ \square$$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 备注}
+    \scriptsize 与上周矩阵指数同构的工具箱：范数估计 + 一致收敛换序；矩阵正弦满足 $\sin^2+\cos^2=I$（交换族内逐项验证）。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA176（五个显式矩阵指数）}
+  \pdfbookmark[2]{LA176 · Ch.5 §4 Ex.4.1}{bm:la176}
+  \leavevmode\ex{LA176 · Ch.~5 §4 Ex.~4.1 · printed p.~151 / PDF p.~163 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize Compute $e^A$ for (a)~$\mathrm{diag}(a,b)$，(b)~$\bigl(\begin{smallmatrix}2\pi i&2\pi i\\0&2\pi i\end{smallmatrix}\bigr)$，(c)~$\bigl(\begin{smallmatrix}0&-b\\b&0\end{smallmatrix}\bigr)$，(d)~$\bigl(\begin{smallmatrix}1&0\\1&1\end{smallmatrix}\bigr)$，(e)~$\bigl(\begin{smallmatrix}0&0&0\\1&0&0\\0&1&0\end{smallmatrix}\bigr)$。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：拆成「标量阵 + 幂零部分」或识别旋转生成元}
+    \scriptsize
+    (a) $e^A=\mathrm{diag}(e^a,e^b)$（逐对角元）。\\
+    (b) $A=2\pi iI+N$，$N^2=0$，标量与 $N$ 交换：$e^A=e^{2\pi i}(I+N)=\bigl(\begin{smallmatrix}1&2\pi i\\0&1\end{smallmatrix}\bigr)$。\\
+    (c) $A^2=-b^2I$，偶奇项分列：$e^A=\bigl(\begin{smallmatrix}\cos b&-\sin b\\\sin b&\cos b\end{smallmatrix}\bigr)$（旋转生成元）。\\
+    (d) $A=I+N$，$N^2=0$：$e^A=e\bigl(\begin{smallmatrix}1&0\\1&1\end{smallmatrix}\bigr)$。\\
+    (e) $A^3=0$：$e^A=I+A+\tfrac12A^2=\bigl(\begin{smallmatrix}1&0&0\\1&1&0\\\tfrac12&1&1\end{smallmatrix}\bigr)$。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算（NumPy scaling--squaring 全部通过）}
+    \scriptsize 五个指数逐项数值吻合；(b) 说明 $e^{2\pi i}=1$ 不抹平幂零上三角部分。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA80 与 LA95}
+  \pdfbookmark[2]{LA80 · Ch.3 §3 Ex.3.2}{bm:la80}
+  \pdfbookmark[2]{LA95 · Ch.3 §6 Ex.6.1}{bm:la95}
+  \leavevmode\ex{LA80 · Ch.~3 §3 Ex.~3.2 · printed p.~99 / PDF p.~111 · beginner}\quad
+  \ex{LA95 · Ch.~3 §6 Ex.~6.1 · printed p.~101 / PDF p.~113 · beginner}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize \textbf{LA80：}Find a basis for the solution space of $AX=0$，$A=\bigl(\begin{smallmatrix}2&1&2&3\\1&1&3&0\end{smallmatrix}\bigr)$。\\
+    \textbf{LA95：}Describe $\operatorname{Span}(w,e_1,e_2,\ldots)$ in $\mathbb R^\infty$，where $w=(1,1,1,\ldots)$。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \textbf{LA80（自由变量）：}取 $x_3,x_4$ 自由，消元得 $x_2=-4x_3+3x_4$、$x_1=x_3-3x_4$，故
+    $$X=x_3(1,-4,1,0)^t+x_4(-3,3,0,1)^t,$$
+    两向量无关且生成零空间，是基。$\square$\\[2pt]
+    \textbf{LA95（有限组合）：}有限线性组合形如 $aw+\sum_{i\in I}b_ie_i$：在有限集 $I$ 之外各坐标恒为 $a$。反之，最终常值 $a$ 的序列减去 $aw$ 后是有限支撑序列——是 $e_i$ 的有限组合。故该张成 $=$\textbf{最终常值实数序列}的集合。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与边界}
+    \scriptsize LA80：$A$ 乘两基向量均为零（NumPy）。LA95 关键在「线性组合只有有限项」——无限和需拓扑语言，超出纯代数张成。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA133}
+  \pdfbookmark[2]{LA133 · Ch.4 §5 Ex.5.10}{bm:la133}
+  \leavevmode\ex{LA133 · Ch.~4 §5 Ex.~5.10 · printed p.~128 / PDF p.~140 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize Let $A,B$ be $n\times n$ matrices. Determine the trace and determinant of $M\mapsto AMB$ on $F^{n\times n}$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：按列向量化 $\operatorname{vec}(AMB)=(B^t\otimes A)\operatorname{vec}(M)$}
+    \scriptsize
+    按列分组坐标（第 $j$ 列被 $A$ 左乘，且右乘 $B$ 把各列按 $B$ 的第 $j$ 列系数 $b_{ij}$ 混合），算子矩阵为 Kronecker 积 $B^t\otimes A$。标准公式给出
+    $$\operatorname{tr}(B^t\otimes A)=\operatorname{tr}A\,\operatorname{tr}B,\qquad \det(B^t\otimes A)=(\det A)^n(\det B)^n.$$
+    （外部标准输入：Kronecker 迹/行列式公式。）也可三角化 $A,B$：$n^2$ 个对角元为特征值乘积 $\alpha_i\beta_j$，同样读出两公式。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与特例}
+    \scriptsize 取 $B=I$ 退化为 LA132：$\operatorname{tr}=n\operatorname{tr}A$、$\det=(\det A)^n$。取 $A=I$ 得右乘 $B$ 的对应公式（与 LA109 的 $B^t$ 表示一致）。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA161}
+  \pdfbookmark[2]{LA161 · Ch.4 M.8}{bm:la161}
+  \leavevmode\ex{LA161 · Ch.~4 Misc.\ M.8 · printed p.~131 / PDF p.~143 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize Let $T$ act on a finite-dimensional complex $V$. (a)~For an eigenvalue $\lambda$, prove the generalized eigenspace $V_\lambda$ is $T$-invariant. (b)~Prove $V$ is the direct sum of its generalized eigenspaces.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：核塔稳定 + 互素因子的 CRT 投影}
+    \scriptsize
+    \textbf{(a)} 有限维中核塔 $0\subseteq\ker(T-\lambda I)\subseteq\ker(T-\lambda I)^2\subseteq\cdots$ 稳定，故 $V_\lambda=\ker(T-\lambda I)^N$；$T$ 与 $(T-\lambda I)^N$ 交换，故该核 $T$-不变。\\
+    \textbf{(b)} 令 $f_i=(t-\lambda_i)^{m_i}$，$p=\prod f_i$（互素）。由多项式 CRT 取 $e_i\equiv1\bmod f_i$、$e_i\equiv0\bmod f_j$（$j\ne i$）、$\sum e_i\equiv1\bmod p$。Cayley--Hamilton（源内定理）给 $p(T)=0$，于是 $E_i=e_i(T)$ 满足 $\sum E_i=I$、$E_iE_j=0$、$\operatorname{im}E_i\subseteq V_{\lambda_i}$：任意 $v=\sum_iE_iv$ 给出分解；对 $\sum v_i=0$（$v_i\in V_{\lambda_i}$）作用 $E_j$ 得 $v_j=0$，故
+    $$V=\bigoplus_i V_{\lambda_i}.\ \square$$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 定位}
+    \scriptsize 这是 Jordan 标准型存在性的骨架：每个 $V_{\lambda_i}$ 上再取循环基即得 Jordan 型（呼应上周 LA147/148/149）。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA88}
+  \pdfbookmark[2]{LA88 · Ch.3 §4 Ex.4.2}{bm:la88}
+  \leavevmode\ex{LA88 · Ch.~3 §4 Ex.~4.2 · printed p.~100 / PDF p.~112 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize (a)~In $\mathbb R^2$, find the base-change matrix from $\mathcal E=(e_1,e_2)$ to $\mathcal B=(e_1+e_2,e_1-e_2)$. (b)~In $\mathbb R^n$, do the same for $\mathcal B=(e_n,e_{n-1},\ldots,e_1)$. (c)~In $\mathbb R^2$, let $v_2$ make an angle $120^\circ$ with $v_1=e_1$; find the base-change matrix for $\mathcal B=(v_1,v_2)$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：Artin 2e 约定 $\mathcal B=\mathcal EP$（新基向量作列）}
+    \scriptsize
+    \textbf{(a)} 新基的坐标列为 $(1,1)^t,(1,-1)^t$：
+    $$P=\begin{pmatrix}1&1\\1&-1\end{pmatrix}.$$
+    \textbf{(b)} $P$ 是反对角线全 1 的反转置换阵，$P=P^{-1}$。\\
+    \textbf{(c)} $v_2$ 与 $e_1$ 成 $120^\circ$，取 $v_2=(-\tfrac12,\tfrac{\sqrt3}2)^t$：
+    $$P=\begin{pmatrix}1&-\tfrac12\\0&\tfrac{\sqrt3}2\end{pmatrix}.$$
+    （坐标列满足 $X=PX'$。）$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 边界}
+    \scriptsize (a)、(b) 的 $P$ 恰为上周 LA245 的对角化正交阵与本周 LA112 的 $J$——同一批矩阵在不同场景反复出现。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA168}
+  \pdfbookmark[2]{LA168 · Ch.5 §2 Ex.2.1}{bm:la168}
+  \leavevmode\ex{LA168 · Ch.~5 §2 Ex.~2.1 · printed p.~151 / PDF p.~163 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize Use the Cayley--Hamilton Theorem to express $A^{-1}$ in terms of $A$, $(\det A)^{-1}$, and the coefficients of the characteristic polynomial. Verify in the $2\times2$ case.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：写 $p_A(t)=t^n+c_{n-1}t^{n-1}+\cdots+c_0$，对 $p_A(A)=0$ 乘 $A^{-1}$}
+    \scriptsize
+    $A$ 可逆 $\Rightarrow c_0=(-1)^n\det A\ne0$。Cayley--Hamilton（源内第 5 章已证）给
+    $$A^n+c_{n-1}A^{n-1}+\cdots+c_1A+c_0I=0,$$
+    乘 $A^{-1}$ 解出：
+    $$\boxed{A^{-1}=-\frac1{c_0}\big(A^{n-1}+c_{n-1}A^{n-2}+\cdots+c_2A+c_1I\big)}.$$
+    $n=2$ 时 $p_A(t)=t^2-(\operatorname{tr}A)t+\det A$，故 $A^{-1}=\frac{(\operatorname{tr}A)I-A}{\det A}$——即常见的 $2\times2$ 逆公式。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算（NumPy 通过）}
+    \scriptsize 样本 $A=\bigl(\begin{smallmatrix}3&1\\5&2\end{smallmatrix}\bigr)$：公式与 $\texttt{inv}$ 逐元素一致。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA172 与 LA173（矩阵微分法则）}
+  \pdfbookmark[2]{LA172 · Ch.5 §3 Ex.3.1}{bm:la172}
+  \pdfbookmark[2]{LA173 · Ch.5 §3 Ex.3.2}{bm:la173}
+  \leavevmode\ex{LA172 · Ch.~5 §3 Ex.~3.1 · printed p.~151 / PDF p.~163 · beginner}\quad
+  \ex{LA173 · Ch.~5 §3 Ex.~3.2 · printed p.~151 / PDF p.~163 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize \textbf{LA172：}Prove the product rule for matrix-valued functions.\\
+    \textbf{LA173：}Compute $\frac d{dt}(A^3)$，$\frac d{dt}(A^{-1})$，$\frac d{dt}(A^{-1}B)$。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \textbf{LA172（逐元素）：}$(AB)_{ij}=\sum_ka_{ik}b_{kj}$，对有限和用标量乘积法则：$(AB)'_{ij}=(A'B+AB')_{ij}$，故 $\frac d{dt}(AB)=A'B+AB'$——\textbf{因式次序不可交换}。$\square$\\[2pt]
+    \textbf{LA173：}重复乘积法则给 $(A^3)'=A'A^2+AA'A+A^2A'$。对 $AA^{-1}=I$ 求导：$A'A^{-1}+A(A^{-1})'=0$，故
+    $$(A^{-1})'=-A^{-1}A'A^{-1},\qquad (A^{-1}B)'=-A^{-1}A'A^{-1}B+A^{-1}B'.\ \square$$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 边界}
+    \scriptsize (b)(c) 只在 $A(t)$ 可逆的区间上成立；诸公式同样不允许因子重排。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA174（四个常系数系统）}
+  \pdfbookmark[2]{LA174 · Ch.5 §3 Ex.3.3}{bm:la174}
+  \leavevmode\ex{LA174 · Ch.~5 §3 Ex.~3.3 · printed p.~151 / PDF p.~163 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize Solve $dX/dt=AX$ for (a)~$\bigl(\begin{smallmatrix}2&1\\1&2\end{smallmatrix}\bigr)$，(b)~$\bigl(\begin{smallmatrix}1&i\\-i&1\end{smallmatrix}\bigr)$，(c)~$\bigl(\begin{smallmatrix}1&2&3\\0&0&4\\0&0&-1\end{smallmatrix}\bigr)$，(d)~循环移位阵 $\bigl(\begin{smallmatrix}0&0&1\\1&0&0\\0&1&0\end{smallmatrix}\bigr)$。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：特征对 $(\lambda,v)$ 给解 $e^{\lambda t}v$；实阵时加共轭条件}
+    \scriptsize
+    (a) $3,(1,1)^t$ 与 $1,(1,-1)^t$：$X=c_1e^{3t}(1,1)^t+c_2e^{t}(1,-1)^t$。\\
+    (b) $0,(1,i)^t$ 与 $2,(1,-i)^t$：$X=c_1(1,i)^t+c_2e^{2t}(1,-i)^t$。\\
+    (c) 特征对 $1,(1,0,0)^t$；$0,(-2,1,0)^t$；$-1,(5,-8,2)^t$：
+    $$X=c_1e^t(1,0,0)^t+c_2(-2,1,0)^t+c_3e^{-t}(5,-8,2)^t.$$
+    (d) $\omega=e^{2\pi i/3}$，特征对 $1,(1,1,1)^t$；$\omega,(1,\omega^2,\omega)^t$；$\omega^2,(1,\omega,\omega^2)^t$：
+    $$X=c_1e^t(1,1,1)^t+c_2e^{\omega t}(1,\omega^2,\omega)^t+c_3e^{\omega^2t}(1,\omega,\omega^2)^t.\ \square$$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算（NumPy 通过）}
+    \scriptsize 四组特征值数值吻合，(c) 的向量满足 $Av=-v$。(d) 即循环移位谱（LA255 的三维特例）。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA129}
+  \pdfbookmark[2]{LA129 · Ch.4 §5 Ex.5.6}{bm:la129}
+  \leavevmode\ex{LA129 · Ch.~4 §5 Ex.~5.6 · printed p.~128 / PDF p.~140 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize Let $(v_0,\ldots,v_n)$ be a basis with $T(v_i)=v_{i+1}$ for $i<n$ and $T(v_n)=a_0v_0+\cdots+a_nv_n$. Determine the matrix and characteristic polynomial.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：写坐标列；用 $T^{n+1}v_0$ 的两种表达对照}
+    \scriptsize
+    坐标列依次为 $e_1,\ldots,e_n$ 与 $(a_0,\ldots,a_n)^t$，故（友阵）
+    $$[T]=\begin{pmatrix}
+    0&0&\cdots&0&a_0\\
+    1&0&\cdots&0&a_1\\
+    0&1&\ddots&0&a_2\\
+    \vdots&\ddots&\ddots&\vdots&\vdots\\
+    0&\cdots&0&1&a_n
+    \end{pmatrix}.$$
+    由 $T^{n+1}v_0=a_0v_0+a_1Tv_0+\cdots+a_nT^nv_0$（即 $v_0$ 的循环向量关系），展开 $\det(tI-[T])$ 得
+    $$p_T(t)=t^{n+1}-a_nt^n-a_{n-1}t^{n-1}-\cdots-a_1t-a_0.\ \square$$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算（NumPy 通过）与呼应}
+    \scriptsize 样本 $(a_0,\ldots,a_3)=(2,-3,1,4)$ 的特征根与该多项式的根一致。这是 Fibonacci 矩阵（前两周 LA188）的一般化。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：G191}
+  \pdfbookmark[2]{G191 · Ch.6 M.5}{bm:g191}
+  \leavevmode\ex{G191 · Ch.~6 Misc.\ M.5 · printed pp.~193--194 / PDF pp.~205--206 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize (a)~Determine the area of one hippo head / one fleur-de-lys in Figure 6.6.2. (b)~Find two noncongruent fundamental domains for each group. (c)~Prove two fundamental domains are finitely equidecomposable. (d)~Relate the domain area to the order of the point group.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \textbf{(a)} 取格向量 $a,b$ 作半开平移平行四边形 $P$，边界 motif 按落入比例计数，$P$ 内 motif 数为 $N$，则 $\operatorname{area}(\text{一个 motif})=|\det(a,b)|/N$——无需曲线边界的解析式。\\
+    \textbf{(b)} 河马纹（$p1$）：$(a,b)$ 与 $(a,a+b)$ 的平行四边形不合同；百合纹：镜轴/旋转中心围成的三角腔，切小三角用相邻对称搬运得不合同的第二域。\\
+    \textbf{(c)} 半开域 $D,D'$：$P_g=D\cap gD'$ 分割 $D$；有界性 + 离散性使只有有限个 $g$ 非空，$g^{-1}$ 搬运各块即拼成 $D'$。\\
+    \textbf{(d)} 平移平行四边形面积 $\operatorname{covol}(L)$ 含 $|\overline G|$ 个基本域：$\operatorname{area}(D)=\operatorname{covol}(L)/|\overline G|$。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 定位}
+    \scriptsize 库内保留原书图 \texttt{artin-algebra-2e-ch06-fig-6.6.2.png}；此题把上周 G152 的壁纸分类与「面积」联系起来，(c) 是二维情形的 Bolyai--Gerwien 型论证。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA107}
+  \pdfbookmark[2]{LA107 · Ch.4 §1 Ex.1.5}{bm:la107}
+  \leavevmode\ex{LA107 · Ch.~4 §1 Ex.~1.5 · printed p.~126 / PDF p.~138；Lang \textit{Algebra} 3e Ch.~III Ex.~1 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize (a)~Show $U\times W$ with coordinatewise operations is a vector space. (b)~Show $T:U\times W\to V$，$T(u,w)=u+w$，is linear. (c)~Express the dimension formula for $T$. （Lang III.1：$\dim U+\dim W=\dim(U+W)+\dim(U\cap W)$。）
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：识别核与像，用秩零化度}
+    \scriptsize
+    (a) 公理逐坐标成立，零元 $(0,0)$，负元 $(-u,-w)$。\\
+    (b) $T(c(u,w)+d(u',w'))=cu+du'+cw+dw'$ 线性。\\
+    (c) 像为 $U+W$；核为 $\{(u,-u):u\in U\cap W\}\cong U\cap W$；$\dim(U\times W)=\dim U+\dim W$，秩零化度给出
+    $$\dim(U+W)+\dim(U\cap W)=\dim U+\dim W.$$
+    这同时独立解决了 Lang III.1。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 备注}
+    \scriptsize 一条笔记双源（Artin + Lang）；核同构 $\ker T\cong U\cap W$ 是把「和的维数公式」化归秩零化度的标准手法。
+  \end{block}
+\end{frame}
+
+% ============================================================ Systematic Progress
+\begin{frame}[t]{三、Systematic Progress 逐题详解：LA244}
+\pdfbookmark[1]{三、Systematic Progress}{bm:sec-systematic}
+  \pdfbookmark[2]{LA244 · Ch.8 §6 Ex.6.8}{bm:la244}
+  \leavevmode\ex{LA244 · Ch.~8 §6 Ex.~6.8 · printed p.~257 / PDF p.~269 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize On differentiable complex functions on the unit circle with $(f,g)=\int_0^{2\pi}\overline{f(\theta)}g(\theta)\,d\theta$：prove Hermitian and positive definite; find an orthonormal basis for polynomials of degree $\le n$; show $T=i\frac d{d\theta}$ is Hermitian and find its eigenvalues on $W$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：指数模正交；分部积分 + 周期性}
+    \scriptsize
+    \textbf{(a)} 积分给半线性/线性与 $(g,f)=\overline{(f,g)}$；$(f,f)=\int|f|^2\ge0$，且积分为零时连续性迫使 $f\equiv0$。\\
+    \textbf{(b)} $1,e^{i\theta},\ldots,e^{in\theta}$ 张成 $W$，且 $\int_0^{2\pi}e^{-ij\theta}e^{ik\theta}d\theta=2\pi\delta_{jk}$，故 $\big\{e^{ik\theta}/\sqrt{2\pi}:0\le k\le n\big\}$ 为正交归一基。\\
+    \textbf{(c)} 分部积分与周期边界相消：$(Tf,g)=(f,Tg)$，故 $T$ Hermite；$T(e^{ik\theta})=i(ik)e^{ik\theta}=-k\,e^{ik\theta}$，特征值 $0,-1,\ldots,-n$（符号源于 $T=i\,d/d\theta$ 的取法）。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 定位}
+    \scriptsize 无限维 Hermite 算子的第一个例子；其 Fourier 谱与 LA252/LA255 的有限 Fourier 矩阵一脉相承。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA245 与 LA246}
+  \pdfbookmark[2]{LA245 · Ch.8 §6 Ex.6.9}{bm:la245}
+  \pdfbookmark[2]{LA246 · Ch.8 §6 Ex.6.10}{bm:la246}
+  \leavevmode\ex{LA245 · Ch.~8 §6 Ex.~6.9 · printed p.~257 / PDF p.~269 · beginner}\quad
+  \ex{LA246 · Ch.~8 §6 Ex.~6.10 · printed p.~257 / PDF p.~269 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize \textbf{LA245：}For $A=\bigl(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\bigr)$ on $\mathbb R^2$：signature and an orthogonal $P$ with $P^{\mathsf T}AP$ diagonal.\\
+    \textbf{LA246：}Prove that if $T$ is Hermitian, $\{v,w\}=(v,Tw)$ defines a second Hermitian form.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \textbf{LA245：}$(1,1)^{\mathsf T}$、$(1,-1)^{\mathsf T}$ 是特征值 $1,-1$ 的特征向量，归一化后
+    $$\boxed{P=\frac1{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}},\qquad P^{\mathsf T}AP=\operatorname{diag}(1,-1),\qquad \text{符号差 }(1,1).\ \square$$
+    \textbf{LA246：}原型的半线性直接传递给 $\{\ ,\ \}$。Hermite 对称给
+    $$\overline{\{v,w\}}=\overline{(v,Tw)}=(Tw,v)=(w,Tv)=\{w,v\},$$
+    故新规则是 Hermite 型。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与边界（NumPy 通过 LA245）}
+    \scriptsize $P$ 正交且对角化 $A$。LA246 的新型不必正定——正定恰当且仅当 $T$ 正定（联系 LA250）；$P$ 与 LA88(a) 的换基矩阵相同。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA247 与 LA248}
+  \pdfbookmark[2]{LA247 · Ch.8 §6 Ex.6.11}{bm:la247}
+  \pdfbookmark[2]{LA248 · Ch.8 §6 Ex.6.12}{bm:la248}
+  \leavevmode\ex{LA247 · Ch.~8 §6 Ex.~6.11 · printed p.~257 / PDF p.~269 · beginner}\quad
+  \ex{LA248 · Ch.~8 §6 Ex.~6.12 · printed p.~257 / PDF p.~269 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize \textbf{LA247：}Prove eigenvectors for distinct eigenvalues of a Hermitian $A$ are orthogonal.\\
+    \textbf{LA248：}Find unitary $P$ with $P^*AP$ diagonal for $A=\bigl(\begin{smallmatrix}1&i\\-i&1\end{smallmatrix}\bigr)$。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \textbf{LA247（比较两种算法）：}$AX=\lambda X$，$AY=\mu Y$，Hermite 特征值实。由 $(AX,Y)=(X,AY)$：
+    $$\lambda(X,Y)=\mu(X,Y),\qquad \lambda\ne\mu\ \Longrightarrow\ (X,Y)=0.$$
+    逐特征空间成立，故相异 Hermite 特征空间互相正交。$\square$\\[2pt]
+    \textbf{LA248：}特征对 $2\leftrightarrow(i,1)^{\mathsf T}$、$0\leftrightarrow(-i,1)^{\mathsf T}$（来自 LA124(b)），两向量正交、范数 $\sqrt2$：
+    $$\boxed{P=\frac1{\sqrt2}\begin{pmatrix}i&-i\\1&1\end{pmatrix}},\qquad P^*AP=\operatorname{diag}(2,0).\ \square$$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算（NumPy 通过）}
+    \scriptsize $P^*P=I$ 且 $P^*AP=\mathrm{diag}(2,0)$。LA247 是上周 LA235（酉版）的 Hermite 对偶。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA249}
+  \pdfbookmark[2]{LA249 · Ch.8 §6 Ex.6.13}{bm:la249}
+  \leavevmode\ex{LA249 · Ch.~8 §6 Ex.~6.13 · printed p.~257 / PDF p.~269 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize Find real orthogonal $P$ with $P^{\mathsf T}AP$ diagonal for (a)~$\bigl(\begin{smallmatrix}1&2\\2&1\end{smallmatrix}\bigr)$，(b)~全 1 的 $3\times3$ 阵，(c)~$\bigl(\begin{smallmatrix}1&0&1\\0&1&0\\1&0&0\end{smallmatrix}\bigr)$。
+  \end{block}
+  \begin{alertblock}{\footnotesize Source issue（排版杂项，原样记录）}
+    \scriptsize 印刷行以 “6.13. 5. Find…” 开始，孤立的 “5.” 无数学作用，疑为排版残留；题面数据按原书保留。
+  \end{alertblock}
+  \begin{exampleblock}{\footnotesize 推导（归一化特征向量作列）}
+    \scriptsize
+    \textbf{(a)} $P_a=\tfrac1{\sqrt2}\bigl(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\bigr)$，$P_a^{\mathsf T}AP_a=\operatorname{diag}(3,-1)$。\\
+    \textbf{(b)} 正交特征基 $\tfrac{(1,1,1)^t}{\sqrt3}$、$\tfrac{(1,-1,0)^t}{\sqrt2}$、$\tfrac{(1,1,-2)^t}{\sqrt6}$（同前周 LA226 的基）：
+    $P_b^{\mathsf T}AP_b=\operatorname{diag}(3,0,0)$。\\
+    \textbf{(c)} $\phi=\tfrac{1+\sqrt5}2$、$\psi=\tfrac{1-\sqrt5}2$：正交特征向量 $(\phi,0,1)^t$、$(0,1,0)^t$、$(\psi,0,1)^t$ 对应特征值 $\phi,1,\psi$，归一化成列得 $P_c$，且 $P_c^{\mathsf T}AP_c=\operatorname{diag}(\phi,1,\psi)$。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算（NumPy 通过）}
+    \scriptsize 三组特征向量/特征值数值全部吻合。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA250 与 LA257（谱判据一对）}
+  \pdfbookmark[2]{LA250 · Ch.8 §6 Ex.6.14}{bm:la250}
+  \pdfbookmark[2]{LA257 · Ch.8 §6 Ex.6.21}{bm:la257}
+  \leavevmode\ex{LA250 · Ch.~8 §6 Ex.~6.14 · printed p.~257 / PDF p.~269 · beginner}\quad
+  \ex{LA257 · Ch.~8 §6 Ex.~6.21 · printed p.~258 / PDF p.~270 · beginner}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize \textbf{LA250：}Prove a real symmetric $A$ is positive definite iff its eigenvalues are positive.\\
+    \textbf{LA257：}What conditions on the eigenvalues of a normal $A$ make it Hermitian? Unitary?
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：正交/酉对角化后逐特征方向检验}
+    \scriptsize
+    \textbf{LA250：}$A=PDP^{\mathsf T}$，$X=PY$ 给 $X^{\mathsf T}AX=\sum_i\lambda_iy_i^2$：全 $\lambda_i>0\Rightarrow$ 正定。反之对特征向量 $v_i$：$0<v_i^{\mathsf T}Av_i=\lambda_i\lVert v_i\rVert^2\Rightarrow\lambda_i>0$。$\square$\\[2pt]
+    \textbf{LA257：}$A=UDU^*$（正规谱定理），$A^*=UD^*U^*$、$A^*A=U(D^*D)U^*$，故
+    $$A\ \text{Hermite}\iff\overline{\lambda_i}=\lambda_i\ (\text{全实});\qquad A\ \text{酉}\iff|\lambda_i|=1.\ \square$$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算（NumPy 通过 LA250）与定位}
+    \scriptsize $\bigl(\begin{smallmatrix}2&1&0\\1&2&1\\0&1&2\end{smallmatrix}\bigr)$ 特征值全正。LA257 汇总了上周 LA236/239/241/243 的各判据；正规性是前提（否则特征值不唯一约束矩阵类）。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA251}
+  \pdfbookmark[2]{LA251 · Ch.8 §6 Ex.6.15}{bm:la251}
+  \leavevmode\ex{LA251 · Ch.~8 §6 Ex.~6.15 · printed p.~257 / PDF p.~269 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize Prove that for any square $A$，$\ker A=(\operatorname{im}A^*)^\perp$，and that if $A$ is normal, $\ker A=(\operatorname{im}A)^\perp$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：伴随恒等式翻译正交性；正规性统一两个核}
+    \scriptsize
+    $x\in(\operatorname{im}A^*)^\perp$ $\iff$ $(A^*y,x)=0\ \forall y$ $\iff$（Hermite 对称 + 伴随恒等式）$(Ax,y)=0\ \forall y$ $\iff$ $Ax=0$。故
+    $$\ker A=(\operatorname{im}A^*)^\perp,\qquad\text{对 }A^*\text{ 用一次：}\ \ker A^*=(\operatorname{im}A)^\perp.$$
+    若 $A$ 正规：$\lVert Ax\rVert^2=(x,A^*Ax)=(x,AA^*x)=\lVert A^*x\rVert^2$，故 $\ker A=\ker A^*$，代入上式得
+    $$\ker A=(\operatorname{im}A)^\perp.\ \square$$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 边界}
+    \scriptsize 第一个等式不需要正规性；正规性只用来把像中的 $A^*$ 换成 $A$。这是上周 LA212（$\ker A^{\mathsf T}A=\ker A$）在复侧的对应。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA252 与 LA255（Fourier 矩阵两连）}
+  \pdfbookmark[2]{LA252 · Ch.8 §6 Ex.6.16}{bm:la252}
+  \pdfbookmark[2]{LA255 · Ch.8 §6 Ex.6.19}{bm:la255}
+  \leavevmode\ex{LA252 · Ch.~8 §6 Ex.~6.16 · printed p.~257 / PDF p.~269 · intermediate}\quad
+  \ex{LA255 · Ch.~8 §6 Ex.~6.19 · printed pp.~257--258 / PDF pp.~269--270 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize \textbf{LA252：}With $\zeta=e^{2\pi i/n}$ and $a_{jk}=\zeta^{jk}/\sqrt n$，prove $A$ is unitary.\\
+    \textbf{LA255：}Prove the cyclic shift $S$ (ones on the superdiagonal and at $(n,1)$) is unitary and determine its diagonalization.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：几何级数正交性；移位作用于 Fourier 向量}
+    \scriptsize
+    \textbf{LA252：}索引 $0,\ldots,n-1$，$(A^*A)_{k\ell}=\tfrac1n\sum_j\zeta^{j(\ell-k)}$：$k=\ell$ 时为 $n$；$k\ne\ell$ 时 $\zeta^{\ell-k}\ne1$，几何级数 $\tfrac{1-(\zeta^{\ell-k})^n}{1-\zeta^{\ell-k}}=0$。故 $A^*A=I$。$\square$\\
+    \textbf{LA255：}$S$ 的列是标准基的置换，故 $S^*S=I$。Fourier 向量 $f_k=\tfrac1{\sqrt n}(1,\zeta^k,\ldots,\zeta^{(n-1)k})^{\mathsf T}$（LA252 的列）构成正交归一基，且移位作用给
+    $$Sf_k=\zeta^kf_k\ \Longrightarrow\ \boxed{F^*SF=\operatorname{diag}(1,\zeta,\ldots,\zeta^{n-1})}.\ \square$$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算（NumPy 通过，$n=3$--$6$）}
+    \scriptsize $F$ 酉、$F^*SF$ 为所示对角阵。移位方向约定相反则特征值幂反向（笔记已注明）。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA253}
+  \pdfbookmark[2]{LA253 · Ch.8 §6 Ex.6.17}{bm:la253}
+  \leavevmode\ex{LA253 · Ch.~8 §6 Ex.~6.17 · printed p.~257 / PDF p.~269 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize Let $A,B$ be Hermitian matrices that commute. Prove there is a unitary $P$ such that $P^*AP$ and $P^*BP$ are both diagonal.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：按 $A$ 的特征空间分块，$B$ 保持每块不变}
+    \scriptsize
+    Hermite 谱定理给正交直和 $\mathbb C^n=\bigoplus_\lambda E_\lambda(A)$。若 $x\in E_\lambda(A)$：
+    $$A(Bx)=B(Ax)=\lambda Bx,$$
+    故每个 $A$-特征空间 $B$-不变。$B$ 在每块上的限制仍 Hermite（正定原型的限制），故每块有正交归一特征基；合并得全空间的正交归一基，其中每个向量同时是 $A$、$B$ 的特征向量。以之为列的 $P$ 酉，且 $P^*AP$、$P^*BP$ 同时对角。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与推广}
+    \scriptsize NumPy：$B=A^2+3I$ 与 $A$ 交换，$A$ 的特征基同时对角化 $B$。同一论证适用于任意有限交换 Hermite 族；交换性不可去。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA254 与 LA256}
+  \pdfbookmark[2]{LA254 · Ch.8 §6 Ex.6.18}{bm:la254}
+  \pdfbookmark[2]{LA256 · Ch.8 §6 Ex.6.20}{bm:la256}
+  \leavevmode\ex{LA254 · Ch.~8 §6 Ex.~6.18 · printed p.~257 / PDF p.~269 · intermediate}\quad
+  \ex{LA256 · Ch.~8 §6 Ex.~6.20 · printed p.~258 / PDF p.~270 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize \textbf{LA254：}Prove a positive definite real symmetric $A$ has the form $A=P^{\mathsf T}P$.\\
+    \textbf{LA256：}Prove the circulant matrix $C=(c_{j-i\bmod n})$ is normal.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \textbf{LA254（谱分解开方）：}$A=QDQ^{\mathsf T}$（$Q$ 正交，$\lambda_i>0$，由 LA250）。取 $D^{1/2}=\operatorname{diag}(\sqrt{\lambda_i})$、$P=D^{1/2}Q^{\mathsf T}$：
+    $$P^{\mathsf T}P=QD^{1/2}D^{1/2}Q^{\mathsf T}=QDQ^{\mathsf T}=A.\ \square$$
+    （对称正定平方根为 $A^{1/2}=QD^{1/2}Q^{\mathsf T}$；$P$ 不唯一。）\\[2pt]
+    \textbf{LA256（移位多项式）：}按源编号 $C$ 是 $m=n+1$ 阶，且 $C=c_0I+c_1S+\cdots+c_nS^n$。LA255 给酉 $F$ 使 $F^*SF=D$ 对角，故 $F^*CF=c_0I+c_1D+\cdots+c_nD^n$ 对角——酉可对角化 $\Rightarrow$ 正规。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算（NumPy 通过 LA256）}
+    \scriptsize 随机 5 阶循环阵 $CC^*=C^*C$。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA258}
+  \pdfbookmark[2]{LA258 · Ch.8 §6 Ex.6.22}{bm:la258}
+  \leavevmode\ex{LA258 · Ch.~8 §6 Ex.~6.22 · printed p.~258 / PDF p.~270 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize Prove the Spectral Theorem for symmetric operators.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：实特征向量存在 + 正交补不变 + 归纳}
+    \scriptsize
+    设 $T$ 为有限维欧氏空间上的对称算子。复化后矩阵 Hermite，特征值全实；实特征值 $\lambda$ 的复特征向量 $x+iy$ 满足 $Tx=\lambda x$、$Ty=\lambda y$，其一非零，故 $T$ 有非零\textbf{实}特征向量，取单位向量 $v_1$。\\
+    对 $u\in W^\perp$（$W=\operatorname{span}(v_1)$），对称性给
+    $$(Tu,v_1)=(u,Tv_1)=\lambda(u,v_1)=0,$$
+    故 $W^\perp$ 不变且限制仍对称。对 $\dim V$ 归纳：$W^\perp$ 有正交归一特征基，加上 $v_1$ 得 $V$ 的正交归一特征基；以之为列的 $P$ 实正交，$P^{\mathsf T}AP$ 实对角。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 输入与定位}
+    \scriptsize 唯一进口是「实对称矩阵谱为实」（视作 Hermite）；这是上周 LA239/LA238 所用定理 8.6.10(b) 的完整证明，也是本周诸多谱判据的根。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA11}
+  \pdfbookmark[2]{LA11 · Ch.8 §7 Ex.7.1}{bm:la11}
+  \leavevmode\ex{LA11 · Ch.~8 §7 Ex.~7.1 · printed p.~258 / PDF p.~270 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize Determine the type of the quadric $x^2+4xy+2xz+z^2+3x+z-6=0$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：解中心 $2AX_0+b=0$；平移消线性项；配方定惯性}
+    \scriptsize
+    $A=\bigl(\begin{smallmatrix}1&2&1\\2&0&0\\1&0&1\end{smallmatrix}\bigr)$，$b=(3,0,1)^t$，$\det A=-4\ne0$ 有唯一中心：解 $2AX_0+b=0$ 得 $X_0=(0,-\tfrac12,-\tfrac12)^t$。令 $u=x,\ v=y+\tfrac12,\ w=z+\tfrac12$，线性项消失：
+    $$u^2+4uv+2uw+w^2=\tfrac{25}4.$$
+    再作可逆线性替换 $U=u+2v+w,\ V=2v+w,\ W=w$，用恒等式 $u^2+4uv+2uw+w^2=(u+2v+w)^2-(2v+w)^2+w^2$：
+    $$U^2-V^2+W^2=\tfrac{25}4,$$
+    两正一负、右端为正：\textbf{单叶双曲面}。（判型用的换基不必保度量轴。）$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算（NumPy 通过）}
+    \scriptsize 中心解、$\det A=-4$、特征值 $\{-1.71,0.81,2.90\}$（符号差 $(2,1)$，与顺序主子式 $1,-4,-4$ 的 $+,-,+$ 轴一致）。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA12 与 LA13}
+  \pdfbookmark[2]{LA12 · Ch.8 §7 Ex.7.2}{bm:la12}
+  \pdfbookmark[2]{LA13 · Ch.8 §7 Ex.7.3}{bm:la13}
+  \leavevmode\ex{LA12 · Ch.~8 §7 Ex.~7.2 · printed p.~258 / PDF p.~270 · intermediate}\quad
+  \ex{LA13 · Ch.~8 §7 Ex.~7.3 · printed p.~258 / PDF p.~270 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize \textbf{LA12：}For an ellipse, how can the translation to its center be determined first?\\
+    \textbf{LA13：}Give a necessary and sufficient coefficient condition for a conic to be a circle.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \textbf{LA12：}写 $f(X)=X^{\mathsf T}AX+b^{\mathsf T}X+c$，代 $X=Y+h$：$f(Y+h)=Y^{\mathsf T}AY+(2Ah+b)^{\mathsf T}Y+f(h)$。椭圆 $\Rightarrow A$ 定 $\Rightarrow$ 可逆，令线性项为零：
+    $$\boxed{h=-\tfrac12A^{-1}b}$$
+    （即中心，也是 $\nabla f=2AX+b$ 的唯一临界点）；平移后 $Y^{\mathsf T}AY+f(h)=0$ 再正交对角化。$\square$\\[2pt]
+    \textbf{LA13：}曲线 $a_{11}x^2+2a_{12}xy+a_{22}y^2+b_1x+b_2y+c=0$ 是真圆 $\iff$
+    $$a_{12}=0,\qquad a_{11}=a_{22}=a\ne0,\qquad b_1^2+b_2^2-4ac>0.$$
+    充分性：配方得 $\big(x+\tfrac{b_1}{2a}\big)^2+\big(y+\tfrac{b_2}{2a}\big)^2=\tfrac{b_1^2+b_2^2-4ac}{4a^2}$；必要性：圆的方程乘标量后系数逐条核对。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 边界}
+    \scriptsize 末不等式取等退化为一点、反向为空集；$h=-\tfrac12A^{-1}b$ 对一切 $\det A\ne0$ 的二次曲面适用（LA11 即实例）。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA14}
+  \pdfbookmark[2]{LA14 · Ch.8 §7 Ex.7.4}{bm:la14}
+  \leavevmode\ex{LA14 · Ch.~8 §7 Ex.~7.4 · printed p.~258 / PDF p.~270 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize Describe the degenerate quadrics geometrically.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路：正交对角化 + 配方，按 $\operatorname{rank}A$ 与 $\ker A$ 方向线性项分类}
+    \scriptsize
+    设 $f=X^{\mathsf T}AX+b^{\mathsf T}X+c$（$A\ne0$）。正交换基使 $A$ 对角，平移后配方，几何由 $\operatorname{rank}A$ 与剩余线性项是否落在 $\ker A$ 方向决定：\\
+    \textbf{秩 3（有中心）：}$q(X)=d$：$q$ 定且 $d=0$ 为一点；$q$ 定且符号矛盾为空集；$q$ 不定且 $d=0$ 为椭圆锥面。\\
+    \textbf{秩 2：}$\ker A$ 方向线性系数非零 $\Rightarrow$ 椭圆/双曲抛物面（属非退化五型）；为零则第三变量自由 $\Rightarrow$ 柱面（椭圆柱、双曲柱、直线、相交两平面、空集）。\\
+    \textbf{秩 1：}$\varepsilon x^2+\alpha y=d$：$\alpha\ne0$ 为抛物柱面；$\alpha=0$ 为平行两平面、二重平面或空集。\\
+    除五非退化型外，退化二次曲面 $=$\textbf{锥、柱、平面对、二重平面、直线、点、空集}。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 边界}
+    \scriptsize 「退化」按几何分类（非 Artin 五型之外），不只是 $\det A=0$；$A=0$ 的方程不再是真二次式。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA15 与 LA16}
+  \pdfbookmark[2]{LA15 · Ch.8 §8 Ex.8.1}{bm:la15}
+  \pdfbookmark[2]{LA16 · Ch.8 §8 Ex.8.2}{bm:la16}
+  \leavevmode\ex{LA15 · Ch.~8 §8 Ex.~8.1 · printed p.~258 / PDF p.~270 · beginner}\quad
+  \ex{LA16 · Ch.~8 §8 Ex.~8.2 · printed p.~258 / PDF p.~270 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize \textbf{LA15：}For invertible real skew-symmetric $A$，prove $A^2$ is symmetric and negative definite.\\
+    \textbf{LA16：}For a subspace $W$ nondegenerate for a real skew form $\omega$，find the projection $\pi:V\to W$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \textbf{LA15：}$(A^2)^{\mathsf T}=(A^{\mathsf T})^2=A^2$ 对称；且
+    $$x^{\mathsf T}A^2x=-x^{\mathsf T}A^{\mathsf T}Ax=-(Ax)^{\mathsf T}(Ax)=-\lVert Ax\rVert^2<0\quad(x\ne0,\ A\ \text{可逆}).\ \square$$
+    \textbf{LA16：}取 $W$ 的基 $w_1,\ldots,w_r$，$G=(\omega(w_i,w_j))$（限制非退化 $\Rightarrow G$ 可逆）。写 $\pi(v)=\sum_jc_jw_j$，条件 $v-\pi(v)\in W^{\perp_\omega}$ 即 $\sum_jG_{ij}c_j=\omega(w_i,v)$，故 $c=G^{-1}d(v)$：
+    $$\pi(v)=\sum_{j}\big(G^{-1}d(v)\big)_jw_j,\qquad d(v)_i=\omega(w_i,v).$$
+    该映射固定 $W$、杀 $W^{\perp_\omega}$，对应 $V=W\oplus W^{\perp_\omega}$；辛基下 $\pi(v)=\sum_i\big(\omega(e_i,v)f_i-\omega(f_i,v)e_i\big)$。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与边界（NumPy 通过 LA16）}
+    \scriptsize 反对称形式的「正交」指 $\omega$ 而非欧氏；$\omega(w,w)=0$ 使逆 Gram 阵取代平方长度除法（对照对称型单向量公式 LA211）。
+  \end{block}
+\end{frame}
+
+% ============================================================ 四、速查表
+\begin{frame}[t]{四、42 题速查表（1/2）：Random Review}
+  \label{sec:answers}
+\pdfbookmark[1]{四、速查表}{bm:sec-answers}
+  \centering\fontsize{6.9}{8.1}\selectfont
+  \setlength{\tabcolsep}{3.0pt}
+  \renewcommand{\arraystretch}{0.9}
+  \begin{tabular}{@{}l l l@{}}
+    \toprule
+    题 & 定位 & 一句话结论\\
+    \midrule
+    LA74 & Ch.~3 \S1 Ex.~1.5 & $\det A=10$：除 $p=2,5$ 外均可逆\\
+    LA112 & Ch.~4 \S3 Ex.~3.1 & $\dim\ker=\lfloor n/2\rfloor$，$\dim\operatorname{im}=\lceil n/2\rceil$\\
+    LA124 & Ch.~4 \S5 Ex.~5.1 & (a) $2,-1$；(b) $0,2$；(c) $e^{\pm i\theta}$，向量 $(1,\mp i)^t$\\
+    LA132 & Ch.~4 \S5 Ex.~5.9 & $\operatorname{tr}L_A=m\operatorname{tr}A$；$\det L_A=(\det A)^m$\\
+    LA109 & Ch.~4 \S2 Ex.~2.2 & 右乘表示矩阵 $=A^t$\\
+    LA141 & Ch.~4 \S6 Ex.~6.8 & 幂零 $\iff$ 严格上三角化（核塔滤过）\\
+    LA151 & Ch.~4 \S7 Ex.~7.7 & 幂等 $\iff$ 最小多项式整除 $t(t-1)$，可对角化\\
+    LA181 & Ch.~5 \S4 Ex.~4.6 & 范数比较收敛；$\frac d{dt}\sin(tA)=A\cos(tA)$\\
+    LA176 & Ch.~5 \S4 Ex.~4.1 & 标量 $+$ 幂零拆分/旋转生成元，五个显式 $e^A$\\
+    LA80 & Ch.~3 \S3 Ex.~3.2 & 基 $(1,-4,1,0)^t,(-3,3,0,1)^t$\\
+    LA95 & Ch.~3 \S6 Ex.~6.1 & 张成 $=$ 最终常值序列；$w-\sum b_ie_i$ 有限支撑\\
+    LA133 & Ch.~4 \S5 Ex.~5.10 & $\operatorname{tr}=\operatorname{tr}A\operatorname{tr}B$；$\det=(\det A)^n(\det B)^n$\\
+    LA161 & Ch.~4 M.8 & CRT 投影 $E_i$；$V=\bigoplus V_{\lambda_i}$\\
+    LA88 & Ch.~3 \S4 Ex.~4.2 & (a) $\bigl(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\bigr)$；(b) 反转阵；(c) 列 $(1,0)^t,(-\tfrac12,\tfrac{\sqrt3}2)^t$\\
+    LA168 & Ch.~5 \S2 Ex.~2.1 & $A^{-1}=-(A^{n-1}+\cdots+c_1I)/c_0$；$2\times2$：$((\operatorname{tr}A)I-A)/\det A$\\
+    LA172 & Ch.~5 \S3 Ex.~3.1 & $(AB)'=A'B+AB'$，保序\\
+    LA173 & Ch.~5 \S3 Ex.~3.2 & $(A^{-1})'=-A^{-1}A'A^{-1}$；商规则组合\\
+    LA174 & Ch.~5 \S3 Ex.~3.3 & 四个系统：特征对叠加 $e^{\lambda t}v$\\
+    LA129 & Ch.~4 \S5 Ex.~5.6 & 友阵；$p_T=t^{n+1}-a_nt^n-\cdots-a_0$\\
+    G191 & Ch.~6 M.5 & 面积 $=|\det(a,b)|/N$；有限等分解；$\operatorname{area}=\operatorname{covol}/|\overline G|$\\
+    LA107 & Ch.~4 \S1 Ex.~1.5 & 秩零化度给 $\dim U{+}\dim W=\dim(U{+}W){+}\dim(U\cap W)$\\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+\begin{frame}[t]{四、42 题速查表（2/2）：Systematic Progress}
+  \centering\scriptsize
+  \setlength{\tabcolsep}{2.5pt}
+  \renewcommand{\arraystretch}{0.95}
+  \begin{tabular}{@{}l l l@{}}
+    \toprule
+    题 & 定位 & 一句话结论\\
+    \midrule
+    LA244 & \S6 Ex.~6.8 & Fourier 模 $e^{ik\theta}/\sqrt{2\pi}$；$T=i\,d/d\theta$ 谱 $0,-1,\ldots,-n$\\
+    LA245 & \S6 Ex.~6.9 & $P=\tfrac1{\sqrt2}\bigl(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\bigr)$，符号差 $(1,1)$\\
+    LA246 & \S6 Ex.~6.10 & $\{v,w\}=(v,Tw)$ 是 Hermite 型（不必正定）\\
+    LA247 & \S6 Ex.~6.11 & $\lambda(X,Y)=\mu(X,Y)\Rightarrow(X,Y)=0$\\
+    LA248 & \S6 Ex.~6.12 & $P=\tfrac1{\sqrt2}\bigl(\begin{smallmatrix}i&-i\\1&1\end{smallmatrix}\bigr)$，$P^*AP=\mathrm{diag}(2,0)$\\
+    LA249 & \S6 Ex.~6.13 & 三组正交对角化（(c) 特征值 $\phi,1,\psi$）\\
+    LA250 & \S6 Ex.~6.14 & 对称正定 $\iff$ 特征值全正\\
+    LA257 & \S6 Ex.~6.21 & 正规：全实谱 $\iff$ Hermite；$|\lambda|=1\iff$ 酉\\
+    LA251 & \S6 Ex.~6.15 & $\ker A=(\operatorname{im}A^*)^\perp$；正规时 $=(\operatorname{im}A)^\perp$\\
+    LA252 & \S6 Ex.~6.16 & 几何级数给 $A^*A=I$（Fourier 矩阵酉）\\
+    LA255 & \S6 Ex.~6.19 & $F^*SF=\mathrm{diag}(1,\zeta,\ldots,\zeta^{n-1})$\\
+    LA253 & \S6 Ex.~6.17 & $A$-特征空间 $B$-不变 $\Rightarrow$ 同时酉对角化\\
+    LA254 & \S6 Ex.~6.18 & $A=QDQ^{\mathsf T}=(D^{1/2}Q^{\mathsf T})^{\mathsf T}(D^{1/2}Q^{\mathsf T})$\\
+    LA256 & \S6 Ex.~6.20 & 循环阵 $=c(S)$ 多项式 $\Rightarrow$ 酉可对角化 $\Rightarrow$ 正规\\
+    LA258 & \S6 Ex.~6.22 & 实特征向量 $+$ 正交补不变 $+$ 归纳 $=$ 对称谱定理\\
+    LA11 & \S7 Ex.~7.1 & 中心 $(0,-\tfrac12,-\tfrac12)$，符号差 $(2,1)$：单叶双曲面\\
+    LA12 & \S7 Ex.~7.2 & 先平移：$h=-\tfrac12A^{-1}b$（中心/临界点）\\
+    LA13 & \S7 Ex.~7.3 & $a_{12}=0$，$a_{11}=a_{22}\ne0$，$b_1^2{+}b_2^2{-}4ac>0$\\
+    LA14 & \S7 Ex.~7.4 & 退化 $=$ 锥/柱/平面对/二重平面/线/点/空集（按秩）\\
+    LA15 & \S8 Ex.~8.1 & $x^{\mathsf T}A^2x=-\lVert Ax\rVert^2<0$：对称负定\\
+    LA16 & \S8 Ex.~8.2 & $\pi(v)=\sum(G^{-1}d(v))_jw_j$；辛基对称式\\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+% ============================================================ 五、方法卡
+\begin{frame}[t]{五、方法卡：本周反复出现的五类工具}
+\pdfbookmark[1]{五、方法卡}{bm:sec-methods}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.49\textwidth}
+      \begin{block}{\footnotesize 1. 「标量 $+$ 幂零」与核塔}
+        \scriptsize
+        指数/正弦的显式计算一律拆 $A=\lambda I+N$（LA176、LA181）；幂零刻画走核塔滤过（LA141），幂等走最小多项式 $t(t-1)$（LA151），广义特征空间合并两者（LA161）。
+      \end{block}
+      \begin{block}{\footnotesize 2. Cayley--Hamilton 的两用}
+        \scriptsize
+        求逆：$A^{-1}=-\frac1{c_0}(A^{n-1}+\cdots)$（LA168）；分块：CRT 投影 $E_i=e_i(T)$ 给主分解（LA161）。同一恒等式，一个代数用法、一个结构用法。
+      \end{block}
+      \begin{block}{\footnotesize 3. Fourier 家族}
+        \scriptsize
+        连续版 $e^{ik\theta}$（LA244）、离散版 Fourier 矩阵（LA252）、循环移位谱（LA255）、循环阵正规性（LA256）——一条「几何级数正交」主线贯穿四题。
+      \end{block}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{block}{\footnotesize 4. 谱定理应用模板}
+        \scriptsize
+        正交/酉对角化 $A=UDU^*$，再在 $D$ 上检验条件：正定（LA250）、Hermite/酉判据（LA257）、平方根分解（LA254）、同时对角化（LA253）、谱定理本身归纳证明（LA258）。
+      \end{block}
+      \begin{block}{\footnotesize 5. 二次曲面的两步法}
+        \scriptsize
+        先解中心 $2AX_0+b=0$ 平移消线性项（LA12、LA11），再对角化/配方定惯性与类型（LA14 分类、LA13 圆判据）；反对称型则用逆 Gram 阵代替除法（LA16）。
+      \end{block}
+      \begin{exampleblock}{\footnotesize 程序验算范围（NumPy，30 项全部通过）}
+        \scriptsize
+        LA74、LA124(a--c)、LA80、LA112（$n=2$--$6$）、LA129、LA168、LA176(a--e)、LA174(a--d)、LA245、LA248、LA249(a--c)、LA250、LA252（$n=3$--$6$）、LA253、LA255（$n=4,5$）、LA256、LA11、LA16。解析证明仍以笔记内独立推导为准。
+      \end{exampleblock}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ============================================================ 六、易错点
+\begin{frame}[t]{六、易错点与边界条件}
+\pdfbookmark[1]{六、易错点}{bm:sec-pitfalls}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.49\textwidth}
+      \begin{alertblock}{\footnotesize 概念混淆}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item \textbf{逐元素 vs 矩阵函数}：$\sin/\cos/e$ 的矩阵级数需要范数收敛论证（LA181），数值软件的逐元素版本不是同一对象（上周 LA177 已踩过）。
+          \item \textbf{换基约定}：Artin 2e 用 $\mathcal B=\mathcal EP$（新基作列，$X=PX'$）；不同教材用转置/逆约定，LA88 的答案依赖约定。
+          \item \textbf{「退化」一词}：LA14 的几何退化 $\ne$ 仅 $\det A=0$（秩 2 抛物面不「退化」却奇异）。
+        \end{itemize}
+      \end{alertblock}
+      \begin{alertblock}{\footnotesize 隐藏前提}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item LA257 的谱判据以\textbf{正规性}为前提；非正规阵可有实谱而不 Hermite。
+          \item LA251 第一等式无需正规性，第二等式用 $\ker A=\ker A^*$。
+          \item LA12 的 $h=-\tfrac12A^{-1}b$ 需要 $A$ 可逆（椭圆情形由定型保证）；LA15 的负定性需要 $A$ 可逆，否则仅半负定。
+        \end{itemize}
+      \end{alertblock}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{alertblock}{\footnotesize 原书问题（不静默修改）}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item \textbf{LA249}：印刷行首的孤立 “5.” 是排版残留，无数学作用；题面矩阵数据按原书保留，笔记与讲义均记录该现象。
+        \end{itemize}
+      \end{alertblock}
+      \begin{block}{\footnotesize 记号提醒}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item \textbf{移位方向}：LA255 的 $S$ 取超对角线约定，特征值为 $\zeta^k$；取下对角线则幂反向。
+          \item \textbf{两种「正交」}：LA16 的 $W^{\perp_\omega}$ 关于反对称形式；反对称型总满足 $\omega(w,w)=0$。LA244 取 $T=i\,d/d\theta$，谱为 $-k$。
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ============================================================ 七、自测
+\begin{frame}[t]{七、自测：下周初快速回顾的十问}
+\pdfbookmark[1]{七、自测}{bm:sec-selftest}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.49\textwidth}
+      \begin{exampleblock}{\footnotesize 问题（答案见对应帧）}
+        \scriptsize
+        \begin{enumerate}\setlength{\itemsep}{1pt}
+          \item 哪两个素数使 LA74 的矩阵奇异？（LA74）
+          \item $I+J$（$J$ 反转）的核与像的维数公式？（LA112）
+          \item 五个 $e^A$ 中哪个用到 $e^{2\pi i}=1$ 却不是单位阵？（LA176）
+          \item 广义特征空间直和分解的投影算子怎么构造？（LA161）
+          \item $2\times2$ 的 Cayley--Hamilton 逆公式长什么样？（LA168）
+        \end{enumerate}
+      \end{exampleblock}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{exampleblock}{\footnotesize 问题（续）}
+        \scriptsize
+        \begin{enumerate}\setlength{\itemsep}{1pt}\setcounter{enumi}{5}
+          \item Fourier 矩阵的酉性靠哪个求和公式？（LA252）
+          \item 正规阵成为 Hermite/酉的特征值判据？（LA257）
+          \item 对称谱定理归纳步骤的两个关键事实？（LA258）
+          \item LA11 的二次曲面是什么类型？中心在哪里？（LA11）
+          \item 反对称形式下投影公式为何不能除以 $(w,w)$？（LA16）
+        \end{enumerate}
+      \end{exampleblock}
+      \begin{block}{\footnotesize 收尾}
+        \scriptsize
+        本讲义为派生快照：不改动任何笔记、状态或题单；下周系统区将从 Ch.~8 \S8 之后继续。速查表起于第 \pageref{sec:answers} 页。
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\end{document}
