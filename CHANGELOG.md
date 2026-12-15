@@ -2,6 +2,11 @@
 
 Complete change history for the Abstract Algebra Exercises vault, newest first. The [README](README.md#changelog) displays only the latest three entries.
 
+### 2026-12-15 (Borel Subgroups and Complete Flags)
+
+- Proved the equivalence of maximal connected solvable subgroups, complete flag stabilizers, and conjugates of the invertible upper triangular group over algebraically closed fields of arbitrary characteristic. The note includes a proof of Lie–Kolchin and a disconnected counterexample.
+- Flagged the missing unit diagonal condition in the unipotence criterion on Getz–Hahn p. 14. Checked the invariant subspaces under elementary shears in dimensions 2 through 4 over the fields of two and three elements. Removed the temporary source render and confirmed its absence.
+
 ### 2026-12-15 (Borel Subgroups and Rep20)
 
 - Added `Borel Subgroups` to the Lie Theory section of the Representation Theory hub. The note compares the definitions in Lang, Serre, and Getz–Hahn, then uses the action on lines to explain the positive real component, conjugacy classes, and one-parameter groups in Artin's Exercise 5.6.
