@@ -151,6 +151,54 @@ The first operation acts on $A$ first, so its matrix is nearest to $A$. This ord
 > $$
 > where $T(v_j) = \sum_{i=1}^m a_{ij} w_i$.
 
+## Why Linear Transformations Have Matrices
+
+Let $T:V\to W$ be linear between finite-dimensional vector spaces over the same field $F$. Fix ordered bases $\mathcal B=(v_1,\ldots,v_n)$ of $V$ and $\mathcal C=(w_1,\ldots,w_m)$ of $W$. Every input $v$ has a unique expansion $v=\sum_{j=1}^n x_jv_j$. Linearity then gives $T(v)=\sum_{j=1}^n x_jT(v_j)$. So the $n$ images $T(v_j)$ determine the map on all of $V$. [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension#Ordered Bases and Coordinates|Ordered bases and coordinates]] · [[04 - Linear Algebra and Modules/Concepts/Linear Transformations#Key Properties|Linearity]]
+
+Write $T(v_j)=\sum_{i=1}^m a_{ij}w_i$. Put the coordinates of $T(v_j)$ in column $j$ of $A=(a_{ij})$. Substituting these expansions gives
+$$
+T(v)=\sum_{j=1}^n x_jT(v_j)
+=\sum_{i=1}^m\left(\sum_{j=1}^n a_{ij}x_j\right)w_i.
+$$
+The inner sum is exactly entry $i$ of $A[v]_{\mathcal B}$, so $[T(v)]_{\mathcal C}=A[v]_{\mathcal B}$. The coordinate column $[v_j]_{\mathcal B}$ has a single $1$ in position $j$, so evaluating the identity at $v_j$ forces column $j$ to be $[T(v_j)]_{\mathcal C}$. This proves uniqueness for the chosen bases. The matrix has $m$ rows for output coordinates and $n$ columns for input basis vectors. Its entries depend on the [[#Change of Basis|choice of bases]].
+
+> [!example] A Cyclic Coordinate Permutation
+> Let $\sigma$ be a permutation of $\{1,\ldots,n\}$. Define $T_\sigma:F^n\to F^n$ by moving the coordinate in position $j$ to position $\sigma(j)$. Thus $(T_\sigma x)_i=x_{\sigma^{-1}(i)}$. For $x,y\in F^n$ and $\alpha,\beta\in F$, every output coordinate satisfies
+> $$
+> \bigl(T_\sigma(\alpha x+\beta y)\bigr)_i
+> =\alpha x_{\sigma^{-1}(i)}+\beta y_{\sigma^{-1}(i)}
+> =\bigl(\alpha T_\sigma x+\beta T_\sigma y\bigr)_i.
+> $$
+> Hence $T_\sigma$ is linear.
+>
+> For $\sigma=(123)$, the map is $T_\sigma(x_1,x_2,x_3)=(x_3,x_1,x_2)$. It sends $e_1$ to $e_2$, $e_2$ to $e_3$, and $e_3$ to $e_1$. These images give the columns of its matrix in the standard basis.
+> $$
+> A=\begin{pmatrix}0&0&1\\1&0&0\\0&1&0\end{pmatrix},
+> \qquad
+> A\begin{pmatrix}x_1\\x_2\\x_3\end{pmatrix}
+> =\begin{pmatrix}x_3\\x_1\\x_2\end{pmatrix}.
+> $$
+> This is the three-cycle matrix in [[04 - Linear Algebra and Modules/Exercises/Exercise LA138 - Three Complex Diagonalizations|Exercise LA138(b)]].
+
+### Beyond Finite-Dimensional Vector Spaces
+
+**Any field.** The proof works over every field $F$, including a finite field such as $\mathbb F_2$. It uses only the field operations and the existence of a basis.
+
+**Modules over a ring.** Over a commutative ring $R$, a homomorphism between finite free $R$-modules has a unique matrix once the two ordered bases are fixed. The same column rule works over a noncommutative ring for free right modules by writing the coefficients on the right of the basis vectors. For free left modules, use row coordinates and multiply by the matrix on the right. [[04 - Linear Algebra and Modules/Concepts/Free Modules#Characterizations|Free modules]]
+
+For finitely generated modules written as $R^n/K$ and $R^m/L$ over a commutative ring, choose a lift in $R^m$ for the image of each standard generator of $R^n$. These lifts are the columns of a matrix $A$. The rule $x+K\mapsto Ax+L$ is well-defined exactly when $A(K)\subseteq L$, since two representatives differ by an element of $K$. Different lifts can induce the same map. For example, both $(2)$ and $(6)$ induce the map $\mathbb Z/2\mathbb Z\to\mathbb Z/4\mathbb Z$ sending $1\bmod 2$ to $2\bmod 4$. Both send $2\mathbb Z$ into $4\mathbb Z$, and their difference is divisible by $4$. With infinite generating sets, the same construction uses a matrix with finite support in each column, since a free module consists of finite linear combinations of its basis vectors. [[04 - Linear Algebra and Modules/Concepts/Finitely Generated Modules#Presentations|Module presentations]]
+
+**Infinite-dimensional algebra.** With Hamel bases, every vector has finite support. Each column still records the image of one basis vector and has finitely many nonzero entries. Any input therefore uses only a finite sum of columns. The linked infinite-matrix note uses row vectors, so it calls the corresponding condition row-finiteness. [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension#Definition|Hamel bases]] · [[04 - Linear Algebra and Modules/Concepts/Infinite Matrices#Relation to Infinite-Dimensional Linear Maps|Infinite matrices]]
+
+**Functional analysis.** Let $T:H_1\to H_2$ be a bounded linear operator between separable Hilbert spaces with orthonormal bases $(e_j)$ and $(f_i)$. Define $a_{ij}$ as the $i$th coordinate of $Te_j$ in $(f_i)$. For $x=\sum_j x_j e_j$, with convergence in norm, boundedness lets $T$ pass through the norm limit of the partial sums. Taking the $i$th output coordinate, which is continuous, gives
+$$
+Tx=\lim_{N\to\infty}\sum_{j=1}^N x_jTe_j,
+\qquad (Tx)_i=\sum_j a_{ij}x_j .
+$$
+On $\ell^2$, consider the diagonal array $\operatorname{diag}(1,2,3,\ldots)$. It is already unbounded on finite-support sequences, since it sends the unit vector $e_j$ to $je_j$. Its formal product with $(1/j)_{j\ge 1}\in\ell^2$ is the constant sequence $(1,1,\ldots)$, outside $\ell^2$.
+
+The norm-limit argument also applies to bounded linear maps between Banach spaces with Schauder bases, which give unique norm-convergent expansions. Even separable Banach spaces may lack a Schauder basis. [Enflo, Acta Mathematica 130 (1973), Theorem 1, printed p. 310, PDF p. 2](https://projecteuclid.org/journals/acta-mathematica/volume-130/issue-none/A-counterexample-to-the-approximation-problem-in-Banach-spaces/10.1007/BF02392270.pdf#page=2)
+
 ## Key Properties
 
 Use fixed ordered bases in each space; sums and scalar multiples refer to maps with the same domain and codomain, and composition uses the same basis for the intermediate space.
@@ -194,7 +242,7 @@ Indeed, writing $v=\sum_j x'_jv'_j$ and taking old coordinates gives $[v]_\mathc
 
 Similar matrices share:
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinant]]
-- Trace
+- Trace[[trace]]
 - Characteristic polynomial
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues]]
 - [[04 - Linear Algebra and Modules/Concepts/Rank and Nullity|Rank]]
@@ -258,5 +306,9 @@ The zero, identity, diagonal, and upper triangular definitions were checked on [
 The scalar, lower triangular, strict triangular, and unitriangular terminology is explicitly defined here by its entry conditions. The entrywise basis verification, basis-vector multiplication proof, right-multiplication effects, and numerical examples are independent explanations for this vault.
 
 The added Hermitian/orthogonal/unitary comparison summarizes the definitions checked in [S1, Ch. 8, §8.3, printed p. 233, PDF p. 245; Ch. 9, §9.1, printed pp. 261–262, PDF pp. 273–274]. Their linked concept sections contain the source locators, independent equivalence proofs, and examples.
+
+The proof and coordinate-permutation example in the section on why linear transformations have matrices are independent derivations based on the linked vault notes.
+
+The extension to free modules, the quotient construction, and the operator-coordinate formula are independent derivations. The Hilbert-space argument uses the orthonormal basis expansion and the continuity of the inner product. The Banach-space counterexample invokes Enflo's Theorem 1. [Melrose, Hilbert Spaces, Corollary 3.1 and Theorem 3.2, printed pp. 66 and 69, PDF pp. 2 and 5](https://math.mit.edu/~rbm/18.102Sp20/Chapter3.pdf#page=5)
 
 The matrix representation and change-of-basis conventions were visually checked against [S1, Ch. 4, §4.2, Proposition 4.2.5, printed p. 105, PDF p. 117; (4.2.12) and Proposition 4.2.13, printed p. 106, PDF p. 118; §4.3, Proposition 4.3.5 and its proof, printed p. 109, PDF p. 121]. The earlier vault text had reversed the coordinate direction while retaining the other direction's similarity formula; the definition and example now consistently use the new-basis-in-old-coordinates convention. This was a vault inconsistency, not an error in Artin. The proof above is independently presented.

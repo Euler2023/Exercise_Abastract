@@ -47,6 +47,7 @@ This section covers linear algebra (vector spaces over fields) and its generaliz
 
 ### Matrix Theory
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Why Linear Transformations Have Matrices|Why Linear Transformations Have Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Matrix Units|Matrix Units]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Special Matrices|Special Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms#Transpose and Conjugate Transpose|Transpose and Conjugate Transpose]]

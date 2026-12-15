@@ -20,7 +20,7 @@ created: 2026-08-24
 > Compute $e^A$ for
 >
 > $$
-> \text{(a) }\begin{pmatrix}a&0\\0&b\end{pmatrix},\quad
+> \text{(a) }\begin{pmatrix}a&b\\0&0\end{pmatrix},\quad
 > \text{(b) }\begin{pmatrix}2\pi i&2\pi i\\0&2\pi i\end{pmatrix},\quad
 > \text{(c) }\begin{pmatrix}0&-b\\b&0\end{pmatrix},
 > $$
@@ -33,15 +33,28 @@ created: 2026-08-24
 ## Hints
 
 > [!hint]- Hint 1
-> Split each matrix into a scalar matrix and a nilpotent part, or recognize the rotation generator in (c).
+> For (a), compute the square of the matrix and look for a pattern in its powers. For (b), (d), and (e), use nilpotence. In (c), separate the even and odd powers.
 
 ## Solution
 
 > [!success]- Solution
-> Directly from the power series,
+> **(a)** Multiplying gives $A^2=aA$, so $A^k=a^{k-1}A$ for $k\ge 1$ by induction. The power series therefore gives
 >
 > $$
-> \text{(a) }e^A=\begin{pmatrix}e^a&0\\0&e^b\end{pmatrix}.
+> e^A=I+\varphi(a)A,\qquad
+> \varphi(a)=\sum_{k=1}^{\infty}\frac{a^{k-1}}{k!}.
+> $$
+>
+> For $a\ne0$, multiplying the series for $\varphi(a)$ by $a$ gives $e^a-1$. For $a=0$, only its first term survives, or equivalently $A^2=0$ and $e^A=I+A$. Thus
+>
+> $$
+> e^A=\begin{pmatrix}e^a&b\varphi(a)\\0&1\end{pmatrix},
+> \qquad
+> \varphi(a)=
+> \begin{cases}
+> (e^a-1)/a,&a\ne0,\\
+> 1,&a=0.
+> \end{cases}
 > $$
 >
 > In (b), $A=2\pi iI+N$ with $N^2=0$, so
@@ -76,5 +89,6 @@ created: 2026-08-24
 
 ## Notes
 
+- **Transcription correction.** Part (a) has $a,b$ in the first row and a blank second row in the original. The blanks represent zeros, as they do in parts (b) and (e) on the same line. An earlier vault transcription placed $a,b$ on the diagonal.
 - **Source status:** All five matrices were visually checked at [S1, Ch. 5, §4, Ex. 4.1, printed p. 151, PDF p. 163]. The exponentials are independently computed.
 

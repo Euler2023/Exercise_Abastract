@@ -1,0 +1,2531 @@
+% !TEX program = xelatex
+% weekly review deck 2026-12-07 to 2026-12-13, self-contained, 16:9 ctexbeamer
+\documentclass[aspectratio=169,10pt,fontset=none]{ctexbeamer}
+\usepackage{fontspec}
+\setCJKmainfont{Microsoft YaHei}
+\setCJKsansfont{Microsoft YaHei}
+
+\usepackage{amsmath,amssymb}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{graphicx}
+\graphicspath{{./}{Attachments/}{../Attachments/}}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+% ---------- palette (vault house style) ----------
+\definecolor{ink}{HTML}{1F3864}
+\definecolor{accent}{HTML}{C00000}
+\definecolor{gold}{HTML}{BF8F00}
+\definecolor{greenink}{HTML}{2E6B2E}
+\definecolor{paper}{HTML}{F5F7FA}
+
+\usetheme{default}
+\usecolortheme[named=ink]{structure}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+\setbeamercolor{structure}{fg=ink}
+\setbeamercolor{frametitle}{fg=ink}
+\setbeamercolor{block title}{bg=ink!12,fg=ink}
+\setbeamercolor{block body}{bg=ink!4,fg=black}
+\setbeamercolor{block title alerted}{bg=accent!12,fg=accent}
+\setbeamercolor{block body alerted}{bg=accent!4,fg=black}
+\setbeamercolor{block title example}{bg=greenink!14,fg=greenink}
+\setbeamercolor{block body example}{bg=greenink!5,fg=black}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamerfont{footline}{size=\scriptsize}
+\addtobeamertemplate{block begin}{\vspace{-2.5pt}}{}
+\addtobeamertemplate{block end}{}{\vspace{-2.5pt}}
+\addtobeamertemplate{block alerted begin}{\vspace{-2.5pt}}{}
+\addtobeamertemplate{block alerted end}{}{\vspace{-2.5pt}}
+\addtobeamertemplate{block example begin}{\vspace{-2.5pt}}{}
+\addtobeamertemplate{block example end}{}{\vspace{-2.5pt}}
+\setbeamertemplate{frametitle}{\vskip3pt\insertframetitle\par\vskip1.5pt%
+  \textcolor{accent}{\rule{\textwidth}{0.7pt}}\vskip-3pt}
+\setbeamertemplate{footline}{%
+  \hbox to \paperwidth{\hspace{8pt}%
+    \textcolor{ink!55}{本周 Daily Exercise 回顾\ \ ·\ \ 12-07 -- 12-13\ \ ·\ \ 42 题详解版}\hfill
+    \textcolor{ink!55}{\insertframenumber\,/\,\inserttotalframenumber}\hspace{9pt}}\vskip5pt}
+\setbeamersize{text margin left=0.75cm,text margin right=0.75cm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\AtBeginDocument{%
+  \setlength{\abovedisplayskip}{3pt}\setlength{\belowdisplayskip}{3pt}%
+  \setlength{\abovedisplayshortskip}{2pt}\setlength{\belowdisplayshortskip}{2pt}}
+
+% ---------- inline tags ----------
+\newcommand{\ex}[1]{\textcolor{accent}{\footnotesize\bfseries #1}}
+\newcommand{\key}[1]{\textcolor{ink}{\bfseries #1}}
+\newcommand{\warn}[1]{\textcolor{accent}{\bfseries #1}}
+
+\hypersetup{pdftitle={本周 Daily Exercise 回顾（2026-12-07 至 12-13，42 题详解版）},
+  pdfsubject={Artin Algebra 2e, Ch. 3-6 random review and Ch. 9 Sections 1-5: SU2, SO3, Hopf map, one-parameter groups, symplectic groups},
+  pdfauthor={exercise\_abstract}}
+\title{本周 Daily Exercise 回顾（2026-12-07 至 12-13，42 题详解版）}
+\author{exercise\_abstract}
+\date{}
+
+\begin{document}
+
+% ============================================================ 1 标题页
+\begin{frame}[plain]
+\pdfbookmark[1]{封面}{bm:cover}
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[ink] (current page.north west) rectangle ([yshift=-4.75cm]current page.north east);
+    \node[anchor=north west,text=white,font=\fontsize{25}{29}\selectfont\bfseries]
+      at ([xshift=1.0cm,yshift=-0.92cm]current page.north west) {本周 Daily Exercise 回顾};
+    \node[anchor=north west,text=white!90]
+      at ([xshift=1.02cm,yshift=-2.08cm]current page.north west)
+      {\large 覆盖 2026-12-07 -- 12-13（7 份清单，42 题）\quad·\quad 逐题详解版};
+    \node[anchor=north west,text=white!75]
+      at ([xshift=1.02cm,yshift=-2.86cm]current page.north west)
+      {\small Artin \textit{Algebra} 2e：Ch.~3--6 复习抽查\quad·\quad Ch.~9 \S1--\S5 系统推进};
+    \node[anchor=north west,text=white!70]
+      at ([xshift=1.02cm,yshift=-3.46cm]current page.north west)
+      {\small 线代 31 + 群论 5 + 环论 2 + 表示论 4\quad·\quad 难度 9/24/9};
+    \node[anchor=north east,text=white!60,font=\small]
+      at ([xshift=-1.0cm,yshift=-0.92cm]current page.north east) {exercise\_abstract};
+    \node[anchor=west,text=white!55,font=\tiny]
+      at ([xshift=1.02cm,yshift=-4.45cm]current page.north west)
+      {数据来源：\texttt{10 - Daily Exercise Lists} 的 7 份清单；题面取自 42 篇习题笔记并经清单逐字核对；数学结论经独立复核与程序验算；快照 2026-12-13};
+  \end{tikzpicture}
+  \vspace*{4.9cm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.50\textwidth}
+      \begin{block}{两条主线（本周清单的两区）}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{0.5pt}
+          \item \key{Random Review（21 题，Ch.~3--6 抽查）}\\
+                行空间与基变换、四个域上同一线性系统、不变子空间、幂法收敛、Burnside 计数、Fermat/Wilson、复平面参数化、矩阵几何级数、2×2 特征向量
+          \item \key{Systematic Progress（21 题，Ch.~9 \S1--\S5）}\\
+                辛群与 $SP_4$、球极投影与 Hopf 映射、四元数与 $SU_2$、$U_2$ 拓扑、$SO_3$ 轨道与纤维、旋量表示、$SL_2(\mathbb C)$ 与 Lorentz 群、单参数群
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.47\textwidth}
+      \begin{block}{这一版的用法与边界}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{0.5pt}
+          \item 每题：完整题面 → 一句思路 → \textbf{显示中间式的推导} → 具体验算/反例
+          \item 7 份清单齐全，共 42 题，互不重复
+          \item 这是\textbf{快照}：题单若变化，以库内文件为准
+          \item 计算型结论经 NumPy 独立验算，逐条标注验算对象
+          \item 第 \pageref{sec:answers} 页起是速查表、方法卡、易错点与自测
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ============================================================ 2 本周概览
+\begin{frame}[t]{一、本周概览：7 份题单、42 题、两个独立队列}
+  \label{sec:overview}
+\pdfbookmark[1]{一、本周概览}{bm:sec-overview}
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{3pt}
+  \renewcommand{\arraystretch}{1.04}
+  \begin{tabular}{@{}l l l@{}}
+    \toprule
+    日期 & Random Review（3 题） & Systematic Progress（3 题）\\
+    \midrule
+    12-07（一） & LA82，LA75，LA120 & LA6，LA7，LA8\\
+    12-08（二） & LA98，LA153，LA155 & LA282，LA283，LA284\\
+    12-09（三） & G194，R35，LA92 & G130，LA288，LA289\\
+    12-10（四） & LA87，R36，LA114 & LA285，LA286，LA287\\
+    12-11（五） & LA187，LA144，LA139 & Rep13，LA290，G131\\
+    \rowcolor{ink!7} 12-12（六） & LA115，LA83，LA302 & G132，LA291，Rep14\\
+    \rowcolor{ink!7} 12-13（日） & LA297，LA117，LA180 & G133，Rep15，Rep16\\
+    \midrule
+    合计 & \textbf{21} 题（复习抽查） & \textbf{21} 题（系统推进）\\
+    \bottomrule
+  \end{tabular}
+  \vspace{0.15em}
+  \raggedright
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.49\textwidth}
+      \begin{exampleblock}{\footnotesize 数据观察}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item \textbf{7 天题单齐全}：12-07 至 12-13 每天两区各 3 题；42 题互不重复。
+          \item 系统区本周从 Ch.~9 \S1 Ex.~1.5 一路推进到 \S5 Ex.~5.2：辛群（LA6--LA8）、球极投影与 Hopf 映射（LA282--LA284）、四元数与 $SU_2$/$U_2$（LA285--LA287、LA290--LA291）、$SO_3$ 的轨道/纤维/共轭类（LA288--LA289、G130--G132）、$SL_2(\mathbb C)$→$O_{3,1}$（Rep14）与单参数群（Rep15--Rep16）。
+          \item 随机区是 Ch.~3--6 的分层抽查，含域上线性系统、行/列空间、幂零/幂等、矩阵函数与四元数矩阵。
+        \end{itemize}
+      \end{exampleblock}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{block}{\footnotesize 难度、来源与快照}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item 难度分布：beginner 9 / intermediate 24 / advanced 9；题材：线代 31、群论 5、环论 2、表示论 4。
+          \item 全部 42 题源自 Artin \textit{Algebra} 2e；本讲义逐帧标注 printed/PDF 页码。
+          \item 可见的原书问题 4 处，均在讲义内显式标注：LA8(a) 的 “transitive on $\mathbb R^{2n}$” 应读作 $\mathbb R^{2n}\setminus\{0\}$；LA284(b) 的 “form” 应为 “from”；Rep14 的符号差按 Artin 约定为 (1,3) 而非 (3,1)；G133 的唯一性在 $B=\pi$ 旋转时也失效。
+          \item 快照读取于 2026-12-13；笔记 \texttt{status}、题单管理区与 Exercise Manager 状态均未被本任务改动。
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\pdfbookmark[1]{二、Random Review}{bm:sec-random}
+
+\begin{frame}[t]{二、Random Review：LA82}
+  \pdfbookmark[2]{LA82 · Ch.3 §3 Ex.3.4}{bm:la82}
+  \leavevmode\ex{LA82 · Ch.~3 §3 Ex.~3.4 · printed p.~99 / PDF p.~111 · beginner}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Let $A$ be an $m\times n$ matrix and let $A'$ result from elementary row
+    operations. Prove that the rows of $A$ and $A'$ span the same space.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 三种初等行变换都只是“用旧行的线性组合替换一行”，且每种都有同类的逆变换；正反各用一次即得双向包含。
+
+    设 $A$ 的行向量为 $r_1,\dots,r_m$，行空间 $V=\langle r_1,\dots,r_m\rangle$，变换后为 $V'$，设 $c\ne0$、$i\ne j$：
+    (1) 交换 $r_i,r_j$：生成元重排，$V'=V$；
+    (2) $r_i\mapsto c\,r_i$：$c\,r_i\in V$，又 $r_i=c^{-1}(c\,r_i)\in V'$，故 $V'\subseteq V$ 且 $V\subseteq V'$；
+    (3) $r_i\mapsto r_i+c\,r_j$：$r_i+c\,r_j\in V$，又 $r_i=(r_i+c\,r_j)-c\,r_j\in V'$，故同样双向包含。
+    每一步都双向包含，对有限步复合归纳即得 $V'=V$。矩阵语言（$E_i^{-1}$ 仍是初等矩阵）：
+    \[
+      A'=E_k\cdots E_1A,\qquad A=E_1^{-1}\cdots E_k^{-1}A' .
+    \]
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    \[
+      A=\begin{pmatrix}1&2&1\\2&4&3\end{pmatrix}
+      \xrightarrow{R_2\leftarrow R_2-2R_1}
+      \begin{pmatrix}1&2&1\\0&0&1\end{pmatrix}=A' ,
+    \]
+    $(2,4,3)=2(1,2,1)+(0,0,1)$、$(0,0,1)=(2,4,3)-2(1,2,1)$ 给出两空间互含，两侧 $\dim=2$，故 $V'=V$。
+    注意只保行空间、不保列空间：$\begin{pmatrix}1&0\\1&0\end{pmatrix}\to\begin{pmatrix}1&0\\0&0\end{pmatrix}$ 的列空间由 $\mathbb R(1,1)$ 变成 $\mathbb R(1,0)$。$\square$
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA75（上）}
+  \pdfbookmark[2]{LA75 · Ch.3 §1 Ex.1.6 · 齐次系统}{bm:la75a}
+  \leavevmode\ex{LA75 · Ch.~3 §1 Ex.~1.6 · printed p.~99 / PDF p.~111 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Solve completely $AX=0$ and $AX=B$, where
+    \[
+      A=\begin{pmatrix}1&1&0\\1&0&1\\1&-1&-1\end{pmatrix},
+      \qquad B=\begin{pmatrix}1\\-1\\1\end{pmatrix},
+    \]
+    over \textbf{(a)} $\mathbb Q$, \textbf{(b)} $\mathbb F_2$, \textbf{(c)} $\mathbb F_3$, and \textbf{(d)} $\mathbb F_7$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导：$AX=0$}
+    \scriptsize
+    \key{思路} 与域无关地消元，把 $A$ 化成上三角（只用倍加与换行，$\det$ 不变）：主元之积 $\det A=3$，再看 $3$ 在哪个域归零。
+    \[
+      A\sim\begin{pmatrix}1&1&0\\0&-1&1\\0&0&-3\end{pmatrix},
+      \qquad \det A=1\cdot(-1)\cdot(-3)=3 .
+    \]
+    在 $\mathbb Q,\mathbb F_2,\mathbb F_7$ 中 $3\ne0$（$\mathbb F_2$ 中 $3\equiv1$），三个主元齐全，$\ker A=\{0\}$。
+    在 $\mathbb F_3$ 中 $3=0$，第三个主元消失，$z$ 自由：$-y+z=0$、$x+y=0$ 给出 $X=t(-1,1,1)^{\mathsf T}=t(2,1,1)^{\mathsf T}$（$t\in\mathbb F_3$）。
+    即 $\operatorname{rank}A=3$、$\dim\ker A=0$（$\mathbb Q,\mathbb F_2,\mathbb F_7$）；$\operatorname{rank}A=2$、$\dim\ker A=1$（$\mathbb F_3$）。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $\mathbb F_3$：$A(2,1,1)^{\mathsf T}=(3,3,0)^{\mathsf T}=(0,0,0)^{\mathsf T}$，确在核中；$\mathbb F_2$：$(1,1,1)\mapsto(0,0,1)^{\mathsf T}\ne0$，故核为零。$\square$
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA75（下）}
+  \pdfbookmark[2]{LA75 · Ch.3 §1 Ex.1.6 · 非齐次系统}{bm:la75b}
+  \leavevmode\ex{LA75 · Ch.~3 §1 Ex.~1.6 · printed p.~99 / PDF p.~111 · 四域总表}
+  \begin{exampleblock}{\footnotesize 思路与推导：$AX=B$}
+    \scriptsize
+    \key{思路} 前两个方程解出 $y,z$，代回第三个只剩 $3x=1$：能否求解只取决于 $3$ 是否可逆。
+
+    由 $x+y=1$、$x+z=-1$ 得 $y=1-x$、$z=-1-x$，代入 $x-y-z=1$：
+    \[
+      x-(1-x)-(-1-x)=3x=1 .
+    \]
+    故 $X=(\tfrac13,\,1-\tfrac13,\,-1-\tfrac13)^{\mathsf T}=\tfrac13(1,2,-4)^{\mathsf T}$，只要 $3\ne0$；逐域代入得
+    $\mathbb Q:X=\tfrac13(1,2,-4)^{\mathsf T}$，$\mathbb F_7:\tfrac13=5\Rightarrow X=(5,3,1)^{\mathsf T}$，$\mathbb F_2:3\equiv1\Rightarrow X=(1,0,0)^{\mathsf T}$，
+    而 $\mathbb F_3:3x=0\ne1$，无解（$B\notin\operatorname{col}A$，$\operatorname{rank}[A\,|\,B]=3>\operatorname{rank}A=2$）。
+
+    \key{特征 2 的影响} $\det A=3\equiv1\pmod 2$，$A$ 在 $\mathbb F_2$ 上仍可逆，故 $p=2$ 处结论与 $\mathbb Q$ 相同（“$R_3-2R_2$”退化为“$0\cdot R_2$”，但前两个主元已足够）。
+    真正跳变的是 $p=3$：主元 $-3$ 归零，$AX=0$ 的解集由一点变一条直线，$AX=B$ 的解集由一点变空集。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注：四域总表}
+    \scriptsize
+    \begin{center}
+    \begin{tabular}{@{}lll@{}}
+      \toprule
+      域 & $AX=0$ & $AX=B$\\
+      \midrule
+      $\mathbb Q$ & $\{0\}$ & $\{(1/3,\,2/3,\,-4/3)^{\mathsf T}\}$\\
+      $\mathbb F_2$ & $\{0\}$ & $\{(1,0,0)^{\mathsf T}\}$\\
+      $\mathbb F_3$ & $\{t(1,2,2)^{\mathsf T}:t\in\mathbb F_3\}$ & $\varnothing$\\
+      $\mathbb F_7$ & $\{0\}$ & $\{(5,3,1)^{\mathsf T}\}$\\
+      \bottomrule
+    \end{tabular}
+    \end{center}
+    代回核对：$\mathbb F_7$ 中 $A(5,3,1)^{\mathsf T}=(8,6,1)^{\mathsf T}=(1,-1,1)^{\mathsf T}=B$；$\mathbb F_2$ 中 $A(1,0,0)^{\mathsf T}=(1,1,1)^{\mathsf T}=B$。$\square$
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA120}
+  \pdfbookmark[2]{LA120 · Ch.4 §4 Ex.4.5}{bm:la120}
+  \leavevmode\ex{LA120 · Ch.~4 §4 Ex.~4.5 · printed p.~127 / PDF p.~139 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Find all invariant subspaces of the real operators with matrices
+    \[
+      \text{(a) }\begin{pmatrix}1&1\\0&1\end{pmatrix},
+      \qquad
+      \text{(b) }\begin{pmatrix}1&0&0\\0&2&0\\0&0&3\end{pmatrix}.
+    \]
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} (a) 是 $I+$ 幂零，只有一条特征线；(b) 特征值互异，不变子空间即若干特征子空间之和。
+
+    \key{(a)} 记 $A=\begin{pmatrix}1&1\\0&1\end{pmatrix}=I+N$，$N^2=0$。设 $W\ne0,\mathbb R^2$ 不变，则 $W=\mathbb Rv$、$Av=\lambda v$；$Av=v+Nv$ 给出 $Nv=(\lambda-1)v$，$N$ 幂零故 $\lambda=1$、$Nv=0$、$v\in\mathbb Re_1$；反之 $Ae_1=e_1$。全部恰为 $\{0\}$、$\mathbb Re_1=\ker(A-I)$、$\mathbb R^2$。
+    \key{(b)} 特征值 $1,2,3$ 互异，$E_\lambda=\mathbb Re_\lambda$。令 $p_\lambda$ 为 Lagrange 多项式（$p_\lambda(\lambda)=1$、其余 $0$），则 $p_\lambda(A)$ 是到 $E_\lambda$ 的投影。
+    $W$ 不变故 $p_\lambda(A)W\subseteq W$，即 $w\in W$ 的每个分量 $w_\lambda=p_\lambda(A)w\in W$：
+    \[
+      W=(W\cap E_1)\oplus(W\cap E_2)\oplus(W\cap E_3),
+      \qquad W\cap E_\lambda\in\bigl\{0,\,E_\lambda\bigr\}\ \Longrightarrow\ 2^3=8\ \text{个}.
+    \]
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    八个：$0$；$\mathbb Re_1,\mathbb Re_2,\mathbb Re_3$；$\mathbb Re_1\oplus\mathbb Re_2$、$\mathbb Re_1\oplus\mathbb Re_3$、$\mathbb Re_2\oplus\mathbb Re_3$；$\mathbb R^3$。
+    核对：$\mathbb R(1,1,1)$ 不是不变子空间（$A(1,1,1)=(1,2,3)$ 不与之共线），表中各空间却都显然不变。$\square$
+  \end{block}
+\end{frame}
+
+
+
+
+% ===================== 1. LA98 =====================
+\begin{frame}[t]{二、Random Review：LA98}
+  \pdfbookmark[2]{LA98 · Ch.3 §6 Ex.6.4}{bm:la98}
+  \leavevmode\ex{LA98 · Ch.~3 §6 Ex.~6.4 · printed p.~101 / PDF p.~113 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Let $V$ be spanned by a countably infinite set. Prove that every independent
+    subset of $V$ is finite or countably infinite.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 用递增的有限维子空间穷竭 $V$；独立集在每个 $V_n$ 中至多 $n$ 个向量。
+
+    设 $S=\{s_1,s_2,\dots\}$ 张成 $V$，$V_n=\langle s_1,\dots,s_n\rangle$。每个向量都是有限线性组合，故
+    $V=\bigcup_{n\ge1}V_n$。若 $L\subseteq V$ 独立，则 $L\cap V_n$ 是 $V_n$ 中的独立集，而 $\dim V_n\le n$，于是
+    \[
+      |L\cap V_n|\le\dim V_n\le n .
+    \]
+    对 $v\in L$ 取首次依赖下标 $N(v)=\min\{n:v\in V_n\}$，把每个有限块 $L\cap V_n$ 内的向量任意编号为 $j(v)$，则
+    $\Phi(v)=(N(v),j(v))\in\mathbb N^2$ 是单射，故 $|L|\le|\mathbb N^2|=\aleph_0$：$L$ 有限或可数无限。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    \key{例} $\mathbb R[x]=\langle1,x,x^2,\dots\rangle$ 由可数集张成，独立集 $\{x^n:n\ge0\}$ 恰为可数无限；$V_2=\langle1,x\rangle$ 中任意三个向量必相关，与 $|L\cap V_2|\le2$ 相符。\key{备注} 张成集不必线性无关，证明只用到每个向量落在某个 $V_n$。\hfill$\square$
+  \end{block}
+\end{frame}
+
+% ===================== 2. LA153 =====================
+\begin{frame}[t]{二、Random Review：LA153}
+  \pdfbookmark[2]{LA153 · Ch.4 §7 Ex.7.9}{bm:la153}
+  \leavevmode\ex{LA153 · Ch.~4 §7 Ex.~7.9 · printed p.~129 / PDF p.~141 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Find a $2\times2$ matrix over $\mathbb F_p$ that has a power equal to the
+    identity and an eigenvalue in $\mathbb F_p$, but is not diagonalizable.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 取 $J_2(1)=I+N$（$N^2=0$）；特征 $p$ 中 $(I+N)^p=I+pN=I$，高次项因 $N^2=0$ 消失。
+
+    \[
+      A=I+N=\begin{pmatrix}1&1\\0&1\end{pmatrix},\quad N^2=0,
+      \qquad A^p=\sum_{j\ge0}\binom{p}{j}N^j=I+pN=I\in M_2(\mathbb F_p).
+    \]
+    又 $A^k=I+kN$，故 $A^k=I\iff p\mid k$，阶恰为 $p$。特征多项式 $\det(tI-A)=(t-1)^2$，唯一特征值 $1\in\mathbb F_p$；而
+    \[
+      \ker(A-I)=\ker N=\langle e_1\rangle,\qquad \dim\ker(A-I)=1<2,
+    \]
+    故 $A$ 不可对角化。等价说法：极小多项式为 $(t-1)^2\ne(t-1)$。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $p=2$：$A^2=I+2N=I$；$p=3$：$A^3=I+3N=I$。若可对角化，因唯一特征值为 $1$ 必有 $A=I$，与 $A\ne I$ 矛盾。\hfill$\square$
+  \end{block}
+\end{frame}
+
+% ===================== 3. LA155 (a) =====================
+\begin{frame}[t]{二、Random Review：LA155（上）}
+  \pdfbookmark[2]{LA155 · Ch.4 Misc. M.2 (a)}{bm:la155a}
+  \leavevmode\ex{LA155（a）· Ch.~4 Misc.~M.2 · printed p.~130 / PDF p.~142 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Let $A$ be complex $n\times n$ with eigenvalues $\lambda_1,\dots,\lambda_n$ and
+    $|\lambda_1|>|\lambda_i|$ for $i>1$. \textbf{(a)} Assuming the eigenvalues are
+    distinct, prove that for most $X$, $X_k=\lambda_1^{-k}A^kX$ converges to an
+    eigenvector with eigenvalue $\lambda_1$, and state the exact condition on $X$.
+    \textbf{(b)} Prove the same without assuming all eigenvalues are distinct.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导 (a)}
+    \scriptsize
+    \key{思路} 在特征基下展开，除以 $\lambda_1^k$ 后其余项按模严格衰减。
+
+    取特征向量基 $v_1,\dots,v_n$，$Av_i=\lambda_iv_i$，写 $X=\sum_{i=1}^{n}c_iv_i$。则
+    \[
+      X_k=\lambda_1^{-k}A^kX
+      =c_1v_1+\sum_{i=2}^{n}c_i\Bigl(\frac{\lambda_i}{\lambda_1}\Bigr)^{k}v_i
+      \longrightarrow c_1v_1 ,
+    \]
+    因为 $|\lambda_i/\lambda_1|<1$。故极限是非零特征向量当且仅当 $c_1\ne0$，即
+    \[
+      c_1\ne0 \iff X\ \text{的}\ \lambda_1\text{-特征分量不为零};
+    \]
+    「most $X$」指除去超平面 $c_1=0$ 之外的全体 $X$。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $A=\operatorname{diag}(2,1)$，$X=(1,1)^{\mathsf T}$：$X_k=(1,2^{-k})\to(1,0)$，是 $\lambda_1=2$ 的特征向量。$X=(0,1)^{\mathsf T}$（$c_1=0$）：$X_k=(0,2^{-k})\to0$，不是特征向量。
+  \end{block}
+\end{frame}
+
+% ===================== 4. LA155 (b) =====================
+\begin{frame}[t]{二、Random Review：LA155（下）}
+  \pdfbookmark[2]{LA155 · Ch.4 Misc. M.2 (b)}{bm:la155b}
+  \leavevmode\ex{LA155（b）· Ch.~4 Misc.~M.2 · printed p.~130 / PDF p.~142 · advanced}
+  \begin{block}{\footnotesize 题面（承上）}
+    \scriptsize
+    \textbf{(b)} Prove the same without assuming all eigenvalues are distinct.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导 (b)}
+    \scriptsize
+    \key{思路} 用准素分解（Jordan 基）；严格占优使 $\lambda_1$ 为单根，缺陷块只出现在 $|\mu|<|\lambda_1|$ 的广义特征空间上。
+
+    由 $|\lambda_1|>|\lambda_i|\,(i>1)$ 知 $\lambda_1$ 是特征多项式的单根，故
+    \[
+      \mathbb C^n=E_{\lambda_1}\oplus N,\qquad
+      E_{\lambda_1}=\ker(A-\lambda_1I)=\langle v_1\rangle,
+    \]
+    且 $A|_N$ 的特征值 $\mu$ 均满足 $|\mu|<|\lambda_1|$。写 $X=c\,v_1+W$，$W\in N$。$N$ 上的 Jordan 块给出
+    \[
+      A^kW=\sum_{\mu}\sum_{j}\binom{k}{j}\mu^{k-j}N_\mu^{\,j}W
+      \ \Longrightarrow\
+      \|\lambda_1^{-k}A^kW\|\le C\,(1+k)^{m}\rho^{k}\to0,\quad
+      \rho=\frac{\max_{\mu\ne\lambda_1}|\mu|}{|\lambda_1|}<1 .
+    \]
+    多项式增长被指数衰减压制，故 $X_k\to c\,v_1$；极限非零 $\iff c\ne0$，与 (a) 的条件相同。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    \key{反例} $A=\begin{pmatrix}2&1\\0&2\end{pmatrix}$：$\lambda_1=2$ 有二重块（违背严格占优），$2^{-k}A^kX=X+\frac k2NX$ 发散，可见单根条件不可省。\key{正例} 取 $A'=\operatorname{diag}\bigl(2,J_2(1)\bigr)$：$\lambda_1=2$ 单根，$1$ 有二重 Jordan 块；$X=(1,0,1)^{\mathsf T}$ 给 $X_k=(1,k2^{-k},2^{-k})\to(1,0,0)$。\hfill$\square$
+  \end{block}
+\end{frame}
+
+% ===================== 5. LA282 =====================
+
+
+
+% ===== 1. G194 =====
+\begin{frame}[t]{二、Random Review：G194（上）}
+  \pdfbookmark[2]{G194 · Ch.6 M.8}{bm:g194}
+  \leavevmode\ex{G194 · Ch.~6 Misc.~M.8 · printed p.~194 / PDF p.~206 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    There are $70=\binom84$ ways to color the edges of an octagon with four black
+    and four white. The group $D_8$ operates on this set, and its orbits represent
+    equivalent colorings. Use Burnside's Formula to count the number of
+    equivalence classes.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} $D_8$ 有 16 个元素，按其在 8 条边上的轮换型分组（$r^4$ 与顶点轴反射
+    同为 $2^4$，仍分列两行）；同一轮换内的边必须同色，再数「4 黑 4 白」的取法，
+    最后用 Burnside 公式 $|X/D_8|=\frac1{16}\sum_{g}|\mathrm{Fix}(g)|$。
+    \begin{center}
+      \begin{tabular}{llccc}
+        \toprule
+        元素 & 边上轮换型 & 个数 & 每类 $|\mathrm{Fix}(g)|$ & 贡献 \\
+        \midrule
+        $1$ & $1^8$ & 1 & $\binom84=70$ & 70 \\
+        $r^2,r^6$ & $4^2$ & 2 & $\binom21=2$ & 4 \\
+        $r^4$ & $2^4$ & 1 & $\binom42=6$ & 6 \\
+        $r,r^3,r^5,r^7$ & $8^1$ & 4 & $0$ & 0 \\
+        反射（边中点轴） & $1^22^3$ & 4 & $\binom32+\binom31=6$ & 24 \\
+        反射（顶点轴） & $2^4$ & 4 & $\binom42=6$ & 24 \\
+        \midrule
+        合计 & & 16 & & 128 \\
+        \bottomrule
+      \end{tabular}
+    \end{center}
+  \end{exampleblock}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：G194（下）}
+  \leavevmode\ex{G194 续 · Burnside 求和与独立验算}
+  \begin{exampleblock}{\footnotesize 代入 Burnside 公式}
+    \scriptsize
+    \key{分类依据} $r^2,r^6$ 的两个 4-轮换必须一黑一白（$2$ 种）；$r,r^3,r^5,r^7$
+    是单个 8-轮换，不动着色须 8 边同色，与 4 黑 4 白矛盾（$0$ 种）；边中点轴反射
+    固定 2 条边、另有 3 对互换边对，固定边全白（取 2 个黑对）或全黑（取 1 个黑对），
+    即 $\binom32+\binom31=6$；顶点轴反射无固定边、4 对互换边，取 2 个黑对得
+    $\binom42=6$。16 个元素全部计入：
+    \[
+    |X/D_8|=\frac{1}{16}\bigl(70+4+6+0+24+24\bigr)=\frac{128}{16}=8 .
+    \]
+    即 $70$ 个着色在旋转与翻折下恰分为 $8$ 个等价类。等价的着色可这样辨认：把
+    4 条黑边之间的间隙按循环顺序写出，它们在循环移位与翻转下相同。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    \key{独立验算} 程序枚举全部 $\binom84=70$ 个着色并计算 $D_8$ 轨道，得轨道数
+    $8$，轨道大小为 $2,4,8,8,8,8,16,16$（和 $70$）；逐元素不动着色数亦与表中
+    $70,2,6,6$ 相符；把等价类改按「4 条黑边间的间隙」的循环/翻转类计数，同样得
+    $8$ 类。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 2. R35 =====
+\begin{frame}[t]{二、Random Review：R35}
+  \pdfbookmark[2]{R35 · Ch.3 §1 Ex.1.8}{bm:r35}
+  \leavevmode\ex{R35 · Ch.~3 §1 Ex.~1.8 · printed p.~99 / PDF p.~111 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Let $p$ be prime.\quad (a) Prove Fermat's theorem:
+    $a^p\equiv a\pmod p$ for every integer $a$.\quad
+    (b) Prove Wilson's theorem: $(p-1)!\equiv-1\pmod p$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 两问都只用到乘法群 $\mathbb F_p^\times$ 的置换性与配对结构。
+
+    \key{(a)} 若 $p\mid a$，则 $a^p\equiv0\equiv a$。否则 $a$ 可逆，映射
+    $x\mapsto ax$ 是 $\mathbb F_p^\times$ 的置换，故
+    \[
+    a^{p-1}(p-1)!=\prod_{x\in\mathbb F_p^\times}ax\equiv\prod_{x\in\mathbb F_p^\times}x=(p-1)! \pmod p .
+    \]
+    因 $\gcd((p-1)!,p)=1$，可约去 $(p-1)!$，得 $a^{p-1}\equiv1$，乘以 $a$ 即
+    $a^p\equiv a$。（亦可用归纳：$(a+1)^p\equiv a^p+1$，因 $p\mid\binom pk$。）
+
+    \key{(b)} 在 $\mathbb F_p^\times$ 中把 $x$ 与 $x^{-1}$ 配对，非自逆元素成对
+    给出因子 $1$；自逆元素满足 $x^2=1$，即 $(x-1)(x+1)=0$，在域中只有 $x=\pm1$。故
+    \[
+    (p-1)!\equiv 1\cdot(-1)\cdot\underbrace{1\cdots1}_{\text{其余各对}}\equiv-1\pmod p .
+    \]
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $p=7$：$3^6=729=7\cdot104+1$，$3^7=2187=7\cdot312+3\equiv3$；
+    $6!=720=7\cdot103-1\equiv-1$。$p=5$：$4!=24\equiv-1$；$p=2$：
+    $1!\equiv1\equiv-1$。逆命题亦成立：合数 $n>4$ 时 $n\mid(n-1)!$，故 Wilson
+    同余不成立，该同余恰好刻画素数。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 3. LA92 =====
+\begin{frame}[t]{二、Random Review：LA92}
+  \pdfbookmark[2]{LA92 · Ch.3 §5 Ex.5.1}{bm:la92}
+  \leavevmode\ex{LA92 · Ch.~3 §5 Ex.~5.1 · printed p.~100 / PDF p.~112 · beginner}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Prove that $\mathbb R^{n\times n}$ is the direct sum of the symmetric matrices
+    $(A^t=A)$ and the skew-symmetric matrices $(A^t=-A)$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 用转置把 $A$ 投影到 $+1$、$-1$ 特征空间，再验证其和、其交。
+    \[
+    A=S+K,\qquad S=\frac{A+A^t}{2},\qquad K=\frac{A-A^t}{2}.
+    \]
+    \key{对称/反对称} $S^t=\frac{A^t+A}{2}=S$，$K^t=\frac{A^t-A}{2}=-K$，
+    且 $S,K\in\mathbb R^{n\times n}$（$2$ 在 $\mathbb R$ 中可逆）。
+
+    \key{直和} 若 $C\in\mathrm{Sym}\cap\mathrm{Skew}$，则 $C=C^t=-C$，故
+    $2C=0$，$C=0$。故和是直和。\key{维数} 对称部分由
+    $\frac{n(n+1)}{2}$ 个自由元决定、反对称部分由 $\frac{n(n-1)}{2}$ 个，
+    \[
+    \dim\mathrm{Sym}_n+\dim\mathrm{Skew}_n=\frac{n(n+1)}{2}+\frac{n(n-1)}{2}=n^2=\dim\mathbb R^{n\times n},
+    \]
+    所以 $\mathbb R^{n\times n}=\mathrm{Sym}_n\oplus\mathrm{Skew}_n$；唯一性：
+    若 $S+K=S'+K'$，则 $S-S'=K'-K$ 既对称又反对称，故为零。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $n=2$，$A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$：
+    $S=\begin{pmatrix}1&5/2\\5/2&4\end{pmatrix}$，
+    $K=\begin{pmatrix}0&-1/2\\1/2&0\end{pmatrix}$，$S+K=A$，维数 $3+1=4$。
+
+    \warn{特征 $2$ 失效}：$-1=1$ 时 $\mathrm{Sym}=\mathrm{Skew}=$ 全体矩阵
+    （$I$ 满足 $I^t=I=-I$），交非零，且除以 $2$ 与「$2C=0\Rightarrow C=0$」均失效。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 4. G130 =====
+
+
+
+% ===== 1. LA87 (a)(b) =====
+\begin{frame}[t]{二、Random Review：LA87（上）}
+  \pdfbookmark[2]{LA87 · Ch.3 §4 Ex.4.1 (a)(b)}{bm:la87a}
+  \leavevmode\ex{LA87 · Ch.~3 §4 Ex.~4.1 · printed p.~100 / PDF p.~112 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Let
+    \[
+    \mathcal B=((1,2,0)^t,(2,1,2)^t,(3,1,1)^t).
+    \]
+    (a) Prove that $\mathcal B$ is a basis of $\mathbb R^3$.\quad
+    (b) Find the $\mathcal B$-coordinate vector of $v=(1,2,3)^t$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 三列排成 $M_{\mathcal B}$，行列式非零即得基；坐标由解 $M_{\mathcal B}c=v$ 得到。
+    \[
+    M_{\mathcal B}=\begin{pmatrix}1&2&3\\2&1&1\\0&2&1\end{pmatrix},\qquad
+    \det M_{\mathcal B}=1(1-2)-2(2-0)+3(4-0)=7\neq0 ,
+    \]
+    故 (a) 成立。\key{(b)} 记 $c=(c_1,c_2,c_3)^t$，解 $M_{\mathcal B}c=v$。第 3 行给出 $c_3=3-2c_2$，代入第 1 行得
+    $c_1=4c_2-8$，再代入第 2 行：
+    \[
+    2(4c_2-8)+c_2+(3-2c_2)=2\ \Longrightarrow\ 7c_2=15,\qquad
+    [v]_{\mathcal B}=\tfrac17(4,15,-9)^t .
+    \]
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    把坐标乘回基向量：
+    \[
+    \tfrac17\bigl(4(1,2,0)^t+15(2,1,2)^t-9(3,1,1)^t\bigr)
+    =\tfrac17(7,14,21)^t=(1,2,3)^t .
+    \]
+    消元主元之积 $1\cdot(-3)\cdot(-\tfrac73)=7=\det M_{\mathcal B}$，与三列独立相符。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 2. LA87 (c) =====
+\begin{frame}[t]{二、Random Review：LA87（下）}
+  \pdfbookmark[2]{LA87 · Ch.3 §4 Ex.4.1 (c)}{bm:la87b}
+  \leavevmode\ex{LA87 · Ch.~3 §4 Ex.~4.1(c) · printed p.~100 / PDF p.~112 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    (c) For $\mathcal B'=((0,1,0)^t,(1,0,1)^t,(2,1,0)^t)$, determine the base-change
+    matrix from $\mathcal B$ to $\mathcal B'$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 按 Artin 2e 的约定，基变换表为 $\mathcal B'=\mathcal B P$：$P$ 的第 $j$ 列是
+    $b'_j$ 的 $\mathcal B$-坐标，故 $P=M_{\mathcal B}^{-1}M_{\mathcal B'}$，坐标满足 $X=PX'$。
+    \[
+    M_{\mathcal B}^{-1}=\frac17\begin{pmatrix}-1&4&-1\\-2&1&5\\4&-2&-3\end{pmatrix},
+    \qquad
+    M_{\mathcal B'}=\begin{pmatrix}0&1&2\\1&0&1\\0&1&0\end{pmatrix},
+    \]
+    \[
+    P=M_{\mathcal B}^{-1}M_{\mathcal B'}
+    =\frac17\begin{pmatrix}4&-2&2\\1&3&-3\\-2&1&6\end{pmatrix},
+    \qquad
+    P^{-1}=\frac12\begin{pmatrix}3&2&0\\0&4&2\\1&0&2\end{pmatrix}.
+    \]
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    按 $\mathcal B'=\mathcal B P$ 逐列核对：
+    \[
+    \tfrac17(4b_1+b_2-2b_3)=(0,1,0)^t,\quad
+    \tfrac17(-2b_1+3b_2+b_3)=(1,0,1)^t,\quad
+    \tfrac17(2b_1-3b_2+6b_3)=(2,1,0)^t .
+    \]
+    坐标核对：$X'=(3,3,-1)^t$ 时 $PX'=\tfrac17(4,15,-9)^t=X$，符合 $X=PX'$。
+    \warn{约定} 若改用 $X'=P^{-1}X$ 陈述，则答案取上面的 $P^{-1}$。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 3. R36 (a) =====
+\begin{frame}[t]{二、Random Review：R36（a）}
+  \pdfbookmark[2]{R36 · Ch.3 Misc. M.3(a)}{bm:r36a}
+  \leavevmode\ex{R36 · Ch.~3 Misc.~M.3(a) · printed p.~101 / PDF p.~113 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    (a) If $x(t),y(t)$ are real quadratic polynomials, prove that the path
+    $(x(t),y(t))$ lies on a conic: some nonzero real polynomial $f(x,y)$ of degree at
+    most $2$ satisfies $f(x(t),y(t))=0$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 代入后六个多项式都落在次数 $\le4$ 的空间里：六个向量、五维空间，必线性相关，
+    相关式就是所求二次式。
+    \[
+    1,\ x(t),\ y(t),\ x(t)^2,\ x(t)y(t),\ y(t)^2\ \in\ \mathcal P_4,
+    \qquad \dim\mathcal P_4=5 .
+    \]
+    于是存在不全为零的 $c_{ij}$，使
+    \[
+    f(x,y)=c_{00}+c_{10}x+c_{01}y+c_{20}x^2+c_{11}xy+c_{02}y^2,
+    \qquad f(x(t),y(t))\equiv0 .
+    \]
+    $f$ 是 $x,y$ 的非零多项式且 $\deg f\le2$，故 $(x(t),y(t))$ 落在二次曲线 $f=0$ 上。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    例：$x(t)=t^2+t$，$y(t)=t^2-t$。由 $x-y=2t$ 得 $t=\frac{x-y}2$，代回 $x=t^2+t$：
+    \[
+    4x=(x-y)^2+2(x-y)\ \Longrightarrow\
+    f(x,y)=x^2-2xy+y^2-2x-2y=0 ,
+    \]
+    逐项代入得 $(2t)^2+2(2t)-4(t^2+t)=0$。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 4. R36 (b) =====
+\begin{frame}[t]{二、Random Review：R36（b）}
+  \pdfbookmark[2]{R36 · Ch.3 Misc. M.3(b)}{bm:r36b}
+  \leavevmode\ex{R36 · Ch.~3 Misc.~M.3(b) · printed p.~101 / PDF p.~113 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    (b) For $x(t)=t^2-1$ and $y(t)=t^3-t$, find such a nonzero polynomial, and sketch
+    both its zero locus and the path.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 注意 $y=tx$ 且 $t^2=x+1$，于是 $y^2=t^2x^2$ 只剩 $x$，一次消去 $t$。
+    \[
+    y=tx,\quad t^2=x+1\ \Longrightarrow\ y^2=t^2x^2=(x+1)x^2,
+    \qquad f(x,y)=y^2-x^3-x^2 .
+    \]
+    {\centering
+    \begin{tikzpicture}[scale=0.68]
+      \draw[->,ink!70] (-1.3,0)--(1.1,0) node[right]{\scriptsize $x$};
+      \draw[->,ink!70] (0,-1.35)--(0,1.35) node[above]{\scriptsize $y$};
+      \draw[domain=-1:1,samples=90,smooth,accent,thick]
+        plot ({(\x)^2-1},{(\x)^3-(\x)});
+      \draw[domain=1:1.35,samples=40,smooth,ink,thick]
+        plot ({(\x)^2-1},{(\x)^3-(\x)});
+      \draw[domain=-1.35:-1,samples=40,smooth,ink,thick]
+        plot ({(\x)^2-1},{(\x)^3-(\x)});
+      \fill[accent] (0,0) circle (1.7pt);
+      \fill[accent] (-1,0) circle (1.7pt);
+      \node[accent,above left,inner sep=1pt] at (-1,0) {\scriptsize $(-1,0)$};
+    \end{tikzpicture}\par}
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $f=0$ 是结点三次曲线：$t\in[-1,1]$ 给过 $(-1,0)$、以 $(0,0)$ 为结点的环，$|t|>1$ 给
+    $x>0$ 的两支，$t=\pm1$ 都落在结点。核对 $t=\frac12$：$(-\frac34,-\frac38)$ 满足
+    $\frac9{64}+\frac{27}{64}-\frac9{16}=0$；$t=2$：$(3,6)$ 满足 $36-27-9=0$。注意 (a) 要求
+    $x,y$ 都二次；本例 $y$ 是三次，(a) 不适用。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 5. R36 (c) =====
+\begin{frame}[t]{二、Random Review：R36（c）}
+  \pdfbookmark[2]{R36 · Ch.3 Misc. M.3(c)}{bm:r36c}
+  \leavevmode\ex{R36 · Ch.~3 Misc.~M.3(c) · printed p.~101 / PDF p.~113 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    (c) Prove that every pair of real polynomials $x(t),y(t)$ satisfies a nonzero
+    polynomial relation $f(x,y)=0$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 把 (a) 的维数计数推向一般次数：取足够多的单项式 $x^iy^j$，个数超过它们张成的
+    $t$-多项式空间的维数。
+    设 $m=\deg_t x$，$n=\deg_t y$，取 $N$ 足够大。$(N+1)^2$ 个多项式
+    \[
+    x(t)^iy(t)^j\qquad(0\le i,j\le N)
+    \]
+    的次数不超过 $N(m+n)$，故都落在维数 $N(m+n)+1$ 的空间中。当
+    \[
+    (N+1)^2>N(m+n)+1\iff N>m+n-2
+    \]
+    时它们线性相关，即存在不全为零的 $a_{ij}$，使
+    \[
+    f(X,Y)=\sum_{0\le i,j\le N}a_{ij}X^iY^j\neq0,
+    \qquad f(x(t),y(t))\equiv0 .
+    \]
+    这说明 $\mathbb R[x,y]\to\mathbb R[t]$ 的核非零，即消去 $t$ 的结式观点。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $m=n=2$ 时 $N=3$ 给出 $16>13$，与 $N>m+n-2=2$ 一致。例：$x=t^2$、$y=t^3$ 满足
+    $f=Y^2-X^3$；$t\mapsto(t^2,t^3)$ 是尖点三次曲线的参数化，是到其像的同胚，但像在原点有尖点。
+    零多项式情形取 $f=X$ 或 $Y$；一般地，非零关系保证参数曲线落在某条平面代数曲线上；
+    (b) 中这条曲线就是 $f=0$。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 6. LA114 =====
+\begin{frame}[t]{二、Random Review：LA114}
+  \pdfbookmark[2]{LA114 · Ch.4 §3 Ex.3.3}{bm:la114}
+  \leavevmode\ex{LA114 · Ch.~4 §3 Ex.~3.3 · printed p.~126 / PDF p.~138 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Let $T:V\to V$ be a linear operator on a vector space of dimension $2$. Assume that
+    $T$ is not multiplication by a scalar. Prove that some $v\in V$ makes $(v,T(v))$ a
+    basis, and describe the matrix of $T$ in that basis.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 若每个 $v$ 都使 $(v,Tv)$ 相关，则每个非零向量都是特征向量，$T$ 被迫为纯量；
+    取到循环向量后，用 $T^2v=av+bTv$ 读出矩阵。
+    反设对每个 $v\neq0$ 有 $Tv=\lambda(v)v$。取线性无关的 $u,w$，设 $Tu=\lambda u$、$Tw=\mu w$。
+    $u+w\neq0$，故
+    \[
+    T(u+w)=\lambda u+\mu w=\nu(u+w)\ \Longrightarrow\
+    (\lambda-\nu)u+(\mu-\nu)w=0\ \Longrightarrow\ \lambda=\mu=\nu ,
+    \]
+    于是 $T=\lambda I$，矛盾。故存在 $v$ 使 $(v,Tv)$ 为基。设 $T^2v=av+bTv$，则两列分别是
+    $Tv$、$T^2v$ 的坐标；由 Cayley--Hamilton $T^2=(\operatorname{tr}T)T-(\det T)I$ 得
+    $a=-\det T$、$b=\operatorname{tr}T$：
+    \[
+    [T]_{(v,Tv)}=\begin{pmatrix}0&a\\1&b\end{pmatrix}
+    =\begin{pmatrix}0&-\det T\\1&\operatorname{tr}T\end{pmatrix}.
+    \]
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    该矩阵是特征多项式 $\lambda^2-(\operatorname{tr}T)\lambda+\det T$ 的友矩阵，其行列式为
+    $\det T$、迹为 $\operatorname{tr}T$。例：$T=\begin{pmatrix}1&1\\0&2\end{pmatrix}$，$v=e_2$，
+    $Tv=(1,2)^t$，$T(Tv)=(3,4)^t=3Tv-2v$，故矩阵为 $\begin{pmatrix}0&-2\\1&3\end{pmatrix}$，
+    $\det=2$、$\operatorname{tr}=3$，与公式一致。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 7. LA285 (上) =====
+
+
+
+% ===== 1. LA187 =====
+\begin{frame}[t]{二、Random Review：LA187 矩阵等比级数}
+  \pdfbookmark[2]{LA187 · Ch.5 Misc. M.4}{bm:la187}
+  \leavevmode\ex{LA187 · Ch.~5 Misc.~M.4 · printed p.~152 / PDF p.~164 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Let $A$ be a complex $n\times n$ matrix all of whose eigenvalues have
+    absolute value less than $1$. Prove that $I+A+A^2+\cdots$ converges to
+    $(I-A)^{-1}$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路}\ 谱半径 $\rho(A)<1$ 使 $A^k\to0$（Jordan 块），再对望远镜恒等式取极限。\\[1pt]
+    \textbf{(1)}\ $\rho(A)<1\Rightarrow 1\notin\operatorname{spec}(A)$，故 $I-A$ 可逆。\\[1pt]
+    \textbf{(2)}\ 设 $A=PJP^{-1}$，$J_r(\lambda)=\lambda I+N$，$N^r=0$，则
+    \[
+      J_r(\lambda)^k=\sum_{j=0}^{r-1}\binom{k}{j}\lambda^{k-j}N^j,
+      \qquad
+      \left|\binom{k}{j}\lambda^{k-j}\right|\le k^{j}\rho^{k-j}\longrightarrow0 .
+    \]
+    固定 $j\le r-1$ 时 $k^{j}\rho^{k-j}\to0$，故 $A^k=PJ^kP^{-1}\to0$。\\[1pt]
+    \textbf{(3)}\ 对 $N\ge0$，$(I-A)(I+A+\cdots+A^N)=I-A^{N+1}$；
+    由 (2) 右端 $\to I$，左乘 $(I-A)^{-1}$ 后令 $N\to\infty$ 得
+    $\sum_{k\ge0}A^k=(I-A)^{-1}$。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $A=\begin{pmatrix}0.5&1\\0&0.5\end{pmatrix}$：$\rho=0.5$，
+    $A^k=\begin{pmatrix}0.5^k&k\,0.5^{k-1}\\0&0.5^k\end{pmatrix}$，
+    $S_{10}=\begin{pmatrix}1.99902&3.97656\\0&1.99902\end{pmatrix}\to
+    (I-A)^{-1}=\begin{pmatrix}2&4\\0&2\end{pmatrix}$。\\
+    复 $4\times4$ 随机例（$\rho=0.55$）误差 $<10^{-15}$，$A^{60}$ 各元 $<2\times10^{-16}$。
+  \end{block}
+\end{frame}
+
+% ===== 2. LA144 (上) =====
+\begin{frame}[t]{二、Random Review：LA144 显式特征向量（上）}
+  \pdfbookmark[2]{LA144 · Ch.4 §6 Ex.6.11}{bm:la144a}
+  \leavevmode\ex{LA144 · Ch.~4 §6 Ex.~6.11 · printed p.~129 / PDF p.~141 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Let $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ have eigenvalue $\lambda$.\\[1pt]
+    \textbf{(a)} Show that, unless zero, $(b,\lambda-a)^t$ is an eigenvector.
+    \textbf{(b)} Assuming $b\ne0$ and distinct eigenvalues, find $P$ with
+    $P^{-1}AP$ diagonal.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路}\ 直接算 $(A-\lambda I)(b,\lambda-a)^t$，用特征方程
+    $(a-\lambda)(d-\lambda)=bc$ 消去第二分量；再以两条特征向量为列拼出 $P$。\\[1pt]
+    \textbf{(a)}\ 令 $v=(b,\lambda-a)^t$。则
+    \[
+      (A-\lambda I)v
+      =\binom{(a-\lambda)b+b(\lambda-a)}{cb+(d-\lambda)(\lambda-a)}
+      =\binom{0}{bc-(a-\lambda)(d-\lambda)}=\binom00,
+    \]
+    最后一步用 $bc=(a-\lambda)(d-\lambda)$。故 $v\ne0$ 时 $Av=\lambda v$。\\[1pt]
+    \textbf{退化情形（$b=0$）}\ $v=0\iff b=0$ 且 $\lambda=a$。此时
+    $A=\begin{pmatrix}a&0\\c&d\end{pmatrix}$，可改用同样由特征方程得到的
+    $(\lambda-d,c)^t$；仅当 $a=d$ 且 $c=0$（即 $A=aI$）时两者全为零，
+    此时任意非零向量都是特征向量。
+  \end{exampleblock}
+\end{frame}
+
+% ===== 2b. LA144 (下) =====
+\begin{frame}[t]{二、Random Review：LA144 显式特征向量（下）}
+  \pdfbookmark[2]{LA144 · (b) 矩阵 P}{bm:la144b}
+  \leavevmode\ex{LA144 续 · (b) 拼出对角化矩阵}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \textbf{(b)}\ 设特征值 $\lambda_1\ne\lambda_2$ 且 $b\ne0$。由 (a) 两条特征向量为
+    $(b,\lambda_1-a)^t$、$(b,\lambda_2-a)^t$，以它们为列：
+    \[
+      P=\begin{pmatrix}b&b\\ \lambda_1-a&\lambda_2-a\end{pmatrix},
+      \qquad \det P=b(\lambda_2-\lambda_1)\ne0 .
+    \]
+    故两列线性无关，且 $AP=P\operatorname{diag}(\lambda_1,\lambda_2)$，
+    即 $P^{-1}AP=\operatorname{diag}(\lambda_1,\lambda_2)$。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $A=\begin{pmatrix}1&2\\2&1\end{pmatrix}$：$\lambda_1=3$，$\lambda_2=-1$，$b=2$，
+    $P=\begin{pmatrix}2&2\\2&-2\end{pmatrix}$，$\det P=-8$，
+    $P^{-1}AP=\operatorname{diag}(3,-1)$（NumPy 复核）。\\
+    $b=0$ 例：$A=\begin{pmatrix}2&0\\5&3\end{pmatrix}$，$\lambda=2=a$ 时
+    $(b,\lambda-a)=(0,0)$，而 $(\lambda-d,c)=(-1,5)$ 满足
+    $A(-1,5)^t=(-2,10)^t=2(-1,5)^t$。
+  \end{block}
+\end{frame}
+
+% ===== 3. LA139 =====
+\begin{frame}[t]{二、Random Review：LA139 用 SL 矩阵对角化}
+  \pdfbookmark[2]{LA139 · Ch.4 §6 Ex.6.6}{bm:la139}
+  \leavevmode\ex{LA139 · Ch.~4 §6 Ex.~6.6 · printed p.~129 / PDF p.~141 · beginner}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    If $A$ is diagonalizable, can the diagonalization be done with a matrix $P$
+    in the special linear group?
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路}\ 先在 $GL_n$ 中对角化，再把一列乘 $\delta^{-1}$ 把行列式调成 $1$；
+    对角缩放阵与 $D$ 交换，故对角形不变。\\[1pt]
+    \textbf{(1)}\ 取 $P_0\in GL_n$ 使
+    $P_0^{-1}AP_0=D=\operatorname{diag}(\lambda_1,\dots,\lambda_n)$，
+    令 $\delta=\det P_0\ne0$。\\[1pt]
+    \textbf{(2)}\ 令 $C=\operatorname{diag}(\delta^{-1},1,\dots,1)$，$P=P_0C$。则
+    \[
+      \det P=\det P_0\cdot\delta^{-1}=1,\qquad
+      P^{-1}AP=C^{-1}P_0^{-1}AP_0C=C^{-1}DC=D,
+    \]
+    因为 $C$ 与 $D$ 同为对角阵。于是 $P\in SL_n$ 且仍对角化 $A$。\\[1pt]
+    \textbf{结论}\ 可以（在 $\mathbb R$ 或 $\mathbb C$ 上；只要 $\delta\ne0$）。
+    $n=1$ 时取 $P=(\delta^{-1})$ 同样可行。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $A=\begin{pmatrix}2&1\\1&2\end{pmatrix}$，
+    $P_0=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$，$\delta=-2$，
+    $P_0^{-1}AP_0=\operatorname{diag}(3,1)$。取
+    $C=\operatorname{diag}(-\tfrac12,1)$，
+    $P=P_0C=\begin{pmatrix}-\tfrac12&1\\-\tfrac12&-1\end{pmatrix}$，
+    $\det P=1$ 且 $P^{-1}AP=\operatorname{diag}(3,1)$（NumPy 复核）。\\
+    \key{备注}\ 若额外要求 $P$ 正交或酉，则一般不能：例如
+    $A=\begin{pmatrix}1&1\\0&2\end{pmatrix}$ 可对角化但非正规，没有正交特征基。
+    本题只问 $SL$，故总可做到。
+  \end{block}
+\end{frame}
+
+% ===== 4. Rep13 (上) =====
+
+
+% ================================================== 二、Random Review
+% ---------------------------------------------------------------- LA115
+\begin{frame}[t]{二、Random Review：LA115 交换子算子必奇异}
+  \pdfbookmark[2]{LA115 · Ch.4 §3 Ex.3.4}{bm:la115}
+  \leavevmode\ex{LA115 · Ch.~4 §3 Ex.~3.4 · printed p.~126 / PDF p.~138 · beginner}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Let $B$ be a complex $n\times n$ matrix. Prove or disprove: the operator $T$
+    on all $n\times n$ matrices defined by $T(A)=AB-BA$ is singular.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 结论为\textbf{真}：$T$ 对每个 $B$ 都奇异，因为永远可以显式写出非零核元。\\
+    $T$ 是 $M_n(\mathbb C)$ 上的线性算子，而
+    \[
+      T(I)=IB-BI=0,\qquad I\neq 0,
+    \]
+    故 $\ker T\neq\{0\}$，即 $T$ 奇异。核可以整体算出：$\ker T$ 就是 $B$ 的中心化子
+    \[
+      \ker T=C(B)=\{A:AB=BA\}\ \supseteq\ \mathbb C[B]=\{p(B):p\in\mathbb C[t]\},
+    \]
+    所以 $I,B,B^2,\dots$ 全在核里；$B=cI$ 时 $T=0$、$\ker T=M_n(\mathbb C)$ 是极端情形。
+    若 $B$ 可对角化、特征值 $\lambda_i$ 互异，在特征基下 $T$ 是逐元的
+    \[
+      (AB-BA)_{ij}=a_{ij}\,(\lambda_j-\lambda_i),
+    \]
+    于是 $\ker T$ 恰为对角矩阵全体（$\dim=n$），$\operatorname{im}T$ 为零对角矩阵全体。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $n=2$，$B=\begin{pmatrix}0&1\\0&0\end{pmatrix}\neq0$。解 $AB=BA$ 得
+    $A=\begin{pmatrix}a&b\\0&a\end{pmatrix}$，故
+    $\ker T=\operatorname{span}\{I,B\}$、$\dim\ker T=2$（含 $I$，非零）。
+    数值（NumPy，$T$ 即 $B^{\mathsf T}\otimes I-I\otimes B$）：$n=2,3$ 的随机复 $B$ 上
+    $\dim\ker T=2,3$；$B=2I$ 时 $\operatorname{rank}T=0$、$\dim\ker T=n^2=9$。
+    即：核恒非零，正反两向都只能得出“奇异”。$\square$
+  \end{block}
+\end{frame}
+
+% ----------------------------------------------------------------- LA83
+\begin{frame}[t]{二、Random Review：LA83 子空间即齐次方程组的解空间}
+  \pdfbookmark[2]{LA83 · Ch.3 §3 Ex.3.5}{bm:la83}
+  \leavevmode\ex{LA83 · Ch.~3 §3 Ex.~3.5 · printed p.~99 / PDF p.~111 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Let $V=F^n$. Prove that every subspace $W\subseteq V$ is the solution space of
+    some homogeneous system $AX=0$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 取 $W^\perp$ 的一组基作为 $A$ 的行，则 $\ker A=(W^\perp)^\perp=W$，再用维数配平。\\
+    设 $r=\dim W<n$，把 $W$ 的基 $w_1,\dots,w_r$ 扩充成 $V$ 的基
+    $w_1,\dots,w_r,u_{r+1},\dots,u_n$，令 $\lambda_j(x)$ 为 $x$ 沿 $u_j$ 的坐标（$j>r$）。展开唯一给出
+    \[
+      W=\bigcap_{j=r+1}^{n}\ker\lambda_j,\qquad
+      \lambda_j(x)=0\ (j=r+1,\dots,n)\iff x\in W .
+    \]
+    以 $\lambda_j$ 的行向量 $a_j^{\mathsf T}$ 为行得 $(n-r)\times n$ 矩阵 $A$，于是
+    $AX=0\iff X\in\bigcap_{j>r}\ker\lambda_j=W$。
+    这些行线性无关且都 $\perp W$，故张成 $W^\perp$（$\dim W^\perp=n-r$）；反之任取 $W^\perp$ 的基作行亦有效：
+    $A$ 行满秩，$\dim\ker A=n-(n-r)=r=\dim W$，又 $W\subseteq\ker A$，故相等。
+    端情况：$W=V$ 取 $A=0$（$0\times n$，无方程）；$W=0$ 取 $A=I_n$。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $n=3$、$W=\operatorname{span}\{(1,1,1)\}$：$W^\perp=\{x+y+z=0\}$，行取 $(1,-1,0)$、$(1,0,-1)$，
+    \[
+      A=\begin{pmatrix}1&-1&0\\1&0&-1\end{pmatrix},\quad
+      \operatorname{rank}A=2=n-r,\quad \ker A=\operatorname{span}\{(1,1,1)\},
+    \]
+    与 NumPy 零空间输出一致。方程数 $n-r$ 已最少（更少则解空间维数 $>r$）；$A$ 不唯一，
+    且论证不用内积，对任意域 $F$ 成立。$\square$
+  \end{block}
+\end{frame}
+
+% ---------------------------------------------------------------- LA302
+\begin{frame}[t]{二、Random Review：LA302 正二十面体的 12 个顶点坐标}
+  \pdfbookmark[2]{LA302 · Ch.6 §12 Ex.12.7}{bm:la302}
+  \leavevmode\ex{LA302 · Ch.~6 §12 Ex.~12.7 · printed p.~193 / PDF p.~205 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    The $12$ points $(\pm1,\pm a,0)^{\mathsf T}$, $(0,\pm1,\pm a)^{\mathsf T}$,
+    $(\pm a,0,\pm1)^{\mathsf T}$ form the vertices of a regular icosahedron if $a>1$
+    is chosen suitably. Verify this, and determine $a$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 12 点共球；要求“最短距离”恰是 30 条等长棱且每点度为 5（正二十面体的 1-骨架），
+    跨族取等长即得 $a$ 的方程。\\
+    三族点都满足 $\|v\|^2=1+a^2$（$a>1$ 时互异），故共球。同族 $(1,a,0),(-1,a,0)$ 距离为 $2$；
+    跨族取 $(1,a,0),(0,1,a)$，其平方距离为
+    \[
+      \|(1,a,0)-(0,1,a)\|^2=1+(a-1)^2+a^2=2a^2-2a+2 .
+    \]
+    要求它等于最短棱长 $2$，即 $2a^2-2a+2=4$：
+    \[
+      a^2-a-1=0\quad\Longrightarrow\quad a=\frac{1+\sqrt5}{2},
+    \]
+    另一根 $(1-\sqrt5)/2<0$ 被 $a>1$ 排除。代回 $a^2=a+1$：$\|v\|^2=a+2$，跨族平方距离
+    $2(a+1)-2a+2=4$，与同族短距离一致，故棱长统一为 $2$。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    数值（NumPy，$a=\varphi$）：12 点半径平方恒为 $a+2\approx3.618$；平方距离只有三个值
+    $4$（30 对）、$4a^2=4a+4$（30 对）、$4a+8=4R^2$（6 对，即 6 组对径点）。
+    故 30 条棱等长、12 点均为 5 度、恰 20 个全等三角形面，$V-E+F=12-30+20=2$，组合型即二十面体。
+    对照 $a=1.2$：最小平方距离 $2.48$ 仅 24 对、次小为 $4$，不等长（$a=1.8$ 时 $4$ 仅出现 6 次）。
+    半径核验：$R=\sqrt{a+2}=\frac12\sqrt{10+2\sqrt5}=2\sin72^\circ$，与棱长 $e=2$ 的正二十面体
+    $R=\frac{e}{4}\sqrt{10+2\sqrt5}$ 相符。$\square$
+  \end{block}
+\end{frame}
+
+% ============================================ 三、Systematic Progress
+% ---------------------------------------------------------------- G132
+
+
+
+\begin{frame}[t]{二、Random Review：LA297（上）}
+  \pdfbookmark[2]{LA297 左乘轨道由行空间决定}{bm:la297a}
+  \leavevmode\ex{LA297 · Ch.~6 §7 Ex.~7.8 · printed p.~191 / PDF p.~203 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Decompose the set $\mathbb C^{2\times2}$ of $2\times2$ complex matrices into orbits for the
+    following operations of $GL_2(\mathbb C)$: (a) left multiplication, (b) conjugation.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导：(a) 左乘是可逆行变换}
+    \scriptsize
+    \key{思路} $P\cdot A=PA$ 只做行变换，故轨道只依赖\key{行空间}；$2\times2$ 情形按秩逐一处理即可。
+    先看单向：$PA$ 的行是 $A$ 的行的线性组合，故 $\operatorname{Row}(PA)\subseteq\operatorname{Row}(A)$；
+    又 $A=P^{-1}(PA)$ 给出反向包含，故 $\operatorname{Row}(PA)=\operatorname{Row}(A)$。
+    反之设 $\operatorname{Row}(A)=\operatorname{Row}(A')=L$，记 $r=\dim L$：
+    \begin{itemize}
+      \item $r=0$：$A=A'=0$，同一轨道。
+      \item $r=2$：$A,A'$ 可逆，取 $P=A'A^{-1}$ 得 $PA=A'$。
+      \item $r=1$：$L=\mathbb Cu$，于是 $A=wu^{\mathsf T}$、$A'=w'u^{\mathsf T}$，其中 $w,w'\ne0$；
+        取可逆 $P$ 使 $Pw=w'$，则 $PA=(Pw)u^{\mathsf T}=w'u^{\mathsf T}=A'$。
+    \end{itemize}
+    所以 $A,A'$ 在同一左乘轨道 $\iff\operatorname{Row}(A)=\operatorname{Row}(A')$。
+    秩二轨道就是整个 $GL_2(\mathbb C)$（复维数 $4$），零轨道是单点。
+    至于 (b)：共轭是左乘与右乘的复合（$A\mapsto PAP^{-1}$），一般会同时改变行空间与列空间，
+    却保持 $\operatorname{tr}$、$\det$ 与 Jordan 型——这正是下一帧的分类依据。$\square$
+  \end{exampleblock}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA297（中）}
+  \pdfbookmark[2]{LA297 左乘轨道清单}{bm:la297b}
+  \leavevmode\ex{LA297 · (a) 轨道清单、代表元与验算}
+  \begin{block}{\footnotesize (a) 的完整轨道清单}
+    \scriptsize
+    零轨道 $+$ 一个满秩轨道 $+$ 每个行直线 $L\in\mathbb P^1(\mathbb C)$ 一个秩一轨道。代表元可取
+    \[
+      0,\qquad I_2,\qquad
+      R_a=\begin{pmatrix}1&a\\0&0\end{pmatrix}\ (a\in\mathbb C),\qquad
+      R_\infty=\begin{pmatrix}0&1\\0&0\end{pmatrix}.
+    \]
+    $R_a$ 的行空间是 $\mathbb C(1,a)$，$R_\infty$ 的行空间是 $\mathbb C(0,1)$，
+    合起来恰好参数化 $\mathbb P^1(\mathbb C)=\mathbb C\cup\{\infty\}$。
+    维数核对：秩一矩阵是 $\det=0$ 的超曲面（复维数 $3$），稳定化子 $\{P:Pw=w\}$ 复维数 $2$，
+    故轨道复维数 $3-2=1$，与 $\mathbb P^1$ 相符；$\mathbb P^1(\mathbb C)$ 不可数，故轨道集合必然是连续统，
+    “分类”只能是这样以行直线为参数的文字描述。
+  \end{block}
+  \begin{block}{\footnotesize 验算}
+    \scriptsize
+    $A=\begin{pmatrix}1&2\\2&4\end{pmatrix}$ 与 $A'=\begin{pmatrix}3&6\\-1&-2\end{pmatrix}$ 都是秩一、行空间 $\mathbb C(1,2)$。
+    取 $P=I+(w'-w)e_1^{\mathsf T}/(e_1^{\mathsf T}w)=\begin{pmatrix}3&0\\-3&1\end{pmatrix}$，$\det P=3\ne0$，
+    脚本核验 $PA-A'$ 的最大偏差为 $0$。
+    秩不能分类：$\begin{pmatrix}1&3\\2&6\end{pmatrix}$ 同为秩一，但行空间是 $\mathbb C(1,3)\ne\mathbb C(1,2)$，属不同轨道。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA297（下）}
+  \pdfbookmark[2]{LA297 共轭轨道即相似类}{bm:la297c}
+  \leavevmode\ex{LA297 · (b) 共轭：按 Jordan 型完整分类}
+  \begin{block}{\footnotesize 题面 (b) 与轨道清单}
+    \scriptsize
+    (b) conjugation。共轭轨道就是相似类；每个 $A\in\mathbb C^{2\times2}$ 恰属于下列互不相交的类型之一（$\lambda,\mu\in\mathbb C$）：
+    \[
+      \lambda I_2;\qquad
+      J_\lambda=\begin{pmatrix}\lambda&1\\0&\lambda\end{pmatrix};\qquad
+      D(\lambda,\mu)=\begin{pmatrix}\lambda&0\\0&\mu\end{pmatrix}\ (\lambda\ne\mu).
+    \]
+    第三类由\key{无序}特征值对 $\{\lambda,\mu\}$ 决定，故轨道集合为
+    $\mathbb C\ \sqcup\ \mathbb C\ \sqcup\ (\operatorname{Sym}^2\mathbb C\setminus\Delta)$
+    （前两个 $\mathbb C$ 分别参数化 $\lambda I_2$、$J_\lambda$）。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导：完全不变量}
+    \scriptsize
+    \key{思路} 用（特征多项式，极小多项式）这一对分开三种类型，再用特征值对区分同类。
+    $\chi_A=(t-\lambda)(t-\mu)$ 给出特征值及其重数，$m_A$ 再分出非半单情形：
+    \[
+      \lambda I_2:\ m_A=t-\lambda;\qquad
+      J_\lambda:\ m_A=(t-\lambda)^2;\qquad
+      D(\lambda,\mu):\ m_A=(t-\lambda)(t-\mu).
+    \]
+    故 $(\chi_A,m_A)$ 相同 $\iff$ 类型与 $\{\lambda,\mu\}$ 都相同 $\iff$ 相似。
+    维数核对：$\lambda I_2$ 是中心、轨道为单点；$J_\lambda$ 与 $D(\lambda,\mu)$ 的中心化子都是对角复维数 $2$，
+    轨道复维数 $4-2=2$。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ 与 $I_2$ 的 $\chi$ 同为 $(t-1)^2$，但 $m_A$ 分别为 $(t-1)^2$、$t-1$，故不相似
+    $\operatorname{tr}A$ 与 $\det A$ 只决定 $\chi$，因此不足以分类，上例即反例；
+    $D(1,2)$ 与 $D(2,1)$ 经换位矩阵共轭，属同一轨道。$\square$
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA117（上）}
+  \pdfbookmark[2]{LA117 T平方等于I}{bm:la117a}
+  \leavevmode\ex{LA117 · Ch.~4 §4 Ex.~4.2 · printed pp.~126--127 / PDF pp.~138--139 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    (a) Let $T$ be a linear operator on a finite-dimensional vector space $V$, with $T^2=I$.
+    Prove that $v-Tv$ is either an eigenvector with eigenvalue $-1$ or zero, and prove that
+    $V=V^{(1)}\oplus V^{(-1)}$.\par
+    (b) Generalize the method to prove that $T^4=I$ decomposes a complex vector space into a sum of four eigenspaces.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导：(a) 两个投影 $P_\pm=\tfrac12(I\pm T)$}
+    \scriptsize
+    \key{思路} 对 $v-Tv$ 与 $v+Tv$ 各作用一次 $T$，再用 $\tfrac12$ 平均重组 $v$。
+    \[
+      T(v-Tv)=Tv-T^2v=Tv-v=-(v-Tv),\qquad
+      T(v+Tv)=Tv+v .
+    \]
+    故 $v-Tv\in V^{(-1)}\cup\{0\}$，$v+Tv\in V^{(1)}$，且
+    \[
+      v=\tfrac12(v+Tv)+\tfrac12(v-Tv)\ \Longrightarrow\ V=V^{(1)}+V^{(-1)}.
+    \]
+    若 $v\in V^{(1)}\cap V^{(-1)}$，则 $v=Tv=-Tv$，即 $2v=0$；$\operatorname{char}F\ne2$ 时 $v=0$，
+    故 $V=V^{(1)}\oplus V^{(-1)}$。多项式说法：$t^2-1=(t-1)(t+1)$ 零化 $T$ 且两因子互素，$P_\pm$ 是互余投影。$\square$
+    \par\vskip2pt\key{验算与备注}\quad
+    \warn{源题缺省假设}：原题未写域限制。$\operatorname{char}F=2$ 时 $T=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ 满足 $T^2=I$，
+    但 $-1=1$，$V^{(1)}=\ker(T-I)=\mathbb C(1,0)$ 只有一维，故 $V\ne V^{(1)}\oplus V^{(-1)}$，$T$ 也不可对角化。
+    （$\operatorname{char}F\ne2$ 时换位矩阵 $T$ 给出 $V^{(\pm1)}=\mathbb C(1,\pm1)$，$v=(1,0)$ 时 $v-Tv=(1,-1)$。）
+  \end{exampleblock}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA117（下）}
+  \pdfbookmark[2]{LA117 四次幂与Lagrange投影}{bm:la117b}
+  \leavevmode\ex{LA117 · (b) $T^4=I$：$\mathbb C$ 上四个特征子空间的 Lagrange 投影}
+  \begin{block}{\footnotesize 题面 (b)}
+    \scriptsize
+    Generalize the method to prove that $T^4=I$ decomposes a complex vector space into a sum of four eigenspaces.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} $t^4-1=(t-1)(t+1)(t-i)(t+i)$ 在 $\mathbb C$ 上是四个互异线性因子之积；取 $\zeta=i$，
+    作 Lagrange 投影
+    \[
+      P_j=\frac14\sum_{k=0}^{3}\zeta^{-jk}T^k
+      =\prod_{\ell\ne j}\frac{T-\zeta^\ell I}{\zeta^j-\zeta^\ell},\qquad j=0,1,2,3,
+    \]
+    即 $P_0=\tfrac14(I+T+T^2+T^3)$、$P_2=\tfrac14(I-T+T^2-T^3)$、
+    $P_1=\tfrac14(I-iT-T^2+iT^3)$、$P_3=\tfrac14(I+iT-T^2-iT^3)$。
+    由 $T^4=I$ 重排求和指标得 $TP_j=\zeta^jP_j$，故 $\operatorname{Im}P_j\subseteq V^{(\zeta^j)}$；
+    又 $\sum_j\zeta^{-jk}=4\delta_{k0}$（$0\le k\le3$），故 $\sum_jP_j=I$，从而 $V=\sum_j\operatorname{Im}P_j$。
+    直和性：若 $\sum_jP_jv_j=0$，作用 $P_j$ 并用 $P_jP_\ell=\delta_{j\ell}P_j$ 得 $P_jv_j=0$，故
+    \[
+      V=V^{(1)}\oplus V^{(i)}\oplus V^{(-1)}\oplus V^{(-i)}.\ \square
+    \]
+    \par\vskip2pt\key{验算与备注}\quad
+    取 $T=S\operatorname{diag}(1,-1,i,-i)S^{-1}\in GL_4(\mathbb C)$，脚本验证
+     $\|\sum_jP_j-I\|\le3.1\times10^{-16}$、$\|TP_j-\zeta^jP_j\|\le4.0\times10^{-15}$、$\|P_j^2-P_j\|\le3.2\times10^{-15}$。
+    另法：令 $S=T^2$（$S^2=I$），对 $S$ 用 (a) 得 $V=V^{(S=1)}\oplus V^{(S=-1)}$，再在两块上分别对 $T$ 用 (a)。
+    $\square$
+  \end{exampleblock}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA180（上）}
+  \pdfbookmark[2]{LA180 矩阵指数解线性系统}{bm:la180a}
+  \leavevmode\ex{LA180 · Ch.~5 §4 Ex.~4.5 · printed p.~152 / PDF p.~164 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Solve $dX/dt=AX$ for
+    \[
+      \text{(a) }\begin{pmatrix}2&0\\1&2\end{pmatrix},\qquad
+      \text{(b) }\begin{pmatrix}0&0\\1&0\end{pmatrix},\qquad
+      \text{(c) }\begin{pmatrix}1&0&0\\1&1&0\\0&1&1\end{pmatrix}.
+    \]
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导：(a)(b) 写 $A=\lambda I+N$}
+    \scriptsize
+    \key{思路} 解集为 $X(t)=e^{tA}C$；把 $A$ 拆成 $\lambda I+N$，$N$ 幂零时
+    $e^{tA}=e^{\lambda t}\sum_k t^kN^k/k!$ 只剩有限项。
+    (a) $A=2I+N$，$N=\begin{pmatrix}0&0\\1&0\end{pmatrix}$，$N^2=0$；
+    (b) $A^2=0$（$\lambda=0$，$N=A$）。故
+    \[
+      \text{(a) } e^{tA}=e^{2t}(I+tN)=e^{2t}\begin{pmatrix}1&0\\t&1\end{pmatrix},
+      \qquad
+      \text{(b) } e^{tA}=I+tA=\begin{pmatrix}1&0\\t&1\end{pmatrix}.
+    \]
+    逐分量（$C=(x_0,y_0)^{\mathsf T}$）：
+    \[
+      \text{(a) } x=e^{2t}x_0,\ \ y=e^{2t}(y_0+tx_0);
+      \qquad
+      \text{(b) } x=x_0,\ \ y=y_0+tx_0 .
+    \]
+  \end{exampleblock}
+\end{frame}
+
+\begin{frame}[t]{二、Random Review：LA180（下）}
+  \pdfbookmark[2]{LA180 三次幂零}{bm:la180b}
+  \leavevmode\ex{LA180 · (c) 三阶 Jordan 块 $A=I+N$，$N^3=0$}
+  \begin{block}{\footnotesize 题面 (c)}
+    \scriptsize
+    (c) $A=I+N$，$N=\begin{pmatrix}0&0&0\\1&0&0\\0&1&0\end{pmatrix}$（$A$ 见上帧，$N^3=0$）。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    此时 $N^2=\begin{pmatrix}0&0&0\\0&0&0\\1&0&0\end{pmatrix}$，$N^3=0$，故
+    \[
+      e^{tA}=e^{t}\Bigl(I+tN+\tfrac{t^{2}}{2}N^{2}\Bigr)
+      =e^{t}\begin{pmatrix}1&0&0\\ t&1&0\\ t^{2}/2&t&1\end{pmatrix},
+    \]
+    逐分量写成 $X(t)=e^{tA}C$：
+    \[
+      x(t)=e^{t}x_0,\qquad
+      y(t)=e^{t}(y_0+tx_0),\qquad
+      z(t)=e^{t}\Bigl(z_0+ty_0+\tfrac{t^{2}}{2}x_0\Bigr).
+    \]
+    \par\vskip2pt\key{验算与备注}\quad
+    脚本用 SciPy 的 expm 对比三式，最大偏差 $0$、$0$、$1.1\times10^{-16}$；中心差分检验 $dX/dt-AX$，偏差 $\le10^{-10}$。
+    $\det e^{tA}=e^{t\operatorname{tr}A}$ 给出 (a) $e^{4t}$、(b) $1$、(c) $e^{3t}$，与上式一致；$X(-t)X(t)=I$ 故解总可逆。
+    $\square$
+  \end{exampleblock}
+\end{frame}
+
+
+\pdfbookmark[1]{三、Systematic Progress}{bm:sec-systematic}
+\begin{frame}[t]{三、Systematic Progress：LA6}
+  \pdfbookmark[2]{LA6 · Ch.9 §1 Ex.1.5}{bm:la6}
+  \leavevmode\ex{LA6 · Ch.~9 §1 Ex.~1.5 · printed p.~283 / PDF p.~295 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Prove that $SP_2=SL_2$, but that $SP_4\ne SL_4$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} $2\times2$ 时 $P^{\mathsf T}JP=(\det P)J$，“保辛形式”等价于“$\det=1$”；$4\times4$ 时造一个 $\det=1$ 却不保 $J$ 的对角矩阵。
+
+    取 $J=\begin{pmatrix}0&-I_n\\I_n&0\end{pmatrix}$，则 $P\in SP_{2n}\iff P^{\mathsf T}JP=J$（把 $J$ 换成 $-J$ 是同一个群）。
+    \key{(i) $SP_2=SL_2$} 设 $P=\begin{pmatrix}a&b\\c&d\end{pmatrix}$，$J_2=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$：
+    \[
+      P^{\mathsf T}JP=\begin{pmatrix}a&c\\b&d\end{pmatrix}\begin{pmatrix}0&-1\\1&0\end{pmatrix}\begin{pmatrix}a&b\\c&d\end{pmatrix}
+      =\begin{pmatrix}0&-(ad-bc)\\ ad-bc&0\end{pmatrix}=(\det P)\,J_2 .
+    \]
+    于是 $P^{\mathsf T}JP=J\iff\det P=1$，即 $SP_2=SL_2$。
+    \key{(ii) $SP_4\ne SL_4$} 取 $D=\operatorname{diag}(2,\tfrac12,1,1)=\operatorname{diag}(D_1,I_2)$，$D_1=\operatorname{diag}(2,\tfrac12)$，则 $\det D=1$，即 $D\in SL_4$，但
+    \[
+      D^{\mathsf T}JD=\begin{pmatrix}0&-D_1\\D_1&0\end{pmatrix}\ne\begin{pmatrix}0&-I_2\\I_2&0\end{pmatrix}=J ,
+    \]
+    故 $D\in SL_4\setminus SP_4$。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    反例数据：$(D^{\mathsf T}JD)_{13}=-2\ne-1=J_{13}$。又 $SP_4\subseteq SL_4$（见 LA8(c)），且 $\dim SL_4=15\ne10=\dim SP_4$，故真包含。$\square$
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA7（上）}
+  \pdfbookmark[2]{LA7 · Ch.9 §1 Ex.1.6}{bm:la7a}
+  \leavevmode\ex{LA7 · Ch.~9 §1 Ex.~1.6 · printed p.~283 / PDF p.~295 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Prove that the following matrices are symplectic, where all displayed blocks are $n\times n$:
+    \[
+      \begin{pmatrix}0&-I\\I&0\end{pmatrix},
+      \qquad
+      \begin{pmatrix}A^{\mathsf T}&0\\0&A^{-1}\end{pmatrix},
+      \qquad
+      \begin{pmatrix}I&B\\0&I\end{pmatrix},
+    \]
+    where $B=B^{\mathsf T}$ and $A$ is invertible.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导：(1) 与 (2)}
+    \scriptsize
+    \key{思路} 用 $J=\begin{pmatrix}0&-I\\I&0\end{pmatrix}$，记住 $J^{\mathsf T}=-J$、$J^2=-I_{2n}$，逐块算 $P^{\mathsf T}JP$。
+
+    \key{(1)} $P_1=\begin{pmatrix}0&-I\\I&0\end{pmatrix}=J$：
+    \[
+      P_1^{\mathsf T}JP_1=J^{\mathsf T}J\,J=(-J)\,J^2=(-J)(-I_{2n})=J .
+    \]
+    \key{(2)} $P_2=\begin{pmatrix}A^{\mathsf T}&0\\0&A^{-1}\end{pmatrix}$，$P_2^{\mathsf T}=\begin{pmatrix}A&0\\0&A^{-\mathsf T}\end{pmatrix}$，$JP_2=\begin{pmatrix}0&-A^{-1}\\A^{\mathsf T}&0\end{pmatrix}$：
+    \[
+      P_2^{\mathsf T}JP_2=\begin{pmatrix}A&0\\0&A^{-\mathsf T}\end{pmatrix}\begin{pmatrix}0&-A^{-1}\\A^{\mathsf T}&0\end{pmatrix}
+      =\begin{pmatrix}0&-AA^{-1}\\ A^{-\mathsf T}A^{\mathsf T}&0\end{pmatrix}=J .
+    \]
+  \end{exampleblock}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA7（下）}
+  \pdfbookmark[2]{LA7 · 辛剪切与假设的尖锐性}{bm:la7b}
+  \leavevmode\ex{LA7 · Ch.~9 §1 Ex.~1.6 · (3) 与验算}
+  \begin{exampleblock}{\footnotesize 思路与推导：(3) 辛剪切；$B=B^{\mathsf T}$ 不可省}
+    \scriptsize
+    \key{(3)} $P_3=\begin{pmatrix}I&B\\0&I\end{pmatrix}$，$P_3^{\mathsf T}=\begin{pmatrix}I&0\\B^{\mathsf T}&I\end{pmatrix}=\begin{pmatrix}I&0\\B&I\end{pmatrix}$，$JP_3=\begin{pmatrix}0&-I\\I&B\end{pmatrix}$：
+    \[
+      P_3^{\mathsf T}JP_3=\begin{pmatrix}I&0\\B&I\end{pmatrix}\begin{pmatrix}0&-I\\I&B\end{pmatrix}
+      =\begin{pmatrix}0&-I\\ I&B^{\mathsf T}-B\end{pmatrix}=J\quad(\text{末步用 }B^{\mathsf T}=B),
+    \]
+    \key{假设不可省} 取 $n=2$、$B=\begin{pmatrix}0&1\\0&0\end{pmatrix}\ne B^{\mathsf T}$，则 $B^{\mathsf T}-B=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\ne0$：
+    \[
+      P_3^{\mathsf T}JP_3=\begin{pmatrix}0&-I_2\\ I_2&B^{\mathsf T}-B\end{pmatrix}\ne J ,
+    \]
+    故仅当 $B$ 对称时该矩阵辛。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $n=1$ 数值核对：$A=2$、$B=3$ 时 $P_2=\operatorname{diag}(2,\tfrac12)$、$P_3=\begin{pmatrix}1&3\\0&1\end{pmatrix}$，
+    \[
+      P_3^{\mathsf T}JP_3=\begin{pmatrix}1&0\\3&1\end{pmatrix}\begin{pmatrix}0&-1\\1&3\end{pmatrix}=\begin{pmatrix}0&-1\\1&0\end{pmatrix}=J .
+    \]
+    形式语言核对：$\omega(P_3e_1,P_3e_2)=(1,0)J(3,1)^{\mathsf T}=-1=\omega(e_1,e_2)$；三者行列式全为 $1$，与 LA8(c) 相容。$\square$
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA8（上）}
+  \pdfbookmark[2]{LA8 · Ch.9 §1 Ex.1.7 · transitive action}{bm:la8a}
+  \leavevmode\ex{LA8 · Ch.~9 §1 Ex.~1.7 · printed p.~283 / PDF p.~295 · advanced}
+  \begin{block}{\footnotesize 题面（印作）}
+    \scriptsize
+    Prove that: \textbf{(a)} the symplectic group $SP_{2n}$ operates transitively on $\mathbb R^{2n}$;
+    \textbf{(b)} $SP_{2n}$ is path-connected; \textbf{(c)} symplectic matrices have determinant $1$.
+
+    \warn{源问题（a）} 印作的“operates transitively on $\mathbb R^{2n}$”按线性作用不能字面成立：任何矩阵都固定 $0$，故 $0$ 的轨道只有 $\{0\}$；正确目标集是 $\mathbb R^{2n}\setminus\{0\}$，以下保留印作措辞、按此证明。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导：(a) 把非零向量补成辛基}
+    \scriptsize
+    \key{思路} 非退化性允许把非零向量补成辛基；基到基的线性映射就是所要的辛矩阵。
+
+    记 $\omega(x,y)=x^{\mathsf T}Jy$。设 $v\ne0$：若对一切 $y$ 有 $\omega(v,y)=0$，则 $v$ 落在全空间的辛正交补中，与 $\omega$ 非退化矛盾；故有 $w$ 使 $\omega(v,w)=1$。令 $U=\langle v,w\rangle$，$\omega|_U$ 的矩阵为 $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，非退化，故 $\mathbb R^{2n}=U\oplus U^{\perp\omega}$ 且 $\omega|_{U^{\perp\omega}}$ 仍非退化；重复该构造即得辛基
+    \[
+      v,\; w,\; e_3,\; f_3,\; \dots,\; e_n,\; f_n,
+      \qquad \omega(v,w)=\omega(e_i,f_i)=1,\ \text{其余配对为 }0 .
+    \]
+    给定 $v'\ne0$，同法补成辛基。令 $P$ 把第一个基的第 $j$ 个向量送到第二个基的第 $j$ 个：$P$ 保持全部配对，故 $P\in SP_{2n}$、$Pv=v'$，即 $SP_{2n}$ 在 $\mathbb R^{2n}\setminus\{0\}$ 上传递。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $n=1$：$v=(2,3)$ 取 $P=\begin{pmatrix}2&0\\3&\tfrac12\end{pmatrix}$，$\det P=1$ 故 $P\in SL_2=SP_2$、$Pe_1=v$。但 $P0=0$ 恒成立，故 $0$ 的轨道是 $\{0\}$——这正是源问题所在。$\square$
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA8（下）}
+  \pdfbookmark[2]{LA8 · Ch.9 §1 Ex.1.7 · connectedness and determinant}{bm:la8b}
+  \leavevmode\ex{LA8 · Ch.~9 §1 Ex.~1.7 · (b) 极分解与 (c) Pfaffian}
+  \begin{exampleblock}{\footnotesize 思路与推导：(b) 极分解给出到 $I$ 的通路}
+    \scriptsize
+    \key{思路} 把 $P$ 拆成辛的正交部分与辛的正定部分，二者各自都能连到 $I$。
+
+    设 $P\in SP_{2n}$，$A=P^{\mathsf T}P$ 对称正定。由 $P^{\mathsf T}JP=J$ 取逆得 $P^{-1}JP^{-\mathsf T}=J$，左乘 $P$、右乘 $P^{\mathsf T}$，再用一次定义：
+    \[
+      PJP^{\mathsf T}=J,\qquad AJA=P^{\mathsf T}\bigl(PJP^{\mathsf T}\bigr)P=P^{\mathsf T}JP=J .
+    \]
+    故 $A$ 亦辛。又 $AJA=J\iff J^{-1}AJ=A^{-1}$，对实指数用函数演算得 $J^{-1}A^{s}J=A^{-s}$，取 $s=\tfrac12$：
+    \[
+      A^{1/2}J=JA^{-1/2}\ \Longrightarrow\ R\,J\,R=A^{1/2}JA^{1/2}=J,\qquad R=A^{1/2}\ \text{辛且正定} .
+    \]
+    令 $Q=PR^{-1}$：$Q^{\mathsf T}Q=R^{-1}P^{\mathsf T}PR^{-1}=R^{-1}AR^{-1}=I$，且 $Q$ 是辛矩阵之积，故 $Q\in SP_{2n}\cap O_{2n}$。
+    通路 $\gamma(s)=QA^{s/2}$（$0\le s\le1$）全程在 $SP_{2n}$ 内，$\gamma(0)=Q$，$\gamma(1)=QA^{1/2}=P$。
+    再把 $Q$ 连到 $I$：$Q$ 正交辛给出 $Q^{\mathsf T}JQ=J$ 与 $Q^{\mathsf T}=Q^{-1}$，故 $QJ=JQ$，于是 $Q=\begin{pmatrix}X&Y\\-Y&X\end{pmatrix}$，
+    而 $Q^{\mathsf T}Q=I\iff X-iY\in U_n$，即 $SP_{2n}\cap O_{2n}\cong U_n$；$U_n$ 连通（谱定理 $U=V\operatorname{diag}(e^{i\theta})V^*$，$U_s=V\operatorname{diag}(e^{is\theta})V^*$ 连 $I$ 与 $U$）。
+    拼接两段即得 $I$ 到 $P$ 的通路。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 思路与推导：(c) 两种定号方法}
+    \scriptsize
+    由 $\det(P^{\mathsf T}JP)=\det J$ 得 $(\det P)^2=1$，只给 $\pm1$；正号有两条独立途径。
+    \key{(c1) Pfaffian} 交错矩阵满足 $\operatorname{Pf}(X)^2=\det X$ 与 $\operatorname{Pf}(A^{\mathsf T}XA)=\det(A)\operatorname{Pf}(X)$；$J$ 交错可逆故 $\operatorname{Pf}(J)\ne0$，在 $P^{\mathsf T}JP=J$ 两边取 Pf：
+    \[
+      \operatorname{Pf}(J)=\operatorname{Pf}(P^{\mathsf T}JP)=\det(P)\operatorname{Pf}(J)\ \Longrightarrow\ \det P=1 .
+    \]
+    \key{(c2) 沿通路} 取 (b) 中 $I$ 到 $P$ 的通路 $\gamma$：$\det\gamma(s)$ 连续且只取 $\pm1$，故恒等于 $\det\gamma(0)=1$，于是 $\det P=1$。$\square$
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA282}
+  \pdfbookmark[2]{LA282 · Ch.9 §2 Ex.2.1}{bm:la282}
+  \leavevmode\ex{LA282 · Ch.~9 §2 Ex.~2.1 · printed p.~284 / PDF p.~296 · beginner}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Compute the formula for the inverse of the stereographic projection
+    \[
+      \pi:S^3\longrightarrow\mathbb R^3 .
+    \]
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 取过北极 $p=(1,0,0,0)$ 与 $(0,v)$ 的直线，求它与 $S^3$ 的第二个交点。
+
+    设 $v=(v_1,v_2,v_3)$，$r^2=\|v\|^2$。直线上的点为 $q(t)=(1-t,tv_1,tv_2,tv_3)$，条件 $q(t)\in S^3$ 为
+    \[
+      (1-t)^2+t^2r^2=1\quad\Longleftrightarrow\quad t\bigl(t(1+r^2)-2\bigr)=0 .
+    \]
+    $t=0$ 给北极，另一根 $t=2/(1+r^2)$，于是
+    \[
+      \pi^{-1}(v)=\Bigl(\frac{r^2-1}{r^2+1},\ \frac{2v_1}{r^2+1},\ \frac{2v_2}{r^2+1},\ \frac{2v_3}{r^2+1}\Bigr).
+    \]
+    验证：$(r^2-1)^2+4r^2=(r^2+1)^2$，故坐标平方和为 $1$，像确在 $S^3$ 上；又 $1-x_0=\frac{2}{r^2+1}$，故 $x_i/(1-x_0)=v_i$，确为 $\pi$ 的逆。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $v=0\mapsto(-1,0,0,0)$（南极）；$v=(1,0,0)\mapsto(0,1,0,0)$，而 $\pi(0,1,0,0)=(1,0,0)$；$r\to\infty$ 时像趋于北极 $(1,0,0,0)$。\hfill$\square$
+  \end{block}
+\end{frame}
+
+% ===================== 6. LA283 =====================
+\begin{frame}[t]{三、Systematic Progress：LA283}
+  \pdfbookmark[2]{LA283 · Ch.9 §2 Ex.2.2}{bm:la283}
+  \leavevmode\ex{LA283 · Ch.~9 §2 Ex.~2.2 · printed p.~284 / PDF p.~296 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    One can parametrize proper subspaces of $\mathbb R^2$ by a circle in two ways.
+    First, if a subspace $W$ intersects the horizontal axis with angle $\theta$,
+    one can use the double angle $\alpha=2\theta$. The double angle eliminates the
+    ambiguity between $\theta$ and $\theta+\pi$. Or, one can choose a nonzero vector
+    $(y_1,y_2)$ in $W$, and use the inverse of stereographic projection to map the
+    slope $\lambda=y_2/y_1$ to a point of $S^1$. Compare these two parametrizations.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 以 $\lambda=\tan\theta$ 为参数；两参数化相差 Möbius 变换 $m(\lambda)=1/\lambda$。
+    逆投影给出
+    \[
+      \sigma(\lambda)=\Bigl(\frac{\lambda^2-1}{\lambda^2+1},\ \frac{2\lambda}{\lambda^2+1}\Bigr),
+      \qquad \sigma(\infty)=(1,0).
+    \]
+    双角公式 $\cos2\theta=\frac{1-\lambda^2}{1+\lambda^2}$，$\sin2\theta=\frac{2\lambda}{1+\lambda^2}$，代入 $m(\lambda)=1/\lambda$ 得
+    \[
+      \sigma\bigl(m(\lambda)\bigr)
+      =\Bigl(\frac{1-\lambda^2}{1+\lambda^2},\ \frac{2\lambda}{1+\lambda^2}\Bigr)
+      =(\cos2\theta,\ \sin2\theta)=d(W).
+    \]
+    故 $d=\sigma\circ m$：两参数化在 Möbius 重参数化下一致。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    端点验算：$\lambda=0$ 给 $d(W)=(1,0)=\sigma(\infty)$，$\lambda=\infty$ 给 $d(W)=(-1,0)=\sigma(0)$，与 $m$ 交换 $0,\infty$ 一致。再取 $\lambda=2$：$\sigma(1/2)=(-3/5,4/5)=d(W)$，$\sigma(2)=(3/5,4/5)$。\hfill$\square$
+  \end{block}
+\end{frame}
+
+% ===================== 7. LA284 (a) =====================
+\begin{frame}[t]{三、Systematic Progress：LA284（上）}
+  \pdfbookmark[2]{LA284 · Ch.9 §2 Ex.2.3 (a)}{bm:la284a}
+  \leavevmode\ex{LA284（a）· Ch.~9 §2 Ex.~2.3 · printed p.~284 / PDF p.~296 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    A proper subspace $W$ of the vector space $\mathbb C^2$ has dimension $1$. Its
+    slope is $\lambda=y_2/y_1$, where $(y_1,y_2)$ is a nonzero vector in $W$. The
+    slope can be any complex number, or, when $y_1=0$, $\lambda=\infty$.
+    \textbf{(a)} Let $z=v_1+v_2i$. Write the formula for stereographic projection
+    $\pi$ in (9.2.2) and its inverse function $\sigma$ in terms of $z$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 把平面 $\mathbb R^2$ 的两个实坐标合成复坐标 $z=x_1+ix_2$。
+
+    投影（从北极 $(1,0,0)$ 出发）与逆投影为
+    \[
+      \pi(x_0,x_1,x_2)=\frac{x_1+ix_2}{1-x_0}=z,
+      \qquad
+      \sigma(z)=\Bigl(\frac{|z|^2-1}{|z|^2+1},\ \frac{2\operatorname{Re}z}{|z|^2+1},\ \frac{2\operatorname{Im}z}{|z|^2+1}\Bigr),
+    \]
+    并约定 $\sigma(\infty)=(1,0,0)$。把 $\sigma(z)$ 代入：$1-x_0=\frac{2}{|z|^2+1}$，$x_1+ix_2=\frac{2z}{|z|^2+1}$，故 $\pi\circ\sigma=\mathrm{id}$；反之 $|z|^2=\frac{1+x_0}{1-x_0}$ 解出 $x_0=\frac{|z|^2-1}{|z|^2+1}$，故 $\sigma\circ\pi=\mathrm{id}$。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $z=0\mapsto(-1,0,0)$（南极）；$z=\infty\mapsto(1,0,0)$（北极）；$z=i$ 给 $(0,0,1)$：$|z|^2=1$，三坐标依次为 $0,0,\frac22$。\hfill$\square$
+  \end{block}
+\end{frame}
+
+% ===================== 8. LA284 (b)(c) =====================
+\begin{frame}[t]{三、Systematic Progress：LA284（下）}
+  \pdfbookmark[2]{LA284 · Ch.9 §2 Ex.2.3 (b)(c)}{bm:la284b}
+  \leavevmode\ex{LA284（b）（c）· Ch.~9 §2 Ex.~2.3 · printed p.~284 / PDF p.~296 · advanced}
+  \begin{block}{\footnotesize 题面（承上）}
+    \scriptsize
+    \textbf{(b)} The function that sends a unit vector $(y_1,y_2)$ to $\sigma(y_2/y_1)$ defines a map \textbf{form} the unit sphere $S^3$ in $\mathbb C^2$ to the two-sphere $S^2$. Compute the function $\sigma(y_2/y_1)$ on unit vectors $(y_1,y_2)$.
+    \textbf{(c)} What pairs of points of $S^2$ correspond to pairs of subspaces $W$ and $W'$ that are orthogonal with respect to the standard Hermitian form on $\mathbb C^2$?
+
+    \warn{源刊笔误}：part (b) 印作 ``a map \textbf{form} the unit sphere''，应为 ``from''；题面保留原词。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 单位性给 $1+|z|^2=1/|y_1|^2$；正交直线取 $(-\overline{y_2},\overline{y_1})$。
+
+    (b) 设 $|y_1|^2+|y_2|^2=1$，$z=y_2/y_1$，则 $|z|^2+1=\frac{|y_1|^2+|y_2|^2}{|y_1|^2}=\frac1{|y_1|^2}$，故
+    \[
+      \sigma(y_2/y_1)=\bigl(|y_2|^2-|y_1|^2,\ 2\operatorname{Re}(y_2\overline{y_1}),\ 2\operatorname{Im}(y_2\overline{y_1})\bigr),
+    \]
+    $y_1=0$ 时此式给 $(1,0,0)=\sigma(\infty)$。乘以单位复数 $u$ 时 $z$ 不变，故只依赖复直线 $W$。
+    (c) 与 $y$ 正交的单位向量可取 $y'=(-\overline{y_2},\overline{y_1})$，且 $\langle y,y'\rangle=-y_1y_2+y_2y_1=0$。代入 (b)：$|y_2'|^2-|y_1'|^2=-(|y_2|^2-|y_1|^2)$，$y_2'\overline{y_1'}=-y_2\overline{y_1}$，故三坐标全部变号。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $W=\{(t,0)\}\mapsto(-1,0,0)$，正交的 $W'=\{(0,t)\}\mapsto(1,0,0)$，恰为对径点；$W$ 斜率 $i$ 给 $(0,0,1)$，正交的斜率 $-i$ 给 $(0,0,-1)$。故正交复直线对应 $S^2$ 的对径点对；此即 Hopf 映射，纤维是 $W$ 中的单位圆周。\hfill$\square$
+  \end{block}
+\end{frame}
+
+
+\begin{frame}[t]{三、Systematic Progress：G130}
+  \pdfbookmark[2]{G130 · Ch.9 §3 Ex.3.4}{bm:g130}
+  \leavevmode\ex{G130 · Ch.~9 §3 Ex.~3.4 · printed p.~284 / PDF p.~296 · beginner}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Determine the centralizer of $j$ in $SU_2$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 把 $SU_2$ 写成单位四元数 $S^3$，用 $ij=k$、$kj=-i$ 直接比较
+    $qj$ 与 $jq$，得 $C(j)$ 是过 $1,j$ 的大圆。
+
+    设 $q=a+bi+cj+dk$，$a^2+b^2+c^2+d^2=1$。由 $ij=k,ji=-k, jk=i, kj=-i$，
+    \[
+    qj=aj+bk-c-di,\qquad jq=aj-bk-c+di ,
+    \]
+    故 $qj=jq\iff b=d=0$。余下条件为 $a^2+c^2=1$，于是
+    \[
+    C_{SU_2}(j)=\{a+cj:\ a^2+c^2=1\}=\{e^{j\theta}:\theta\in\mathbb R\}\cong U(1)=S^1 .
+    \]
+    \key{矩阵核对} 取 $j=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，
+    $u=\begin{pmatrix}\alpha&\beta\\-\bar\beta&\bar\alpha\end{pmatrix}$，
+    $|\alpha|^2+|\beta|^2=1$。计算得
+    $uj=\begin{pmatrix}-\beta&\alpha\\-\bar\alpha&-\bar\beta\end{pmatrix}$，
+    $ju=\begin{pmatrix}-\bar\beta&\bar\alpha\\-\alpha&-\beta\end{pmatrix}$；
+    相等 $\iff\alpha,\beta\in\mathbb R$，即
+    $C_{SU_2}(j)=\left\{\begin{pmatrix}c&s\\-s&c\end{pmatrix}:c^2+s^2=1\right\}=SO(2)$。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $\theta=\pi/2$ 给出 $j$ 本身，$\theta=0$ 给出 $I$，均满足；$\dim=1$ 与 $S^3$
+    上的大圆相符。反向核对：随机抽 $2000$ 个复参数单位四元数，$\|[u,j]\|>0$ 全部
+    成立，与 $b=d=0$ 一致。因 $SU_2/C(j)\cong S^2$，$C(j)$ 是极大环面，任一非中心
+    元素（如 $i,k$）的中心化子都同构于 $S^1$。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 5. LA288 =====
+\begin{frame}[t]{三、Systematic Progress：LA288}
+  \pdfbookmark[2]{LA288 · Ch.9 §4 Ex.4.1}{bm:la288}
+  \leavevmode\ex{LA288 · Ch.~9 §4 Ex.~4.1 · printed p.~284 / PDF p.~296 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Let $W$ be the space of real skew-symmetric $3\times3$ matrices. Describe the
+    orbits for the operation $P*A=PAP^{\mathsf T}$ of $SO_3$ on $W$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 用叉积把 $W$ 同构于 $\mathbb R^3$，共轭作用随即变成标准旋转作用。
+
+    $W$ 中每个元素唯一地写成
+    \[
+    A=[a]_\times=\begin{pmatrix}0&-a_3&a_2\\ a_3&0&-a_1\\ -a_2&a_1&0\end{pmatrix},
+    \qquad [a]_\times x=a\times x,
+    \]
+    且 $a\mapsto[a]_\times$ 是线性同构。因 $\det P=1$ 保持定向叉积，
+    $(Pa)\times(Px)=P(a\times x)$，故对任意 $x$
+    \[
+    P[a]_\times P^{\mathsf T}x=P\bigl(a\times(P^{\mathsf T}x)\bigr)=(Pa)\times x=[Pa]_\times x,
+    \]
+    即 $P*A=[Pa]_\times$。故该作用等价于 $\mathbb R^3$ 上的标准旋转作用：轨道为
+    原点 $\{0\}$，以及每个 $r>0$ 的球面
+    \[
+    \mathcal O_r=\{[a]_\times:\ \|a\|=r\}\cong S^2,\qquad
+    \|a\|=\sqrt{-\tfrac12\operatorname{tr}(A^2)} .
+    \]
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $P=R_{e_3}(90^\circ)$，$a=(1,2,3)$：$Pa=(-2,1,3)$，逐元计算得
+    $P[a]_\times P^{\mathsf T}=[Pa]_\times$；随机 $200$ 组 $(P,a)$ 的最大残差
+    $1.3\times10^{-16}$。若 $\det P=-1$，$\times$ 反交换，此时
+    $P[a]_\times P^{\mathsf T}=[-Pa]_\times$，绝对值不变，故 $O_3$ 与 $SO_3$
+    轨道相同，$SO_3$ 已足够。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 6. LA289 =====
+\begin{frame}[t]{三、Systematic Progress：LA289}
+  \pdfbookmark[2]{LA289 · Ch.9 §4 Ex.4.2}{bm:la289}
+  \leavevmode\ex{LA289 · Ch.~9 §4 Ex.~4.2 · printed p.~284 / PDF p.~296 · beginner}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    The rotation group $SO_3$ may be mapped to a $2$-sphere by sending a rotation
+    matrix to its first column. Describe the fibres of this map.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 纤维就是稳定化子 $\mathrm{Stab}(e_1)$ 的右陪集，几何上即「固定第一
+    列后第二、三列在 $v^\perp$ 内一起转」。
+
+    设 $c(P)=Pe_1$，$H_1=\{R\in SO_3:Re_1=e_1\}$ 是绕 $e_1$ 的旋转群
+    $\cong SO_2\cong S^1$。对 $v\in S^2$ 取 $P_0e_1=v$，则
+    \[
+    c(P)=v\iff P_0^{-1}Pe_1=e_1\iff P_0^{-1}P\in H_1\iff P\in P_0H_1,
+    \]
+    故 $c^{-1}(v)=P_0H_1$ 是 $H_1$ 的右陪集。取 $v^\perp$ 的正定向幺正基
+    $v_0,w_0$，显式参数化为
+    \[
+    c^{-1}(v)=\Bigl\{\bigl(v,\ \cos\theta\,v_0+\sin\theta\,w_0,\ -\sin\theta\,v_0+\cos\theta\,w_0\bigr):\theta\in\mathbb R/2\pi\mathbb Z\Bigr\}\cong S^1 .
+    \]
+    每个 $v$ 都能补成有向幺正基得到 $P_0$，故 $c$ 满射，且 $SO_3/H_1\cong S^2$。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $v=e_3$ 时纤维即所有绕 $z$ 轴旋转：
+    $\begin{pmatrix}\cos\theta&-\sin\theta&0\\ \sin\theta&\cos\theta&0\\0&0&1\end{pmatrix}$，
+    $\theta\in[0,2\pi)$ 的一整圈。维数核对：$\dim SO_3-\dim H_1=3-1=2=\dim S^2$；
+    $c$ 是 $S^1$-主丛，几何上为 $S^2$ 的单位切丛。$\square$
+  \end{block}
+\end{frame}
+
+
+\begin{frame}[t]{三、Systematic Progress：LA285（上）}
+  \pdfbookmark[2]{LA285 · Ch.9 §3 Ex.3.1}{bm:la285a}
+  \leavevmode\ex{LA285 · Ch.~9 §3 Ex.~3.1 · printed p.~284 / PDF p.~296 · beginner}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Let $P$ and $Q$ be elements of $SU_2$, represented by the real vectors
+    $(x_0,x_1,x_2,x_3)$ and $(y_0,y_1,y_2,y_3)$, respectively. Compute the real vector
+    that corresponds to the product $PQ$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 用四元数乘法：$P=x_0+x_1i+x_2j+x_3k$，$Q=y_0+y_1i+y_2j+y_3k$，把乘积的
+    标量部与向量部分开。由 $ij=k,\ jk=i,\ ki=j$ 及反交换律直接展开得
+    \[
+    (x_0,x)(y_0,y)=\bigl(x_0y_0-x\cdot y,\ x_0y+y_0x+x\times y\bigr),
+    \qquad x=(x_1,x_2,x_3),\quad y=(y_1,y_2,y_3).
+    \]
+    写成四个坐标分量：
+    \[
+    \begin{pmatrix}
+    x_0y_0-x_1y_1-x_2y_2-x_3y_3\\
+    x_0y_1+x_1y_0+x_2y_3-x_3y_2\\
+    x_0y_2-x_1y_3+x_2y_0+x_3y_1\\
+    x_0y_3+x_1y_2-x_2y_1+x_3y_0
+    \end{pmatrix}.
+    \]
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    因四元数模长乘性 $|PQ|=|P|\,|Q|=1$，乘积仍是 $SU_2$ 的元素，无需再归一化。
+    \warn{约定} 坐标按 $x_0+x_1i+x_2j+x_3k\mapsto
+    \begin{pmatrix}x_0+ix_1&x_2+ix_3\\-x_2+ix_3&x_0-ix_1\end{pmatrix}$ 解释（Artin 9.3.2）。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 8. LA285 (下) =====
+\begin{frame}[t]{三、Systematic Progress：LA285（下）}
+  \pdfbookmark[2]{LA285 · Ch.9 §3 Ex.3.1 (verification)}{bm:la285b}
+  \leavevmode\ex{LA285 · Ch.~9 §3 Ex.~3.1 · explicit verification}
+  \begin{block}{\footnotesize 题面（承上）}
+    \scriptsize
+    承上：取单位四元数 $P=\frac1{\sqrt2}(1,0,0,1)$、$Q=\frac1{\sqrt2}(1,1,0,0)$，
+    用显式 $2\times2$ 矩阵核对上页的坐标公式。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    按上页的矩阵约定，
+    \[
+    P=\frac1{\sqrt2}\begin{pmatrix}1&i\\ i&1\end{pmatrix},
+    \qquad
+    Q=\frac1{\sqrt2}\begin{pmatrix}1+i&0\\0&1-i\end{pmatrix},
+    \]
+    \[
+    PQ=\frac12\begin{pmatrix}1+i&1+i\\ i-1&1-i\end{pmatrix}
+    =\begin{pmatrix}\alpha&\beta\\-\bar\beta&\bar\alpha\end{pmatrix},
+    \quad \alpha=\beta=\frac{1+i}{2}
+    \ \longleftrightarrow\ \tfrac12(1,1,1,1).
+    \]
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    按坐标公式：$x_0y_0-x\cdot y=\frac12-0=\frac12$，且
+    \[
+    x_0y+y_0x+x\times y
+    =\tfrac1{\sqrt2}\bigl(\tfrac1{\sqrt2},0,0\bigr)
+    +\tfrac1{\sqrt2}\bigl(0,0,\tfrac1{\sqrt2}\bigr)
+    +\bigl(0,\tfrac12,0\bigr)
+    =\bigl(\tfrac12,\tfrac12,\tfrac12\bigr),
+    \]
+    故 $PQ=\frac12(1,1,1,1)$，与矩阵乘积一致；模长 $4\cdot\frac14=1$。
+    另核 $i\cdot j=k$：$(0,1,0,0)(0,0,1,0)=(0,0,0,1)$，与 $ij=k$ 相符。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 9. LA286 =====
+\begin{frame}[t]{三、Systematic Progress：LA286}
+  \pdfbookmark[2]{LA286 · Ch.9 §3 Ex.3.2}{bm:la286}
+  \leavevmode\ex{LA286 · Ch.~9 §3 Ex.~3.2 · printed p.~284 / PDF p.~296 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Prove that $U_2$ is homeomorphic to the product $S^3\times S^1$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} $U_2$ 的首列是任意单位向量 $(a,b)\in S^3\subset\mathbb C^2$；其正交补是一维的，
+    第二列只差一个相位 $\delta\in S^1$。写出显式映射并验证。
+    \[
+    F(a,b,\delta)=\begin{pmatrix}a&-\delta\bar b\\ b&\delta\bar a\end{pmatrix},
+    \qquad |a|^2+|b|^2=1,\quad|\delta|=1 .
+    \]
+    两列标准正交：$(-\delta\bar b,\delta\bar a)\cdot\overline{(a,b)}
+    =-\delta\bar b\bar a+\delta\bar a\bar b=0$，且范数均为 $1$；又
+    \[
+    \det F=a\delta\bar a-(-\delta\bar b)b=\delta(|a|^2+|b|^2)=\delta ,
+    \]
+    故 $F(a,b,\delta)\in U_2$。反之，$P\in U_2$ 的首列 $(a,b)$ 给出 $S^3$ 坐标，第二列在正交补
+    $\mathbb C\cdot(-\bar b,\bar a)$ 中，必为 $\delta(-\bar b,\bar a)^t$，且由上式 $\delta=\det P$。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    于是 $F^{-1}(P)=(P_{11},P_{21},\det P)$，两边坐标均由多项式、共轭与行列式给出，故连续；
+    $F$ 与 $F^{-1}$ 互逆，得 $U_2\cong S^3\times S^1$（拓扑同胚，不是群同构）。这也是极分解
+    视角下的分裂：$\det^{-1}(\delta)\cong SU_2\cong S^3$，而 $F$ 给出整体平凡化。
+    例：$P=\operatorname{diag}(i,1)$ 时 $F^{-1}(P)=(i,0,i)$，而 $F(i,0,i)=
+    \begin{pmatrix}i&0\\0&1\end{pmatrix}$；维数核对 $3+1=4=\dim_{\mathbb R}U_2$。$\square$
+  \end{block}
+\end{frame}
+
+% ===== 10. LA287 =====
+\begin{frame}[t]{三、Systematic Progress：LA287}
+  \pdfbookmark[2]{LA287 · Ch.9 §3 Ex.3.3}{bm:la287}
+  \leavevmode\ex{LA287 · Ch.~9 §3 Ex.~3.3 · printed p.~284 / PDF p.~296 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Prove that every great circle in $SU_2$ (circle of radius $1$) is a coset of one of
+    the longitudes.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 把 $SU_2$ 看成单位四元数球面 $S^3$。大圆是 $S^3$ 与过原点二维平面的交；
+    左乘 $P^{-1}$ 是 $\mathbb R^4$ 的正交变换，把过 $P$ 的大圆变成过 $1$ 的大圆，而后者正是经线。
+    设 $C=S^3\cap W$（$\dim_{\mathbb R}W=2$），取 $P\in C$，则
+    \[
+    L=P^{-1}C=S^3\cap P^{-1}W\ \ni\ 1 .
+    \]
+    过 $1$ 的二维平面 $P^{-1}W$ 含单位向量 $u\perp1$，故 $u$ 为纯虚四元数、$u^2=-1$，
+    且 $P^{-1}W=\operatorname{span}\{1,u\}$，于是
+    \[
+    L=\{\cos\theta+u\sin\theta:\theta\in\mathbb R\}=H_u ,
+    \]
+    这正是过 $1$ 与 $u$ 的经线（圆子群）。因此 $C=PH_u$ 是经线的左陪集。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    稳定化子：对 $C=PH_u$，$gC=C\iff gPH_u=PH_u\iff P^{-1}gP\in H_u$，故
+    \[
+    \operatorname{Stab}_{SU_2}(C)=PH_uP^{-1}=H_{PuP^{-1}}\cong S^1 ,
+    \]
+    是共轭的经线（仍为圆子群）；若 $C$ 过 $1$（即 $P\in H_u$，从而
+    $C=H_u$），则 $\operatorname{Stab}(C)=H_u=C$。例：$P=j$、$u=i$ 时
+    $C=jH_i=\{j\cos\theta-k\sin\theta\}$
+    是过 $\pm j$ 的大圆，且 $iC=C$（因 $k\in jH_i$）。反之经线的左平移是 $S^3$ 与平面的交，
+    仍是大圆，故所有大圆恰为这些陪集。$\square$
+  \end{block}
+\end{frame}
+
+
+\begin{frame}[t]{三、Systematic Progress：Rep13 延拓自旋表示（上）}
+  \pdfbookmark[2]{Rep13 · Ch.9 §4 Ex.4.3}{bm:rep13a}
+  \leavevmode\ex{Rep13 · Ch.~9 §4 Ex.~4.3 · printed p.~284 / PDF p.~296 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Extend the orthogonal representation $\varphi:SU_2\to SO_3$ to a homomorphism
+    $\phi:U_2\to SO_3$, and describe the kernel of $\phi$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路}\ 把 $A\in U_2$ 写成 $A=e^{i\theta}A'$，$A'\in SU_2$，
+    再用 $\phi(A)=\varphi(A')$ 定义；关键在良定义与同态性。\\[1pt]
+    \textbf{(1) 分解}\ 设 $\det A=e^{i\alpha}$，取
+    $\theta=\alpha/2\in(-\pi/2,\pi/2]$，令 $A'=e^{-i\theta}A$。则
+    \[
+      \det A'=e^{-2i\theta}\det A=1,\qquad A'^*A'=A^*A=I,
+    \]
+    故 $A'\in SU_2$，且 $A=e^{i\theta}A'$；$A'$ 在符号 $\pm$ 意义下唯一。\\[1pt]
+    \textbf{(2) 定义}\ 令 $\phi(A)=\varphi(A')$。\\[1pt]
+    \textbf{(3) 良定义}\ 若 $e^{i\theta}A'=e^{i\theta'}A''$，则
+    $A''=e^{i(\theta-\theta')}A'$；取行列式得 $e^{2i(\theta-\theta')}=1$，
+    即 $e^{i(\theta-\theta')}=\pm1$。若为 $-1$，则 $A''=-A'$，
+    而 $\varphi(-I)=I$ 给出 $\varphi(A'')=\varphi(-A')=\varphi(A')$。\\[1pt]
+    \textbf{(4) 同态}\ $A=e^{i\theta}A'$、$B=e^{i\sigma}B'$ 时
+    $AB=e^{i(\theta+\sigma)}(A'B')$ 且 $A'B'\in SU_2$，故
+    \[
+      \phi(AB)=\varphi(A'B')=\varphi(A')\varphi(B')=\phi(A)\phi(B).
+    \]
+    \textbf{(5) 满射}\ $\phi|_{SU_2}=\varphi$，而 $\varphi$ 满 $SO_3$，
+    故 $\phi$ 满；延拓存在。
+  \end{exampleblock}
+\end{frame}
+
+% ===== 5. Rep13 (下) =====
+\begin{frame}[t]{三、Systematic Progress：Rep13 延拓自旋表示（下）}
+  \pdfbookmark[2]{Rep13 · 核与唯一性}{bm:rep13b}
+  \leavevmode\ex{Rep13 续 · 核、唯一性与数值复核}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{核}\ 由 $\ker\varphi=\{\pm I\}$（自旋双覆盖），
+    \[
+      \phi(A)=I\iff \varphi(A')=I\iff A'\in\{\pm I\}
+      \iff A=\pm e^{i\theta}I\iff A=zI,\ |z|=1 .
+    \]
+    反之每个 $zI$（$|z|=1$）都是酉阵且 $A'=I$，故 $\phi(zI)=I$。于是
+    \[
+      \ker\phi=\{zI:|z|=1\}\cong S^1,
+      \qquad U_2/\ker\phi\cong SU_2/\{\pm I\}\cong SO_3 .
+    \]
+    对比：$\ker\varphi=\{\pm I\}\cong\mathbb Z/2$；$\dim_{\mathbb R}U_2=4$，
+    $\dim SO_3=3$，核是一维的 $S^1$。$\square$\\[1pt]
+    \key{唯一性}\ 若 $\tilde\phi$ 也是延拓，则 $\tilde\phi(e^{i\theta}I)$ 与
+    $\tilde\phi(SU_2)=\varphi(SU_2)=SO_3$ 交换（$e^{i\theta}I$ 中心），
+    故 $\tilde\phi(e^{i\theta}I)\in Z(SO_3)=\{I\}$，从而 $\tilde\phi=\phi$。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    200 个随机 $A=e^{i\theta}P$（$P\in SU_2$）：把 $\phi$ 实现为迹零斜 Hermitian
+    空间上的共轭 $X\mapsto AXA^*$，所得矩阵与 $\varphi(P)$ 的最大偏差为
+    $3.3\times10^{-16}$；$zI\mapsto I$。取
+    $A=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$（$\det=1$，故 $A'=A$），
+    像为半周旋转 $\operatorname{diag}(-1,1,-1)$。
+  \end{block}
+\end{frame}
+
+% ===== 6. LA290 (上) =====
+\begin{frame}[t]{三、Systematic Progress：LA290 自旋转动的矩阵（上）}
+  \pdfbookmark[2]{LA290 · Ch.9 §4 Ex.4.4}{bm:la290a}
+  \leavevmode\ex{LA290 · Ch.~9 §4 Ex.~4.4 · printed p.~284 / PDF p.~296 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    \textbf{(a)} With notation as in (9.4.1), compute the matrix of the rotation
+    $\gamma_P$, and show that its trace is $1+2\cos 2\theta$.\\[1pt]
+    \textbf{(b)} Prove directly that the matrix is orthogonal.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{记号}\ (9.4.1)：$V=\{B\in M_2(\mathbb C):B^*=B,\ \operatorname{tr}B=0\}\cong\mathbb R^3$，
+    基为 Pauli 阵 $\sigma_1,\sigma_2,\sigma_3$，$\gamma_P(B)=PBP^*$，$P\in SU_2$。\\[1pt]
+    \key{思路}\ 取 $P=\cos\theta\,I-i\sin\theta\,(a\cdot\sigma)$，$a\in S^2$
+    （覆盖所有 $SU_2$，$\operatorname{tr}P=2\cos\theta$），在 Pauli 基下算 $PBP^*$。\\[1pt]
+    \textbf{(1) Pauli 恒等式}\ 令 $B=x\cdot\sigma$，$H=a\cdot\sigma$，$|a|=1$，则
+    \[
+      (x\cdot\sigma)(y\cdot\sigma)=(x\cdot y)I+i(x\times y)\cdot\sigma,\qquad H^2=I,
+    \]
+    \[
+      HBH=(2a(a\cdot x)-x)\cdot\sigma,\qquad HB-BH=2i(a\times x)\cdot\sigma .
+    \]
+    \textbf{(2) 共轭}\ $PBP^*=c^2B-isc(HB-BH)+s^2HBH$，$c=\cos\theta$，$s=\sin\theta$，代入得
+    \[
+      \gamma_P(x)=\cos2\theta\,x+(1-\cos2\theta)\,a(a\cdot x)+\sin2\theta\,(a\times x).
+    \]
+    \textbf{(3) 矩阵}\ 记 $C=\cos2\theta$，$S=\sin2\theta$，则
+    \[
+      [\gamma_P]=\begin{pmatrix}
+        C+(1-C)a_1^2 &(1-C)a_1a_2-Sa_3 &(1-C)a_1a_3+Sa_2\\
+        (1-C)a_2a_1+Sa_3 &C+(1-C)a_2^2 &(1-C)a_2a_3-Sa_1\\
+        (1-C)a_3a_1-Sa_2 &(1-C)a_3a_2+Sa_1 &C+(1-C)a_3^2
+      \end{pmatrix}.
+    \]
+    \textbf{(4) 迹}\ $\operatorname{tr}[\gamma_P]=3C+(1-C)(a_1^2+a_2^2+a_3^2)=1+2\cos2\theta$。$\square$
+  \end{exampleblock}
+\end{frame}
+
+% ===== 7. LA290 (下) =====
+\begin{frame}[t]{三、Systematic Progress：LA290 自旋转动的矩阵（下）}
+  \pdfbookmark[2]{LA290 · 正交性}{bm:la290b}
+  \leavevmode\ex{LA290 续 · (b) 正交性与数值验算}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \textbf{(b) 直接验证}\ 令 $K=[a]_\times$，$E=aa^{\mathsf T}$，则
+    \[
+      K^{\mathsf T}=-K,\qquad K^2=E-I,\qquad EK=KE=0,\qquad E^2=E,
+    \]
+    且由 (2) 得 $[\gamma_P]=C I+(1-C)E+S K$。于是
+    \[
+      [\gamma_P][\gamma_P]^{\mathsf T}
+      =\bigl(C I+(1-C)E\bigr)^2-S^2K^2
+      =C^2I+(1-C^2)E-S^2(E-I)=I,
+    \]
+    其中交叉项因 $EK=0$ 而消失，$K^{\mathsf T}=-K$ 把 $SK$ 换成 $-SK$。
+    故矩阵正交。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $a=e_3$，$\theta=\pi/6$：
+    \[
+      [\gamma_P]=\begin{pmatrix}\tfrac12&-\tfrac{\sqrt3}2&0\\
+      \tfrac{\sqrt3}2&\tfrac12&0\\0&0&1\end{pmatrix},
+      \qquad \operatorname{tr}[\gamma_P]=2=1+2\cos\tfrac\pi3,\qquad \det=1 .
+    \]
+    随机 $P\in SU_2$（300 个）：$\operatorname{tr}[\gamma_P]=(\operatorname{tr}P)^2-1$
+    误差 $<5\times10^{-16}$，$\|RR^{\mathsf T}-I\|_{\max}<9\times10^{-16}$，$\det R=1$；
+    与逐项计算 $P\sigma_jP^*$ 相符。
+  \end{block}
+\end{frame}
+
+% ===== 8. G131 =====
+\begin{frame}[t]{三、Systematic Progress：G131 共轭与纬度}
+  \pdfbookmark[2]{G131 · Ch.9 §4 Ex.4.5}{bm:g131}
+  \leavevmode\ex{G131 · Ch.~9 §4 Ex.~4.5 · printed p.~284 / PDF p.~296 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Prove that conjugation by an element of $SU_2$ rotates every latitude.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路}\ 把 $SU_2$ 看作单位四元数；纬度是 $x_0=c$ 的 2-球面。
+    共轭固定标量部 $x_0$，在虚部上作 $\varphi(Q)\in SO_3$ 的旋转。\\[1pt]
+    \textbf{(1) 纬度}\ 写 $P=x_0+x_1i+x_2j+x_3k$，$\sum x_i^2=1$，则
+    \[
+      L_c=\{x_0+x:x_0=c,\ \|x\|^2=1-c^2\},\qquad -1\le c\le1,
+    \]
+    $x$ 为纯虚四元数；$|c|<1$ 时 $L_c$ 是半径 $\sqrt{1-c^2}$ 的 2-球面，
+    $c=\pm1$ 时 $L_{\pm1}=\{\pm I\}$。\\[1pt]
+    \textbf{(2) 共轭固定标量部}\ $Q(x_0+x)Q^{-1}=x_0+QxQ^{-1}$，且
+    $\operatorname{Re}(QPQ^{-1})=\operatorname{Re}(PQ^{-1}Q)=\operatorname{Re}P=x_0$，
+    $\|QxQ^{-1}\|=\|x\|$，故 $L_c$ 不变，共轭在 $L_c$ 上给出该 2-球面的一个旋转。\\[1pt]
+    \textbf{(3) 转角}\ 设 $Q=\cos\theta+\sin\theta\,u$，$\|u\|=1$，$u$ 纯虚；
+    $x\mapsto QxQ^{-1}$ 是绕 $u$ 转 $2\theta$ 的旋转。取 $u=i$ 直接算：
+    \[
+      \begin{aligned}
+        Q(x_0+x_1i+x_2j+x_3k)Q^{-1}
+        &=x_0+x_1i+(\cos2\theta\,x_2-\sin2\theta\,x_3)j\\
+        &\quad+(\sin2\theta\,x_2+\cos2\theta\,x_3)k .
+      \end{aligned}
+    \]
+    即每个纬度绕通过其中心、方向为 $u$ 的轴旋转 $2\theta$；$x_0$ 与半径不变，
+    $c=\pm1$ 时该点固定。$\square$
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $Q=\cos0.4+\sin0.4\,i$：$c=-0.3,0,0.55$ 时 $x_0$、$\|x\|$ 保持到 $10^{-15}$，
+    极角恰增加 $2\theta=0.8$；$c=\pm1$ 的点不动。
+  \end{block}
+\end{frame}
+
+
+\begin{frame}[t]{三、Systematic Progress：G132 SO3 的共轭类（上）}
+  \pdfbookmark[2]{G132 · Ch.9 §4 Ex.4.6 (a)}{bm:g132a}
+  \leavevmode\ex{G132 · Ch.~9 §4 Ex.~4.6 · printed pp.~284--285 / PDF pp.~296--297 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Describe the conjugacy classes in $SO_3$ in two ways:
+    (a) Its elements operate on $\mathbb R^3$ as rotations. Which rotations make up a
+    conjugacy class? (b) The spin homomorphism $SU_2\to SO_3$ can be used to relate the
+    conjugacy classes in the two groups. Do this. (c) The conjugacy classes in $SU_2$ are
+    spheres. Describe the conjugacy classes in $SO_3$ geometrically. Be careful.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} (a) 共轭把轴按 $Q$ 搬运而保持主角，主角即完全不变量。\\
+    (a) 每个 $R\in SO_3$ 是绕某轴 $u\in S^2$ 转主角 $\alpha\in[0,\pi]$，$(\alpha,u)$ 由 $R$ 唯一确定
+    （$\alpha=0$ 时只有 $I$；$\alpha=\pi$ 时 $u$ 与 $-u$ 给出同一 $R$）。对 $Q\in SO_3$，
+    \[
+      Q\,R(u,\alpha)\,Q^{-1}=R(Qu,\alpha),\qquad \operatorname{tr}R=1+2\cos\alpha .
+    \]
+    右边说明共轭只改轴、不改角；而 $SO_3$ 在单位球面 $S^2$ 上传递，同角的两个旋转总可用某个 $Q$ 互化。
+    又 $\operatorname{tr}$ 是类函数且在 $[0,\pi]$ 上严格单减，故\textbf{两个旋转共轭 $\iff$ 主角相同}：
+    共轭类与 $\alpha\in[0,\pi]$ 一一对应，$1+2\cos\alpha$ 是完备不变量。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    数值：取 $u\propto(1,2,-\tfrac12)$、$\alpha=1.8546$，随机 $Q\in SO_3$ 得
+    $\|QR(u,\alpha)Q^{\mathsf T}-R(Qu,\alpha)\|<5\times10^{-16}$；$\operatorname{tr}R$ 在
+    $\alpha=0,\,1.8546,\,\pi$ 处为 $3.000000,\,0.439982,\,-1.000000$，与 $1+2\cos\alpha$ 相符。$\square$
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：G132 SO3 的共轭类（下）}
+  \pdfbookmark[2]{G132 · Ch.9 §4 Ex.4.6 (b)(c)}{bm:g132b}
+  \leavevmode\ex{G132 · Ch.~9 §4 Ex.~4.6（续）· 自旋映射给出的类对应与几何形状}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} (b) 用 $\operatorname{tr}_{SO_3}=4c^2-1$ 看出 $c$ 与 $-c$ 合并；(c) 纬度映成球，
+    但赤道（半转）退化为 $\mathbb{RP}^2$。\\
+    (b) 写 $P=\cos\theta+\sin\theta\,u\in SU_2$（$\|u\|=1$），则 $\varphi(P)=R(u,2\theta)$。
+    $SU_2$ 的共轭类是不变量 $c=x_0=\cos\theta$ 的纬度；由
+    \[
+      \operatorname{tr}_{SO_3}\varphi(P)=1+2\cos2\theta=4c^2-1=4x_0^2-1,
+    \]
+    右端只依赖 $x_0^2$，故 $c$ 与 $-c$ 两个纬度映到同一 $SO_3$ 类。同态保共轭，反向由 $\varphi$ 满
+    （任意 $R=\varphi(Q)$）得 $P'=\pm QPQ^{-1}$。于是
+    \[
+      \bigl(\text{classes of }SU_2\bigr)\big/\{P\sim-P\}
+      \ \longleftrightarrow\ \bigl(\text{classes of }SO_3\bigr),
+    \]
+    一一对应，$SO_3$ 侧的不变量是 $|c|=\cos(\alpha/2)$，$\alpha$ 为主角。
+    (c) 由 (a)，$\alpha\in(0,\pi)$ 的类 $=\{R(u,\alpha):u\in S^2\}\cong S^2$（$u\mapsto R(u,\alpha)$ 单射）。
+    但 $\alpha=\pi$ 时 $R(u,\pi)=R(-u,\pi)$，故半转类 $=S^2/(u\sim-u)=\mathbb{RP}^2$；$\alpha=0$ 的类只有 $I$。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    \warn{“Be careful”的确切所在}：$\varphi$ 限制在纬度 $x_0=c$ 上，当 $c\neq0$ 时是单射（$-P$ 在纬度 $-c$ 上），
+    像是球；而 $c=0$（赤道，$\theta=\pi/2$，$\alpha=\pi$）时 $-P$ 仍在此纬度上，$\varphi$ 在其上 2 对 1，
+    像退化为 $\mathbb{RP}^2$。所以“$SU_2$ 的类是球 $\Rightarrow$ $SO_3$ 的类也是球”只在 $\alpha\in(0,\pi)$ 成立。
+    数值：$c=\pm0.6$（同一 $u$）的两个 $\varphi$ 像 $\operatorname{tr}$ 同为 $0.44$，且被绕 $w\perp u$ 的半转共轭
+    （残差 $<3\times10^{-16}$）；$c=0$ 时 $\varphi(P)=\varphi(-P)=R(u,\pi)$ 逐元相同。$\square$
+  \end{block}
+\end{frame}
+
+% ---------------------------------------------------------------- LA291
+\begin{frame}[t]{三、Systematic Progress：LA291 SU2 左乘即正交矩阵（上）}
+  \pdfbookmark[2]{LA291 · Ch.9 §4 Ex.4.7 (a)}{bm:la291a}
+  \leavevmode\ex{LA291 · Ch.~9 §4 Ex.~4.7 · printed p.~285 / PDF p.~297 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    (a) Calculate left multiplication by a fixed matrix $P$ in $SU_2$ explicitly, in terms
+    of the coordinate vector $(x_0,x_1,x_2,x_3)$. Prove that it is given as multiplication
+    by a $4\times4$ orthogonal matrix $Q$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 四元数模型里左乘 $P$ 就是四元数乘 $p\,x$，逐项算即得 $Q_P$；正交性由 $\det$ 的乘性得到。
+    (a) 取模型 $x\leftrightarrow X=\begin{pmatrix}x_0+ix_1&x_2+ix_3\\-x_2+ix_3&x_0-ix_1\end{pmatrix}$：对乘法封闭（$\cong\mathbb H$），
+    $\det X=\|x\|^2$，$P\in SU_2$ 即其中 $\|p\|=1$ 者。逐项做四元数乘法 $PX$，坐标向量为 $Q_Px$：
+    \[
+      Q_P=\begin{pmatrix}p_0&-p_1&-p_2&-p_3\\ p_1&p_0&-p_3&p_2\\
+      p_2&p_3&p_0&-p_1\\ p_3&-p_2&p_1&p_0\end{pmatrix},
+    \]
+    由 $\det(PX)=\det P\det X=\det X$（$\det P=1$）得 $\|Q_Px\|^2=\det(PX)=\det X=\|x\|^2$ 对一切 $x$ 成立，
+    故 $Q_P^{\mathsf T}Q_P=I$，$Q_P$ 正交（如 $P=i,X=j$ 给出 $PX=k$）。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $p=(0.3,-0.5,0.7,\sqrt{0.55})$：$Q_P^{\mathsf T}Q_P-I$ 的元素 $<3\times10^{-17}$、$\det Q_P=1$；500 组随机单位 $p$ 上
+    $Q_Px$ 与四元数乘 $p\,x$ 逐元一致（$<10^{-12}$）。更强地，任意 $p$（不必单位）满足 $Q_P^{\mathsf T}Q_P=\|p\|^2I$、
+    $\det Q_P=\|p\|^4$，故 $P\mapsto Q_P$ 是 $SU_2\to SO_4$ 的单同态。$\square$
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：LA291 SU2 左乘即正交矩阵（下）}
+  \pdfbookmark[2]{LA291 · Ch.9 §4 Ex.4.7 (b)}{bm:la291b}
+  \leavevmode\ex{LA291 · Ch.~9 §4 Ex.~4.7（续）· 用 $\tfrac12\operatorname{tr}(XY^*)$ 给出的第二个正交性证明}
+  \begin{block}{\footnotesize 题面（b）}
+    \scriptsize
+    (b) Prove that $Q$ is orthogonal by a method similar to that used in describing the
+    orthogonal representation: Express the dot product of the vectors $(x_0,x_1,x_2,x_3)$
+    and $(x'_0,x'_1,x'_2,x'_3)$ that correspond to matrices $X$ and $X'$ in $SU_2$, in
+    matrix terms.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 把 $\mathbb R^4$ 的点积改写成矩阵的迹，则“$Q_P$ 正交”等价于“左乘 $P$ 保持该迹形式”，
+    而后者是 $P^*P=I$ 的直接推论。\\
+    (b) 对四元数 $q=x_0+x_1i+x_2j+x_3k$ 的矩阵 $X$，共轭转置 $X^*$ 恰对应 $\bar q$，而 $\operatorname{tr}(X)=2x_0$
+    （矩阵的迹等于四元数标量部分的 $2$ 倍）。$q\bar r$ 的标量部分是 $\langle x,y\rangle$，故
+    \[
+      \langle x,y\rangle=\tfrac12\operatorname{tr}(XY^*)=\tfrac12\operatorname{tr}(YX^*),
+      \qquad \|x\|^2=\tfrac12\operatorname{tr}(XX^*)=\det X .
+    \]
+    由 $\operatorname{tr}$ 的循环性 $\operatorname{tr}(AB)=\operatorname{tr}(BA)$ 及 $P^*P=I$：
+    \[
+      \tfrac12\operatorname{tr}\bigl((PX)(PY)^*\bigr)
+      =\tfrac12\operatorname{tr}(PX\,Y^*P^*)
+      =\tfrac12\operatorname{tr}(XY^*P^*P)
+      =\tfrac12\operatorname{tr}(XY^*)=\langle x,y\rangle .
+    \]
+    左端就是 $\langle Q_Px,Q_Py\rangle$，故 $\langle Q_Px,Q_Py\rangle=\langle x,y\rangle$ 对一切 $x,y$ 成立，
+    即 $Q_P^{\mathsf T}Q_P=I$：这是 (a) 的第二个证明，且与模长乘性无关。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    备注：$\tfrac12$ 不可省——$\operatorname{tr}(XX^*)=2\|x\|^2$，去掉 $\tfrac12$ 时迹形式是点积的 $2$ 倍（正交性不变，归一化错）。
+    另注意 $X$ 必须是四元数模型中的矩阵，$PX$ 才仍在该模型里（$X$ 一般不是 Hermitian，$X^*$ 对应 $\bar q$）；
+    同一 $\mathbb R^4$ 上的 Hermitian 切片满足 $\det A=u^2-v^2-x^2-y^2$，是 $(1,3)$ 型（见 Rep14），
+    与这里 $\det X=\|x\|^2$ 的正定型恰成对照。$\square$
+  \end{block}
+\end{frame}
+
+% ---------------------------------------------------------------- Rep14
+\begin{frame}[t]{三、Systematic Progress：Rep14 SL2(C) 与 Lorentz 群（上）}
+  \pdfbookmark[2]{Rep14 · Ch.9 §4 Ex.4.8 (a)(b)}{bm:rep14a}
+  \leavevmode\ex{Rep14 · Ch.~9 §4 Ex.~4.8 · printed p.~285 / PDF p.~297 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Let $W$ be the real vector space of Hermitian $2\times2$ matrices.
+    (a) Prove that the rule $P*A=PAP^*$ defines an operation of $SL_2(\mathbb C)$ on $W$.
+    (b) Prove that the function $(A,A')=\det(A+A')-\det A-\det A'$ is a bilinear form on
+    $W$, and that its signature is $(3,1)$. (c) Use (a) and (b) to define a homomorphism
+    $\psi:SL_2(\mathbb C)\to O_{3,1}$, whose kernel is $\{\pm I\}$.\\
+    \warn{源书问题} 按 Artin 的约定 $(p,q)$ 依次数正、负平方项，这个双线性型的符号差是 $(1,3)$ 而非 $(3,1)$；
+    它的负型符号差为 $(3,1)$ 且保同一个群。原文照录，下面显式改号。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} (a) 直接验证公理；(b) 化成 $4$ 个实坐标后 $\det$ 是对角型，极化为双线性型。
+    (a) $A=A^*$、$P\in SL_2(\mathbb C)$ 时 $(PAP^*)^*=PAP^*$，故 $P*A\in W$；又
+    $I*A=A$ 且 $P*(Q*A)=(PQ)A(PQ)^*=(PQ)*A$，故这是 $SL_2(\mathbb C)$ 在 $W$ 上的作用。
+    (b) 写 $A=\begin{pmatrix}u+v&x+iy\\x-iy&u-v\end{pmatrix}$（$u,v,x,y\in\mathbb R$，$\dim W=4$），则
+    \[
+      \det A=u^2-v^2-x^2-y^2=:q(A),
+    \]
+    $q$ 是实二次型，其极化为
+    \[
+      (A,A')=q(A+A')-q(A)-q(A')=2\bigl(uu'-vv'-xx'-yy'\bigr),
+    \]
+    故 $(A,A')$ 对称双线性。在基 $\operatorname{diag}(1,1),\operatorname{diag}(1,-1)$,
+    $\begin{pmatrix}0&1\\1&0\end{pmatrix},\begin{pmatrix}0&i\\-i&0\end{pmatrix}$ 下其矩阵为 $2\operatorname{diag}(1,-1,-1,-1)$。
+    符号差：$q(I)=1>0$、$q\bigl(\operatorname{diag}(1,-1)\bigr)=-1<0$，而无迹 Hermitian 部分（$u=0$，三维）上
+    $q=-v^2-x^2-y^2$ 负定，故 $(A,A')$ 的符号差为 $(1,3)$；其负型是 $(3,1)$ 型且保群相同，这正是对原文的更正。
+  \end{exampleblock}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：Rep14 SL2(C) 与 Lorentz 群（下）}
+  \pdfbookmark[2]{Rep14 · Ch.9 §4 Ex.4.8 (b)(c)}{bm:rep14b}
+  \leavevmode\ex{Rep14 · Ch.~9 §4 Ex.~4.8（续）· 符号差（1,3）、同态 $\psi$ 与核 $\{\pm I\}$}
+  \begin{exampleblock}{\footnotesize 思路与推导}
+    \scriptsize
+    \key{思路} 用 $\det P=1$ 得 $\psi$ 保 $q$，从而保 $-(A,A')$；核用“与所有 Hermitian 交换 $\Rightarrow$ 纯量”定。
+    (c) 由 $\det(PAP^*)=(\det P)(\det A)\overline{\det P}=\det A$（$\det P=1$），$P*A$ 保 $q$，从而保 $(A,A')$ 与其负型：
+    \[
+      \psi:SL_2(\mathbb C)\longrightarrow O_{3,1},\qquad \psi(P):A\longmapsto PAP^* .
+    \]
+    由 (a) 它是同态。若 $\psi(P)=I$，则 $PAP^*=A$ 对一切 $A\in W$。取 $A=I$ 得 $PP^*=I$，故 $P^*=P^{-1}$，
+    于是 $PAP^{-1}=A$，即 $P$ 与所有 Hermitian 矩阵交换；因 $M=\tfrac{M+M^*}{2}+i\,\tfrac{M-M^*}{2i}$，Hermitian 矩阵复张成
+    $M_2(\mathbb C)$，$P=\lambda I$，再由 $\det P=1$ 得 $\lambda=\pm1$。反向 $\pm I$ 显然作用平凡，故 $\ker\psi=\{\pm I\}$。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $P_t=\operatorname{diag}(e^{t},e^{-t})$：$P_tAP_t^*=\begin{pmatrix}e^{2t}(u+v)&x+iy\\x-iy&e^{-2t}(u-v)\end{pmatrix}$，即
+    \[
+      u'=\cosh 2t\,u+\sinh 2t\,v,\quad v'=\sinh 2t\,u+\cosh 2t\,v,\quad u'^2-v'^2=u^2-v^2,
+    \]
+    $(u,v)$ 平面内的双曲提升，rapidity 为 $2t$（与 G132 的角度加倍同源），$x,y$ 不动；$t=0.7$ 时数值给出
+    $u'=2.359141$、$v'=2.507099$、$u'^2-v'^2=-0.72=u^2-v^2$。200 组随机 $SL_2(\mathbb C)$ 上 $PAP^*$ 仍 Hermitian
+    且 $\det$ 不变（$<10^{-10}$）；$P\neq\pm I$ 时 $PAP^*\neq A$（如 $P=\operatorname{diag}(2,\tfrac12)$）。$\square$
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：G133（上）}
+  \pdfbookmark[2]{G133 Euler分解的存在性}{bm:g133a}
+  \leavevmode\ex{G133 · Ch.~9 §4 Ex.~4.9 · printed p.~285 / PDF p.~297 · advanced}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    (a) Let $H_i$ be the subgroup of $SO_3$ of rotations about the $x_i$-axis, $i=1,2,3$.
+    Prove that every element of $SO_3$ can be written as a product $ABA'$, where $A$ and $A'$ are in $H_1$
+    and $B$ is in $H_2$. Prove that this representation is unique unless $B=I$.\par
+    (b) Describe the double cosets $H_1QH_1$ geometrically (see Chapter 2, Exercise M.9).
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导：(a) 第一列定纬度，$H_1$ 定经度}
+    \scriptsize
+    \key{思路} $Qe_1$ 的 $x_1$ 坐标被 $B$ 唯一确定，剩下的自由度正是绕 $x_1$ 的旋转。
+    令 $v=Qe_1\in S^2$，取唯一 $\beta\in[0,\pi]$ 使 $\cos\beta=Q_{11}$，
+    并令 $B\in H_2$ 为绕 $x_2$ 转 $\beta$：$Be_1=(\cos\beta,0,-\sin\beta)$，故 $(Be_1)_1=\cos\beta=v_1$。
+    $v$ 与 $Be_1$ 同在纬度圆 $C_\beta=\{x\in S^2:x_1=\cos\beta\}$ 上。
+    $0<\beta<\pi$ 时 $C_\beta$ 是真正的圆，$H_1$ 在其上传递，故有 $A\in H_1$ 使 $ABe_1=v$；
+    $\beta=0,\pi$ 时 $Be_1=v=\pm e_1$，取 $A=I$ 即可。
+    显式地 $A=R_{x_1}(\psi)$，其中 $\sin\psi=v_2/\sin\beta$、$\cos\psi=-v_3/\sin\beta$（$0<\beta<\pi$）。
+    令 $A'=(AB)^{-1}Q$，则 $A'e_1=(AB)^{-1}v=e_1$。
+    $SO_3$ 中固定 $e_1$ 的元素保持平面 $e_1^{\perp}$ 且在其上行列式为 $+1$，故是绕 $e_1$ 的旋转，即 $A'\in H_1$。
+    于是 $Q=ABA'$：这就是欧拉角分解 $R_{x_1}(\alpha)R_{x_2}(\beta)R_{x_1}(\gamma)$，
+    三个参数与 $\dim SO_3=3$ 相符；$\beta=0,\pi$ 处参数退化，正是下帧讨论的两个端点。$\square$
+  \end{exampleblock}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：G133（中）}
+  \pdfbookmark[2]{G133 唯一性与源题更正}{bm:g133b}
+  \leavevmode\ex{G133 · (a) 唯一性：$0<\beta<\pi$ 时唯一，两个端点都退化}
+  \begin{block}{\footnotesize 题面（承上）}
+    \scriptsize
+    Prove that this representation is unique unless $B=I$。
+    此处 $B\in H_2$ 取为绕 $x_2$ 转 $\beta\in[0,\pi]$，$\cos\beta=Q_{11}$。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导：比较第一列}
+    \scriptsize
+    设 $ABA''=CBA'$，六元均在 $H_1$ 中且 $B$ 相同。比较第一列得 $ABe_1=CBe_1$，
+    即 $C^{-1}A(Be_1)=Be_1$。若 $0<\beta<\pi$，则 $Be_1\notin\{\pm e_1\}$，
+    而 $H_1$ 对轴外点的稳定化子平凡，故 $C^{-1}A=I$、$A=C$，进而 $A''=A'$。
+    于是 $0<\beta<\pi$ 时分解唯一。\par
+    $\beta=0$：$B=I$，$Q_{11}=1$ 即 $Q\in H_1$，$Q=A\cdot I\cdot A'$ 对任意 $A\in H_1$ 成立
+    （$A'=A^{-1}Q$）——即原题已声明的例外。\par
+    $\beta=\pi$：$B$ 是绕 $x_2$ 的半周旋转，$Be_1=-e_1$ 被整个 $H_1$ 固定，故对任意 $A\in H_1$
+    都有 $ABe_1=Be_1=Qe_1$，且 $A'=B^{-1}A^{-1}Q$ 固定 $e_1$，仍属 $H_1$。
+    显式地 $B=\operatorname{diag}(-1,1,-1)$ 满足 $Q=B=A\,B\,A$ 对\key{所有} $A\in H_1$ 成立。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    \warn{源题更正}：原题“unique unless $B=I$”不完整——$\beta=\pi$（$B$ 为半周旋转）时同样不唯一。
+    正确说法是：\key{当且仅当 $0<\beta<\pi$ 时 $(A,B,A')$ 唯一}；两个端点各有 $S^1$ 个分解。
+    $\beta=0$ 的 $Q$ 全体是 $H_1$，$\beta=\pi$ 的 $Q$ 全体是 $R_{e_2}(\pi)H_1$，都是圆周。
+    脚本取 $Q=R_{e_2}(\pi)$ 与 $A=R_{e_1}(t)$（$t=0,0.9,-2$）验证 $ABA'=Q$ 且 $A'\in H_1$；
+    对 $6$ 个随机 $Q$ 由 $\beta=\arccos Q_{11}$ 重建，$\|ABA'-Q\|\le2.2\times10^{-16}$，$\det A'=+1$。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：G133（下）}
+  \pdfbookmark[2]{G133 双陪集与纬度}{bm:g133c}
+  \leavevmode\ex{G133 · (b) 双陪集 $H_1QH_1$：按 $Q_{11}=\cos\beta$ 分层，即“纬度圈”}
+  \begin{block}{\footnotesize 题面 (b)}
+    \scriptsize
+    Describe the double cosets $H_1QH_1$ geometrically (see Chapter 2, Exercise M.9).
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导：$Q_{11}$ 是双陪集不变量且完全决定双陪集}
+    \scriptsize
+    \key{思路} 左右乘 $H_1$ 都不改变 $Qe_1$ 的 $x_1$ 坐标；而 (a) 说明这个坐标也足以区分双陪集。
+    对 $A,A'\in H_1$ 有 $A^{\mathsf T}e_1=A^{-1}e_1=e_1$、$A'e_1=e_1$，于是
+    \[
+      e_1^{\mathsf T}(AQA')e_1=(A^{\mathsf T}e_1)^{\mathsf T}Q(A'e_1)=e_1^{\mathsf T}Qe_1=Q_{11},
+    \]
+    故 $Q_{11}$ 是双陪集不变量。反之若 $Q_{11}=Q'_{11}=\cos\beta$，
+    由 (a) 可写 $Q=ABA'$、$Q'=CBA''$，其中 $B$ 由 $\beta$ 唯一确定，于是
+    $Q'=(CA^{-1})\,Q\,(A'^{-1}A'')\in H_1QH_1$。因此
+    \[
+      H_1\backslash SO_3/H_1\ \cong\ [-1,1],\qquad H_1QH_1\ \longmapsto\ Q_{11}=\cos\beta .
+    \]
+  \end{exampleblock}
+  \begin{block}{\footnotesize 几何描述与验算}
+    \scriptsize
+    映射 $SO_3\to S^2$、$Q\mapsto Qe_1$ 的纤维是右 $H_1$（$e_1$ 的稳定化子），故 $SO_3/H_1\cong S^2$；
+    双陪集恰是 $H_1$ 在 $S^2$ 上的轨道（纬度圈）的原像：
+    $H_1QH_1=\{Q'\in SO_3:(Q'e_1)_1=(Qe_1)_1\}$，即“把 $e_1$ 送到固定纬度圈的全部旋转”。
+    $\cos\beta\ne\pm1$ 时它是实二维子流形，端点 $\cos\beta=\pm1$ 分别退化为圆周 $H_1$ 与 $R_{e_2}(\pi)H_1$。
+    验算：$(AQA')_{11}=Q_{11}$（偏差 $<10^{-12}$）；随机 $Q$ 重建误差 $\le2.2\times10^{-16}$。
+    $\square$
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：Rep15}
+  \pdfbookmark[2]{Rep15 一参数群不能自交}{bm:rep15}
+  \leavevmode\ex{Rep15 · Ch.~9 §5 Ex.~5.1 · printed p.~285 / PDF p.~297 · beginner}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Can the image of a one-parameter group in $GL_n$ cross itself?
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导：不能，重合必导致周期}
+    \scriptsize
+    \key{思路} 用同态律把“两次取值相同”翻译成“存在周期”，再看切向量是否相同。
+    设 $\varphi(t)=e^{tA}$ 且 $\varphi(s)=\varphi(t)$，$s\ne t$。则
+    \[
+      \varphi(t-s)=\varphi(-s)\varphi(t)=\varphi(s)^{-1}\varphi(t)=I,
+    \]
+    故 $T=t-s\ne0$ 是周期：$\varphi(u+T)=\varphi(u)\varphi(T)=\varphi(u)$ 对一切 $u$ 成立。
+    于是 $\varphi(\mathbb R)=\varphi([0,|T|])$ 是一条闭曲线被反复遍历。
+    切向量：$\varphi'(u)=A\varphi(u)$，故 $\varphi'(s)=A\varphi(s)=A\varphi(t)=\varphi'(t)$；
+    高阶导同样有 $\varphi^{(k)}(s)=A^{k}\varphi(s)=A^{k}\varphi(t)=\varphi^{(k)}(t)$。
+    所以两个分支在“交点”处切方向相同，是原路重走而非穿越，图像不存在真正的自交。\par
+    精确三分：$P=\{T:\varphi(T)=I\}$ 是 $\mathbb R$ 的闭子群，故只可能是 $\{0\}$、$T_0\mathbb Z$ 或 $\mathbb R$。
+    $P=\mathbb R\iff A=0$（像为单点 $\{I\}$）；$P=T_0\mathbb Z$ 时像同胚于 $\mathbb R/T_0\mathbb Z=S^1$；
+    $P=\{0\}$ 时 $\varphi$ 单射，像同胚于 $\mathbb R$。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 验算与备注}
+    \scriptsize
+    $A=2\pi\begin{pmatrix}0&-1\\1&0\end{pmatrix}$：$\varphi(s)=\varphi(t)\iff s-t\in\mathbb Z$，像为 $SO_2$；
+    $\varphi(0)=\varphi(1)=I$ 且 $\varphi'(0)=\varphi'(1)=A$（脚本偏差 $1.5\times10^{-15}$）。
+    “图像相同”不等于“自交”：$A=i$ 与 $A=i\sqrt2$ 是两个不同的一参数子群，像都是单位圆
+    （遍历速度不同），并不违反本题结论。故按“真正穿越”理解，答案是\key{不能}。$\square$
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：Rep16（上）}
+  \pdfbookmark[2]{Rep16 U2的一参数群}{bm:rep16a}
+  \leavevmode\ex{Rep16 · Ch.~9 §5 Ex.~5.2 · printed p.~285 / PDF p.~297 · intermediate}
+  \begin{block}{\footnotesize 题面}
+    \scriptsize
+    Determine the one-parameter groups in $U_2$.
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导：生成元必须反 Hermite}
+    \scriptsize
+    \key{思路} 一参数群都是 $e^{tX}$；“恒在 $U_2$ 中”等价于 $X$ 反 Hermite，再用谱定理对角化。
+    设 $\varphi:\mathbb R\to U_2\subset GL_2(\mathbb C)$ 是连续同态，$\varphi(t)=e^{tX}$，$X=\varphi'(0)$。
+    条件 $(e^{tX})^{*}e^{tX}=I$ 对一切 $t$ 成立；在 $t=0$ 求导得必要条件
+    \[
+      X^{*}+X=0 .
+    \]
+    反之若 $X^{*}=-X$，则 $(e^{tX})^{*}=e^{tX^{*}}=e^{-tX}=(e^{tX})^{-1}$，故 $e^{tX}\in U_2$（充分性）。
+    由谱定理，反 Hermite 矩阵正规，存在 $U\in U_2$ 与 $\alpha,\beta\in\mathbb R$ 使
+    \[
+      X=U\begin{pmatrix}i\alpha&0\\0&i\beta\end{pmatrix}U^{*}
+      \quad\Longrightarrow\quad
+      \varphi(t)=U\begin{pmatrix}e^{i\alpha t}&0\\0&e^{i\beta t}\end{pmatrix}U^{*},
+    \]
+    且每个这样的 $\varphi$ 都是 $U_2$ 中的一参数群。这就是全部答案。
+  \end{exampleblock}
+  \begin{block}{\footnotesize 参数冗余与维数}
+    \scriptsize
+    $U\mapsto U\operatorname{diag}(e^{i\theta},e^{i\psi})$ 不改变 $\varphi$（对角酉与 $\operatorname{diag}(e^{i\alpha t},e^{i\beta t})$ 交换）；
+    交换 $\alpha,\beta$ 相当于把 $U$ 右乘换位矩阵。空间维数核对：反 Hermite $2\times2$ 矩阵实维数 $4$。
+  \end{block}
+\end{frame}
+
+\begin{frame}[t]{三、Systematic Progress：Rep16（下）}
+  \pdfbookmark[2]{Rep16 分类与周期情形}{bm:rep16b}
+  \leavevmode\ex{Rep16 · 两族解答与有理、周期情形}
+  \begin{block}{\footnotesize 题面（续）}
+    \scriptsize
+    Determine the one-parameter groups in $U_2$：即给出 $\varphi$ 的显式分类，并说明何时周期。
+  \end{block}
+  \begin{exampleblock}{\footnotesize 思路与推导：中心相位 $+$ 极大环面内的一条直线}
+    \scriptsize
+    记 $m=\tfrac{\alpha+\beta}{2}$、$\delta=\tfrac{\alpha-\beta}{2}$、$S=U\operatorname{diag}(1,-1)U^{*}$
+    （Hermite 对合：$S^2=I$、$\operatorname{tr}S=0$）。由
+    $\operatorname{diag}(e^{i\delta t},e^{-i\delta t})=\cos(\delta t)I+i\sin(\delta t)\operatorname{diag}(1,-1)$ 得
+    \[
+      \varphi(t)=e^{imt}\bigl(\cos(\delta t)\,I+i\sin(\delta t)\,S\bigr),
+      \qquad X=i(mI+\delta S).
+    \]
+    \begin{itemize}
+      \item 第一族（$\delta=0$，即 $\alpha=\beta$）：$\varphi(t)=e^{i\alpha t}I$，落在中心 $U(1)$。
+      \item 第二族（$\delta\ne0$）：生成元 $i(mI+\delta S)$，像是极大环面
+        $T_S=\{U\operatorname{diag}(z,w)U^{*}:|z|=|w|=1\}\cong U(1)^2$ 中的单参数子群，$S$ 在 $S^2$ 上跑动。
+    \end{itemize}
+    \key{周期判据}：$\varphi(T)=I\iff\alpha T,\beta T\in2\pi\mathbb Z$，即存在 $g>0$ 与整数 $p,q$ 使
+    $\alpha=pg$、$\beta=qg$。此时像是环面上绕 $(p,q)$ 圈的闭曲线（$\cong S^1$）；否则 $\varphi$ 单射，像稠密于该环面而不自交（Rep15）。
+    \par\vskip2pt\key{验算与备注}\quad
+    脚本：随机 $U\in U_2$ 下 $\|e^{tX}-U\operatorname{diag}(e^{i\alpha t},e^{i\beta t})U^{*}\|\le5.4\times10^{-15}$，
+    酉性偏差 $\le1.1\times10^{-15}$。
+    $(\alpha,\beta)=(2\pi,4\pi)$ 时 $\varphi(1)=I$（偏差 $2.2\times10^{-15}$）；
+    $(1.3,-2.7)$ 与 $(2\pi,2\pi\sqrt2)$ 在 $0<t\le60$ 上无 $\varphi(t)=I$（扫描最小偏差 $0.07$）。
+    备注：再加 $\det=1$ 即 $m=0$、$\alpha=-\beta$，故 $SU_2$ 的一参数群恰为
+    $U\operatorname{diag}(e^{i\delta t},e^{-i\delta t})U^{*}$，像是 $S^3$ 中的大圆。
+    $\square$
+  \end{exampleblock}
+\end{frame}
+
+
+
+% ============================================================ 四、速查表
+\begin{frame}[t]{四、42 题速查表（1/2）：Random Review}
+  \label{sec:answers}
+\pdfbookmark[1]{四、速查表}{bm:sec-answers}
+  \centering\fontsize{6.8}{7.9}\selectfont
+  \setlength{\tabcolsep}{3.0pt}
+  \renewcommand{\arraystretch}{0.88}
+  \begin{tabular}{@{}l l l@{}}
+    \toprule
+    题 & 定位 & 一句话结论\\
+    \midrule
+    LA82 & Ch.~3 \S3 Ex.~3.4 & 行变换可逆 $\Rightarrow$ 行空间不变（列空间一般改变）\\
+    LA75 & Ch.~3 \S1 Ex.~1.6 & $\det A=3$：仅 $\mathbb F_3$ 上奇异；$\mathbb Q,\mathbb F_2,\mathbb F_7$ 上唯一解\\
+    LA120 & Ch.~4 \S4 Ex.~4.5 & (a) $0$、$\langle e_1\rangle$、全空间；(b) 8 个特征空间之和\\
+    LA98 & Ch.~3 \S6 Ex.~6.4 & 可数张成 $\Rightarrow$ 独立集至多可数（首个有限依赖映射单射）\\
+    LA153 & Ch.~4 \S7 Ex.~7.9 & $\mathbb F_p$ 上 $J_2(1)$：$J^p=I$，特征值 $1$，不可对角化\\
+    LA155 & Ch.~4 M.2 & 幂法收敛 $\iff$ $X$ 在主特征向量上的系数非零\\
+    G194 & Ch.~6 M.8 & Burnside：$70$ 个染色 $/D_8$ 得 $8$ 类\\
+    R35 & Ch.~3 \S1 Ex.~1.8 & Fermat $a^p\equiv a$；Wilson $(p-1)!\equiv-1$\\
+    LA92 & Ch.~3 \S5 Ex.~5.1 & 对称 $\oplus$ 反对称 $=\mathbb R^{n\times n}$（特征 $\ne2$）\\
+    LA87 & Ch.~3 \S4 Ex.~4.1 & $\det\mathcal B\ne0$；求坐标；换基阵满足 $\mathcal B'=\mathcal BP$\\
+    R36 & Ch.~3 M.3 & 消 $t$ 得二次关系；$x=t^2-1,y=t^3-t$：$y^2=x^2(x+1)$\\
+    LA114 & Ch.~4 \S3 Ex.~3.3 & 非纯量 $\Rightarrow$ 循环基；矩阵为友阵 $\bigl(\begin{smallmatrix}0&-\det\\1&\operatorname{tr}\end{smallmatrix}\bigr)$\\
+    LA187 & Ch.~5 M.4 & $\rho(A)<1\Rightarrow\sum A^k=(I-A)^{-1}$\\
+    LA144 & Ch.~4 \S6 Ex.~6.11 & $(b,\lambda-a)^{\mathsf T}$ 是特征向量；$b=0$ 单独处理\\
+    LA139 & Ch.~4 \S6 Ex.~6.6 & 可以：把 $P$ 的一列乘 $1/\det P$，对角形不变\\
+    LA115 & Ch.~4 \S3 Ex.~3.4 & $T(A)=AB-BA$ 恒奇异：$I\in\ker T$\\
+    LA83 & Ch.~3 \S3 Ex.~3.5 & 取 $W^\perp$ 的基为 $A$ 的行，则 $W=\ker A$\\
+    LA302 & Ch.~6 \S12 Ex.~12.7 & $a=\varphi=(1+\sqrt5)/2$；$12$ 顶点构成正二十面体\\
+    LA297 & Ch.~6 \S7 Ex.~7.8 & 左乘轨道按行空间（$\mathbb P^1$）；共轭轨道按 Jordan 型\\
+    LA117 & Ch.~4 \S4 Ex.~4.2 & $T^2=I$：$V=V^{(1)}\oplus V^{(-1)}$；$T^4=I$：四个特征空间\\
+    LA180 & Ch.~5 \S4 Ex.~4.5 & 三个系统的 $e^{tA}$（Jordan 块逐块算）\\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+\begin{frame}[t]{四、42 题速查表（2/2）：Systematic Progress}
+  \centering\fontsize{6.8}{7.9}\selectfont
+  \setlength{\tabcolsep}{3.0pt}
+  \renewcommand{\arraystretch}{0.88}
+  \begin{tabular}{@{}l l l@{}}
+    \toprule
+    题 & 定位 & 一句话结论\\
+    \midrule
+    LA6 & Ch.~9 \S1 Ex.~1.5 & $SP_2=SL_2$；显式给出 $SL_4\setminus SP_4$ 的元素\\
+    LA7 & Ch.~9 \S1 Ex.~1.6 & 三块阵均满足 $P^{\mathsf T}JP=J$（直接分块乘）\\
+    LA8 & Ch.~9 \S1 Ex.~1.7 & (a) 在 $\mathbb R^{2n}\setminus\{0\}$ 传递；(b) 连通；(c) $\det=1$\\
+    LA282 & Ch.~9 \S2 Ex.~2.1 & 逆球极投影 $\sigma:\mathbb R^3\to S^3$ 的显式公式\\
+    LA283 & Ch.~9 \S2 Ex.~2.2 & 双角参数化与球极投影差一个 Möbius 重参数化\\
+    LA284 & Ch.~9 \S2 Ex.~2.3 & Hopf 映射 $S^3\to S^2$；正交复直线 $\leftrightarrow$ 对径点\\
+    G130 & Ch.~9 \S3 Ex.~3.4 & $j$ 的中心化子 $=\{\cos t+j\sin t\}\cong S^1$\\
+    LA288 & Ch.~9 \S4 Ex.~4.1 & $SO_3$ 共轭作用：轨道 $=$ 半径球面（含原点）\\
+    LA289 & Ch.~9 \S4 Ex.~4.2 & 第一列映射的纤维 $=$ 绕该列的旋转圆\\
+    LA285 & Ch.~9 \S3 Ex.~3.1 & 四元数乘法坐标：$(x_0y_0-x\cdot y,\ x_0y+y_0x+x\times y)$\\
+    LA286 & Ch.~9 \S3 Ex.~3.2 & $U_2\cong S^3\times S^1$（极分解 + 行列式相位）\\
+    LA287 & Ch.~9 \S3 Ex.~3.3 & $SU_2$ 的大圆 $=$ 经线陪集（稳定子 $S^1$）\\
+    Rep13 & Ch.~9 \S4 Ex.~4.3 & $U_2\to SO_3$，$A=e^{i\theta}A'$；核 $=\{e^{i\theta}I\}$\\
+    LA290 & Ch.~9 \S4 Ex.~4.4 & $\gamma_P$ 的矩阵，$\operatorname{tr}=1+2\cos2\theta$；直接验证正交\\
+    G131 & Ch.~9 \S4 Ex.~4.5 & 共轭 $=$ 绕 $x_0$ 轴旋转纬度（角度 $2\theta$）\\
+    G132 & Ch.~9 \S4 Ex.~4.6 & $SO_3$ 共轭类 $=$ 同转角（$0,\pi$ 特殊）；$SU_2$ 球面 $\to$ 角 $2\arccos x_0$\\
+    LA291 & Ch.~9 \S4 Ex.~4.7 & 左乘 $P$ 对应 $4\times4$ 正交阵 $Q(P)$；$\langle X,Y\rangle=\tfrac12\operatorname{tr}(X^*Y)$\\
+    Rep14 & Ch.~9 \S4 Ex.~4.8 & $SL_2(\mathbb C)$ 作用 Hermite 阵；形式符号差 $(1,3)$（取负 $(3,1)$）；核 $\{\pm I\}$\\
+    G133 & Ch.~9 \S4 Ex.~4.9 & Euler 分解 $ABA'$；唯一性 $B=I$ 与 $B=\pi$ 例外；双陪集 $H_1QH_1$\\
+    Rep15 & Ch.~9 \S5 Ex.~5.1 & 不能自交：$e^{sX}=e^{tX}\Rightarrow e^{(s-t)X}=I$，像只重走\\
+    Rep16 & Ch.~9 \S5 Ex.~5.2 & $U_2$ 单参数群 $=$ 酉对角化后的 $\operatorname{diag}(e^{iat},e^{ibt})$\\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+
+% ============================================================ 五、方法卡
+\begin{frame}[t]{五、方法卡：本周反复出现的五类工具}
+\pdfbookmark[1]{五、方法卡}{bm:sec-methods}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.49\textwidth}
+      \begin{block}{\footnotesize 1. 轨道—稳定子：把几何翻译成陪集}
+        \scriptsize
+        $|G|=|\text{轨道}|\cdot|\text{稳定子}|$ 与“轨道 $\cong G/\text{稳定子}$”贯穿全周：G194 用 Burnside 数八边形染色、LA288 用 $SO_3$ 把斜对称阵化为半径球面、LA289 的第一列映射纤维是圆、G132 的共轭类按旋转角分层、G133 的双陪集 $H_1QH_1$、LA297 的左乘/共轭轨道。
+      \end{block}
+      \begin{block}{\footnotesize 2. 四元数 $\leftrightarrow$ SU$_2$ $\leftrightarrow$ SO$_3$}
+        \scriptsize
+        同一对象的三种写法：LA285 的四元数乘法坐标、G130 的 $j$ 中心化子、Rep13/LA290/G131 的旋量表示与纬度旋转、LA291 的左乘正交矩阵、LA286 的 $U_2\cong S^3\times S^1$、LA287 的大圆即经线陪集。换算公式（$q\mapsto$ 共轭作用）是全部计算的枢纽。
+      \end{block}
+      \begin{block}{\footnotesize 3. 球极投影与齐性空间}
+        \scriptsize
+        LA282 的逆球极投影把 $\mathbb R^3$ 补成 $S^3$；LA283 用双角 $\alpha=2\theta$ 消去 $\theta\sim\theta+\pi$；LA284 的 Hopf 映射 $S^3\to S^2$ 把复直线送到球面点，正交直线对应对径点；LA302 的二十面体顶点用 $\varphi=(1+\sqrt5)/2$ 定出。
+      \end{block}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{block}{\footnotesize 4. 域、基与“同一公式的不同面孔”}
+        \scriptsize
+        LA75 在 $\mathbb Q,\mathbb F_2,\mathbb F_3,\mathbb F_7$ 上解同一系统（$\det=4$）；LA82/LA83 行空间与零空间互为对偶；LA87 的换基约定 $\mathcal B'=\mathcal BP$；LA92 在特征 $2$ 失效；LA98 的可数维数；LA120 的不变子空间格；LA114 的循环基与友阵；LA117 的 $T^4=I$ 投影分解。
+      \end{block}
+      \begin{block}{\footnotesize 5. 谱/Jordan 分解驱动矩阵函数}
+        \scriptsize
+        $A^k\to0$（LA187 的 Neumann 级数）、$e^{tA}$（LA180 的三个 Jordan 系统）、幂法收敛（LA155）、$2\times2$ 显式特征向量（LA144）、SL 对角化（LA139）。统一模板：先化 Jordan/谱形，再逐块算 $f(A)$，最后回到原基。
+      \end{block}
+      \begin{exampleblock}{\footnotesize 程序验算范围（NumPy / SymPy，逐条记录）}
+        \scriptsize
+        LA75（四个域）、LA82/LA83/LA87、LA92、LA98、LA114、LA120、LA153、LA155、LA187、LA139、LA144、LA117、LA180、LA282、LA283、LA284、LA285、LA286、LA287、LA302、LA6、LA7、LA8、LA288、LA289、LA290、LA291、LA297、G130、G131、G132、G133、R35、R36、Rep13、Rep14、Rep15、Rep16。解析证明仍以笔记内独立推导为准。
+      \end{exampleblock}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ============================================================ 六、易错点
+\begin{frame}[t]{六、易错点与边界条件}
+\pdfbookmark[1]{六、易错点}{bm:sec-pitfalls}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.49\textwidth}
+      \begin{alertblock}{\footnotesize 概念混淆}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item \textbf{同胚 $\ne$ 群同构}：$U_2\cong S^3\times S^1$ 是同胚；作为群，$U_2\cong(SU_2\times U_1)/\{\pm(I,1)\}$，不能把 $S^1$ 直接当直积因子相乘。
+          \item \textbf{左乘轨道 $\ne$ 共轭轨道}：LA297 中左乘 $GL_2$（行变换）的轨道由行空间决定；共轭的轨道由 Jordan 型决定。
+          \item \textbf{旋转角加倍}：$SU_2\to SO_3$ 是 2 对 1，$SU_2$ 中纬度球面 $x_0=c$ 映到 $SO_3$ 中转角 $2\arccos c$ 的类；$q$ 与 $-q$ 给同一旋转。
+        \end{itemize}
+      \end{alertblock}
+      \begin{alertblock}{\footnotesize 隐藏前提}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item LA92 的对称/反对称直和分解在特征 $2$ 失效（$A^t=A=-A$ 只能给 $0$）。
+          \item LA153 的有限阶矩阵需要特征 $p$：$J_2(1)^p=I$，极小多项式 $(t-1)^2$，故不可对角化。
+          \item LA8(a) 的“传递”必须去掉 $0$；LA155(b) 的主特征值若为缺陷特征值，幂法收敛会退化。
+        \end{itemize}
+      \end{alertblock}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{alertblock}{\footnotesize 原书问题（不静默修改）}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item \textbf{LA8(a)}：印刷为 “operates transitively on $\mathbb R^{2n}$”，但每个矩阵固定 $0$，正确读法是 $\mathbb R^{2n}\setminus\{0\}$。
+          \item \textbf{LA284(b)}：印刷 “a map form the unit sphere”，应为 “from”；题面按原样保留。
+          \item \textbf{Rep14}：按 Artin 的 $(p,q)$ 约定，所给形式的符号差是 $(1,3)$，不是 $(3,1)$；取负号后才是 $(3,1)$，保持群不变。
+          \item \textbf{G133}：印刷的唯一性漏掉 $B$ 为 $\pi$ 旋转的退化情形；固定 $0<\beta<\pi$ 后唯一。
+        \end{itemize}
+      \end{alertblock}
+      \begin{block}{\footnotesize 记号提醒}
+        \scriptsize
+        \begin{itemize}\setlength{\itemsep}{1pt}
+          \item \textbf{球极投影}：从北极投影到赤道平面，逆映射要在无穷远补点；$S^3$ 情形用 $\mathbb R^3$ 加一点。
+          \item \textbf{辛形式}：$J=\begin{pmatrix}0&-I\\I&0\end{pmatrix}$，$SP_{2n}=\{P:P^{\mathsf T}JP=J\}$；$n=1$ 时退化为 $SL_2$。
+          \item \textbf{四元数}：$i^2=j^2=k^2=ijk=-1$；$SU_2=\{a+bi+cj+dk:a^2+b^2+c^2+d^2=1\}$。
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ============================================================ 七、自测
+\begin{frame}[t]{七、自测：下周初快速回顾的十问}
+\pdfbookmark[1]{七、自测}{bm:sec-selftest}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.49\textwidth}
+      \begin{exampleblock}{\footnotesize 问题（答案见对应帧）}
+        \scriptsize
+        \begin{enumerate}\setlength{\itemsep}{1pt}
+          \item 行变换为什么保持行空间？列空间呢？（LA82）
+          \item 同一个 $2\times2$ 系统在 $\mathbb F_2$ 与 $\mathbb F_3$ 上的解为什么不同？（LA75）
+          \item 为什么 $SP_2=SL_2$ 而 $SP_4\ne SL_4$？（LA6/LA7）
+          \item $SO_3$ 在斜对称阵上的轨道长什么样？（LA288）
+          \item 第一列映射 $SO_3\to S^2$ 的纤维是什么？（LA289）
+        \end{enumerate}
+      \end{exampleblock}
+    \end{column}
+    \begin{column}{0.49\textwidth}
+      \begin{exampleblock}{\footnotesize 问题（续）}
+        \scriptsize
+        \begin{enumerate}\setlength{\itemsep}{1pt}\setcounter{enumi}{5}
+          \item 四元数乘法如何给出 $SU_2$ 的矩阵乘法公式？（LA285）
+          \item 为什么 $U_2\cong S^3\times S^1$ 只是同胚而不是群同构？（LA286）
+          \item 共轭一个 $SU_2$ 元素为什么是“旋转纬度”？（G131）
+          \item $2\times2$ 复矩阵按左乘与按共轭的轨道分别由什么不变量决定？（LA297）
+          \item 单参数群 $t\mapsto e^{tX}$ 的像能自交吗？（Rep15）
+        \end{enumerate}
+      \end{exampleblock}
+      \begin{block}{\footnotesize 收尾}
+        \scriptsize
+        本讲义为派生快照：不改动任何笔记、状态或题单；下周系统区将从 Ch.~9 \S5 之后继续。速查表起于第 \pageref{sec:answers} 页。
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\end{document}

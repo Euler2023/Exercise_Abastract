@@ -29,13 +29,22 @@ created: 2026-08-24
 >
 > **(c)** Show that $T=i\frac d{d\theta}$ is a Hermitian operator on $V$, and determine its eigenvalues on $W$.
 
+> [!warning] Source issue
+> In part (c), differentiation can take a function outside the stated space $V$. For example, the periodic function $f(\theta)=|\sin\theta|^{3/2}$ is differentiable and $f'(0)=0$, but for small $\theta>0$,
+> $$
+> \frac{f'(\theta)-f'(0)}{\theta}
+> =\frac{3\cos\theta}{2\sqrt{\theta}}\sqrt{\frac{\sin\theta}{\theta}}
+> \longrightarrow +\infty.
+> $$
+> Hence $f'$ is not differentiable at $0$. For part (c), replace $V$ by the space of smooth complex-valued functions on the unit circle. This space is closed under differentiation and contains $W$.
+
 ## Hints
 
 > [!hint]- Hint 1
 > Use the functions $e^{ik\theta}$ and integrate exponentials over a full period.
 
 > [!hint]- Hint 2
-> For (c), integrate by parts and use periodicity at $0$ and $2\pi$.
+> For (c), integrate by parts on the smooth periodic domain and use periodicity at $0$ and $2\pi$.
 
 ## Solution
 
@@ -62,21 +71,27 @@ created: 2026-08-24
 > \boxed{\left\{\frac{e^{ik\theta}}{\sqrt{2\pi}}:0\le k\le n\right\}}.
 > $$
 >
-> **(c)** Periodicity and integration by parts give
+> **(c)** Work on the corrected domain $\widetilde V=C^\infty(S^1;\mathbb C)$ of smooth complex-valued functions on the unit circle. Differentiation is linear and preserves smoothness, so $T$ is an endomorphism of $\widetilde V$. For $f,g\in\widetilde V$, integration by parts gives
 >
 > $$
-> (Tf,g)=-i\int_0^{2\pi}\overline{f'(\theta)}g(\theta)d\theta
-> =i\int_0^{2\pi}\overline{f(\theta)}g'(\theta)d\theta
-> =(f,Tg).
+> \begin{aligned}
+> (Tf,g)
+> &= -i\int_0^{2\pi}\overline{f'(\theta)}g(\theta)\,d\theta\\
+> &= -i\left.\overline{f(\theta)}g(\theta)\right|_0^{2\pi}
+>    +i\int_0^{2\pi}\overline{f(\theta)}g'(\theta)\,d\theta\\
+> &= (f,Tg).
+> \end{aligned}
 > $$
 >
-> Thus $T$ is Hermitian. Moreover,
+> Both functions are periodic, so the boundary term vanishes. Hence $T$ is Hermitian on $\widetilde V$ with respect to the given inner product. On $W$, the basis vectors from part (b) satisfy
 >
 > $$
-> T(e^{ik\theta})=i(ik)e^{ik\theta}=-k e^{ik\theta},
+> T\left(\frac{e^{ik\theta}}{\sqrt{2\pi}}\right)
+> =-k\frac{e^{ik\theta}}{\sqrt{2\pi}},
+> \qquad 0\le k\le n.
 > $$
 >
-> so its eigenvalues on $W$ are $0,-1,\ldots,-n$.
+> Thus $T|_W$ has eigenvalues $0,-1,\ldots,-n$.
 >
 > $\square$
 
@@ -88,5 +103,5 @@ created: 2026-08-24
 ## Notes
 
 - The sign of the eigenvalue comes from the source's choice $T=i\,d/d\theta$ rather than $-i\,d/d\theta$.
-- **Source status:** The integral, polynomial subspace, and operator were visually verified at [S1, Ch. 8, §6, Ex. 6.8, printed p. 257, PDF p. 269]. The solution is independent.
+- **Source status:** The printed statement, including the differentiability hypothesis and the claim in part (c), was visually verified at [S1, Ch. 8, §6, Ex. 6.8, printed p. 257, PDF p. 269]. The domain correction and solution are independent derivations.
 

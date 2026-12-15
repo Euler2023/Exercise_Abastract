@@ -25,6 +25,9 @@ created: 2026-08-24
 >
 > with $x>0$ and $y$ arbitrary. Determine the conjugacy classes in $G$, and the matrices $A$ such that $e^{tA}$ is a one-parameter group in $G$.
 
+> [!info] Why the title says “positive Borel group”
+> The [[06 - Representation Theory/Concepts/Borel Subgroups#Why positive?|standard Borel subgroup]] $B$ of $SL_2$ preserves the line spanned by $e_1$. Its real points allow any $x\ne0$ [S2, Ch. XIII, §8, printed p. 537, PDF p. 552]. Artin's condition $x>0$ selects the identity component $B(\mathbb R)^\circ$ in the usual real topology. The vault uses “positive” in the title to describe this restriction.
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -82,6 +85,7 @@ created: 2026-08-24
 
 ## Related Concepts
 
+- [[06 - Representation Theory/Concepts/Borel Subgroups|Borel Subgroups]]
 - [[01 - Group Theory/Concepts/Conjugacy Classes Centralizers and the Class Equation|Conjugacy Classes, Centralizers, and the Class Equation]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
@@ -89,4 +93,5 @@ created: 2026-08-24
 ## Notes
 
 - The sign of $y$ becomes invariant only on the unipotent slice $x=1$.
+- The action on lines sends $z$ to $x^2z+xy$. This identifies $G$ with the [[06 - Representation Theory/Exercises/Exercise Rep19 - One-Parameter Groups of the Positive Affine Group|positive affine group in Rep19]] via $(x,y)\mapsto(x^2,xy)$.
 - **Source status:** The matrix form and Ex. 5.6 were visually checked at [S1, Ch. 9, §9.5, printed p. 285, PDF p. 297]. The conjugation formula and exponential classification are independent.

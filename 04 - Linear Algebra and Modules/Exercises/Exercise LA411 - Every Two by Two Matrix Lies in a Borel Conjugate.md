@@ -44,6 +44,7 @@ created: 2026-09-26
 
 ## Related Concepts
 
+- [[06 - Representation Theory/Concepts/Borel Subgroups|Borel Subgroups]]
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
