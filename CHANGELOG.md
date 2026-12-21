@@ -2,6 +2,11 @@
 
 Complete change history for the Abstract Algebra Exercises vault, newest first. The [README](README.md#changelog) displays only the latest three entries.
 
+### 2026-12-21 (Similarity Invariants)
+
+- Linked trace, characteristic polynomial, and minimal polynomial in `Matrix Representation`. All six invariants now lead to concept pages with direct links back to the list. Added the three section links to the linear algebra hub.
+- Added definitions and independent proofs of similarity invariance for trace and the matrix minimal polynomial in `Matrix Centralizers and Similarity`. Checked Artin and Lang, then removed all three temporary page renders and confirmed their absence.
+
 ### 2026-12-21 (Weekly Review Deck 2026-12-14 to 12-20)
 
 - Added: `Attachments/daily-exercise-weekly-review-2026-12-14-to-12-20.tex/.pdf` — an 86-page self-contained 16:9 Beamer deck covering all 42 unique exercises from the seven daily lists of 2026-12-14 to 12-20 (Random Review 21: LA157, LA78, R34, LA137, LA100, LA110, LA146, R33, LA122, LA135, LA186, LA150, LA152, G106, LA127, G156, LA185, G184, LA96, LA189, LA76; Systematic Progress 21: Rep17, Rep18, Rep19, Rep20, Rep21, Rep22, Rep26, Rep27, Rep28, Rep29, Rep30, Rep31, Rep32, Rep33, Rep34, Rep35, LA292, Rep36, Rep37, Rep38, Rep39). Every exercise gets its exact printed English statement with printed/PDF locators, a one-line strategy, a step-by-step derivation with displayed intermediate equations, and a concrete verification or counterexample; plus cover, seven-day overview, two 21-row quick-reference tables, five method cards, a three-page pitfall/source-audit section, a ten-question self-test, and per-exercise PDF bookmarks (86 pages; 8 top-level and 77 level-2 bookmarks, 85 total). Rep17 and Rep19 carry inline TikZ sketches; no external image asset is needed, so the `.tex` rebuilds on its own.

@@ -242,11 +242,11 @@ Indeed, writing $v=\sum_j x'_jv'_j$ and taking old coordinates gives $[v]_\mathc
 
 Similar matrices share:
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinant]]
-- Trace[[trace]]
-- Characteristic polynomial
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity#Trace|Trace]]
+- [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors#Characteristic Polynomial|Characteristic polynomial]]
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues]]
 - [[04 - Linear Algebra and Modules/Concepts/Rank and Nullity|Rank]]
-- Minimal polynomial
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity#Minimal Polynomial|Minimal polynomial]]
 
 ## Examples
 
