@@ -48,9 +48,13 @@ created: 2026-10-28
 
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[08 - Arithmetic Geometry/Concepts/Divisors and Riemann-Roch on Compact Curves|Divisors and Riemann-Roch on Compact Curves]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
 
 ## Related Exercises
 - [[03 - Field Theory/Exercises/Exercise F61 - Automorphisms of the Rational Function Field|F61]] — A meromorphic generator of degree one forces a compact curve to have genus zero.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG71 - Riemann Hurwitz and the Modular Genus Formula|AG71]] — Riemann–Hurwitz gives the genus of a modular cover and rules out degree-one maps to the sphere in positive genus.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG66 - Zeros Poles and Residues of Elliptic Functions|AG66]] — The double pole of the Weierstrass function realizes degree two on a torus, where degree one is impossible.
+- [[02 - Ring Theory/Exercises/Exercise R445 - Quadratic Function Fields and Even Valuations|R445]] — On a genus-one curve a function with one double pole cannot be a square, since a square root would give a degree-one map to the sphere.
 
 ## Notes
 

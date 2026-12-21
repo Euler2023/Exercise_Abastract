@@ -92,9 +92,15 @@ created: 2026-10-28
 
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
 
 ## Related Exercises
 - [[08 - Arithmetic Geometry/Exercises/Exercise AG14 - Computing Branch Points and Monodromy|AG14]] — The three cycle types contribute $4+3+3=10$ to ramification in a degree-six map of spheres.
+- [[01 - Group Theory/Exercises/Exercise G358 - Degree of a Modular Curve Projection|G358]] — Compute the generic degree of the projection before counting the exceptional fibres in Riemann–Hurwitz.
+- [[01 - Group Theory/Exercises/Exercise G359 - Equal Ramification in a Normal Modular Cover|G359]] — In a normal cover a common local index determines the number of points above each branch value.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG72 - Cusps and Genus of X1 at Prime Level|AG72]] — The genus calculation for $X_1(p)$ uses the contributions of the elliptic fibres and the cusps.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG73 - Genus of the Principal Prime Level Curve|AG73]] — At principal prime level the common cusp width turns the degree into a cusp count for the genus formula.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG92 - Degree One Meromorphic Functions and Genus|AG92]] — Riemann–Hurwitz gives the genus of a modular cover and rules out degree-one maps to the sphere in positive genus.
 
 ## Notes
 

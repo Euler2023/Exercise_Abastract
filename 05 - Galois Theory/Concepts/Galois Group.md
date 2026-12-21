@@ -17,7 +17,9 @@ status: not-started
 
 > [!info] Definition (Galois Group)
 > Let $K/F$ be a [[03 - Field Theory/Concepts/Field Extensions|field extension]]. The **Galois group** of $K$ over $F$ is:
-> $$\text{Gal}(K/F) = \text{Aut}_F(K) = \{\sigma: K \to K : \sigma \text{ is an automorphism with } \sigma|_F = \text{id}_F\}$$
+> $$
+> \text{Gal}(K/F) = \text{Aut}_F(K) = \{\sigma: K \to K : \sigma \text{ is an automorphism with } \sigma|_F = \text{id}_F\}
+> $$
 >
 > These are automorphisms of $K$ that fix $F$ pointwise.
 
@@ -31,7 +33,9 @@ status: not-started
 
 > [!tip] For Finite Extensions
 > If $K/F$ is a finite extension:
-> $$|\text{Gal}(K/F)| \leq [K:F]$$
+> $$
+> |\text{Gal}(K/F)| \leq [K:F]
+> $$
 > Equality holds if and only if $K/F$ is a Galois extension.
 
 > [!info] Definition (Galois Extension)
@@ -82,7 +86,9 @@ For $K/F$ Galois:
 
 > [!info] Definition (Fixed Field)
 > For $H \leq \text{Gal}(K/F)$, the **fixed field** is:
-> $$K^H = \{\alpha \in K : \sigma(\alpha) = \alpha \text{ for all } \sigma \in H\}$$
+> $$
+> K^H = \{\alpha \in K : \sigma(\alpha) = \alpha \text{ for all } \sigma \in H\}
+> $$
 
 ## Related Concepts
 
@@ -90,6 +96,7 @@ For $K/F$ Galois:
 - [[05 - Galois Theory/Concepts/Galois Extensions|Galois Extensions]]
 - [[05 - Galois Theory/Concepts/Fundamental Theorem|Fundamental Theorem]]
 - [[03 - Field Theory/Concepts/Splitting Fields|Splitting Fields]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Infinity, Lang, and the Galois Boundary|Branch Points and Monodromy]] — The Galois group of the normal closure acts on the sheets of the original cover.
 
 ## Exercises
 

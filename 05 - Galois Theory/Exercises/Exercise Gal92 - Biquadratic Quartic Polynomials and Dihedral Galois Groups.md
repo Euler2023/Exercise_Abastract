@@ -184,10 +184,12 @@ created: 2026-09-12
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
 - [[05 - Galois Theory/Concepts/Fundamental Theorem|Fundamental Theorem of Galois Theory]]
 - [[05 - Galois Theory/Concepts/Quartic Resolvents and Galois Groups|Quartic Resolvents and Galois Groups]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]] — For $t=(x^2-1)^2$, preserving opposite pairs puts the four sheets in the dihedral group of order eight.
 
 ## Related Exercises
 
 - [[05 - Galois Theory/Exercises/Exercise Gal88 - Kummer-Type Criterion for Degree Four Cyclic Extensions|Gal88]] — Compare the cyclic quartic case with the larger dihedral splitting field.
+- [[01 - Group Theory/Exercises/Exercise G208 - Adjacent Transpositions Generate the Symmetric Group|G208]] — The adjacent-transposition criterion explains why preserving opposite pairs prevents the quartic group from being $S_4$.
 
 ## Notes
 

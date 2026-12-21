@@ -75,9 +75,11 @@ created: 2026-10-28
 
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
 
 ## Related Exercises
 - [[03 - Field Theory/Exercises/Exercise F95 - Differentials of Rational Functions and the Logarithmic Differential|F95]] — In a cusp coordinate the logarithmic differential of a simple pole has residue $-1$.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG76 - Descending Differentials through Local Power and Cusp Maps|AG76]] — The same power and exponential coordinates determine both descent and the order of a differential.
 
 ## Notes
 

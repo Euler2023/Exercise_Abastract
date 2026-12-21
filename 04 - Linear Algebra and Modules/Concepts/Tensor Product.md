@@ -94,6 +94,7 @@ For commutative rings, a flat module is **faithfully flat** when tensoring with 
 
 - [[04 - Linear Algebra and Modules/Concepts/Module Definition|Module Definition]]
 - [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct Sum]]
+- [[04 - Linear Algebra and Modules/Concepts/Arithmetic Tensor Geometry#Definition|Arithmetic Tensor Geometry]] groups the indices at each point into a single tensor factor and compares the resulting array at different primes.
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor|Hom Functor]]
 - [[04 - Linear Algebra and Modules/Concepts/Exact Sequences|Exact Sequences]]
 - [[03 - Field Theory/Concepts/Algebraic Extensions|Field Extensions]] (extension of scalars)

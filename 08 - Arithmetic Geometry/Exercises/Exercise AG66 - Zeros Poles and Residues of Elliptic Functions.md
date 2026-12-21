@@ -115,6 +115,13 @@ created: 2026-10-24
 
 - [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
 - [[08 - Arithmetic Geometry/Concepts/Weierstrass Elliptic Functions|Weierstrass Elliptic Functions]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG92 - Degree One Meromorphic Functions and Genus|AG92]] — The double pole of the Weierstrass function realizes degree two on a torus, where degree one is impossible.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG68 - Square and Hexagonal Weierstrass Lattices|AG68]] — The degree-two pole divisor of $\wp$ determines the total multiplicity of its zeros on each special torus.
 
 ## Notes
 

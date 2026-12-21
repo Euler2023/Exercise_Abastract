@@ -169,6 +169,8 @@ Use Artin for integer computations and Lang when the coefficient ring is, for ex
 - [[03 - Field Theory/Concepts/Minimal Polynomials|Minimal Polynomials]]
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
 - [[03 - Field Theory/Concepts/Function Fields|Function Fields]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#The Local Cycle Criterion|Branch Points and Monodromy]] — An irreducible polynomial can have a repeated fibre root without an exchange of sheets.
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#Ring-Chapter Results Used for Riemann Surfaces|Riemann Surfaces]] — Primitive divisibility over $\mathbb C[t]$ gives a finite intersection argument for plane curves.
 
 ## Exercises
 

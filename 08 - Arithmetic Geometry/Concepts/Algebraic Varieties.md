@@ -114,6 +114,7 @@ In arithmetic geometry, the base field matters critically:
 - [[02 - Ring Theory/Concepts/Hilbert Nullstellensatz|Hilbert Nullstellensatz]]
 - [[03 - Field Theory/Concepts/Function Fields|Function Fields]]
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Definition|Branch Points and Monodromy]] — Ramification belongs to the projection on the normalized curve.
 
 ## Exercises
 

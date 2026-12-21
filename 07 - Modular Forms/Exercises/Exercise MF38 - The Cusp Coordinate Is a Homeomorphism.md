@@ -109,6 +109,7 @@ created: 2026-10-28
 
 ## Related Exercises
 - [[08 - Arithmetic Geometry/Exercises/Exercise AG25 - Discrete Valuations of Meromorphic Function Fields|AG25]] — A local parameter at the added cusp defines a valuation on functions meromorphic there.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG76 - Descending Differentials through Local Power and Cusp Maps|AG76]] — The exponential chart turns translation invariance into a Laurent expansion at the cusp.
 
 ## Notes
 

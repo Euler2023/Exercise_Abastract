@@ -127,6 +127,7 @@ created: 2026-10-24
 - [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 - [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 
 ## Related Exercises
 
@@ -135,6 +136,7 @@ created: 2026-10-24
 - [[01 - Group Theory/Exercises/Exercise G149 - Symmetries of the Equilateral Triangular Lattice|G149]] — The triangular lattice rotation acts on both the Weierstrass function and its half-period values.
 - [[02 - Ring Theory/Exercises/Exercise R213 - The Gaussian Integers Form a Principal Ring|R213]] — The Gaussian unit $i$ preserves the square lattice and acts on its Weierstrass function.
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA348 - Real Matrices That Stabilize a Lattice|LA348]] — The square and hexagonal lattices realize the exceptional complex-linear symmetries.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG69 - Special Cubics from Square and Hexagonal Lattices|AG69]] — The special lattice invariants determine the changes of variables to the two cubic models.
 
 ## Notes
 

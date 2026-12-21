@@ -53,6 +53,8 @@ A parameter $\tau$ records a lattice shape. Integral basis changes produce isomo
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 - [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
 - [[07 - Modular Forms/Concepts/Modular Functions|Modular Functions]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#The degree-six map from the lambda-line to the j-line|Branch Points and Monodromy]] — Forgetting level two gives six sheets with three branch values.
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#How a modular curve acquires its charts|Riemann Surfaces]] — Rotation and translation quotients give different local charts.
 
 ## Source and Proof Status
 

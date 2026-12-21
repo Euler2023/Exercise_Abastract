@@ -17,7 +17,9 @@ status: not-started
 
 > [!info] Definition (Degree)
 > The **degree** of a field extension $E/F$, denoted $[E:F]$, is the dimension of $E$ as a vector space over $F$:
-> $$[E:F] = \dim_F(E)$$
+> $$
+> [E:F] = \dim_F(E)
+> $$
 
 > [!info] Definition (Finite Extension)
 > An extension $E/F$ is **finite** if $[E:F] < \infty$.
@@ -33,7 +35,9 @@ status: not-started
 
 > [!abstract] Tower Law (Multiplicativity of Degrees)
 > If $F \subseteq K \subseteq E$ are fields, then:
-> $$[E:F] = [E:K] \cdot [K:F]$$
+> $$
+> [E:F] = [E:K] \cdot [K:F]
+> $$
 > (with the convention that $\infty \cdot n = \infty$ for $n \geq 1$)
 
 > [!tip] Proof Idea
@@ -75,7 +79,9 @@ status: not-started
 
 > [!abstract] Simple Extension Degree
 > For algebraic $\alpha$ over $F$:
-> $$[F(\alpha):F] = \deg(\text{min}_F(\alpha))$$
+> $$
+> [F(\alpha):F] = \deg(\text{min}_F(\alpha))
+> $$
 
 > [!abstract] Finite = Algebraic for Simple Extensions
 > $[F(\alpha):F] < \infty$ if and only if $\alpha$ is algebraic over $F$.
@@ -86,6 +92,7 @@ status: not-started
 - [[03 - Field Theory/Concepts/Minimal Polynomials|Minimal Polynomials]]
 - [[03 - Field Theory/Concepts/Algebraic Extensions|Algebraic Extensions]]
 - [[Vector Spaces]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#From a meromorphic function to a finite extension|Riemann Surfaces]] — The degree of a meromorphic map equals the degree of the corresponding function field extension.
 
 ## Exercises
 

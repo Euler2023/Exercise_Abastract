@@ -63,6 +63,7 @@ If $S$ is algebraically independent over $k$ and $K$ is algebraic over $k(T)$, t
 - [[03 - Field Theory/Concepts/Algebraic Extensions|Algebraic Extensions]]
 - [[03 - Field Theory/Concepts/Separable Extensions|Separable Extensions]]
 - [[03 - Field Theory/Concepts/Purely Inseparable Extensions|Purely Inseparable Extensions]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#Smooth projective models and the direction of maps|Riemann Surfaces]] — The meromorphic field of a compact connected surface has transcendence degree one over $\mathbb C$.
 
 ## Exercises
 

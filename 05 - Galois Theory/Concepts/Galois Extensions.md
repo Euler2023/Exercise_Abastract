@@ -22,7 +22,9 @@ status: not-started
 
 > [!info] Equivalent Characterization
 > A finite extension $E/F$ is Galois if and only if:
-> $$|\text{Aut}_F(E)| = [E:F]$$
+> $$
+> |\text{Aut}_F(E)| = [E:F]
+> $$
 > where $\text{Aut}_F(E)$ denotes the group of $F$-automorphisms of $E$.
 
 ## Key Properties
@@ -93,6 +95,7 @@ status: not-started
 - [[03 - Field Theory/Concepts/Normal Extensions|Normal Extensions]]
 - [[03 - Field Theory/Concepts/Separable Extensions|Separable Extensions]]
 - [[05 - Galois Theory/Concepts/Fundamental Theorem|Fundamental Theorem of Galois Theory]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Infinity, Lang, and the Galois Boundary|Branch Points and Monodromy]] — Regular complex covers correspond to Galois extensions of function fields. A nonregular cover instead gives a coset action of its normal closure group.
 
 ## Exercises
 

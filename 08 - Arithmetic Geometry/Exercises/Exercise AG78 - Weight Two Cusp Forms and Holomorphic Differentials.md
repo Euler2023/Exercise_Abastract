@@ -63,6 +63,12 @@ created: 2026-10-28
 - [[08 - Arithmetic Geometry/Concepts/Divisors and Riemann-Roch on Compact Curves|Divisors and Riemann-Roch on Compact Curves]]
 - [[07 - Modular Forms/Concepts/Cusp Forms|Cusp Forms]]
 - [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG76 - Descending Differentials through Local Power and Cusp Maps|AG76]] — Specializing the local descent calculation to weight two identifies the cusp condition with holomorphy.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG81 - Holomorphic Differentials and a Canonical Riemann Roch Space|AG81]] — Dividing a holomorphic differential by a fixed meromorphic one realizes the space of weight-two cusp forms as a canonical Riemann–Roch space.
 
 ## Notes
 

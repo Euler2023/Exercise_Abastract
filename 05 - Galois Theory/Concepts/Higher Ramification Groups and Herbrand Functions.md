@@ -45,6 +45,7 @@ For $L=\mathbb Q_p(\zeta_{p^n})$, a nonidentity $\sigma_a:\zeta\mapsto\zeta^a$ h
 
 - [[05 - Galois Theory/Concepts/Decomposition and Inertia Groups|Decomposition and Inertia Groups]]
 - [[08 - Arithmetic Geometry/Concepts/Valuations and Places|Valuations and Places]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Ramification and the different in positive characteristic|Branch Points and Monodromy]] — Translations in the Artin–Schreier cover $t=x^p-x$ fix the point over infinity and have lower break one.
 
 ## Exercises
 

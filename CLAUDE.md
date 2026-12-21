@@ -94,17 +94,23 @@ exercise_abstract/
 
 #### Concept Files
 - Location: `[Topic]/Concepts/`
+- Follow `Templates/Concept Template.md` and `AGENTS.md` §§5–6. The frontmatter below shows the defaults for a new page. Preserve existing aliases, creation dates and study statuses when revising a page. Update source fields to reflect actual verification.
 - Required frontmatter:
   ```yaml
-  title: [Concept Name]
-  topic: [topic-name]
+  title: "Concept Name"
+  topic: topic-name
   tags:
     - concept
     - definition
-    - [topic-tag]
+    - topic-name
   created: YYYY-MM-DD
+  source:
+  source_status: unverified
+  status: not-started
   ```
-- Required sections: Definition (callout), Key Properties, Examples, Related Concepts
+- Keep the template's eight core sections in order for new pages and substantive rewrites. Use the optional long form in `Riemann Surfaces` and `Branch Points and Monodromy` when helpful. Start with a calculation, show where it fails and introduce more general methods by mathematical question.
+- Under `Theorems`, give each main result a `> [!abstract]` statement with its hypotheses and conclusion. Preserve the textbook item type, original number, author, chapter and section. Cite printed and PDF pages nearby. Identify unnumbered results, independent deductions and exercises explicitly. Keep proofs or proof limits, examples and counterexamples with the result.
+- Link existing definitions in context. Show companion page names in `Related Concepts` and check the return links. Keep `Exercises` as the template's Dataview query. Summarize sources and proof status at the end.
 
 #### Hub Files
 - One per topic folder: `[Topic] Hub.md`
@@ -197,11 +203,11 @@ Canvas files use JSON format. When creating:
 
 ### New Concept Checklist
 - [ ] Correct folder location
-- [ ] Proper frontmatter
-- [ ] Definition in `> [!info]` callout
-- [ ] Examples in `> [!example]` callouts
-- [ ] Related concepts linked
-- [ ] Hub file updated and relevant concept backlinks checked
+- [ ] Frontmatter and core sections match the Concept Template, with no empty scaffolding
+- [ ] Definition in a `> [!info]` callout and a worked example in a callout, subsection or table
+- [ ] Original item labels, page locators, hypotheses and proof status verified against the rendered edition
+- [ ] Local and incoming heading links resolve, named companion pages link back, and the Dataview query matches exercise outlinks
+- [ ] Hub includes the concept
 - [ ] **`CHANGELOG.md` updated; README's latest three entries synchronized**
 
 ### Daily List / Review Deck Checklist

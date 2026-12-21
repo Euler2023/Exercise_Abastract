@@ -60,6 +60,11 @@ created: 2026-10-28
 - [[08 - Arithmetic Geometry/Concepts/Divisors and Riemann-Roch on Compact Curves|Divisors and Riemann-Roch on Compact Curves]]
 - [[08 - Arithmetic Geometry/Concepts/Jacobians and Functorial Maps|Jacobians and Functorial Maps]]
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG125 - Pushforward and Pullback on Divisor Groups|AG125]] — Pullback counts each point with its ramification index before pushforward sums the fibre.
 
 ## Notes
 

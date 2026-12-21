@@ -61,6 +61,13 @@ created: 2026-10-28
 
 - [[08 - Arithmetic Geometry/Concepts/Elliptic Curves Arithmetic|Elliptic Curves Arithmetic]]
 - [[08 - Arithmetic Geometry/Concepts/Algebraic Varieties|Algebraic Varieties]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG11 - Branch Points and Gluing Data|AG11]] — The normalization separates the two points that the plane projection makes coincide in part (h) of AG11.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG23 - Local Uniformization at a Rational Place|AG23]] — Dividing by a local parameter can separate two branches that meet in the original plane coordinates.
 
 ## Notes
 

@@ -82,7 +82,9 @@ status: not-started
 
 > [!abstract] Separable Degree
 > For a finite extension $E/F$:
-> $$[E:F]_s = |\text{Hom}_F(E, \overline{F})| \leq [E:F]$$
+> $$
+> [E:F]_s = |\text{Hom}_F(E, \overline{F})| \leq [E:F]
+> $$
 > with equality iff $E/F$ is separable.
 
 ## Separable Closure
@@ -99,6 +101,8 @@ status: not-started
 - [[03 - Field Theory/Concepts/Normal Extensions|Normal Extensions]]
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Ramification and the different in positive characteristic|Branch Points and Monodromy]] — The separable map $t=x^p-x$ has wild ramification at infinity in characteristic $p$.
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#Why one equation suffices|Riemann Surfaces]] — Separability supplies distinct conjugate functions on the generic fibre.
 
 ## Exercises
 

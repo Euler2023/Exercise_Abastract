@@ -39,7 +39,7 @@ created: 2026-09-12
 ## Hints
 
 > [!hint]- Weak Hint
-> Work in reverse order: start with the smallest subgroup $H_2$, then move to $H_1$, and finally to $G$, using Artin's theorem $[K : K^H] = |H|$ and Lüroth's theorem $[k(X) : k(u)] = \deg(u)$.
+> Start with $H_2$, then pass to $H_1$ and finally to $G$. For each subgroup $H$, compare Artin's fixed-field degree $[K:K^H]=|H|$ with $[k(X):k(u)]=\deg u$ for the proposed invariant $u$. Use the [[03 - Field Theory/Concepts/Function Fields#Rational-Function Degree and Automorphisms|rational-function degree formula]] of Exercise 35(a) after cancellation.
 
 > [!hint]- Moderate Hint
 > - For (a), identify $G$ with $\operatorname{PGL}_2(\mathbb{F}_q) = \operatorname{GL}_2(\mathbb{F}_q) / \mathbb{F}_q^\times$ and compute the orders.
@@ -201,13 +201,14 @@ created: 2026-09-12
 > $$
 > [k(X) : K^G] = |G| = q^3 - q.
 > $$
-> Since $k(Y) \subseteq K^G$ and both have degree $q^3 - q$ over $k(X)$, we conclude:
+> Since $k(Y)\subseteq K^G$ and $[K:k(Y)]=[K:K^G]=q^3-q$, the tower law gives $[K^G:k(Y)]=1$. Hence
 > $$
 > K^G = k(Y).
 > $$
 
 ## Related Concepts
 
+- [[03 - Field Theory/Concepts/Function Fields|Function Fields]]
 - [[05 - Galois Theory/Concepts/Finite Fields Galois|Galois Theory of Finite Fields]]
 - [[05 - Galois Theory/Concepts/Fixed Fields|Fixed Fields]]
 - [[05 - Galois Theory/Concepts/Automorphisms|Automorphisms]]
@@ -228,5 +229,5 @@ created: 2026-09-12
 >
 > In the complex modular problem the group acting on those lines is $\mathrm{PSL}_2(\mathbb F_p)$. The preimage of the line stabilizer under reduction from $\mathrm{SL}_2(\mathbb Z)$ is the [[07 - Modular Forms/Concepts/Congruence Subgroups|congruence subgroup]] $\Gamma_0(p)$ for the line spanned by the first basis vector [Diamond–Shurman, S7, §7.5, printed pp. 284–285, PDF pp. 297–298]. For odd $p$ this projective group has index two in the $\mathrm{PGL}_2(\mathbb F_p)$ of part (a), by determinant modulo squares. The line count transfers to characteristic zero. The explicit invariant $Y$ in (b) belongs to the finite-field problem.
 
-- The fixed field $k(Y)$ is rational, which is a particular manifestation of Lüroth's theorem.
+- [[03 - Field Theory/Concepts/Function Fields#Does every intermediate field have one generator?|Lüroth's theorem]] guarantees that $K^G$ is rational. The degree comparison proves that the specified $Y$ generates it.
 - The polynomials $X^q - X$ and $X^{q^2} - X$ play a fundamental role in the theory of Drinfeld modules and Carlitz modules, where $Y$ appears as a modular invariant (analogous to the $j$-invariant for elliptic curves).

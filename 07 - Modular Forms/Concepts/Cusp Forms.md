@@ -114,6 +114,7 @@ This makes $S_k$ a finite-dimensional Hilbert space.
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 - [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
 - [[07 - Modular Forms/Concepts/L-functions|L-functions]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#Why weight two gives holomorphic differentials|Riemann Surfaces]] — The constant Fourier coefficient detects the possible pole of a weight-two differential at a cusp.
 
 ## Exercises
 

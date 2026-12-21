@@ -80,6 +80,11 @@ created: 2026-10-28
 
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[08 - Arithmetic Geometry/Concepts/Jacobians and Functorial Maps|Jacobians and Functorial Maps]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG95 - Norms and Orders at Branch Points|AG95]] — Over a branch value the same local inverse sheets enter the norm of a function and the trace of a differential.
 
 ## Notes
 

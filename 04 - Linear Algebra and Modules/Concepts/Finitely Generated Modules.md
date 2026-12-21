@@ -112,6 +112,7 @@ is an isomorphism when $M$ is finitely presented. Finite generation alone guaran
 - [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Noetherian Modules|Noetherian Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Torsion Modules|Torsion Modules]]
+- [[04 - Linear Algebra and Modules/Concepts/Arithmetic Tensor Geometry#How many scales recover the Smith factors?|Arithmetic Tensor Geometry]] recovers the invariant factors of an integer presentation matrix from scaled local values.
 - [[04 - Linear Algebra and Modules/Concepts/Direct and Inverse Limits|Direct and Inverse Limits]]
 - [[02 - Ring Theory/Concepts/Principal Ideal Domains|Principal Ideal Domains]]
 

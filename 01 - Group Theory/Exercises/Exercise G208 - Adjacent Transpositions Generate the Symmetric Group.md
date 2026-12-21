@@ -57,6 +57,11 @@ created: 2026-08-27
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Symmetric Groups|Symmetric Groups]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]] — A four-cycle paired with a transposition of adjacent letters generates $S_4$. Swapping opposite letters gives a smaller monodromy group.
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal92 - Biquadratic Quartic Polynomials and Dihedral Galois Groups|Gal92]] — Compare $(1234)$ paired with $(12)$ or $(13)$. Only the second choice preserves the opposite pairs in Lang's quartic.
 
 ## Notes
 

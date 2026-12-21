@@ -264,6 +264,7 @@ These relations provide a compact way to calculate the complete multiplication t
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension#Standard Coordinate Basis|Standard Coordinate Basis]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups#Orthogonal Matrices|Orthogonal Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Definition|Branch Points and Monodromy]] — Each point over a branch value contributes one cycle whose length is its local degree.
 
 ## Exercises
 

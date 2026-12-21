@@ -67,12 +67,22 @@ Even when a note contains a full solution, keep its learning status as `not-star
 ## 5. Concept Notes
 
 - Add only concepts that are genuinely required by the active exercises and are not already present. Search aliases and existing content before creating a note.
-- When reviewing a concept page, check every substantive section, including lists of invariants and canonical forms. Link specific terms to the existing definition or relevant heading. Check the reverse route and add a contextual return link where useful. Verify the target heading as well as the filename.
 - Store concept notes in the existing `Concepts/` directory of the selected topic. Do not create textbook-specific subfolders.
-- Include at least a definition, intuition or explanation, key properties, examples, related concepts, related exercises, and source/proof status.
-- Link concepts and exercises in both directions: exercises link explicitly to their prerequisite concepts, and every new concept note's `Exercises` section must use a Dataview query to list exercise notes whose `file.outlinks` contain `this.file.link`. Do not maintain a manual exercise list in a concept note.
+- For a new concept or a substantive rewrite, follow `Templates/Concept Template.md`. Keep the eight core sections in order — `Definition`, `Intuition`, `Key Properties`, `Examples`, `Theorems`, `Related Concepts`, `Exercises`, `Source and Proof Status`. Retain useful additional material such as source warnings. Remove template prompts and empty scaffolding. Keep focused edits local.
+- Preserve aliases, creation date and study status. New pages start at `status: not-started`. Set `source` and `source_status` according to the material actually checked. Keep `source_status: unverified` if no source was verified.
+- When reviewing a concept page, check every substantive section, including theorem statements, lists of invariants and canonical forms. Link a term at its first substantive use to the existing definition or relevant heading. Give closely related pages contextual links in both directions. In `Related Concepts`, show the recognizable page name even when inline links use descriptive aliases.
+- Exercises link explicitly to their prerequisite concepts. Keep the reverse list in `Exercises` dynamic with Dataview's `FROM #exercise` and `WHERE contains(file.outlinks, this.file.link)`. Discuss a particular exercise in context when helpful. Do not build a manual exercise catalogue.
 - Add new concepts to the appropriate location in the target topic hub.
 - Explicitly distinguish notation for cross-disciplinary objects, such as Artin's noncompact real symplectic group `SP_{2n}(\mathbb R)` and the compact Lie group `Sp(n)`.
+
+### Developing a longer concept note
+
+Use [Riemann Surfaces](08%20-%20Arithmetic%20Geometry/Concepts/Riemann%20Surfaces.md) and [Branch Points and Monodromy](08%20-%20Arithmetic%20Geometry/Concepts/Branch%20Points%20and%20Monodromy.md) as worked models. The extended structure is optional. Keep its template guidance in English HTML comments without extra prompts or empty headings.
+
+1. Start with a concrete question and a computable example. Retain useful elementary treatments such as Artin's. If readers may start from different data, add a short guide linking to the relevant headings.
+2. Organize the exposition by mathematical question. Change one hypothesis or compare two examples with the same apparent data. Identify exactly which step fails and introduce the more general method where it is needed. Draw on other books when they supply that step.
+3. Under `Theorems`, a question heading still needs a self-contained statement for each main result. Use a `> [!abstract]` callout with the original label (§6), hypotheses, notation and conclusion. Follow it with the proof or an explicit proof-status note. Keep the calculation, contrasting case and remaining limitation together. A worked example may use a subsection or table.
+4. Return to the starting example and check the answer independently where feasible. In the two models, a repeated root leads to two separate questions — how many points lie above it and how a loop permutes the sheets. Link to the companion argument where it answers the second question. Summarize sources and proof boundaries at the end.
 
 ## 6. Textbooks and Mathematical Sources
 
@@ -80,6 +90,9 @@ Even when a note contains a full solution, keep its learning status as `not-star
 - Exact exercises, definitions, formulas, theorems, figures, and page citations must be checked against a bounded slice of the original PDF. OCR is a search aid, not an authoritative source. Use TeX Live's `pdftoppm` utility (e.g. `pdftoppm -png -r 200 -f <first> -l <last> <pdf> <scratch_prefix>`) to render high-resolution single-page PNG images in memory or in the scratch directory, and inspect them directly in the image viewer to calibrate all mathematical symbols, formulas, subscripts, and line breaks before drafting notes. Never substitute web searches or unverified guesses for rendered page images.
 - Record both the printed page and the physical PDF page, for example:
   `[S1, Ch. 9, §9.1, printed p. 283, PDF p. 295]`.
+- For a cited result, verify the item's own heading in the rendered edition. Preserve its type, number and subpart, including chapter or appendix and section where numbering restarts. A concept callout can read `> [!abstract] Corollary 6.3 (Lang, XII §6) — Degree formula for places`. Put the source ID and printed/PDF pages with the statement. Hartshorne I §6, Theorem 6.9 and II §6, Proposition 6.9 are different results.
+- Mark an unnumbered result as such and cite the section and pages. A nearby theorem, equation or figure number belongs only to its own item. Keep examples and exercises under their printed labels. State an independent consequence as an unnumbered proposition or corollary, name the inputs and label the derivation.
+- Check whether the claim comes from the statement, proof, following discussion or an assigned exercise. When combining books, separate each source's hypotheses and conclusion from any specialization, strengthening or independently supplied step. Distinguish a full proof, proof sketch, omitted proof and external reference both locally and in the closing summary.
 - Distinguish clearly among:
   - statements or proofs contained in the source;
   - independently derived solutions in this vault;
@@ -197,6 +210,8 @@ Before delivery, verify at least:
 - section order, nonempty Approach and Proof inside the solution callout, no placeholders or unquoted proof lines, and separate annotated exercise links where applicable.
 - for template repairs, compare problem statements, proof content, source metadata and study statuses before and after. Report substantive corrections separately from formatting work.
 - all path-qualified Wikilinks resolve;
+- for concept rewrites, compare incoming heading links before and after. Preserve referenced headings or update all callers. Check local navigation, outgoing paths and headings, visible companion names, reciprocal links and the Dataview query against actual exercise outlinks. Distinguish static checks from an Obsidian preview.
+- for concept results, check the callout label and nearby locator against the cited item. Verify that hypotheses, proof scope and any source issues agree with the closing summary.
 - no obsolete paths, old numbers, or pre-move files remain;
 - display-math delimiters such as `$$` are balanced;
 - all formulas use Obsidian `$...$` or `$$...$$` delimiters, with no LaTeX document delimiters `\(...\)` or `\[...\]` remaining;

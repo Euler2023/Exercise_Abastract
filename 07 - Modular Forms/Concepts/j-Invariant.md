@@ -144,6 +144,7 @@ Examples:
 - [[06 - Representation Theory/Concepts/Monster Group|Monster Group]]
 - [[08 - Arithmetic Geometry/Concepts/Elliptic Curves Arithmetic|Elliptic Curves Arithmetic]]
 - [[05 - Galois Theory/Concepts/Fixed Fields|Fixed Fields]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#The degree-six map from the lambda-line to the j-line|Branch Points and Monodromy]] — Factoring $j$ and $j-1728$ gives the branch cycles of the Legendre map.
 
 ## Exercises
 

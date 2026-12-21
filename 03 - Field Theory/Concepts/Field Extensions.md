@@ -24,11 +24,13 @@ status: not-started
 ## Vector Space Structure
 
 > [!tip] Key Observation
-> If $K/F$ is a field extension, then $K$ is a [[Vector Spaces]] over $F$.
+> If $K/F$ is a field extension, then $K$ is a [[04 - Linear Algebra and Modules/Concepts/Vector Spaces|vector space]] over $F$.
 
 > [!info] Definition (Degree)
 > The **degree** of $K/F$, written $[K:F]$, is the dimension of $K$ as an $F$-vector space:
-> $$[K:F] = \dim_F K$$
+> $$
+> [K:F] = \dim_F K
+> $$
 
 | Degree | Name |
 |--------|------|
@@ -42,17 +44,23 @@ status: not-started
 >
 > If $K=F(\alpha)$, then $\alpha$ is a [[03 - Field Theory/Concepts/Primitive Elements|primitive element for $K/F$]].
 >
-> $$F(\alpha) = \bigcap \{L : F \subseteq L \subseteq K, \alpha \in L, L \text{ is a field}\}$$
+> $$
+> F(\alpha) = \bigcap \{L : F \subseteq L \subseteq K, \alpha \in L, L \text{ is a field}\}
+> $$
 
 > [!info] Adjunction of Multiple Elements
 > For $S \subseteq K$:
-> $$F(S) = F(\alpha_1, \alpha_2, \ldots) = \text{smallest subfield containing } F \cup S$$
+> $$
+> F(S) = F(\alpha_1, \alpha_2, \ldots) = \text{smallest subfield containing } F \cup S
+> $$
 
 ## Tower Law
 
 > [!abstract] Tower Law
 > If $F \subseteq K \subseteq L$ are fields, then:
-> $$[L:F] = [L:K] \cdot [K:F]$$
+> $$
+> [L:F] = [L:K] \cdot [K:F]
+> $$
 > (with the convention that $\infty \cdot n = n \cdot \infty = \infty \cdot \infty = \infty$)
 
 **Proof sketch:** If $\{u_i\}$ is a basis for $K/F$ and $\{v_j\}$ is a basis for $L/K$, then $\{u_i v_j\}$ is a basis for $L/F$.
@@ -84,7 +92,7 @@ status: not-started
 - [[03 - Field Theory/Concepts/Algebraic and Transcendental Elements|Algebraic and Transcendental Elements]]
 - [[03 - Field Theory/Concepts/Degree of Extension|Degree of Extension]]
 - [[03 - Field Theory/Concepts/Splitting Fields|Splitting Fields]]
-
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Infinity, Lang, and the Galois Boundary|Branch Points and Monodromy]] — The monodromy of a connected cover acts on the embeddings of its function field.
 
 ## Exercises
 

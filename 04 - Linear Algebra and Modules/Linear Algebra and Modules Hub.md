@@ -84,6 +84,7 @@ This section covers linear algebra (vector spaces over fields) and its generaliz
 ### Local and Global Arithmetic Tools
 
 - [[04 - Linear Algebra and Modules/Concepts/Metrized Modules and Determinant Metrics|Metrized Modules and Determinant Metrics]]
+- [[04 - Linear Algebra and Modules/Concepts/Arithmetic Tensor Geometry|Arithmetic Tensor Geometry]]
 
 
 ## Module Theory

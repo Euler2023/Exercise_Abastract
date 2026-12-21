@@ -67,6 +67,7 @@ Multiplying a radicand by a square does not change the generated quadratic field
 - [[05 - Galois Theory/Concepts/Composita and Restriction Maps|Composita and Restriction Maps]]
 - [[05 - Galois Theory/Concepts/Kummer Extensions|Kummer Extensions]]
 - [[05 - Galois Theory/Concepts/Fundamental Theorem|Galois Correspondence]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Finite étale covers and inertia|Branch Points and Monodromy]] — The independent square classes of $1+u$ and $1-u$ give the splitting field of a quartic over $\mathbb C(u^2)$.
 
 ## Exercises
 

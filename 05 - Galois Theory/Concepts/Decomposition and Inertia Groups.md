@@ -96,6 +96,7 @@ The decomposition and inertia groups connect the global Galois symmetries of fie
 - [[05 - Galois Theory/Concepts/Finite Fields Galois|Finite Fields Galois]]
 - [[02 - Ring Theory/Concepts/Integral Ring Extensions and Integrally Closed Domains|Integral Ring Extensions and Integrally Closed Domains]]
 - [[02 - Ring Theory/Concepts/Dedekind Rings and Fractional Ideals|Dedekind Rings and Fractional Ideals]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Finite étale covers and inertia|Branch Points and Monodromy]] — In a complex Galois cover the point stabilizer is the cyclic inertia group.
 
 ## Exercises
 

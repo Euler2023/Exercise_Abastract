@@ -73,6 +73,12 @@ created: 2026-10-28
 
 - [[02 - Ring Theory/Concepts/Local Rings|Local Rings]]
 - [[02 - Ring Theory/Concepts/Integral Domains|Integral Domains]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG13 - Riemann Existence for Quadratic Extensions|AG13]] — The parity of local orders tests ramification in a quadratic extension, including a Weierstrass double cover of the line.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG92 - Degree One Meromorphic Functions and Genus|AG92]] — On a genus-one curve a function with one double pole cannot be a square, since a square root would give a degree-one map to the sphere.
 
 ## Notes
 

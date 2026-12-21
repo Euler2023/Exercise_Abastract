@@ -68,6 +68,7 @@ The square-zero algebra $B\oplus M$, with $(b,x)(c,y)=(bc,by+cx)$, interprets a 
 - [[02 - Ring Theory/Concepts/Quotient Rings]]
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product]]
 - [[04 - Linear Algebra and Modules/Concepts/Connections and Curvature]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Ramification and the different in positive characteristic|Branch Points and Monodromy]] — The local length of relative differentials records wild ramification.
 
 ## Exercises
 

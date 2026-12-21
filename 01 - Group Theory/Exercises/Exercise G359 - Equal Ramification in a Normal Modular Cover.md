@@ -58,9 +58,12 @@ created: 2026-10-28
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 - [[01 - Group Theory/Concepts/Cosets and Lagrange Theorem|Cosets and Lagrange Theorem]]
 - [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 
 ## Related Exercises
 - [[01 - Group Theory/Exercises/Exercise G135 - Simplicity of PSL2 over F4 and F5|G135]] — Simplicity of the level-five projective group rules out proper nontrivial normal intermediate covers.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG71 - Riemann Hurwitz and the Modular Genus Formula|AG71]] — In a normal cover a common local index determines the number of points above each branch value.
 
 ## Notes
 

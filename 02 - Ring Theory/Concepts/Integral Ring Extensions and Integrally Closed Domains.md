@@ -76,6 +76,8 @@ Integrality is the ring-theoretic generalization of algebraic field extensions. 
 - [[04 - Linear Algebra and Modules/Concepts/Noetherian Modules|Noetherian Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]
 - [[05 - Galois Theory/Concepts/Decomposition and Inertia Groups|Decomposition and Inertia Groups]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#A cusp needs a smooth parameter|Riemann Surfaces]] — Adjoining the integral parameter $s$ normalizes the cusp ring $\mathbb C[s^2,s^3]$.
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Which zeros of the discriminant are genuine branch values?|Branch Points and Monodromy]] — Passing from $A$ to its integral closure $\widetilde A$ separates branches and lowers the discriminant order by $2\operatorname{length}(\widetilde A/A)$.
 
 ## Exercises
 

@@ -94,6 +94,7 @@ The groups $\Gamma_0(N)$ are also called **Hecke congruence groups** and are fun
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 - [[01 - Group Theory/Concepts/Normal Subgroups|Normal Subgroups]]
 - [[07 - Modular Forms/Concepts/Modular Functions#Modular Functions for Subgroups|Modular functions for subgroups]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#How a modular curve acquires its charts|Riemann Surfaces]] — Effective stabilizers determine the interior and cusp coordinates of the quotient.
 
 ## Exercises
 

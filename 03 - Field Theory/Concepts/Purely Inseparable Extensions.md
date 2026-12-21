@@ -70,6 +70,8 @@ For (4), the fact that separable elements form a field is Lang's Theorems 4.4–
 - [[03 - Field Theory/Concepts/Minimal Polynomials|Minimal Polynomials]]
 - [[03 - Field Theory/Concepts/Degree of Extension|Degree of Extension]]
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Ramification and the different in positive characteristic|Branch Points and Monodromy]] — The derivative of the Frobenius map vanishes identically, so the separable Hurwitz formula does not apply.
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#Why one equation suffices|Riemann Surfaces]] — A parameter that is a $p$th power can collapse all the generic sheets in characteristic $p$.
 
 ## Exercises
 

@@ -138,6 +138,7 @@ Milne formally derives rationality from the Lefschetz trace formula and the func
 - [[08 - Arithmetic Geometry/Concepts/Zeta Functions of Varieties|Zeta Functions of Varieties]]
 - [[08 - Arithmetic Geometry/Concepts/Tate Conjecture|Tate Conjecture]]
 - [[05 - Galois Theory/Galois Theory Hub|Galois Theory]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Finite étale covers and inertia|Branch Points and Monodromy]] — Finite covers of a punctured complex curve determine the profinite completion of its topological fundamental group.
 
 ## Exercises
 

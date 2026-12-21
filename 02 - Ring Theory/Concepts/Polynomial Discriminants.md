@@ -54,6 +54,7 @@ The discriminant measures collisions among roots. It vanishes exactly when the p
 - [[02 - Ring Theory/Concepts/Symmetric Polynomials and Newton Identities|Symmetric Polynomials and Newton Identities]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Key Properties|Branch Points and Monodromy]] — A discriminant zero can signal a node with trivial local monodromy.
 
 ## Exercises
 

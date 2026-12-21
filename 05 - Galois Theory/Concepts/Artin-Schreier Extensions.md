@@ -267,6 +267,7 @@ In characteristic $p$, the polynomial $X^p-a$ has derivative zero and cannot des
 - [[03 - Field Theory/Concepts/Separable Extensions|Separable Extensions]]
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]
 - [[01 - Group Theory/Concepts/Cyclic Groups|Cyclic Groups]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Ramification and the different in positive characteristic|Branch Points and Monodromy]] — The pole of $x^p-x$ has ramification index $p$ and different exponent $2p-2$.
 
 ## Exercises
 

@@ -49,6 +49,8 @@ For $f(x,y)=y^2-x$, a point with $y\ne0$ has $f_y=2y\ne0$, so the curve is local
 - [[08 - Arithmetic Geometry/Concepts/Algebraic Varieties|Algebraic Varieties]]
 - [[08 - Arithmetic Geometry/Concepts/Affine and Projective Varieties|Affine and Projective Varieties]]
 - [[08 - Arithmetic Geometry/Concepts/Curves over Number Fields|Curves over Number Fields]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#The Local Cycle Criterion|Branch Points and Monodromy]] — Solving for the base parameter at a multiple fibre root gives a local power map.
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#Artin's Plane Models|Riemann Surfaces]] — A nonvanishing partial derivative picks a local coordinate on a smooth plane curve.
 
 ## Exercises
 

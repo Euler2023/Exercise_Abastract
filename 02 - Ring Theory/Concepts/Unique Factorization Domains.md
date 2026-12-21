@@ -98,6 +98,7 @@ Fields ⊂ Euclidean Domains ⊂ PIDs ⊂ UFDs ⊂ Integral Domains
 - [[02 - Ring Theory/Concepts/Principal Ideal Domains|Principal Ideal Domains]]
 - [[02 - Ring Theory/Concepts/Euclidean Domains|Euclidean Domains]]
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#Why only finitely many fibres have to be removed|Riemann Surfaces]] — The content of a plane equation controls vertical components when clearing denominators.
 
 ## Exercises
 

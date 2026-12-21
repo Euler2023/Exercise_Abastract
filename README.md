@@ -62,7 +62,7 @@ exercise_abstract/
 
 ### Templates
 - **Exercise Template** - Structured format with hints and solutions
-- **Concept Template** - Definitions, examples, and related concepts
+- **[Concept Template](Templates/Concept%20Template.md)** groups each result with its textbook number, proof status and examples. For longer notes organized by mathematical question, see [Riemann Surfaces](08%20-%20Arithmetic%20Geometry/Concepts/Riemann%20Surfaces.md) and [Branch Points and Monodromy](08%20-%20Arithmetic%20Geometry/Concepts/Branch%20Points%20and%20Monodromy.md).
 
 ## Plugins Used
 
@@ -94,21 +94,19 @@ Each exercise includes:
 
 [Full change history](CHANGELOG.md)
 
-### 2026-12-21 (Modular forms in Artin and Lang)
+### 2026-12-21 (Repeated roots and ramification)
 
-- Used Exercise Manager keyword and related-file searches, local BGE-M3 retrieval and a source-filtered Markdown review. Added modular applications to 86 exercises (57 Artin, 29 Lang), including F61. Linked definitions in the text and added or completed 166 reciprocal exercise pairs. Concept pages retain dynamic exercise lists.
-- Explained the elliptic invariant, discriminant normalizations, cusp and generator changes in F61. Corrected the normalization and elliptic orders in Modular Functions. Added the Legendre parameter and complex multiplication to j-Invariant.
-- Restated cited material, flagged the printed exponent in Lang IV.27(d) and clarified the source references in R156 and LA255. Completed the normal-subgroup argument in G135, corrected the denominator degree in Gal13 and repaired math formatting in four solutions and Fixed Fields.
-- Checked selected original pages, exact rational identities, group and theta counts, links, formulas and archive queries. Sources and learning statuses are unchanged, including the existing nonstandard status in LA250 and LA252. Page rendering and validation ran in memory and left no temporary files.
+- Added an expanded note to Valuations and Places comparing the behaviour of 2 in two quadratic fields with the cusp and node. Linked it from the opening guide and connected all four cases through the order of the base uniformizer.
+- Preserved the detailed proofs, source references and exercise query. Checked the new heading links and formula delimiters in memory. No temporary files were created.
 
-### 2026-12-21 (F61 and the modular function field)
+### 2026-12-21 (Valuations and places on number fields and curves)
 
-- Added a level-one application to F61 and linked MF7 and MF42. The example distinguishes the modular action on the upper half-plane from changes of the generator on the quotient and explains how the Laurent expansion fixes the coordinate.
-- Checked Artin M.6 and Diamond–Shurman §3.2 on rendered pages. The problem, proof, classification and study status are unchanged. All page checks ran in memory and left no temporary files.
+- Rebuilt Valuations and Places around the primes above 2 in two quadratic fields and the branches at a cusp and a node. Compared valuations, residue maps, completions, local degrees and product formulas using Lang, Neukirch and Hartshorne with original labels and printed/PDF locators.
+- Recorded the missing restriction on constants in Neukirch II §3, Exercise 3, the contraction in Lang XII §4 and the cross-reference in Exercise 19. Added reciprocal links with Function Fields, Riemann Surfaces and Branch Points and Monodromy. Preserved the Arithmetic Tensor Geometry link and all prior heading targets.
+- Checked the splitting table, branch orders, prime-power lifts, product identities and approximation examples. Verified links, formulas, metadata and the Dataview filter against 59 linked exercises. Rendering and checks ran in memory and left no temporary files.
 
-### 2026-12-21 (Exercise retrieval, solution templates and corrections)
+### 2026-12-21 (Arithmetic Tensor Geometry)
 
-- Documented vault-root Exercise Manager keyword, local BGE-M3 and related-file searches in AGENTS.md and CLAUDE.md. Updated the exercise template and the Artin/Lang skill with source checks, restatements of cited passages, independent proof review and annotated cross-links. The project rules also cover concept backlinks and shared DataviewJS progress.
-- Checked all 2,355 exercise notes and updated 2,337. Every collapsed solution now has an Approach and a Proof. Filled 28 missing Notes sections and organized 556 verified exercise links in 364 notes. Preserved all source fields and study statuses, including the two legacy `done` values in LA250 and LA252.
-- Completed MF11 from Sorensen and corrected specific errors found during the template pass. These include the identity convention in G102, the Sylow count in G225, the missing square in G238, the two proofs in G253, the prime over two in R175, the quartic arguments in Gal17, Gal37 and Gal42, and the roots-of-unity proof in Gal126. Repaired notation and calculations in early representation, modular-form and arithmetic-geometry exercises. Only selected solutions received a fresh mathematical and source review.
-- Tested all three search modes, validated the skill and its 15 source hashes, and checked exercise structure, links, math delimiters and selected computations. README and Index both returned 2,304/2,409. Removed the temporary strategy files and verified cleanup. Source page inspections ran in memory.
+- Added the ATG concept page under Local and Global Arithmetic Tools in Linear Algebra and Modules. Covered placed tensors, simultaneous adelic comparison and first-order loss with references to the preprint.
+- Compared two matrices with the same determinant, recovered Smith factors from exact local values and worked out two tensors on a triangle. Connected the page to R426, R469, Tensor Product, Finitely Generated Modules and Valuations and Places.
+- Checked the cited PDF pages, 3,002 exponent lists and all eight entries of the transformed group tensor. Verified links, formulas, study metadata and the exercise query. Removed the temporary source PDF and rendered pages in memory.

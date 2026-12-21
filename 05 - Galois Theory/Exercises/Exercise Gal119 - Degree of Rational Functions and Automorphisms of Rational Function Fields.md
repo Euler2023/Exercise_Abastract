@@ -189,6 +189,8 @@ created: 2026-09-12
 - [[05 - Galois Theory/Concepts/Fixed Fields|Fixed Fields]]
 - [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
 - [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 
 ## Related Exercises
 - [[03 - Field Theory/Exercises/Exercise F61 - Automorphisms of the Rational Function Field|F61]] — Compare rational map degree with the degree of the induced extension of function fields.

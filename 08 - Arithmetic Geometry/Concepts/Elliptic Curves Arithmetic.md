@@ -130,6 +130,7 @@ The finiteness of $\text{Ш}$ is a major open problem (part of BSD).
 - [[07 - Modular Forms/Concepts/Elliptic Curves and Modularity|Modularity Theorem]]
 - [[08 - Arithmetic Geometry/Concepts/Galois Representations|Galois Representations]]
 - [[07 - Modular Forms/Concepts/j-Invariant#Connection to Elliptic Curves|The j-invariant over the complex numbers]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#A double cover without branch points|Riemann Surfaces]] — A nonzero divisor class of order two gives a connected unramified double cover.
 
 ## Exercises
 

@@ -92,6 +92,7 @@ status: not-started
 - [[03 - Field Theory/Concepts/Separable Extensions|Separable Extensions]]
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Infinity, Lang, and the Galois Boundary|Branch Points and Monodromy]] — The action on the sheets of a connected cover realizes the Galois group of its normal closure.
 
 ## Exercises
 

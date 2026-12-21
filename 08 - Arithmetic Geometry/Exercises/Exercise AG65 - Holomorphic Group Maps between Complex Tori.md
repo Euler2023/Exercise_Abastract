@@ -88,6 +88,7 @@ created: 2026-10-24
 - [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
 - [[08 - Arithmetic Geometry/Concepts/Elliptic Curves Arithmetic|Elliptic Curves Arithmetic]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 
 ## Related Exercises
 - [[02 - Ring Theory/Exercises/Exercise R153 - When a Half-Shifted Lattice Is an Ideal|R153]] — Multiplying both periods by the same nonzero scalar produces an isomorphic complex torus.

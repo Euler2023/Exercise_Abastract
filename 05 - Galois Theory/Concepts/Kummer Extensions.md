@@ -7,7 +7,7 @@ tags:
   - galois-theory
   - kummer-extensions
 created: 2026-08-12
-source: "Michael Artin, Algebra, 2nd ed., Ch. 16, §16.11, printed pp. 500–502, PDF pp. 512–514"
+source: "Michael Artin, Algebra, 2nd ed., Ch. 16, §16.11, printed pp. 500–502, PDF pp. 512–514; Serge Lang, Algebra, rev. 3rd ed., Ch. VI, §6, Thm. 6.2, printed p. 289, PDF p. 304"
 source_status: partially-verified
 status: not-started
 ---
@@ -33,6 +33,12 @@ A generator $\sigma$ of the cyclic Galois group acts $F$-linearly on $K$. Becaus
 - The roots-of-unity condition is essential.
 - Composite-exponent Kummer theory classifies suitable abelian extensions using $F^\times/F^{\times m}$; that stronger theory is beyond Artin's prime-degree theorem.
 
+### Cyclic extensions of composite degree
+
+Let $m\ge2$ be invertible in $F$, let $F$ contain a primitive $m$th root of unity, and take $\alpha^m=a\in F^\times$. Then $F(\alpha)/F$ is cyclic of some degree $d\mid m$. Indeed all conjugates $\zeta\alpha$ lie in $F(\alpha)$ and the roots are distinct. Sending $\sigma$ to $\sigma(\alpha)/\alpha$ embeds the Galois group in the cyclic group $\mu_m$. Its image has order $d$, so $\alpha^d\in F$. The equation has degree $m$, but the field need not. For example adjoining $\sqrt[6]{t^2}$ over $\mathbb C(t)$ gives the cubic field $\mathbb C(\sqrt[3]{t})$.
+
+Conversely every cyclic extension of degree $m$ under these hypotheses has such a generator. Lang proves this using multiplicative Hilbert 90 [S2, VI §6, Thm. 6.2, printed p. 289, PDF p. 304]. We take $a\ne0$ because the proof uses distinct roots and division by $\alpha$. The printed converse allows $a=0$, in which case the extension is simply trivial.
+
 ## Example
 
 > [!example] Cyclic cubic
@@ -47,6 +53,7 @@ A generator $\sigma$ of the cyclic Galois group acts $F$-linearly on $K$. Becaus
 - [[05 - Galois Theory/Concepts/Cyclotomic Extensions|Cyclotomic Extensions]]
 - [[05 - Galois Theory/Concepts/Solvability by Radicals|Solvability by Radicals]]
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#From square roots to arbitrary cyclic covers|Riemann Surfaces]] — The order of a radicand at each place determines the branch cycles of a complex cyclic cover.
 
 ## Exercises
 

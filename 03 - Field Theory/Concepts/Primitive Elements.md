@@ -153,6 +153,7 @@ Check the base field and the group mentioned in the problem. In particular, a ge
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]] — multiplicative generators.
 - [[03 - Field Theory/Concepts/Purely Inseparable Extensions|Purely Inseparable Extensions]] — limits of the theorem.
 - [[01 - Group Theory/Concepts/Cyclic Groups|Cyclic Groups]] — the group-theoretic meaning of generation.
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#Why one equation suffices|Riemann Surfaces]] — A primitive generator over the rational function field gives a plane equation for the covering.
 
 ## Exercises
 

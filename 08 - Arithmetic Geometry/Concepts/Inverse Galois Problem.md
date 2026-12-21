@@ -440,6 +440,8 @@ Given $G$, find an **explicit** polynomial $f(X) \in \mathbb{Q}[X]$ with $\text{
 - [[06 - Representation Theory/Concepts/Monster Group|Monster Group]]
 - [[01 - Group Theory/Concepts/Simple Groups|Simple Groups]]
 - [[08 - Arithmetic Geometry/Concepts/Faltings Theorem|Faltings' Theorem]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#Beyond cyclic monodromy|Riemann Surfaces]] — A quotient of a punctured sphere’s fundamental group realizes a finite group over $\mathbb C(t)$.
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Infinity, Lang, and the Galois Boundary|Branch Points and Monodromy]] — The regular permutation action constructs a complex cover. Descent to $\mathbb Q(t)$ is a separate step.
 
 ## Exercises
 

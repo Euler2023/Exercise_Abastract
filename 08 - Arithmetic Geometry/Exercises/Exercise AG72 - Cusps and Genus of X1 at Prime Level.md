@@ -68,6 +68,11 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
 - [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG71 - Riemann Hurwitz and the Modular Genus Formula|AG71]] — The genus calculation for $X_1(p)$ uses the contributions of the elliptic fibres and the cusps.
 
 ## Notes
 

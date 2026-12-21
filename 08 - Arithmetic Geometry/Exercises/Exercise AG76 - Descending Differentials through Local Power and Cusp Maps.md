@@ -77,6 +77,14 @@ created: 2026-10-28
 
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG77 - Orders of Differentials at Elliptic Points and Cusps|AG77]] — The same power and exponential coordinates determine both descent and the order of a differential.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG78 - Weight Two Cusp Forms and Holomorphic Differentials|AG78]] — Specializing the local descent calculation to weight two identifies the cusp condition with holomorphy.
+- [[07 - Modular Forms/Exercises/Exercise MF37 - Homeomorphism of the Elliptic Quotient Chart|MF37]] — The rotation quotient gives the power coordinate used to descend a differential at an elliptic point.
+- [[07 - Modular Forms/Exercises/Exercise MF38 - The Cusp Coordinate Is a Homeomorphism|MF38]] — The exponential chart turns translation invariance into a Laurent expansion at the cusp.
 
 ## Notes
 

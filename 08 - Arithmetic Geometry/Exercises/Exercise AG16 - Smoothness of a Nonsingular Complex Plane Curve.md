@@ -66,6 +66,11 @@ created: 2026-08-28
 - [[08 - Arithmetic Geometry/Concepts/Implicit Function Theorem for Complex Polynomials|Implicit Function Theorem for Complex Polynomials]]
 - [[08 - Arithmetic Geometry/Concepts/Algebraic Varieties|Algebraic Varieties]]
 - [[08 - Arithmetic Geometry/Concepts/Curves over Number Fields|Curves over Number Fields]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG24 - A Smooth Point Determines a Unique Valuation|AG24]] — A nonzero partial derivative gives a local coordinate analytically and a generator of the maximal ideal algebraically.
 
 ## Notes
 

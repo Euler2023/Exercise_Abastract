@@ -74,6 +74,8 @@ created: 2026-08-10
 - [[08 - Arithmetic Geometry/Exercises/Exercise AG12 - Cubic Function Fields with Two Branch Points|AG12]] — The cyclic cubic and the quadratic sign quotient are successive maps in $X(2)\to X(2)/A_3\to X(1)$.
 - [[08 - Arithmetic Geometry/Exercises/Exercise AG14 - Computing Branch Points and Monodromy|AG14]] — Taking the signs of the three branch permutations detects exactly the two branch values of the quadratic quotient.
 - [[05 - Galois Theory/Exercises/Exercise Gal87 - Galois Groups of Six Rational Function Cubics|Gal87]] — The discriminant of the cubic in (d) cuts out the double cover branched at $1728$ and infinity.
+- [[03 - Field Theory/Exercises/Exercise F131 - Valuations of a Rational Function Field and the Constant Field Condition|F131]] — Orders at finite places and at infinity determine the branch values of a quadratic extension of the complex rational function field.
+- [[02 - Ring Theory/Exercises/Exercise R445 - Quadratic Function Fields and Even Valuations|R445]] — The parity of local orders tests ramification in a quadratic extension, including a Weierstrass double cover of the line.
 
 ## Notes
 

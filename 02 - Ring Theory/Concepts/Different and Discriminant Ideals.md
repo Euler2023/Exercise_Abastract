@@ -45,6 +45,7 @@ In $\mathbb Q_p(\zeta_{p^n})/\mathbb Q_p$, the different exponent in the upper f
 - [[02 - Ring Theory/Concepts/Polynomial Discriminants|Polynomial Discriminants]]
 - [[02 - Ring Theory/Concepts/Universal Derivations and Kahler Differentials|Universal Derivations and Kahler Differentials]]
 - [[02 - Ring Theory/Concepts/Dedekind Rings and Fractional Ideals|Dedekind Rings and Fractional Ideals]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Ramification and the different in positive characteristic|Branch Points and Monodromy]] — The different exponent measures the local contribution to Riemann–Hurwitz.
 
 ## Exercises
 

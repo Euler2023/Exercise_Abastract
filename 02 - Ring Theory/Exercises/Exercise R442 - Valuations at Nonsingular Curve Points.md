@@ -54,6 +54,11 @@ created: 2026-10-28
 - [[02 - Ring Theory/Concepts/Local Rings|Local Rings]]
 - [[02 - Ring Theory/Concepts/Integral Domains|Integral Domains]]
 - [[08 - Arithmetic Geometry/Concepts/Valuations and Places|Valuations and Places]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG24 - A Smooth Point Determines a Unique Valuation|AG24]] — Factoring rational functions into powers of a uniformizer and units recovers the valuation at a nonsingular point.
 
 ## Notes
 

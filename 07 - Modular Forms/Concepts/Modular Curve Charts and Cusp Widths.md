@@ -126,6 +126,7 @@ Both formulas are holomorphic at $q_1=0$. The full independent proof is archived
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 - [[07 - Modular Forms/Concepts/Modular Functions#Zeros and Poles|Orders of modular functions]]
 - [[07 - Modular Forms/Concepts/j-Invariant#Special Values|Elliptic values of the modular invariant]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#The degree-six map from the lambda-line to the j-line|Branch Points and Monodromy]] — Cusp widths give the three double poles of the level-two map to the $j$-line.
 
 ## Exercises
 

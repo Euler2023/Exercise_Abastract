@@ -59,6 +59,7 @@ A positive coefficient of $D$ permits a pole of a specified maximum order. A neg
 - [[08 - Arithmetic Geometry/Concepts/Weierstrass Elliptic Functions|Weierstrass Elliptic Functions]]
 - [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
 - [[07 - Modular Forms/Concepts/Modular Functions#Zeros and Poles|Divisors of modular functions]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Riemann–Hurwitz from the cycles|Branch Points and Monodromy]] — Riemann–Hurwitz counts the degree of ramification from the cycles of local permutations.
 
 ## Exercises
 

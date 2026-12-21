@@ -2,6 +2,71 @@
 
 Complete change history for the Abstract Algebra Exercises vault, newest first. The [README](README.md#changelog) displays only the latest three entries.
 
+### 2026-12-21 (Repeated roots and ramification)
+
+- Added an expanded note to Valuations and Places comparing the behaviour of 2 in two quadratic fields with the cusp and node. Linked it from the opening guide and connected all four cases through the order of the base uniformizer.
+- Preserved the detailed proofs, source references and exercise query. Checked the new heading links and formula delimiters in memory. No temporary files were created.
+
+### 2026-12-21 (Valuations and places on number fields and curves)
+
+- Rebuilt Valuations and Places around the primes above 2 in two quadratic fields and the branches at a cusp and a node. Compared valuations, residue maps, completions, local degrees and product formulas using Lang, Neukirch and Hartshorne with original labels and printed/PDF locators.
+- Recorded the missing restriction on constants in Neukirch II §3, Exercise 3, the contraction in Lang XII §4 and the cross-reference in Exercise 19. Added reciprocal links with Function Fields, Riemann Surfaces and Branch Points and Monodromy. Preserved the Arithmetic Tensor Geometry link and all prior heading targets.
+- Checked the splitting table, branch orders, prime-power lifts, product identities and approximation examples. Verified links, formulas, metadata and the Dataview filter against 59 linked exercises. Rendering and checks ran in memory and left no temporary files.
+
+### 2026-12-21 (Arithmetic Tensor Geometry)
+
+- Added the ATG concept page under Local and Global Arithmetic Tools in Linear Algebra and Modules. Covered placed tensors, simultaneous adelic comparison and first-order loss with references to the preprint.
+- Compared two matrices with the same determinant, recovered Smith factors from exact local values and worked out two tensors on a triangle. Connected the page to R426, R469, Tensor Product, Finitely Generated Modules and Valuations and Places.
+- Checked the cited PDF pages, 3,002 exponent lists and all eight entries of the transformed group tensor. Verified links, formulas, study metadata and the exercise query. Removed the temporary source PDF and rendered pages in memory.
+
+### 2026-12-21 (Function fields, curve models and projections)
+
+- Reorganized Function Fields around the parabola and cusp, changes of parameter, Lüroth's theorem and the recovery of a nonsingular projective curve. Checked the original labels and page references in Artin, Lang, Diamond–Shurman and Hartshorne. Distinguished the two propositions numbered 6.8 and the limits of the analytic proofs.
+- Linked the field calculations in both directions with Riemann Surfaces and Branch Points and Monodromy. Added return links in F81 and Gal120. Corrected the name of the degree formula and the direction of the field indices in Gal120 while preserving the questions and study metadata.
+- Verified the quadratic genera, quartic fibres and permutations, navigation, formula delimiters and the Dataview filter against 27 linked exercises. Source rendering and checks ran in memory and left no temporary files.
+
+### 2026-12-21 (R469 and strict units of spherical group rings)
+
+- Added R469 on Carmeli, Nikolaus and Yuan's Theorem 2.34, linked it to R426 and registered it in the paper ledger. Gave a proof using only Frobenius at 2, an odd-prime counterexample and a three-index adelic bound.
+- Derived Proposition 6.3 and Theorem 1.1 by descent along subgroups of prime index using Corollary 4.13(3) for cyclic labels and Propositions 5.7–5.8. Documented the limit of ordinary Frobenius tensors and repaired the homology truncation step in the proof of Proposition 4.8.
+- Checked source pages, 9,840 coefficient vectors, 21,903 tuples in the relative tensor products and small bar complexes at 2, 3 and 5. Verified links, formulas, study metadata and preservation of both R426 proofs. In-memory checks left no temporary files.
+
+### 2026-12-21 (R426 and arithmetic tensor geometry)
+
+- Preserved the original R426 solution and learning metadata. Added a second proof using the two-point local tensor functional, finite cyclic quotients and extension of scalars. Cited Carmeli–Nikolaus–Yuan and the simultaneous adelic comparison preprint.
+- Applied the three-index comparison to the algebraic unit criterion in Theorem 2.34. Gave its elementary simplification, a prime-by-prime bound for the multiplication tensor and a cyclic group of order five showing the limit of that test. The spectral lifting step remains separate.
+- Checked source pages, Smith forms for orders 2–24, the unit example, character sums and 3,272 coefficient vectors. Verified the original proof, links, math delimiters and study filter. No temporary files remain.
+
+### 2026-12-21 (Concept writing and textbook citations)
+
+- Updated AGENTS.md, CLAUDE.md and the Concept Template guidance using Riemann Surfaces and Branch Points and Monodromy as examples. Longer pages can develop a mathematical question through a calculation, a limitation, a general result and a contrasting case.
+- Added checks for original textbook item types and numbers, page locators, proof scope, visible companion links and incoming headings. Linked the examples from README.
+- Synchronized the algebra skill with its validated source. Checked the ten template choices in simulation, unchanged visible content and Dataview query, both example pages and reference links. No temporary files were created.
+
+### 2026-12-21 (Riemann surfaces from charts to function fields)
+
+- Reorganized Riemann Surfaces under the eight Concept Template headings. Put the smooth point, cusp and node side by side, then followed plane projections through valuations, compact models, cyclic covers and modular differentials.
+- Restored textbook item types, numbers and chapter references. Distinguished Artin's continuous implicit function from the holomorphic refinement, recorded the missing base-point hypothesis in A.4.1 and separated Hartshorne's similarly numbered results in Chapters I and II.
+- Made Riemann Surfaces explicit in Branch Points and Monodromy and linked the two degree-six covers in both directions. Verified incoming headings, Dataview link targets, formulas and sample calculations. Source renders and checks ran in memory and left no temporary files.
+
+### 2026-12-21 (Branch points and monodromy by mathematical question)
+
+- Kept the eight Concept Template sections, topic selector and Dataview query. Added hidden guidance for longer notes and for citing each result under its original textbook type and number.
+- Reworked Branch Points and Monodromy around Artin's examples, normalization, discriminants, covering classification, inertia and wild ramification. Paired statements with proofs, proof limits and counterexamples. Distinguished the unnumbered general Riemann–Hurwitz formula in Diamond–Shurman from their Theorem 3.1.1 on modular curves.
+- Added reciprocal links to nine concepts and three exercises, and completed three exercise pairs. Checked the cited pages, seven permutation tuples, polynomial identities, incoming headings and the template's ten topic choices in a simulation. Preserved learning statuses and dynamic exercise lists. PDF renders and checks ran in memory and left no temporary files.
+
+### 2026-12-21 (From plane equations to smooth curves)
+
+- Rewrote Riemann Surfaces from Artin's Plane Models onward. Connected Artin's finite projection to Lang's primitive generators, Noether normalization, extensions of valuations and cyclic covers, with local parameters from Diamond–Shurman and the smooth projective model from Hartshorne.
+- Worked out the normalization of a singular six-sheeted cover and a connected unramified double cover of the resulting elliptic curve. Extended Kummer Extensions to composite exponents and noted the ideal notation on Lang p. 486 and the Exercise 19 cross-reference on p. 498.
+- Used Exercise Manager and BGE-M3, added or completed eight exercise pairs and linked the definitions back to the relevant sections. Verified the inverse maps, infinity chart, branch cycles, links, formulas and unchanged learning metadata. PDF checks and calculations ran in memory and left no temporary files.
+
+### 2026-12-21 (Riemann surfaces, branch cycles and ramification)
+
+- Expanded Riemann Surfaces and Branch Points and Monodromy with checked material from Diamond–Shurman, Harris, Hartshorne, Vakil, Milne and Neukirch. Worked out the torus double cover, a genus-two curve, modular charts, weight-two differentials, the level-two map and wild ramification.
+- Corrected the earlier entry about Artin 15.9.14(b). The printed subscript applies to both transpositions, so the uniqueness argument stands. Retained the separate coordinate and derivative corrections. Restored the printed statement of Artin 16.*M.9 in Gal69 and supplied AG11(h) as a counterexample, then proved a sufficient strengthened version.
+- Used Exercise Manager and local BGE-M3 to check related notes. Linked definitions in both directions, added or completed 19 exercise pairs and retained dynamic exercise lists. Checked symbolic identities, permutations, links, Markdown, tracking and archive queries. No exercise metadata or learning status changed. Rendering and checks ran in memory and left no temporary files.
+
 ### 2026-12-21 (Modular forms in Artin and Lang)
 
 - Used Exercise Manager keyword and related-file searches, local BGE-M3 retrieval and a source-filtered Markdown review. Added modular applications to 86 exercises (57 Artin, 29 Lang), including F61. Linked definitions in the text and added or completed 166 reciprocal exercise pairs. Concept pages retain dynamic exercise lists.

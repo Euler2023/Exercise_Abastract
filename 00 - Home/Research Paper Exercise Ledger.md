@@ -54,6 +54,7 @@ if (unregistered.length > 0) {
 
 - **Lemma 2.26:** The ordinary group-ring isomorphism between the augmentation ideal modulo its square and a tensor product. The exercise generalizes the purely algebraic statement to arbitrary commutative coefficient rings and abelian groups, with an explicit inverse map and cyclic examples.
 - **Definition 2.1 and Proposition 2.10:** Delta-ring identities, semilinearity on square-zero delta ideals, and the first-order addition formula, with an independently constructed dual-number example.
+- **Theorem 2.34** identifies maps of integral group rings respecting the prescribed Frobenius lifts. The exercise includes a single-prime criterion and an adelic bound. A separate supplement derives Proposition 6.3 and Theorem 1.1 using cyclic rigidity and the spectral Frobenius formulas.
 
 **Source and proof notes:** The checked online-first pages have no printed page numbers, so the exercise sources cite physical PDF pages explicitly. The augmentation-ideal basis is indexed by nonidentity group elements; the source's zero-generator wording is clarified in the exercise. These adaptations concern ordinary algebraic preparation for the paper's spectral results.
 

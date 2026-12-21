@@ -65,6 +65,9 @@ created: 2026-10-28
 
 - [[07 - Modular Forms/Concepts/Hecke Operators]]
 - [[07 - Modular Forms/Concepts/Cusp Forms]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
+- [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
 
 ## Notes
 

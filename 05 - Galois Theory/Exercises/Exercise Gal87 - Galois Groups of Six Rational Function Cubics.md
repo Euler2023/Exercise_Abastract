@@ -136,11 +136,14 @@ created: 2026-09-12
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
 - [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
 - [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
+- [[02 - Ring Theory/Concepts/Polynomial Discriminants|Polynomial Discriminants]]
 
 ## Related Exercises
 - [[05 - Galois Theory/Exercises/Exercise Gal12 - Fixed Fields of Elementary Mobius Groups|Gal12]] — The involution fixing one of the three marked points gives the cubic subfield in Lang's part (d).
 - [[08 - Arithmetic Geometry/Exercises/Exercise AG13 - Riemann Existence for Quadratic Extensions|AG13]] — The discriminant of the cubic in (d) cuts out the double cover branched at $1728$ and infinity.
 - [[08 - Arithmetic Geometry/Exercises/Exercise AG11 - Branch Points and Gluing Data|AG11]] — The cubic covers in the two parts labelled (d) both describe forgetting a point of order two.
+- [[05 - Galois Theory/Exercises/Exercise Gal69 - A Cubic Function Field with Full S3 Group|Gal69]] — Compare the discriminant square test for irreducible cubics over $\mathbb C(t)$ with a double-root specialization.
 
 ## Notes
 

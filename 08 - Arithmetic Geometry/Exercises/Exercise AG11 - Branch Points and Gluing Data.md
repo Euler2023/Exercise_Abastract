@@ -120,6 +120,9 @@ created: 2026-08-10
 - [[05 - Galois Theory/Exercises/Exercise Gal12 - Fixed Fields of Elementary Mobius Groups|Gal12]] — Substituting $x=3/(s-1)$ identifies the cubic in (d) with the map from $X_0(2)$ to $X(1)$.
 - [[07 - Modular Forms/Exercises/Exercise MF29 - Forgetting Torsion Data|MF29]] — Keeping only a cyclic subgroup of order two gives the three sheets of the cubic in (d).
 - [[05 - Galois Theory/Exercises/Exercise Gal87 - Galois Groups of Six Rational Function Cubics|Gal87]] — The cubic covers in the two parts labelled (d) both describe forgetting a point of order two.
+- [[05 - Galois Theory/Exercises/Exercise Gal69 - A Cubic Function Field with Full S3 Group|Gal69]] — Part (h) supplies an irreducible cubic whose double root comes from two unramified branches.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG111 - Normalization of a Nodal Cubic|AG111]] — The normalization separates the two points that the plane projection makes coincide in part (h) of AG11.
+- [[05 - Galois Theory/Exercises/Exercise Gal116 - Discriminants of Basis and Polynomial Derivations|Gal116]] — Apply the change-of-basis formula in part (a) to distinguish the two discriminant zeros in the cubic of part (h).
 
 ## Notes
 

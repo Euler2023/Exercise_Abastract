@@ -114,6 +114,7 @@ Key facts:
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 - [[07 - Modular Forms/Concepts/Modular Functions|Modular Functions]]
 - [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#Why weight two gives holomorphic differentials|Riemann Surfaces]] — In weight two the automorphy factor cancels the derivative of the change of variable.
 
 ## Exercises
 

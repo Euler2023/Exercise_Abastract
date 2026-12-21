@@ -64,6 +64,7 @@ Subtracting $1/\omega^2$ removes the divergent quadratic tail, making the summan
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 - [[07 - Modular Forms/Concepts/Discriminant Function|Discriminant Function]]
 - [[08 - Arithmetic Geometry/Concepts/Elliptic Curves Arithmetic|Elliptic Curves (Arithmetic)]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#A torus, a cubic and a double cover|Riemann Surfaces]] — The double pole of $\wp$ gives a degree-two map ramified at the four two-torsion points.
 
 ## Source and Proof Status
 

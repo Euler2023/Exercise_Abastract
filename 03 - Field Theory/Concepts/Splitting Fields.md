@@ -17,12 +17,16 @@ status: not-started
 
 > [!info] Definition (Splits)
 > A polynomial $f(x) \in F[x]$ **splits** over an extension $E/F$ if $f$ factors completely into linear factors in $E[x]$:
-> $$f(x) = a(x - \alpha_1)(x - \alpha_2) \cdots (x - \alpha_n)$$
+> $$
+> f(x) = a(x - \alpha_1)(x - \alpha_2) \cdots (x - \alpha_n)
+> $$
 > where $a \in F$ and $\alpha_i \in E$.
 
 > [!info] Definition (Splitting Field)
 > The **splitting field** of $f(x) \in F[x]$ over $F$ is the smallest extension of $F$ over which $f$ splits:
-> $$E = F(\alpha_1, \ldots, \alpha_n)$$
+> $$
+> E = F(\alpha_1, \ldots, \alpha_n)
+> $$
 > where $\alpha_1, \ldots, \alpha_n$ are all roots of $f$.
 
 ## Key Properties
@@ -69,7 +73,9 @@ status: not-started
 
 > [!abstract] Degree Bound
 > If $f \in F[x]$ has degree $n$, the splitting field $E$ satisfies:
-> $$[E:F] \leq n!$$
+> $$
+> [E:F] \leq n!
+> $$
 > Equality can occur (e.g., general polynomial with symmetric Galois group).
 
 > [!abstract] Splitting Field = Normal Closure
@@ -88,6 +94,7 @@ status: not-started
 - [[03 - Field Theory/Concepts/Normal Extensions|Normal Extensions]]
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
 - [[03 - Field Theory/Concepts/Algebraic Closure|Algebraic Closure]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Infinity, Lang, and the Galois Boundary|Branch Points and Monodromy]] — The monodromy group of a cubic cover can have order six even when its deck group is trivial.
 
 ## Exercises
 

@@ -79,6 +79,13 @@ created: 2026-09-25
 - [[08 - Arithmetic Geometry/Concepts/Algebraic Varieties|Algebraic Varieties]]
 - [[03 - Field Theory/Concepts/Separable Extensions|Separable Extensions]]
 - [[02 - Ring Theory/Concepts/Local Rings|Local Rings]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG24 - A Smooth Point Determines a Unique Valuation|AG24]] — Compare the construction of a smooth plane chart at a rational place with the unique valuation obtained from a smooth point.
+- [[03 - Field Theory/Exercises/Exercise F131 - Valuations of a Rational Function Field and the Constant Field Condition|F131]] — The valuation at zero on the rational parameter field is the restriction of the place with the chosen uniformizer.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG111 - Normalization of a Nodal Cubic|AG111]] — Dividing by a local parameter can separate two branches that meet in the original plane coordinates.
 
 ## Notes
 

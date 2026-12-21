@@ -45,6 +45,7 @@ The Sylvester matrix records the coefficients of combinations of polynomial mult
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
 - [[02 - Ring Theory/Concepts/Polynomial Discriminants|Polynomial Discriminants]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Key Properties|Branch Points and Monodromy]] — The resultant with the derivative detects repeated roots at fibres of full degree.
 
 ## Exercises
 

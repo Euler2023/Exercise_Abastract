@@ -120,6 +120,7 @@ created: 2026-10-28
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 - [[01 - Group Theory/Concepts/Cosets and Lagrange Theorem|Cosets and Lagrange Theorem]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
 
 ## Related Exercises
 - [[01 - Group Theory/Exercises/Exercise G140 - Comparing PSLn with PGLn|G140]] — The sign in the imaginary-part formula explains the positive determinant hypothesis for maps of modular curves.

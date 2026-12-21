@@ -55,6 +55,11 @@ created: 2026-10-28
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces]]
 - [[07 - Modular Forms/Concepts/Modular Curves and Moduli]]
 - [[07 - Modular Forms/Concepts/Hecke Operators]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG99 - Pullback of Divisors and the Degree Identity|AG99]] — Pullback counts each point with its ramification index before pushforward sums the fibre.
 
 ## Notes
 

@@ -196,6 +196,11 @@ created: 2026-09-12
 - [[05 - Galois Theory/Concepts/Hilbert's Theorem 90|Hilbert's Theorem 90]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]] — The squared determinant measures the extra discriminant factor at a crossing of two unramified branches.
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG11 - Branch Points and Gluing Data|AG11]] — In part (h), the basis change from $1,z,z^2$ to $1,x,x^2$ has determinant $1-t$, accounting for a double discriminant zero.
 
 ## Notes
 

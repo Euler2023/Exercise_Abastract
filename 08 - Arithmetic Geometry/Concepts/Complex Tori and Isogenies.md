@@ -63,6 +63,7 @@ A fundamental parallelogram has opposite sides identified. Enlarging its lattice
 - [[08 - Arithmetic Geometry/Concepts/Weierstrass Elliptic Functions|Weierstrass Elliptic Functions]]
 - [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
 - [[07 - Modular Forms/Concepts/j-Invariant#Complex multiplication|Complex multiplication and the j-invariant]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#The degree-six map from the lambda-line to the j-line|Branch Points and Monodromy]] — The six orderings of the nonzero two-torsion points give the generic level-two fibre.
 
 ## Source and Proof Status
 

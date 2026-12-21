@@ -52,6 +52,12 @@ created: '2026-10-23'
 - [[08 - Arithmetic Geometry/Concepts/Valuations and Places|Valuations and Places]]
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
 - [[02 - Ring Theory/Concepts/Localization and Laurent Polynomials|Localization and Laurent Polynomials]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG23 - Local Uniformization at a Rational Place|AG23]] — The valuation at zero on the rational parameter field is the restriction of the place with the chosen uniformizer.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG13 - Riemann Existence for Quadratic Extensions|AG13]] — Orders at finite places and at infinity determine the branch values of a quadratic extension of the complex rational function field.
 
 ## Notes
 

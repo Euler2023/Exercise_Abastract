@@ -51,6 +51,11 @@ created: 2026-10-28
 
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+- [[08 - Arithmetic Geometry/Concepts/Divisors and Riemann-Roch on Compact Curves|Divisors and Riemann-Roch on Compact Curves]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG78 - Weight Two Cusp Forms and Holomorphic Differentials|AG78]] — Dividing a holomorphic differential by a fixed meromorphic one realizes the space of weight-two cusp forms as a canonical Riemann–Roch space.
 
 ## Notes
 

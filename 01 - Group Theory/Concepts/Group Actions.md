@@ -28,13 +28,17 @@ Equivalently: a [[01 - Group Theory/Concepts/Group Homomorphisms|homomorphism]] 
 
 > [!info] Definition (Orbit)
 > The **orbit** of $x \in X$ is:
-> $$G \cdot x = \text{Orb}(x) = \{g \cdot x : g \in G\}$$
+> $$
+> G \cdot x = \text{Orb}(x) = \{g \cdot x : g \in G\}
+> $$
 
 ### Stabilizers
 
 > [!info] Definition (Stabilizer)
 > The **stabilizer** of $x \in X$ is:
-> $$G_x = \text{Stab}(x) = \{g \in G : g \cdot x = x\}$$
+> $$
+> G_x = \text{Stab}(x) = \{g \in G : g \cdot x = x\}
+> $$
 
 > [!tip] $G_x \leq G$ is always a [[01 - Group Theory/Concepts/Subgroups|subgroup]].
 
@@ -42,7 +46,9 @@ Equivalently: a [[01 - Group Theory/Concepts/Group Homomorphisms|homomorphism]] 
 
 > [!abstract] Orbit-Stabilizer Theorem
 > For any $x \in X$:
-> $$|G| = |G \cdot x| \cdot |G_x|$$
+> $$
+> |G| = |G \cdot x| \cdot |G_x|
+> $$
 > Equivalently: $|G \cdot x| = [G : G_x]$
 
 ## Types of Actions
@@ -74,11 +80,15 @@ Equivalently: a [[01 - Group Theory/Concepts/Group Homomorphisms|homomorphism]] 
 
 > [!abstract] Burnside's Lemma
 > Number of orbits:
-> $$|X/G| = \frac{1}{|G|} \sum_{g \in G} |X^g|$$
+> $$
+> |X/G| = \frac{1}{|G|} \sum_{g \in G} |X^g|
+> $$
 > where $X^g = \{x \in X : g \cdot x = x\}$.
 
 > [!abstract] Class Equation
-> $$|G| = |Z(G)| + \sum_{[g]} [G : C_G(g)]$$
+> $$
+> |G| = |Z(G)| + \sum_{[g]} [G : C_G(g)]
+> $$
 > summing over non-central conjugacy classes.
 
 ## Related Concepts
@@ -88,6 +98,7 @@ Equivalently: a [[01 - Group Theory/Concepts/Group Homomorphisms|homomorphism]] 
 - [[01 - Group Theory/Concepts/Conjugacy Classes Centralizers and the Class Equation|Conjugacy Classes, Centralizers, and the Class Equation]]
 - [[01 - Group Theory/Concepts/Sylow Theorems|Sylow Theorems]]
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Key Properties|Branch Points and Monodromy]] — The orbits of the full monodromy group are the connected components of the cover.
 
 ## Exercises
 

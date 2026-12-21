@@ -53,6 +53,8 @@ A local ring separates its elements into two classes: the units, which are visib
 - [[02 - Ring Theory/Concepts/Prime and Maximal Ideals|Prime and Maximal Ideals]]
 - [[02 - Ring Theory/Concepts/Localization and Laurent Polynomials|Localization and Laurent Polynomials]]
 - [[02 - Ring Theory/Concepts/Quotient Rings|Quotient Rings]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#From a smooth point to a valuation|Riemann Surfaces]] — A nonvanishing partial derivative makes the local maximal ideal principal.
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Which zeros of the discriminant are genuine branch values?|Branch Points and Monodromy]] — Localizing the integral closure above a point separates the branches and gives a uniformizer on each one.
 
 ## Exercises
 

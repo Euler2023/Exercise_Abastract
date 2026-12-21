@@ -71,6 +71,7 @@ In particular, for $0\le m\le d-1$, the sum with numerator $x_i^m$ is zero when 
 - [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
 - [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]
+- [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Where did the extra factor in the discriminant come from?|Branch Points and Monodromy]] — The determinant of the Vandermonde matrix on the distinct generic roots squares to the polynomial discriminant.
 
 ## Exercises
 

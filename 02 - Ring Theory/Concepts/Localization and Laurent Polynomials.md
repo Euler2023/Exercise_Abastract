@@ -98,6 +98,7 @@ For a domain $A$ with $0\notin S$, an integral localization is trivial: if $A_S$
 - [[02 - Ring Theory/Concepts/Integral Domains|Integral Domains]]
 - [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]
 - [[02 - Ring Theory/Concepts/Quotient Rings|Quotient Rings]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#Changing the parameter changes the covering|Riemann Surfaces]] — The function $z+z^{-1}$ makes the punctured line finite over an affine line.
 
 ## Exercises
 

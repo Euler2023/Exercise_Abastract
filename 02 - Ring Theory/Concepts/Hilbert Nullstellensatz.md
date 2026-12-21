@@ -124,6 +124,7 @@ Artin's dimension argument uses that $\mathbb C$ is uncountable; it is not by it
 - [[08 - Arithmetic Geometry/Concepts/Affine and Projective Varieties|Affine and Projective Varieties]]
 - [[08 - Arithmetic Geometry/Concepts/Zariski Topology|Zariski Topology]]
 - [[02 - Ring Theory/Concepts/Krull Dimension and Catenarity|Krull Dimension and Catenarity]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces#Ring-Chapter Results Used for Riemann Surfaces|Riemann Surfaces]] — Maximal ideals identify complex points of plane models, including singular points.
 
 ## Exercises
 

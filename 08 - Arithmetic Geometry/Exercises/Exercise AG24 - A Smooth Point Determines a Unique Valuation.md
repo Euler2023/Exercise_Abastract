@@ -80,10 +80,13 @@ created: 2026-09-25
 - [[08 - Arithmetic Geometry/Concepts/Algebraic Varieties|Algebraic Varieties]]
 - [[02 - Ring Theory/Concepts/Local Rings|Local Rings]]
 - [[02 - Ring Theory/Concepts/Localization and Laurent Polynomials|Localization and Laurent Polynomials]]
+- [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 
 ## Related Exercises
 
 - [[08 - Arithmetic Geometry/Exercises/Exercise AG23 - Local Uniformization at a Rational Place|AG23]] — Compare the unique valuation at a smooth point with the construction of a smooth model at a given place.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG16 - Smoothness of a Nonsingular Complex Plane Curve|AG16]] — A nonzero partial derivative gives a local coordinate analytically and a generator of the maximal ideal algebraically.
+- [[02 - Ring Theory/Exercises/Exercise R442 - Valuations at Nonsingular Curve Points|R442]] — Factoring rational functions into powers of a uniformizer and units recovers the valuation at a nonsingular point.
 
 ## Notes
 

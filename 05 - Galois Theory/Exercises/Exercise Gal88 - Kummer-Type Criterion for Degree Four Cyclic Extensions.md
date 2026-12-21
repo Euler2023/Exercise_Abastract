@@ -134,6 +134,10 @@ created: 2026-09-12
 - [[05 - Galois Theory/Concepts/Square Classes and Multiquadratic Extensions|Square Classes and Multiquadratic Extensions]]
 - [[05 - Galois Theory/Concepts/Kummer Extensions|Kummer Extensions]]
 
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal92 - Biquadratic Quartic Polynomials and Dihedral Galois Groups|Gal92]] — In the even quartic, compare the two square roots over the quadratic subfield to distinguish a cyclic extension from a dihedral normal closure.
+
 ## Notes
 
 - **Routing:** Galois Theory is primary because the characterization of degree 4 cyclic extensions via quadratic towers is a foundational result in Galois group classification.
