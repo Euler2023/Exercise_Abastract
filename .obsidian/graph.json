@@ -9,14 +9,14 @@
   "colorGroups": [],
   "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
+  "textFadeMultiplier": -1.5,
+  "nodeSizeMultiplier": 0.391790325688957,
+  "lineSizeMultiplier": 0.301137020620543,
   "collapse-forces": false,
-  "centerStrength": 0.559067257660436,
+  "centerStrength": 0.293890923106572,
   "repelStrength": 20,
   "linkStrength": 1,
   "linkDistance": 288,
-  "scale": 0.22920135941749326,
-  "close": true
+  "scale": 0.11660891579457343,
+  "close": false
 }
