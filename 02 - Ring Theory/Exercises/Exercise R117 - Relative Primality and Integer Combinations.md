@@ -33,6 +33,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Clear denominators in a rational Bezout identity and test the resulting integer against any common polynomial divisor.
+>
+> ### Proof
 > Let $f,g\in\mathbb Z[x]$.
 >
 > Suppose first that $f$ and $g$ are relatively prime in $\mathbb Q[x]$. Since $\mathbb Q[x]$ is a principal ideal domain, there are $A,B\in\mathbb Q[x]$ such that

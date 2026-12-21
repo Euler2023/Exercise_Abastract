@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Shrink a neighborhood until only its stabilizer can identify two points under the local projection.
+>
+> ### Proof
 > **Proof scope:** Independent deduction from the stated Proposition 2.1.1 and the orbit-saturation formula for openness.
 >
 > Apply the proposition with $\tau_1=\tau_2=\tau$. Taking open neighborhoods inside its neighborhoods if necessary, obtain open sets $U_1,U_2$ about $\tau$ such that
@@ -54,6 +58,10 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA592 - Matrix Bounds for Proper Discontinuity|LA592]] — Bounds on modular matrices isolate translates near a point with trivial effective stabilizer.
 
 ## Notes
 

@@ -40,6 +40,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check that each linear substitution preserves the appropriate conic equation and that both compositions are scalar in projective coordinates.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 >

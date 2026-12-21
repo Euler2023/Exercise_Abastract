@@ -36,6 +36,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the real places by embeddings and the finite places by local factorization of the defining quadratic.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Every nontrivial valuation of this algebraic extension restricts nontrivially to $\mathbb Q$: an algebraic element over a trivially valued field must have value one, by the largest-term argument in its monic equation and the same argument for its inverse. Ostrowski therefore reduces the restriction to the usual real or one $p$-adic value. Extensions are indexed by irreducible local factors, as in (8.1)–(8.2), printed pp. 161–162 / PDF pp. 180–181.

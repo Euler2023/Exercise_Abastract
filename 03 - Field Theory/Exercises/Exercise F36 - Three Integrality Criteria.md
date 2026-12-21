@@ -49,6 +49,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transfer integrality to the monic minimal polynomial by Gauss's lemma and compare its coefficients with the proposed criteria.
+>
+> ### Proof
 > **(a)** Let $m_\alpha(x)$ be the monic irreducible polynomial of $\alpha$ over $\mathbb Q$. It divides the given monic polynomial in $\mathbb Q[x]$. By the monic-factor form of Gauss's lemma, a monic rational factor of a monic integer polynomial has integer coefficients. Hence $m_\alpha(x)\in\mathbb Z[x]$, and $\alpha$ is an algebraic integer.
 >
 > **(b)** Set $\beta=a_n\alpha$. Substituting $\alpha=\beta/a_n$ into $f(\alpha)=0$ and multiplying by $a_n^{n-1}$ gives

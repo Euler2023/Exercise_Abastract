@@ -36,6 +36,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rule out a kernel for the denominator and use skew-symmetry to identify the transpose of the transform with its inverse.
+>
+> ### Proof
 > Suppose $(I+S)x=0$. Then $x=-Sx$, and taking the inner product with $x$ gives
 >
 > $$

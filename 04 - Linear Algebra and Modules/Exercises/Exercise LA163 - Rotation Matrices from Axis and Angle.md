@@ -39,6 +39,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine projection onto the unit axis with the cosine and cross-product terms on the perpendicular plane.
+>
+> ### Proof
 > We use the right-hand-rule orientation fixed by the pole.
 >
 > (a) For $u=e_2$,

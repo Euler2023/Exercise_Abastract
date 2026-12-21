@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Control the action on each finite torsion level through the source representation and pass to the inverse limit.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $J=\operatorname{Pic}^0(X_1(N))$ and $q:J\to A_f$ be the quotient map. Lemma 9.5.2 gives a Galois-equivariant surjection $q_n:J[\ell^n]\twoheadrightarrow A_f[\ell^n]$ for every $n$. An element $\sigma$ in the left side of (9.16) acts as identity on $J[\ell^n]$. For any $y\in A_f[\ell^n]$, choose $x\in J[\ell^n]$ with $q_n(x)=y$. Then

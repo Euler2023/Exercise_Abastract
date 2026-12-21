@@ -51,13 +51,17 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute both operators on ghost components and transfer the resulting identities through universal polynomials.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $p$ be a fixed prime number. Consider the ring of $p$-typical Witt vectors, whose components are indexed by $n \ge 0$, corresponding to the powers $p^n$ in the big Witt vector ring.
 >
 > ---
 >
-> ### 1. Ghost Components for $p$-Typical Witt Vectors
+> #### 1. Ghost Components for $p$-Typical Witt Vectors
 > In the big Witt vector ring (Exercise 46), the $m$-th ghost component is:
 > $$
 > x^{(m)} = \sum_{d \mid m} d x_d^{m/d}.
@@ -74,7 +78,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. Commutativity of $V$ and $F$
+> #### 2. Commutativity of $V$ and $F$
 > The operators $V$ (Verschiebung) and $F$ (Frobenius) are defined componentwise on $x = (x_0, x_1, x_2, \dots)$ by:
 > $$
 > Vx = (0, x_0, x_1, x_2, \dots),
@@ -96,7 +100,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. Ghost Components of $Vx$
+> #### 3. Ghost Components of $Vx$
 > For the shifted vector $y = Vx = (y_0, y_1, \dots)$ where $y_0 = 0$ and $y_j = x_{j-1}$ for $j \ge 1$:
 > - For $n = 0$:
 >   $$
@@ -117,7 +121,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 4. Relation Between $x^{(n)}$ and $(Fx)^{(n-1)}$
+> #### 4. Relation Between $x^{(n)}$ and $(Fx)^{(n-1)}$
 > Consider the vector $z = Fx = (x_0^p, x_1^p, \dots)$.
 > Its components are $z_i = x_i^p$.
 > For $n \ge 1$, we evaluate its $(n-1)$-th ghost component:

@@ -40,6 +40,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the nonvanishing terms of the permutation expansion by the permutations they induce within the diagonal blocks.
+>
+> ### Proof
 > Work over a commutative ring. Write the whole matrix as $B=(b_{ij})$, and let $I_1,\ldots,I_s$ be the consecutive sets of row and column indices belonging to its diagonal blocks. In
 >
 > $$

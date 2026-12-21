@@ -41,6 +41,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the annihilator of the prescribed local image and separate globally invisible classes from the actual obstruction to surjectivity.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Source issue.** The printed condition of injectivity is too strong in general. Set

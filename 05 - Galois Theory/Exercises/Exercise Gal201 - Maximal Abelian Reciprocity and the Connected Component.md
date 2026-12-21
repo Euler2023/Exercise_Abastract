@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the intersection of finite reciprocity kernels with the connected component in the idele class group.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > For every finite abelian $L/K$, reciprocity gives a continuous surjective homomorphism $C_K\to G(L/K)$. These maps are compatible with restriction and give $\theta:C_K\to G(K^{\mathrm{ab}}/K)$. Each finite target is discrete, so the map kills $D_K$.

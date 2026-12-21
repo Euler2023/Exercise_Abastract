@@ -34,6 +34,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read primes from orbits on cosets and identify the kernel of the action with the subgroup fixing the normal closure.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > We use the following orbit description, including its proof. Let $N/K$ be finite Galois, let $G=\operatorname{Gal}(N/K)$, fix a prime $\mathfrak P$ of its integral closure above $\mathfrak p$, and let $D$ stabilize $\mathfrak P$. For an intermediate field $F$ put $H_F=\operatorname{Gal}(N/F)$. Let $D$ act by left multiplication on $G/H_F$. Its orbits correspond to the primes of $F$ above $\mathfrak p$ via
@@ -69,9 +73,12 @@ created: 2026-10-20
 - [[05 - Galois Theory/Concepts/Galois Extensions]]
 - [[01 - Group Theory/Concepts/Group Actions]]
 
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal142 - Complete Splitting in a Galois Closure|Gal142]] — Compare the number-field proof with the independent Dedekind-domain argument tracking both ramification and residue degrees.
+
 ## Notes
 
 - **Source verification:** The complete problem and printed hint was visually checked in [S4, Ch. I, §9, Exercise 4, printed p. 58, PDF p. 77]. No source figure is required.
 - **Proof status and inputs:** This is an independent derivation following the printed hint. The orbit description is proved here, rather than imported as a proved statement from the source's remark. Its inputs are lying over for integral extensions, transitivity of primes in a finite Galois extension [S4, Proposition (9.1), printed p. 54, PDF p. 73], the fundamental identity (8.2), printed pp. 46–47 / PDF pp. 65–66, and the decomposition-group order and tower formulas in the proof of (9.3), printed pp. 55–56 / PDF pp. 74–75. The source states its double-coset bijection on printed p. 55 / PDF p. 74 and leaves its proof to the reader.
-- **Related source exercise and boundary:** [[05 - Galois Theory/Exercises/Exercise Gal142 - Complete Splitting in a Galois Closure|Exercise I.8.4]] treats the general Dedekind-domain version. It remains a separate numbered exercise, and neither solution uses the other as an unproved step. Counting degree-one residue factors alone would not suffice without also controlling ramification; the orbit sizes include both $e$ and $f$. Galois Theory is primary.
-
+- **Proof boundary.** The general Dedekind-domain exercise has a separate proof, and the two arguments are independent. Counting degree-one residue factors alone would not suffice without also controlling ramification. The orbit sizes include both $e$ and $f$. Galois Theory is primary.

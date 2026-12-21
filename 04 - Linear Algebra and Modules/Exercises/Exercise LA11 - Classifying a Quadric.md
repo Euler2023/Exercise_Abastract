@@ -38,6 +38,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate away the linear terms and read the quadric type from the signs of the resulting squares and constant.
+>
+> ### Proof
 > The symmetric matrix and linear coefficient are
 >
 > $$

@@ -35,6 +35,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Characterize polynomials annihilating the direct sum by simultaneous divisibility by the individual minimal polynomials.
+>
+> ### Proof
 > For every $f\in k[t]$, the block multiplication rules give
 >
 > $$

@@ -224,6 +224,7 @@ and $\rho(A)=0$ only when $A=0$. Hence $\rho$ embeds $GL_n(\mathbb C)$ into $GL_
 
 ## Related Concepts
 
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Special Matrices|Matrix Representation — Special Matrices]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 - [[04 - Linear Algebra and Modules/Concepts/Symplectic Groups|Symplectic Groups]]

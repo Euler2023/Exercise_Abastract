@@ -35,20 +35,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use multiplication as a permutation of the nonzero residues and pair inverse elements for the factorial.
+>
+> ### Proof
 > If $p\mid a$, Fermat's congruence is immediate. Otherwise multiplication by $a$ permutes $1,\ldots,p-1$ modulo $p$, so
-> 
+>
 > $$
 > a^{p-1}(p-1)!\equiv(p-1)!\pmod p.
 > $$
-> 
+>
 > Cancellation gives $a^{p-1}\equiv1$, hence $a^p\equiv a$.
-> 
+>
 > For Wilson's theorem, pair each nonzero residue with its inverse. The only self-inverse residues satisfy $x^2=1$, hence are $1$ and $-1$. All other pairs contribute $1$, so
-> 
+>
 > $$
 > (p-1)!\equiv1\cdot(-1)\equiv-1\pmod p.
 > $$
-> 
+>
 > For $p=2$, the same congruence reads $1\equiv-1\pmod2$.
 
 ## Related Concepts

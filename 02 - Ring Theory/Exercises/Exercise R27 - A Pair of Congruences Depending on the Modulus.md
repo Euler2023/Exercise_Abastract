@@ -33,12 +33,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Substitute the first equation into the second and translate the gcd condition for the resulting congruence into a restriction on $n$.
+>
+> ### Proof
 > The first congruence gives $y\equiv2x-1$. Substitution into the second yields
-> 
+>
 > $$
 > 10x\equiv5\pmod n.
 > $$
-> 
+>
 > This congruence is solvable exactly when $\gcd(10,n)$ divides $5$. That happens precisely when $n$ is odd: if $n$ is odd, the gcd is $1$ or $5$; if $n$ is even, it is divisible by $2$ and cannot divide $5$. Once $x$ is chosen, $y\equiv2x-1$ works. Thus the required moduli are exactly the odd positive integers.
 
 ## Related Concepts

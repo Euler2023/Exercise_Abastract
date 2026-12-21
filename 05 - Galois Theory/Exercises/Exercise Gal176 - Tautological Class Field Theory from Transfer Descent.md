@@ -39,6 +39,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express norms through transfer for a cyclic quotient and identify the descent condition on its image.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Transitivity of transfer defines the directed limit. Every finite $L/K$ embeds into a further finite Galois $M/K$. The hypothesis makes $\operatorname{Ver}_{M/K}$ injective, so all transfers are injective and each $A_K$ may be regarded as a subgroup of $A$. Conjugation defines the action of $G$ on $A$. Every element of $A_K$ is fixed by the open subgroup $G_K$, making the action discrete and continuous.

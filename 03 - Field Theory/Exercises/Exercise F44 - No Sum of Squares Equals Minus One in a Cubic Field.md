@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transport the proposed identity to the reals through the embedding determined by a real conjugate.
+>
+> ### Proof
 > We have $\beta^3=2$, and $x^3-2$ is irreducible over $\mathbb Q$ by Eisenstein's criterion. Hence there is a field embedding
 >
 > $$

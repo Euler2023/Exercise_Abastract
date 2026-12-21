@@ -36,9 +36,13 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare signs under the real embeddings with the ordering criterion for a sum of squares.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
-> ### Corrected assertion
+> #### Corrected assertion
 > Put $K=\mathbb Q(\alpha)$. Suppose first that $\alpha\ne0$ is a sum of squares, say $\alpha=\sum_{i=1}^m x_i^2$ with $x_i\in K$. Under any embedding $\sigma:K\hookrightarrow\mathbb R$,
 > $$
 > \sigma(\alpha)=\sum_{i=1}^m \sigma(x_i)^2>0.

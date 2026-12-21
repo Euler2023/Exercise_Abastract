@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the distinguished features of the unoriented seam and test which spatial symmetries preserve the full curve.
+>
+> ### Proof
 > Center the ball at the origin and choose the axis through the two narrow waist regions of the seam. A quarter-turn about this axis followed by reflection in the perpendicular equatorial plane preserves the unoriented seam; call this symmetry $a$. It has order $4$. A half-turn about a suitable perpendicular axis also preserves the seam; call it $b$. It has order $2$ and reverses the sense of $a$, so
 >
 > $$

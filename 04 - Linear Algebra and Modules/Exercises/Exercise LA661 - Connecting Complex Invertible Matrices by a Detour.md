@@ -33,6 +33,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Restrict the determinant to the complex line between the matrices and route a path around its finitely many zeros.
+>
+> ### Proof
 > **Proof scope:** Independent derivation with the printed endpoint order retained.
 >
 > Let $n\ge1$ and define

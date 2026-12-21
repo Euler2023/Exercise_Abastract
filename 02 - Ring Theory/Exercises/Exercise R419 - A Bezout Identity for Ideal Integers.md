@@ -34,6 +34,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express unity as a sum from the two underlying coprime ideals and divide each term by its ideal number.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The source constructs a multiplicative group $\widehat K^*$ with a surjective ideal map $a\mapsto(a)$ and exact sequence

@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find a square root on each orthogonal eigendirection and transfer the diagonal factorization back.
+>
+> ### Proof
 > By the spectral theorem,
 >
 > $$

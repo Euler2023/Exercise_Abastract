@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Integrate around an oriented period parallelogram and pair the opposite edges using quasiperiodicity.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Choose a translate $P$ of the fundamental parallelogram containing exactly one lattice point in its interior and none on its boundary. Its positive orientation follows $\omega_2$ and then $\omega_1$, since $\operatorname{Im}(\omega_1/\omega_2)>0$. The function $Z_\Lambda$ has residue one at each lattice point and no other poles, so the residue theorem gives $\oint_{\partial P}Z_\Lambda(z)\,dz=2\pi i$.

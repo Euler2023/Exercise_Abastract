@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Subtract the maximal possible image dimension from the dimension of the domain.
+>
+> ### Proof
 > The solution space is $\ker A$. The dimension formula gives
 >
 > $$
@@ -38,7 +42,10 @@ created: 2026-08-23
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Rank and Nullity|Rank and Nullity]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA1 - Rank-Nullity|Exercise LA1]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA1 - Rank-Nullity|LA1]] — Subtract the rank bound from the dimension of the domain.
 
 ## Notes
 

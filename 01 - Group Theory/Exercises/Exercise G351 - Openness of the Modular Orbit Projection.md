@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the preimage of a projected open set as a union of open translates.
+>
+> ### Proof
 > **Proof scope:** Independent derivation using orbit saturation and the definition of the quotient topology.
 >
 > Let $U\subseteq\mathcal H$ be open. A point $z$ lies in $\pi^{-1}(\pi(U))$ if and only if $\Gamma z=\Gamma u$ for some $u\in U$. This means $z=\gamma u$ for some $\gamma\in\Gamma$. Therefore

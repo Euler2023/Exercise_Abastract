@@ -40,6 +40,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Inspect the homogeneous equation and its gradient in the chart containing the infinite point.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > (a) At $z=0$ the polynomial is $-x^3$. Its vanishing over a field forces $x=0$. A projective point cannot have all coordinates zero, so $y\ne0$, and rescaling gives the unique point $[0,1,0]$.

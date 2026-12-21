@@ -29,6 +29,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare coefficients in the product with a proposed inverse, starting at the constant term.
+>
+> ### Proof
 > Define addition coefficientwise and multiplication by
 >
 > $$

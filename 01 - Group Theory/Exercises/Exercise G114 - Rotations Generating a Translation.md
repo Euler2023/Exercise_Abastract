@@ -31,6 +31,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the commutator of the two rotations and use the distinct centers to rule out the identity.
+>
+> ### Proof
 > Write the orthogonal parts of $f$ and $g$ as $R_\theta$ and $R_\phi$. Since all planar rotations about the origin commute, the commutator
 >
 > $$

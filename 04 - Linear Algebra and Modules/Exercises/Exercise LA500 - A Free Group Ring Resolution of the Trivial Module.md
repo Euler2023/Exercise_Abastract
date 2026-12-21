@@ -33,6 +33,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose orbit representatives for the diagonal action on tuples and use equivariance of deletion to obtain a free resolution.
+>
+> ### Proof
 > **Proof scope:** Independent free-basis and exactness proof
 >
 > Extend the given diagonal action linearly on $E_i=\mathbb Z[G^{i+1}]$. The identities $1v=v$ and $x(yv)=(xy)v$ hold on every basis tuple, so this makes $E_i$ a left $\mathbb Z[G]$-module.

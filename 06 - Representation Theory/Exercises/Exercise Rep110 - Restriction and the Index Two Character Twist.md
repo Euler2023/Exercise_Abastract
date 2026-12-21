@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the restricted character inner product using the original character and its quotient-sign twist.
+>
+> ### Proof
 > The characters satisfy $\chi_{R'}=\chi_R$ on $H$ and $\chi_{R'}=-\chi_R$ outside. Thus they are equal exactly when $\chi_R$ vanishes outside $H$, proving (a).
 >
 > The induced character of $\operatorname{res}R$ equals $2\chi_R$ on $H$ and $0$ outside, exactly $\chi_R+\chi_{R'}$; semisimplicity gives (b). For irreducible $R$, Frobenius reciprocity yields

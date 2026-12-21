@@ -42,6 +42,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift a torus map to the complex plane and test its affine constant against the target lattice.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > All zeros below denote the identity cosets of their respective quotient groups.

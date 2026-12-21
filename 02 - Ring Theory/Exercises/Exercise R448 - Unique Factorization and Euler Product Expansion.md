@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match finite tuples of prime exponents in the product with the integer indices of the series.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The necessary convention is $g(p^0)=g(1)=1$. First take a finite set of primes $P$ and finite exponent cutoffs $R_p$. Distributivity gives

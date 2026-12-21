@@ -34,6 +34,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use parity on the symmetric interval to separate the odd component and orthogonalize the quadratic against the constant.
+>
+> ### Proof
 > Since $\lVert1\rVert^2=2$, the first normalized polynomial is $p_0=1/\sqrt2$. By oddness, $x$ is orthogonal to both $1$ and $x^2$, and
 >
 > $$

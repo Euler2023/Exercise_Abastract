@@ -37,6 +37,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use coprimality to kill the intersection and all mixed commutators, then identify the multiplication map with a direct product isomorphism.
+>
+> ### Proof
 > **(a)** Normality gives
 >
 > $$

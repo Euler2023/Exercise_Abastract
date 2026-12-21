@@ -37,6 +37,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Fix the sign by evaluating reciprocity on Frobenius before simplifying the formula in the compositum.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Retain the notation of the text: $\widetilde K$ is the maximal unramified extension, $\widetilde L=L\widetilde K$, and $\varphi$ is the Frobenius of $\widetilde L/L$. Total ramification and commutativity give

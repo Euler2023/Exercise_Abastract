@@ -34,6 +34,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the polynomial degree with the stated matrix size before counting partitions of eigenvalue multiplicities in the compatible dimension.
+>
+> ### Proof
 > **Proof scope:** Independent solution of the literal and inferred questions
 >
 > **Literal statement.** For $A\in GL_2(\mathbb C)$, the characteristic polynomial $\det(tI-A)$ has degree $2$ and constant term $\det A\ne0$. Neither printed polynomial satisfies either condition. Consequently there are no such matrices, and both answers are $0$.

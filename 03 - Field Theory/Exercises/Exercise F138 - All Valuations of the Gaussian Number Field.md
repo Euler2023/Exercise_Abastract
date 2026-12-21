@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the conjugate complex embeddings and classify finite places by the splitting of the Gaussian quadratic.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > There is one archimedean class, represented by $|a+bi|_\infty=\sqrt{a^2+b^2}$: the two embeddings into $\mathbb C$ differ by conjugation and hence have equal absolute values.

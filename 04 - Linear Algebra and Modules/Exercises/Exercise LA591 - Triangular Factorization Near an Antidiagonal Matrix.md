@@ -52,6 +52,10 @@ created: 2026-10-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply by the reversing matrix to work near the identity and eliminate using pivots that remain units modulo the ideal.
+>
+> ### Proof
 > **Proof scope:** Independent proof of a finite local ring adaptation of Graham's existence lemma. Uniqueness, the explicit formulas, and the finite example are added deductions. No statement about adic spaces is assumed or proved here.
 >
 > **(a) Units and the two-dimensional formula.** Since $I=p^rA$ and $r\ge1$, one has $I^m=0$: a product of $m$ elements of $I$ is divisible by $p^{rm}$, hence by $p^m$. For $z\in I$ this gives $z^m=0$ and

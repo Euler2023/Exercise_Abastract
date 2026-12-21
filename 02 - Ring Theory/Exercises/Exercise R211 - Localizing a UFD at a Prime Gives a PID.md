@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express each nonzero fraction as a power of the distinguished prime times a unit and minimize that exponent.
+>
+> ### Proof
 > The ring $A_{(p)}$ is obtained by inverting $S=A\setminus(p)$. A prime $q$ of $A$ has $(q)\cap S=\varnothing$ exactly when $q$ is associate to $p$: if $q$ is not associate to $p$, then $q\notin(p)$ and hence $q\in S$. By Exercise II.5, $A_{(p)}$ is factorial and, up to associates, $p$ is its only prime element.
 >
 > Consequently every nonzero element of $A_{(p)}$ has the form

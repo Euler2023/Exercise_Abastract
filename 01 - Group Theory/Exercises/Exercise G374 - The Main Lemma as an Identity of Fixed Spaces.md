@@ -44,6 +44,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate the sublevel modular-form conditions into invariance under the corresponding finite quotient subgroups.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The right slash action of $\mathrm{SL}_2(\mathbb Z)$ on $V$ factors through $G$, because its normal subgroup $\Gamma(N)$ acts trivially. If $\Gamma(N)\subset\Gamma\subset\mathrm{SL}_2(\mathbb Z)$, a member of $V$ is fixed by $\Gamma/\Gamma(N)$ exactly when it satisfies the weight-$k$ transformation law for $\Gamma$. Its cusp vanishing for $\Gamma$ follows from that for $\Gamma(N)$: at a given cusp the smaller local parameter is a positive integer power of the larger one, and a function tending to zero still tends to zero. Thus

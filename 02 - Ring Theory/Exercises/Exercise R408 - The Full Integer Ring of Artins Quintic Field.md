@@ -31,6 +31,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the square of the power-basis index with the discriminant of the defining quintic.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Since $\alpha$ is a root of a monic integer polynomial, it is an algebraic integer, and $\mathbb Z[\alpha]\subseteq\mathcal O_k$ is a full-rank sublattice. Put $I=[\mathcal O_k:\mathbb Z[\alpha]]$. The change-of-basis formula for lattices gives

@@ -35,6 +35,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the orbit by its distinct eigenvalues and use the diagonal centralizer to count its finite-field representatives.
+>
+> ### Proof
 > Let $A=\operatorname{diag}(1,2)$ and interpret part (a) in $GL_2(\mathbb R)$. Its orbit consists of all real matrices similar to $A$, equivalently all diagonalizable $2\times2$ matrices with eigenvalues $1$ and $2$. Since the eigenvalues are distinct, this is also
 >
 > $$

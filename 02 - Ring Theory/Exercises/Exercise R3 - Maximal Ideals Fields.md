@@ -34,6 +34,9 @@ created: 2025-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate ideals of the quotient into ideals above the given ideal and test whether every nonzero element generates the quotient.
+>
 > ### Proof
 > **($\Rightarrow$)** Suppose $M$ is maximal.
 >

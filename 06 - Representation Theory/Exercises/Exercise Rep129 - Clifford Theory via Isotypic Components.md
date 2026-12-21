@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Follow the group action on the isotypic components of the restriction to the normal subgroup.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of the isotypic induction argument
 >
 > Let $E$ carry $\rho$. By Maschke's theorem, $\operatorname{Res}_S^G E$ is a direct sum of irreducible $S$-modules. For each irreducible character $\psi$ occurring in this restriction, let $E_\psi$ be the sum of all simple $S$-submodules with character $\psi$. Then

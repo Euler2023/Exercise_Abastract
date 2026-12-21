@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply the skew-symmetric matrix by $i$ to reduce the spectral problem to a Hermitian one.
+>
+> ### Proof
 > Since $A$ is real and $A^{\mathsf T}=-A$,
 >
 > $$

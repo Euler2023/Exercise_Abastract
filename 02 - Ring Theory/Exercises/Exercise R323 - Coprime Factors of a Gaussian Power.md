@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare Gaussian prime multiplicities in the two coprime factors with those of their product.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > We take $n$ to be a positive integer, as intended by the power notation. The ring $\mathbb Z[i]$ is Euclidean and hence a UFD, by the source's Proposition (1.2), printed pp. 1-2 / PDF pp. 20-21. Relatively prime means that every common divisor is a unit.
@@ -59,7 +63,10 @@ created: 2026-09-29
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains]]
 - [[02 - Ring Theory/Concepts/Euclidean Domains]]
 - [[02 - Ring Theory/Concepts/Integral Domains]]
-- [[02 - Ring Theory/Exercises/Exercise R322 - The Norm Criterion for Gaussian Units]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R322 - The Norm Criterion for Gaussian Units|R322]] — Use the Gaussian norm to recognize the unit factors left by factorization.
 
 ## Notes
 

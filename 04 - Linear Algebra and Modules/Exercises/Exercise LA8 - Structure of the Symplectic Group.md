@@ -78,6 +78,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend nonzero vectors to symplectic bases and use polar decomposition to construct paths that fix the determinant sign.
+>
+> ### Proof
 > Let
 > $$
 > J=\begin{pmatrix}0&I_n\\-I_n&0\end{pmatrix},
@@ -85,7 +89,7 @@ created: 2026-08-10
 > \omega(x,y)=x^{\mathsf T}Jy.
 > $$
 >
-> ### (a) Transitivity on nonzero vectors
+> #### (a) Transitivity on nonzero vectors
 > Let $v\ne0$. Since $\omega$ is nondegenerate, there is a vector $w$ such that $\omega(v,w)=1$. The restriction of $\omega$ to
 > $$
 > U=\operatorname{span}(v,w)
@@ -100,7 +104,7 @@ created: 2026-08-10
 > $$
 > Given nonzero vectors $v$ and $v'$, extend each to a symplectic basis. The linear map sending the first basis to the second preserves all pairings between basis vectors, so it preserves $\omega$ and lies in $SP_{2n}$. It sends $v$ to $v'$. Thus $SP_{2n}$ acts transitively on $\mathbb R^{2n}\setminus\{0\}$.
 >
-> ### (b) Path-connectedness
+> #### (b) Path-connectedness
 > Take $P\in SP_{2n}$ and set
 > $$
 > A=P^{\mathsf T}P.
@@ -154,7 +158,7 @@ created: 2026-08-10
 > $$
 > is a path from $I$ to $U$. Thus $U_n$, and therefore $SP_{2n}\cap O_{2n}$, is path-connected. Concatenating this path with $\gamma_1$ connects $I$ to $P$. Hence $SP_{2n}$ is path-connected.
 >
-> ### (c) The determinant
+> #### (c) The determinant
 > Taking determinants in
 > $$
 > P^{\mathsf T}JP=J
@@ -169,7 +173,7 @@ created: 2026-08-10
 > $$
 > for every symplectic matrix $P$. $\square$
 >
-> ### Alternative inductive proof of part (c)
+> #### Alternative inductive proof of part (c)
 > This proof is adapted from the user-supplied manuscript above. The argument is algebraic: it uses an invariant two-dimensional subspace and does not depend on path-connectedness.
 >
 > Let $P\in SP_{2n}(\mathbb R)$. Extend scalars from $\mathbb R$ to $\mathbb C$, and let $T$ be the resulting complex-linear operator on
@@ -189,7 +193,7 @@ created: 2026-08-10
 >
 > Now let $n\ge2$ and assume the result in all smaller symplectic dimensions. Jordan normal form supplies a two-dimensional $T$-invariant subspace $W$: a Jordan block of size at least $2$ supplies its first two Jordan vectors, while if every block has size $1$, any two eigenvectors span such a subspace. Since an alternating form on a two-dimensional space has rank either $2$ or $0$, there are two cases.
 >
-> #### Case 1: $\omega|_W$ is nondegenerate
+> ##### Case 1: $\omega|_W$ is nondegenerate
 > In this case
 > $$
 > V_{\mathbb C}=W\oplus W^{\perp_\omega}.
@@ -204,7 +208,7 @@ created: 2026-08-10
 > =\det(T|_W)\det(T|_{W^{\perp_\omega}})=1.
 > $$
 >
-> #### Case 2: $\omega|_W=0$
+> ##### Case 2: $\omega|_W=0$
 > Now $W$ is isotropic, so $W\subset W^{\perp_\omega}$. The same calculation as above shows that $W^{\perp_\omega}$ is $T$-invariant. Choose a basis $e_1,e_2$ of $W$. Nondegeneracy makes the map
 > $$
 > V_{\mathbb C}\longrightarrow W^*,

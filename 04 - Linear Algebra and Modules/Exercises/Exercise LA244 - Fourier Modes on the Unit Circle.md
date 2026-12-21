@@ -49,6 +49,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate inner products of Fourier modes by periodicity and integrate by parts to identify the adjoint on the smooth domain.
+>
+> ### Proof
 > **(a)** Conjugate-linearity in the first variable and linearity in the second follow from the integral. Also
 >
 > $$

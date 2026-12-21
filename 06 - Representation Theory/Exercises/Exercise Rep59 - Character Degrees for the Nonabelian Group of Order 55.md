@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count conjugacy classes from the semidirect product and use the abelianization to determine the remaining character degrees.
+>
+> ### Proof
 > Sylow theory gives a unique normal subgroup $N\cong C_{11}$ and $11$ Sylow $5$-subgroups. Nontrivial conjugation by a complement $C_5$ acts fixed-point freely on $N\setminus\{1\}$. Hence the ten nonidentity elements of $N$ form two classes of size $5$. Each nonidentity element outside $N$ has centralizer of order $5$, hence class size $11$; the $44$ such elements give four classes. The class equation is
 >
 > $$

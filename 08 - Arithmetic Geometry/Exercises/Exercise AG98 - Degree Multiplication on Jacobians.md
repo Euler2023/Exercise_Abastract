@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the trace of a pullback off the branch locus and extend the resulting degree identity holomorphically.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $D\subset Y'$ be an evenly covered open disk, with inverse branches $s_i:D\to X'$ for $1\le i\le d=\deg h$. The pullback composition rule and $h\circ s_i=\operatorname{id}_D$ give

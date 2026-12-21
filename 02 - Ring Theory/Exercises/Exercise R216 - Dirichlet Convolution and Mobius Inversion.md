@@ -46,6 +46,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the convolution inverse of the constant-one function by multiplicativity and use associativity to invert divisor sums.
+>
+> ### Proof
 > **(a)** For every $m$, only finitely many pairs satisfy $xy=m$, so convolution is well defined. Commutativity follows by interchanging $x$ and $y$. Distributivity follows term by term. For associativity,
 >
 > $$

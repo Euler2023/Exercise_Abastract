@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine coset counts over cyclic subgroups with concrete groups realizing the relations to match upper and lower order bounds.
+>
+> ### Proof
 > For (7.8.2),
 >
 > $$

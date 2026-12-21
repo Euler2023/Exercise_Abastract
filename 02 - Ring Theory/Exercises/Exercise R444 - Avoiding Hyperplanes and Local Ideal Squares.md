@@ -39,6 +39,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a linear combination outside the forbidden subspaces and test its order in each relevant local ring.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 >

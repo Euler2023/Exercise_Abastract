@@ -26,6 +26,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Regroup differences by their two ideal components and distribute multiplication over those same components.
+>
+> ### Proof
 > We have $0=0+0\in I+J$. If $x_1+y_1$ and $x_2+y_2$ lie in $I+J$, then
 >
 > $$

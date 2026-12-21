@@ -33,7 +33,11 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
-> ### (a) A half-turn in $SO_3$
+> ### Approach
+> Use the invariant axis of the half-turn and compare the linear and translation parts of isometries commuting with the reflection.
+>
+> ### Proof
+> #### (a) A half-turn in $SO_3$
 > Let $L$ be the rotation axis. Relative to $\mathbb R^3=L\oplus L^\perp$,
 >
 > $$
@@ -49,7 +53,7 @@ created: 2026-08-24
 >
 > Geometrically, these are all rotations about $L$, together with all half-turns about axes perpendicular to $L$. The centralizer is isomorphic to $O_2$.
 >
-> ### (b) Reflection in the $e_1$-axis
+> #### (b) Reflection in the $e_1$-axis
 > Write $g=t_vq$. The equality $gr=rg$ is equivalent to
 >
 > $$

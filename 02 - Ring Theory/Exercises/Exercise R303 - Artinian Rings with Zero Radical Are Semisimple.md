@@ -36,6 +36,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the intersection of maximal left ideals to a finite one and embed the regular module into simple quotients.
+>
+> ### Proof
 > **Proof scope:** Independent derivation using a finite separating family
 >
 > Assume $R\ne0$, and write $N=J(R)$. The term Artinian means left Artinian. Every nonzero unital ring has a maximal left ideal: apply Zorn's lemma to the proper left ideals, whose chains have proper unions because a union containing $1$ already has a member containing $1$.
@@ -68,8 +72,11 @@ created: 2026-09-29
 - [[02 - Ring Theory/Concepts/Jacobson Radical and Artinian Rings|Jacobson Radical and Artinian Rings]]
 - [[04 - Linear Algebra and Modules/Concepts/Semisimple Modules and Rings|Semisimple Modules and Rings]]
 - [[02 - Ring Theory/Concepts/Ideals|Ideals]]
-- [[02 - Ring Theory/Exercises/Exercise R301 - The Jacobson Radical and Simple Modules|Exercise R301]]
-- [[02 - Ring Theory/Exercises/Exercise R302 - Descending Chains and Minimal Ideals in Artinian Rings|Exercise R302]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R301 - The Jacobson Radical and Simple Modules|R301]] — Use the intersection of annihilators of simple modules to describe the radical.
+- [[02 - Ring Theory/Exercises/Exercise R302 - Descending Chains and Minimal Ideals in Artinian Rings|R302]] — The descending chain condition supplies minimal nonzero left ideals.
 
 ## Notes
 

@@ -32,6 +32,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Project the faithful action onto its two orbits and classify the possible subgroups with transitive projections.
+>
+> ### Proof
 > Faithfulness gives an embedding
 >
 > $$

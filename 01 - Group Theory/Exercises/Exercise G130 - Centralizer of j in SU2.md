@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Equate quaternion coefficients in the two products with $j$ and impose the unit norm.
+>
+> ### Proof
 > Let
 >
 > $$

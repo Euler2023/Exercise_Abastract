@@ -28,6 +28,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Stack the columns to express left and right multiplication as a single tensor-product operator.
+>
+> ### Proof
 > Grouping coordinates by columns gives $\operatorname{vec}(AMB)=(B^t\otimes A)\operatorname{vec}(M)$. The standard Kronecker-product formulas yield
 >
 > $$
@@ -45,8 +49,11 @@ created: 2026-08-23
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA108 - Matrix of Two-Sided Multiplication on Two by Two Matrices|Exercise LA108]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA132 - Trace and Determinant of Left Multiplication|Exercise LA132]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA108 - Matrix of Two-Sided Multiplication on Two by Two Matrices|LA108]] — Check the formulas against the explicit four-dimensional matrix.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA132 - Trace and Determinant of Left Multiplication|LA132]] — Set the right factor equal to the identity to recover left multiplication.
 
 ## Notes
 

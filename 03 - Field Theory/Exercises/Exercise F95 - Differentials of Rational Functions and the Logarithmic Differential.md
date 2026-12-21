@@ -41,8 +41,12 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
-> ### Step 1: Differential of a Rational Function
-> 
+> ### Approach
+> Apply the quotient rule in the differential basis and divide by the function to isolate its logarithmic differential.
+>
+> ### Proof
+> #### Step 1: Differential of a Rational Function
+>
 > Let $K = k(z_1, \ldots, z_r)$ be the field of rational functions in $r$ algebraically independent variables over $k$.
 > Let $\Omega_{K/k}^1$ be the space of Kähler differentials of $K$ over $k$.
 > By Lang Chapter VIII §5, $\{dz_1, \ldots, dz_r\}$ is a $K$-vector space basis of $\Omega_{K/k}^1$, and the canonical derivation
@@ -50,21 +54,21 @@ created: 2026-09-15
 > d: K \to \Omega_{K/k}^1
 > $$
 > is the universal $k$-derivation.
-> 
+>
 > Let $D_j = \frac{\partial}{\partial z_j} \in \operatorname{Der}_k(K, K)$ denote the partial derivation with respect to $z_j$.
-> 
+>
 > 1. **For monomials**:
 >    Let $M(z) = z_1^{a_1} \cdots z_r^{a_r}$. By the Leibniz rule:
 >    $$
 >    d(M(z)) = \sum_{j=1}^r a_j z_1^{a_1} \cdots z_j^{a_j - 1} \cdots z_r^{a_r} dz_j = \sum_{j=1}^r D_j(M) dz_j.
 >    $$
-> 
+>
 > 2. **For polynomials**:
 >    By $k$-linearity of $d$, for any polynomial $A(z) \in k[z_1, \ldots, z_r]$:
 >    $$
 >    dA(z) = \sum_{j=1}^r D_j(A) dz_j.
 >    $$
-> 
+>
 > 3. **For rational functions**:
 >    Let $P(z) = \frac{A(z)}{B(z)} \in K$, with $A, B \in k[z]$ and $B \neq 0$.
 >    Since $d$ is a derivation, it satisfies the quotient rule:
@@ -83,37 +87,37 @@ created: 2026-09-15
 >    $$
 >    d(P(z)) = \sum_{j=1}^r D_j(P) dz_j.
 >    $$
-> 
+>
 > In vector notation, setting $\operatorname{grad} P(z) = (D_1 P, \ldots, D_r P)$ and $dz = (dz_1, \ldots, dz_r)^T$, this is:
 > $$
 > d(P(z)) = \operatorname{grad} P(z) \cdot dz.
 > $$
-> 
+>
 > ---
-> 
-> ### Step 2: Definition of $d\log P$ in Coordinates
-> 
+>
+> #### Step 2: Definition of $d\log P$ in Coordinates
+>
 > For any nonzero rational function $P \in K^\times$, we define the **logarithmic differential** $d\log P \in \Omega_{K/k}^1$ by:
 > $$
 > d\log P = \frac{dP}{P}.
 > $$
-> 
+>
 > Expressing this in terms of the basis $\{dz_1, \ldots, dz_r\}$:
 > $$
 > d\log P = \frac{1}{P} \sum_{j=1}^r D_j(P) dz_j = \sum_{j=1}^r \frac{D_j(P)}{P} dz_j.
 > $$
 > Notice that each coefficient $\frac{D_j(P)}{P}$ is precisely the logarithmic derivative of $P$ with respect to the variable $z_j$.
-> 
+>
 > ---
-> 
-> ### Step 3: Additivity of $d\log$
-> 
+>
+> #### Step 3: Additivity of $d\log$
+>
 > Let $P, Q \in K^\times$ be nonzero rational functions in $k(z)$.
 > By the Leibniz product rule for the derivation $d$:
 > $$
 > d(PQ) = P\, dQ + Q\, dP.
 > $$
-> 
+>
 > By definition of $d\log(PQ)$:
 > $$
 > d\log(PQ) = \frac{d(PQ)}{PQ} = \frac{P\, dQ + Q\, dP}{PQ}.
@@ -126,7 +130,7 @@ created: 2026-09-15
 > $$
 > d\log(PQ) = d\log P + d\log Q.
 > $$
-> 
+>
 > This proves that $d\log$ is a group homomorphism from the multiplicative group $(k(z)^\times, \cdot)$ into the additive group $(\Omega_{k(z)/k}^1, +)$.
 
 ## Related Concepts

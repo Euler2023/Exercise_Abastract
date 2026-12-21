@@ -35,7 +35,11 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
-> ### (a) Nonnegativity
+> ### Approach
+> Use real skew-symmetric blocks for the sign and the integral Pfaffian expansion for the square property.
+>
+> ### Proof
+> #### (a) Nonnegativity
 >
 > A real skew-symmetric matrix has an orthogonal normal form consisting of $2\times2$ blocks
 >
@@ -51,7 +55,7 @@ created: 2026-08-12
 >
 > with value zero when a zero block occurs.
 >
-> ### (b) Integrality and the square
+> #### (b) Integrality and the square
 >
 > If the size of $A$ is odd, then
 >

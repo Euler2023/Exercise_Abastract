@@ -33,6 +33,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose negative rational numbers that are local squares and distinguish the resulting quadratic fields by their square classes.
+>
+> ### Proof
 > Fix the prime $p$. We construct positive integers $m_1,m_2,\ldots$ by induction. Suppose $m_1,\ldots,m_{j-1}$ have been chosen. Select a prime $q\ne p$ that divides none of them; such a prime exists because only finitely many primes divide their product. Set $r=1$ when $p$ is odd and $r=3$ when $p=2$. Since $p^r$ and $q^2$ are coprime, the Chinese remainder theorem gives a positive integer $m_j$ satisfying
 >
 > $$

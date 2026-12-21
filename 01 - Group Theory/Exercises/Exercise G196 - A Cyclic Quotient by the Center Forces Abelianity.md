@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift a generator of the central quotient and commute arbitrary elements by separating powers of that lift from central factors.
+>
+> ### Proof
 > Let $G/Z=\langle aZ\rangle$. For arbitrary $x,y\in G$, there are integers $m,n$ and $z,w\in Z$ such that $x=a^m z$ and $y=a^n w$. Since $z,w$ commute with every element,
 >
 > $$

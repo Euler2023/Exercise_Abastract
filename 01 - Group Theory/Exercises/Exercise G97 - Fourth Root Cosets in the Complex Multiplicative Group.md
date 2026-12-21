@@ -28,20 +28,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the fibers of the fourth-power map as quarter-turn orbits and apply the first isomorphism theorem.
+>
+> ### Proof
 > For $z\ne0$,
-> 
+>
 > $$
 > zH=\{z,iz,-z,-iz\},
 > $$
-> 
+>
 > the four quarter-turn rotations of $z$. Consider
-> 
+>
 > $$
 > \varphi:\mathbb C^\times\to\mathbb C^\times,qquad\varphi(z)=z^4.
 > $$
-> 
+>
 > It is surjective because every nonzero complex number has a fourth root, and its kernel is exactly $H$. The First Isomorphism Theorem gives
-> 
+>
 > $$
 > \mathbb C^\times/H\cong\mathbb C^\times.
 > $$

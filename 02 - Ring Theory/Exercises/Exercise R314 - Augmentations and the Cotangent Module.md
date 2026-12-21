@@ -42,6 +42,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Subtract the augmentation from each element and pass to the augmentation ideal modulo its square.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The structure map $R\to A$ is split by $\varepsilon$, so it is injective and $A=R\oplus I$. An $R$-derivation $D:A\to M_\varepsilon$ vanishes on $R$ and satisfies $D(ij)=0$ for $i,j\in I$. Hence restriction gives an $R$-linear map $\bar D:I/I^2\to M$.

@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count preimages of an ordinary point by cosets after accounting for the kernel of the action.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $H_j=\{\pm I\}\Gamma_j$. These groups have the same orbits as $\Gamma_j$. Choose $\tau=2i$. It has no nonidentity fixing transformation in $SL_2(\mathbb Z)$: if a nonidentity matrix with bottom row $(c,d)$ fixes $x+iy$, then $c\ne0$ and

@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend the prescribed sign pattern by choosing rows that agree in exactly two positions with one another.
+>
+> ### Proof
 > One extension is
 >
 > $$

@@ -87,6 +87,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Keep the summation order fixed at weight two and compare the anomalous terms under composition and rescaling.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > **(a): the ordered series.** The weight-two one-dimensional formula from (1.2), derived in Exercise 1.1.6, says for $\operatorname{Im}z>0$ that

@@ -37,16 +37,20 @@ For the unit ideal the factorization is the empty product; prime factors are pro
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use uniqueness of prime ideal factors to compare inclusions and recover the local discrete valuation structure.
+>
+> ### Proof
 > **Proof scope:** Independent derivation without assuming the Dedekind properties
 >
 > Write $A=\mathfrak o$ and $K=\operatorname{Frac}(A)$. We will derive the three conditions in Neukirch's definition: integral closedness, maximality of every nonzero prime, and the Noetherian property. A field satisfies all three; the argument below also covers that case, with no nonzero primes to consider.
 >
-> ### 1. Nonzero integral ideals can be cancelled
+> #### 1. Nonzero integral ideals can be cancelled
 > If $IJ=IH$ for nonzero ideals $I,J,H$, factor all three ideals into primes. The equality says that the multiset of factors of $I$ together with those of $J$ equals the multiset for $I$ together with those of $H$. Uniqueness permits cancellation of the common factors, so $J=H$.
 >
 > No ideal inverses or finite-generation hypothesis is used in this step.
 >
-> ### 2. The domain $A$ is integrally closed
+> #### 2. The domain $A$ is integrally closed
 > Suppose $x\in K$ satisfies a monic equation of degree $n$ over $A$. Reduction of powers by this equation shows that
 > $$
 > A[x]=A+Ax+\cdots+Ax^{n-1}.
@@ -61,7 +65,7 @@ For the unit ideal the factorization is the empty product; prime factors are pro
 > $$
 > and Step 1 imply $(c,cx)=(c)$. Consequently $cx=ca$ for some $a\in A$, so $x=a\in A$. This proves integral closedness before any appeal to Noetherianity or invertibility.
 >
-> ### 3. Every maximal localization is a valuation ring
+> #### 3. Every maximal localization is a valuation ring
 > Take nonzero $a,b\in A$ and put $I=(a,b)$. Direct multiplication gives
 > $$
 > I(a^2,b^2)=(a^3,a^2b,ab^2,b^3)=I^3.
@@ -86,7 +90,7 @@ For the unit ideal the factorization is the empty product; prime factors are pro
 > $$
 > Every nonzero element of $K$ has the form $a/b$. We have therefore proved that it or its inverse lies in $A_{\mathfrak m}$. This is exactly the valuation-ring property. In particular, any two nonzero elements in $A_{\mathfrak m}$ generate comparable principal ideals.
 >
-> ### 4. Every nonzero prime ideal is maximal
+> #### 4. Every nonzero prime ideal is maximal
 > First observe that in a valuation domain $V$, strictly nested prime ideals $P\subsetneq Q$ satisfy $PQ=P$. The inclusion $PQ\subseteq P$ always holds. For the reverse inclusion choose $q\in Q\setminus P$. For $0\ne p\in P$, the valuation-ring property gives either $p/q\in V$ or $q/p\in V$. The latter possibility would put $q$ in $P$, so $p/q\in V$. Since $q(p/q)=p\in P$ and $q\notin P$, primality gives $p/q\in P$. Thus $p=q(p/q)\in QP$; the element $0$ belongs to $PQ$ too.
 >
 > Now suppose $0\ne P\subsetneq Q$ are prime ideals of $A$. For any maximal ideal $\mathfrak m$ not containing $Q$, one has $Q_{\mathfrak m}=A_{\mathfrak m}$, and hence
@@ -103,7 +107,7 @@ For the unit ideal the factorization is the empty product; prime factors are pro
 >
 > Cancel the nonzero ideal $P$ from $PQ=PA$ to get $Q=A$, contradicting primality. Therefore no strict inclusion $0\ne P\subsetneq Q$ of prime ideals exists. Every nonzero prime $P$ lies in a maximal ideal, which is prime, so $P$ must itself be maximal.
 >
-> ### 5. All nonzero ideals are invertible and finitely generated
+> #### 5. All nonzero ideals are invertible and finitely generated
 > Let $P$ be a nonzero prime, and choose $0\ne a\in P$. Factor the principal ideal:
 > $$
 > (a)=P_1\cdots P_r.

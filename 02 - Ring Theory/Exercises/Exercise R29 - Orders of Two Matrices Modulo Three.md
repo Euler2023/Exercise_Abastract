@@ -36,22 +36,26 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the square-zero part of the first matrix and locate the first scalar power of the second.
+>
+> ### Proof
 > Since $A=I+N$ with $N^2=0$, in characteristic $3$,
-> 
+>
 > $$
 > A^3=I+3N=I,
 > $$
-> 
+>
 > and $A\ne I$, so $|A|=3$.
-> 
+>
 > For $B$,
-> 
+>
 > $$
 > B^2=\begin{bmatrix}2&1\\1&1\end{bmatrix},\quad
 > B^3=\begin{bmatrix}0&2\\2&1\end{bmatrix},\quad
 > B^4=2I=-I.
 > $$
-> 
+>
 > Therefore $B^8=I$, while none of $B,B^2,B^4$ is $I$. Hence $|B|=8$.
 
 ## Related Concepts

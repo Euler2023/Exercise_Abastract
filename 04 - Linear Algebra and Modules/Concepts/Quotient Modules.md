@@ -77,6 +77,7 @@ status: not-started
 
 ## Related Concepts
 
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Beyond Finite-Dimensional Vector Spaces|Matrices Inducing Maps on Quotient Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Module Definition|Module Definition]]
 - [[04 - Linear Algebra and Modules/Concepts/Submodules|Submodules]]
 - [[04 - Linear Algebra and Modules/Concepts/Module Homomorphisms|Module Homomorphisms]]

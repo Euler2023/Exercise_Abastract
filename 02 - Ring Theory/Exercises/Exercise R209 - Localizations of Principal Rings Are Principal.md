@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Generate the contracted ideal by a single element and clear denominators to show that its image generates the localized ideal.
+>
+> ### Proof
 > Let $J$ be an ideal of $S^{-1}A$ and contract it to
 >
 > $$
@@ -53,7 +57,10 @@ created: 2026-08-28
 
 - [[02 - Ring Theory/Concepts/Localization and Laurent Polynomials|Localization and Laurent Polynomials]]
 - [[02 - Ring Theory/Concepts/Principal Ideal Domains|Principal Ideal Domains]]
-- [[02 - Ring Theory/Exercises/Exercise R114 - Laurent Polynomial Rings Are Principal Ideal Domains|Exercise R114]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R114 - Laurent Polynomial Rings Are Principal Ideal Domains|R114]] — Inverting powers of the variable gives the Laurent polynomial example.
 
 ## Notes
 

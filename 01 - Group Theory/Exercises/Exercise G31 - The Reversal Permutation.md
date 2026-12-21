@@ -28,8 +28,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair positions equidistant from the ends to read off the permutation matrix and the parity of the reversal.
+>
+> ### Proof
 > The associated matrix is the anti-identity matrix
-> 
+>
 > $$
 > P=\begin{bmatrix}
 > 0&\cdots&0&1\\
@@ -38,15 +42,15 @@ created: 2026-08-23
 > 1&\cdots&0&0
 > \end{bmatrix}.
 > $$
-> 
+>
 > Its disjoint-cycle decomposition is
-> 
+>
 > $$
 > (1\ n)(2\ n-1)\cdots,
 > $$
-> 
+>
 > with the middle index fixed when $n$ is odd. There are $\lfloor n/2\rfloor$ transpositions, so
-> 
+>
 > $$
 > \operatorname{sgn}(p)=(-1)^{\lfloor n/2\rfloor}=(-1)^{n(n-1)/2}.
 > $$

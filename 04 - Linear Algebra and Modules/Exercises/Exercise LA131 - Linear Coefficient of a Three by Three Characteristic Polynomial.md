@@ -33,6 +33,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the linear terms of the characteristic determinant by the position of their diagonal variable.
+>
+> ### Proof
 > In the determinant expansion, a term linear in $t$ chooses $t$ from exactly one diagonal position. Choosing it from position $3$, $2$, or $1$ leaves respectively the determinants of the principal submatrices on indices $\{1,2\}$, $\{1,3\}$, or $\{2,3\}$. Each has positive sign. Therefore their sum is precisely the coefficient of $t$.
 
 ## Related Concepts

@@ -39,8 +39,12 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the quadratic subfields to determine the intersection, then compute degrees from the action on conjugates.
 >
-> ### (a) Degree of the Splitting Field of $fg$
+> ### Proof
+>
+> #### (a) Degree of the Splitting Field of $fg$
 >
 > Let $K_f$ be the splitting field of $f$ over $k$, and $K_g$ the splitting field of $g(X) = X^2 - c$ over $k$.
 > - Since $f$ is an irreducible cubic over $k$ and $[k(D^{1/2}) : k] = 2$, the discriminant $D$ is not a square in $k$. Therefore, the Galois group of $f$ over $k$ is the symmetric group $S_3$, and
@@ -71,7 +75,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (b) Degree of $\gamma = \alpha + \beta$ over $k$
+> #### (b) Degree of $\gamma = \alpha + \beta$ over $k$
 >
 > Let $\alpha = \alpha_1, \alpha_2, \alpha_3$ be the three distinct roots of $f$ in $K_f$, and $\pm\beta$ the two roots of $g$ in $K_g$.
 > Since $K/k$ is Galois with Galois group $G = \operatorname{Gal}(K/k) \cong S_3 \times C_2$, any $k$-conjugate of $\gamma = \alpha + \beta$ is of the form

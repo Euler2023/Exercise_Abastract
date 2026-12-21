@@ -43,6 +43,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply Riemann-Hurwitz to the modular covering, grouping the ramification by elliptic orbit and cusp.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The imported surface theorem is Riemann–Hurwitz: for a nonconstant holomorphic map $f:X\to Y$ of compact connected Riemann surfaces of degree $d$,

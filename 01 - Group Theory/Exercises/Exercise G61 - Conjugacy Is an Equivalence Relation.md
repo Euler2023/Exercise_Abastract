@@ -27,12 +27,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct the witnesses for reflexivity, symmetry and transitivity by composing and undoing conjugations.
+>
+> ### Proof
 > Reflexivity follows from $a=1a1^{-1}$. If $b=gag^{-1}$, then $a=g^{-1}bg$, proving symmetry. If also $c=hbh^{-1}$, then
-> 
+>
 > $$
 > c=h(gag^{-1})h^{-1}=(hg)a(hg)^{-1},
 > $$
-> 
+>
 > proving transitivity. Thus conjugacy is an equivalence relation.
 
 ## Related Concepts

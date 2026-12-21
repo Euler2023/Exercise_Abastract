@@ -27,6 +27,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Cancel the linear term in the expansion of $(u+v)^3$ and solve a quadratic for the two cubes.
+>
+> ### Proof
 > For $x^3+px+q=0$, put $x=u+v$. Then
 > $$
 > u^3+v^3+(3uv+p)(u+v)+q=0.

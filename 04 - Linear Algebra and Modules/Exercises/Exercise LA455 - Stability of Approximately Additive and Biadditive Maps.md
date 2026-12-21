@@ -43,6 +43,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rescale along successive doublings and control the accumulated error by a convergent geometric series.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and precise two-variable extension
 >
 > **Additive limit.** For $n\ge0$ put $g_n(x)=2^{-n}f(2^nx)$. The defect bound applied twice to the same argument gives

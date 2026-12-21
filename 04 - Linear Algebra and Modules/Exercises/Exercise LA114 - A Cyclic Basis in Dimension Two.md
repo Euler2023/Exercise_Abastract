@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rule out dependence of every candidate basis by showing that it would make the operator scalar.
+>
+> ### Proof
 > If every nonzero $v$ satisfied $Tv\in Fv$, then applying $T$ to two independent vectors and to their sum would force all eigenvalues to be the same, so $T$ would be scalar. Hence some $v$ makes $v,Tv$ independent and therefore a basis.
 >
 > Write $T^2v=av+bTv$. Relative to $(v,Tv)$, the two columns of $[T]$ are $(0,1)^t$ and $(a,b)^t$, so

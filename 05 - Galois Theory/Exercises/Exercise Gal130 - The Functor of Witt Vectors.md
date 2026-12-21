@@ -64,13 +64,17 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use logarithmic derivatives of formal series to construct ghost coordinates and check functoriality.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $x_1, x_2, \dots$ be algebraically independent indeterminates over $\mathbf{Z}$.
 >
 > ---
 >
-> ### 1. Expressing $x_n$ in Terms of Ghost Components
+> #### 1. Expressing $x_n$ in Terms of Ghost Components
 > The $n$-th ghost component is defined by:
 > $$
 > x^{(n)} = \sum_{d \mid n} d x_d^{n/d} = n x_n + \sum_{\substack{d \mid n \\ d < n}} d x_d^{n/d}.
@@ -85,7 +89,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. The Logarithmic Derivative of $f_x(t)$
+> #### 2. The Logarithmic Derivative of $f_x(t)$
 > Consider the formal power series with constant term 1:
 > $$
 > f_x(t) = \prod_{n \ge 1} (1 - x_n t^n) \in \mathbf{Z}[x_1, x_2, \dots][[t]].
@@ -114,7 +118,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. Addition of Witt Vectors and Integrality of Polynomials
+> #### 3. Addition of Witt Vectors and Integrality of Polynomials
 > For two Witt vectors $x$ and $y$, their sum $x + y$ is defined by addativity on ghost components:
 > $$
 > (x + y)^{(n)} = x^{(n)} + y^{(n)} \quad \text{for all } n \ge 1.
@@ -147,7 +151,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 4. Multiplication of Witt Vectors
+> #### 4. Multiplication of Witt Vectors
 > On ghost components, product is defined by $(xy)^{(n)} = x^{(n)} y^{(n)}$.
 > Consider the product:
 > $$
@@ -172,7 +176,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 5. Functoriality of $W$
+> #### 5. Functoriality of $W$
 > Let $A$ be any commutative ring.
 > Evaluating the universal polynomials $S_n$ and $P_n$ on vectors $x = (x_n)_{n \ge 1}, y = (y_n)_{n \ge 1} \in A^{\mathbf{N}}$ gives well-defined operations:
 > $$

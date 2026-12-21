@@ -38,6 +38,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate the pointed map into a pushforward of degree-zero divisor classes through the elliptic Picard identification.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 >

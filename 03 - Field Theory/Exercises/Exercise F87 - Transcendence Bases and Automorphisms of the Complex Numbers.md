@@ -33,7 +33,11 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
-> ### 1. Size of a transcendence basis
+> ### Approach
+> Compare the size of a transcendence basis with the continuum and extend maps on the basis to the algebraic closure.
+>
+> ### Proof
+> #### 1. Size of a transcendence basis
 >
 > Choose a transcendence basis $B$ of $\mathbb C/\mathbb Q$. Then $\mathbb C$ is algebraic over $\mathbb Q(B)$. If $B$ were finite or countable, $\mathbb Q(B)$ and its algebraic closure would be countable, which is impossible. Put $\kappa=|B|$, now an infinite cardinal. Every rational function uses finitely many elements of $B$, so
 > $$
@@ -45,7 +49,7 @@ created: 2026-09-15
 > $$
 > This argument does not assume the continuum hypothesis.
 >
-> ### 2. Constructing and describing all automorphisms
+> #### 2. Constructing and describing all automorphisms
 >
 > Fix $B$. Let $B'$ be any transcendence basis of $\mathbb C/\mathbb Q$, and choose a bijection $f:B\to B'$. Algebraic independence makes substitution by $f$ a unique $\mathbb Q$-isomorphism
 > $$
@@ -57,7 +61,7 @@ created: 2026-09-15
 >
 > Permutations of the fixed set $B$ are sufficient for counting, but do not describe every automorphism. For example, the substitution $b_0\mapsto b_0+1$, fixing $B\setminus\{b_0\}$, is an automorphism of $\mathbb Q(B)$ and extends to $\mathbb C$. Here $b_0+1\notin B$, since otherwise $B$ would satisfy a nonzero polynomial relation.
 >
-> ### 3. Cardinality of the automorphism group
+> #### 3. Cardinality of the automorphism group
 >
 > There are $2^{\mathfrak c}$ permutations of $B$. For the lower bound, partition $B$ into $\mathfrak c$ pairs and independently swap or fix each pair. For the upper bound, every permutation is a function $B\to B$, and
 > $$
@@ -69,7 +73,7 @@ created: 2026-09-15
 > |\operatorname{Aut}(\mathbb C)|=2^{\mathfrak c}=2^{2^{\aleph_0}}.
 > $$
 >
-> ### 4. Continuous automorphisms
+> #### 4. Continuous automorphisms
 >
 > If $\sigma$ is continuous, fixing the dense subfield $\mathbb Q\subset\mathbb R$ implies $\sigma|_{\mathbb R}=\operatorname{id}$. Also $\sigma(i)^2=-1$, so $\sigma(i)=i$ or $-i$. Thus the only continuous automorphisms are identity and complex conjugation.
 >

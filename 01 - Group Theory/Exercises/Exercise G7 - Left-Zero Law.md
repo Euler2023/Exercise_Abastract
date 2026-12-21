@@ -17,7 +17,9 @@ created: 2026-08-10
 
 > [!question] Exercise
 > Let $S$ be a set, and define a law of composition on $S$ by
-> $$ab=a \qquad \text{for all }a,b\in S.$$
+> $$
+> ab=a \qquad \text{for all }a,b\in S.
+> $$
 > Prove that this law is associative. For which sets $S$ does this law have an identity element?
 
 ## Hints
@@ -31,20 +33,34 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
-> ### Associativity
+> ### Approach
+> Apply the rule that each product retains its first factor to both bracketings and both identity conditions.
+>
+> ### Proof
+> #### Associativity
 > For arbitrary $a,b,c\in S$, the defining rule gives
-> $$(ab)c=ac=a$$
+> $$
+> (ab)c=ac=a
+> $$
 > and
-> $$a(bc)=a.$$
+> $$
+> a(bc)=a.
+> $$
 > Hence
-> $$(ab)c=a(bc),$$
+> $$
+> (ab)c=a(bc),
+> $$
 > so the operation is associative.
 >
-> ### Existence of an Identity
+> #### Existence of an Identity
 > Suppose that $e\in S$ is a two-sided identity. Then for every $a\in S$, the identity property requires
-> $$ea=a.$$
+> $$
+> ea=a.
+> $$
 > On the other hand, the defining rule gives
-> $$ea=e.$$
+> $$
+> ea=e.
+> $$
 > Therefore $e=a$ for every $a\in S$. Thus $S$ can contain only the element $e$.
 >
 > Conversely, if $S=\{e\}$ is a singleton, then $ee=e$, so $e$ is an identity. The empty set has no identity because it contains no candidate identity element.

@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Remove constant terms with Eisenstein monomials and reduce the weight of the cusp remainder by twelve.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > All unqualified spaces here are for $\operatorname{SL}_2(\mathbb Z)$. Odd weights vanish because $-I$ acts by $-1$. Weight zero consists of constants on the compact modular curve. Negative weights vanish: if a nonzero negative-weight form existed, a positive power of it times a suitable positive power of the nowhere-zero-on-$\mathcal H$ cusp form $\Delta$ would be a nonzero weight-zero cusp form, which is impossible. The dimension formula gives $M_2=0$ and, for even $k\ge4$,

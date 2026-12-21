@@ -30,6 +30,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the characteristic coefficients from traces via Newton identities and use Cayley-Hamilton to detect nilpotence.
+>
+> ### Proof
 > If $M$ is nilpotent, every positive power $M^\nu$ is nilpotent. Exercise LA422 then gives $\operatorname{tr}(M^\nu)=0$ for every $\nu\geq1$.
 >
 > Conversely, suppose the stated first $n$ traces vanish. Work in an algebraic closure $\overline k$, and list the roots $\lambda_1,\ldots,\lambda_n$ of $P_M(t)$ with algebraic multiplicity. By Lang's Theorem 3.10 applied to the polynomial $t^\nu$ over $\overline k$,
@@ -71,7 +75,10 @@ created: 2026-09-29
 
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA422 - Nilpotent Endomorphisms Have Zero Trace|Exercise LA422]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA422 - Nilpotent Endomorphisms Have Zero Trace|LA422]] — Compare the necessary trace condition with the converse using traces of several powers.
 
 ## Notes
 

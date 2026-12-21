@@ -26,6 +26,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use an irreducible sum of two products to test additive closure, then compare the ideal of finite sums with the intersection.
+>
+> ### Proof
 > Intersections preserve additive closure, inverses, and absorption, so $I\cap J$ is an ideal.
 >
 > In $R=\mathbb Q[x,y]$ with $I=J=(x,y)$, both $x^2$ and $y^2$ are single products of elements of $I$ and $J$, but $x^2+y^2$ is irreducible over $\mathbb Q$ and cannot be one such product. Hence the set of single products is not additively closed.

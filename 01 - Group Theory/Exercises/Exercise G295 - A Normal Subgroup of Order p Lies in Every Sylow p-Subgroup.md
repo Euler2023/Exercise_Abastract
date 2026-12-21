@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the order of $HP$ with the largest power of $p$ dividing the group order.
+>
+> ### Proof
 > Let $P$ be any Sylow $p$-subgroup. Since $H$ is normal, $HP\le G$, and
 >
 > $$

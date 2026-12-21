@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare a unit with its complex conjugate and use the norm to exclude extra units in the imaginary direction.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 >

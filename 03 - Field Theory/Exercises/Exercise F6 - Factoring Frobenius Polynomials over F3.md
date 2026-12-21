@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sort the factors by the possible Frobenius orbit lengths in each splitting field.
+>
+> ### Proof
 > Over $\mathbb F_3$, the monic irreducibles of degrees dividing $2$ give
 > $$
 > \begin{aligned}

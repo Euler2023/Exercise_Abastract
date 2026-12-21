@@ -30,6 +30,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Map a real parameter into two circle factors with irrational frequency ratio and exhibit a limit point missed by the image.
+>
+> ### Proof
 > **Proof scope:** Independent counterexample and an elementary construction of a missing limit point.
 >
 > Fix the irrational number $\alpha=\sqrt2$. Define

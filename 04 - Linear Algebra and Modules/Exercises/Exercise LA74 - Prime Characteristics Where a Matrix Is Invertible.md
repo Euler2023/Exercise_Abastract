@@ -34,14 +34,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Exclude precisely the primes dividing the determinant over the integers.
+>
+> ### Proof
 > Expansion along the first row gives
-> 
+>
 > $$
 > \det A=1\cdot6-2\cdot(-2)=10.
 > $$
-> 
+>
 > The reduction of $A$ modulo $p$ is invertible exactly when $10\not\equiv0\pmod p$. Hence it is invertible for every prime except
-> 
+>
 > $$
 > p=2\quad\text{or}\quad p=5.
 > $$

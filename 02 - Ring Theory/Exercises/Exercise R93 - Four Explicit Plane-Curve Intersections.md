@@ -35,6 +35,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce each pair to univariate equations by substitution or subtraction and recover both coordinates for every branch.
+>
+> ### Proof
 > **(a)** Substituting $y=1-x$ gives $-x(x^2-2x+2)=0$. The points are
 >
 > $$

@@ -34,6 +34,9 @@ created: 2025-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the additive subgroup conditions from subtraction and test absorption under multiplication.
+>
 > ### Proof
 > **($\Rightarrow$)** Assume $I$ is an ideal.
 >

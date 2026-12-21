@@ -37,6 +37,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Include an extra multiplier in the fraction equivalence relation so that localization works without cancellation of zero divisors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > We use commutative rings with identity and unital modules, and take $1\in S$, as is implicit in the printed map to $(a,1)$. If a multiplicatively closed set was given without $1$, adjoining $1$ gives this convention.

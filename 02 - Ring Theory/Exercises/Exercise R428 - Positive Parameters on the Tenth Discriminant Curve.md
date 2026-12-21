@@ -44,6 +44,10 @@ created: 2026-10-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the coprime integer factors by parity and analyze the remaining cube through conjugate factors over $\mathbb Z[\sqrt{-2}]$.
+>
+> ### Proof
 > **Proof scope:** Independent proof of the positive-parameter part of the source lemma.
 >
 > **(a)** The integers $p$ and $p^3-1$ are coprime. If $p$ is odd, every prime exponent in $p$ is even, so $p=q^2$ with $q$ odd. Since $q^2\mid s^2$, write $s=qw$. The equation becomes $w^2=2(p^3-1)$, so $w=2v$ and $p^3-1=2v^2$.

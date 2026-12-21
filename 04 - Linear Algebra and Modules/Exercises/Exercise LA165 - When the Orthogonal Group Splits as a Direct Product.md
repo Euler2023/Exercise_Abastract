@@ -31,6 +31,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the central scalar $-I$ as a complement to $SO_n$ and compare centers when its determinant is positive.
+>
+> ### Proof
 > If $n$ is odd, $-I$ has determinant $-1$. Every $Q\in O_n$ is uniquely either $S$ or $-S$ with $S\in SO_n$. Since $-I$ is central, the map
 >
 > $$

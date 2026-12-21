@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Control the omitted set using the projective closure and compare cardinalities through a nonconstant rational function.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Interpret points geometrically, over an algebraic closure $\bar k$, as throughout the section. Let $C$ be the integral projective curve and $U$ its nonempty affine open piece.

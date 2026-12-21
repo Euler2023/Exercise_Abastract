@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the trace as the Euclidean dot product of the entries to check positivity and identify an orthonormal basis.
+>
+> ### Proof
 > Entrywise expansion gives
 >
 > $$

@@ -34,10 +34,14 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the polynomial with its reversal using the root shared through complex conjugation.
+>
+> ### Proof
 >
 > Let $k \subseteq \mathbb R$ and let $f(X) \in k[X]$ be irreducible over $k$ of degree $n$. Let $\alpha \in \mathbb C \setminus \mathbb R$ be a root of $f$ satisfying $|\alpha| = 1$.
 >
-> ### 1. $f(X)$ is Reciprocal
+> #### 1. $f(X)$ is Reciprocal
 >
 > Because the coefficients of $f(X)$ lie in $k \subseteq \mathbb R$, the polynomial is invariant under complex conjugation:
 > $$
@@ -76,7 +80,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. $\deg f$ is Even
+> #### 2. $\deg f$ is Even
 >
 > Suppose, for contradiction, that $n = \deg f$ is odd.
 >

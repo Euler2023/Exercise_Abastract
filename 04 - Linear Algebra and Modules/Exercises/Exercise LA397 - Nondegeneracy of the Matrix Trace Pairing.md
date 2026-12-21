@@ -31,6 +31,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover every coordinate of the unknown matrix as a trace pairing with the corresponding transposed matrix unit.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Write $M=(m_{ab})$. For fixed $i,j$, let $E_{ji}$ have a $1$ in row $j$, column $i$, and zeros elsewhere. The $(a,a)$ entry of $ME_{ji}$ equals $m_{aj}\delta_{ia}$, so
@@ -44,7 +48,13 @@ created: 2026-09-26
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep122 - Invariant Trace Forms and Casimir Elements|Rep122]] — The trace form on a subalgebra needs a separate nondegeneracy check.
+- [[06 - Representation Theory/Exercises/Exercise Rep123 - A Common Fixed Vector for a Unipotent Group|Rep123]] — The matrix-unit test finishes the fixed-vector argument.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA93 - A Complement to the Trace Zero Matrices|LA93]] — The scalar line complements trace-zero matrices over the reals.
+
 ## Notes
 
 - The statement was checked against [S2, Ch. XIII, Exercise 5, printed p. 545, PDF p. 560]. The matrix-unit proof is independently supplied.
-- Testing only $X=I$ would be insufficient, especially if the field characteristic divides $n$; the hypothesis permits every matrix unit.
+- **Restriction to trace-zero matrices.** Testing against the off-diagonal units and $E_{ii}-E_{jj}$ shows that their common orthogonal complement in $M_n(k)$ is $kI$. Thus the restriction to $\mathfrak{sl}_n(k)$ has radical $kI\cap\mathfrak{sl}_n(k)$, nonzero precisely when the characteristic divides $n$.

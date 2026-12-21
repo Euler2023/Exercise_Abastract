@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair the two ordered differences for each unordered root pair to recover the discriminant sign.
+>
+> ### Proof
 > Multiplying gives each unordered difference twice, once in each orientation:
 > $$
 > \prod_i f'(\alpha_i)=(-1)^{n(n-1)/2}\prod_{i<j}(\alpha_i-\alpha_j)^2.

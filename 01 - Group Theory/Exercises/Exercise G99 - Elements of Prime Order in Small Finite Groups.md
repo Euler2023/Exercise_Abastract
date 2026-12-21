@@ -33,10 +33,14 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair reciprocal elements in the even-order case and examine prime divisors of the remaining group orders.
+>
+> ### Proof
 > **(a)** In a finite group, elements distinct from their inverses occur in pairs $\{x,x^{-1}\}$. After removing the identity, an even-order group leaves an odd number of elements, so at least one nonidentity element satisfies $x=x^{-1}$. Then $x^2=1$, and $x$ has order $2$.
-> 
+>
 > **(b)** Since $3$ divides $|G|=21$, Cauchy's theorem supplies an element $x\in G$ of order $3$.
-> 
+>
 > The second part imports Cauchy's theorem; it is not proved at this note's level.
 
 ## Related Concepts

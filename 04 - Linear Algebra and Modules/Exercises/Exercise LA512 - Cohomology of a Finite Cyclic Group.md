@@ -48,6 +48,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Alternate multiplication by the generator difference and the norm in a periodic resolution, then compute kernels modulo images.
+>
+> ### Proof
 > **Proof scope:** Independent resolution and corrected cohomology calculation
 >
 > Let $R=\mathbb Z[G]$ and $N=\sum_{j=0}^{n-1}\sigma^j$. Since $\sigma^n=1$,

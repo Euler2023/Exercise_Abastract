@@ -78,6 +78,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate wedges containing the last generator and use regularity to compare the full complex with the shorter complex over the quotient.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > We prove the corrected statement specified above. Put $C=K(x_1,\ldots,x_{r-1};M)$ and identify the degree-$p$ term with pairs $(v,w)$ representing $v+w\wedge e_r$. With final parameter $a$, the differential is
@@ -114,7 +118,10 @@ created: 2026-09-29
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Koszul Complexes and Regular Sequences]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA527 - Exact Sequences in Koszul Homology]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA527 - Exact Sequences in Koszul Homology|LA527]] — Pass from the short exact sequence of complexes to the long exact sequence in Koszul homology.
 
 ## Notes
 

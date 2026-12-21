@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check the operations on compatible residue coordinates and use the finite quotients to establish compactness.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** If $x'\equiv x$ and $y'\equiv y\pmod{\ell^n}$ then $x'+y'\equiv x+y$, $-x'\equiv-x$ and $x'y'\equiv xy\pmod{\ell^n}$. Thus the inverse image of every basic neighborhood contains a product of basic neighborhoods around each of its points, proving joint continuity of addition and multiplication and continuity of negation.

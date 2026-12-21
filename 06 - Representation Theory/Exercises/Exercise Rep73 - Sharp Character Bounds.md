@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the triangle inequality to the eigenvalue sum and examine when the phases coincide.
+>
+> ### Proof
 > If the eigenvalues of $\rho(g)$ are $\lambda_1,\ldots,\lambda_d$, each is a root of unity and has absolute value $1$. Hence
 >
 > $$

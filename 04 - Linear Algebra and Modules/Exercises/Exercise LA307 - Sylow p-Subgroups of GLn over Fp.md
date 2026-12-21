@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match the power of $p$ in the ordered-basis count with the size of the upper unitriangular subgroup.
+>
+> ### Proof
 > Counting ordered bases gives
 >
 > $$

@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Relate towers of radical adjunctions to chains of cyclic extensions after adjoining the necessary roots of unity.
+>
+> ### Proof
 > If the roots lie in a radical tower, first adjoin all required roots of unity and take normal closures. Kummer theory refines the tower to Galois layers of prime cyclic degree. Intersecting these fields with the splitting field $K$ of $f$ yields a normal series of $\operatorname{Gal}(K/F)$ with cyclic quotients; hence the group is solvable.
 >
 > Conversely suppose $G=\operatorname{Gal}(K/F)$ is solvable. After adjoining finitely many roots of unity, the base-changed Galois group remains a subgroup, hence solvable. Refine a solvable series to one with prime cyclic quotients. The corresponding reverse tower of fixed fields consists of prime-degree cyclic Galois extensions. Kummer's theorem expresses each layer by adjoining a prime root. Therefore $K$, and hence every root of $f$, lies in a radical tower.

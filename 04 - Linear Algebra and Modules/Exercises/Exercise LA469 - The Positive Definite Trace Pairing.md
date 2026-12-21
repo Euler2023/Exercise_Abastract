@@ -33,6 +33,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the trace pairing as the ordinary inner product of the matrix entries, conjugating the second argument over $\mathbb C$.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Writing $X=(x_{ij})$ and $Y=(y_{ij})$, we have
@@ -61,8 +65,14 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA222 - Trace Forms on Complex Matrices|LA222]] — Part (a) uses the conjugate-linear-first convention for the complex trace form.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA397 - Nondegeneracy of the Matrix Trace Pairing|LA397]] — Proves nondegeneracy of the untwisted pairing $\operatorname{tr}(XY)$ using matrix units.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA470 - Positive Chambers and Trace Dual Cones|LA470]] — Uses the trace pairing on real diagonals to identify the generators of a chamber.
+
 ## Notes
 
 - Source: [S2, Ch. XV, Exercise 27, printed p. 600, PDF p. 615], visually verified. The proof is an independent entrywise computation.
-- The complex formula uses Lang's first-variable-linear convention. Under the conjugate-linear-first convention in the linked Bilinear and Hermitian Forms note, use $\operatorname{tr}(X^*Y)$ instead.
+- Lang takes a Hermitian form to be linear in the first variable and conjugate-linear in the second [S2, Ch. XV, §5, printed p. 579, PDF p. 594]. Under the conjugate-linear-first convention in the linked Bilinear and Hermitian Forms note, use $\operatorname{tr}(X^*Y)$ instead.
 - The transpose is essential on the full real matrix space: for $X=\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$, $\operatorname{tr}(X^2)=-2$. On real diagonal matrices it can be omitted, as in Exercise 28.

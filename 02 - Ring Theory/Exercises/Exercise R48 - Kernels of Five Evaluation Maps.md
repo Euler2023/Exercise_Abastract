@@ -41,6 +41,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate the substituted variables by monic relations and test the remaining polynomial for injective evaluation.
+>
+> ### Proof
 > The kernels are
 >
 > $$

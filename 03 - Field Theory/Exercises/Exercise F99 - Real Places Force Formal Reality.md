@@ -33,6 +33,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Normalize a hypothetical sum-of-squares relation before reducing it in the real residue field.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Let $\mathfrak o$ be the valuation ring of the place $\varphi$ and $\mathfrak m$ its maximal ideal. The induced map identifies the residue field $\mathfrak o/\mathfrak m$ with a subfield of the real field $L$. Hence $-1$ cannot be a sum of squares in $\mathfrak o/\mathfrak m$.

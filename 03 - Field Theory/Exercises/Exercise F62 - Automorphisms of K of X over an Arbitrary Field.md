@@ -57,7 +57,10 @@ created: 2026-09-06
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
 - [[03 - Field Theory/Concepts/Degree of Extension|Degree of Extension]]
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
-- [[03 - Field Theory/Exercises/Exercise F61 - Automorphisms of the Rational Function Field|F61 — complex base-field version]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F61 - Automorphisms of the Rational Function Field|F61]] — Compare the fractional linear description with the special case of complex coefficients.
 
 ## Notes
 

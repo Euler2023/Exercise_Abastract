@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Complete a prescribed primitive bottom row to a matrix in the required residue class and identify the ambiguity by translations.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $P_+(N)=P_+\cap\Gamma(N)=\{T^{nN}:n\in\mathbb Z\}$. Taking the bottom row sends $\Gamma(N)\delta$ into primitive rows congruent to $\overline v$, and is unchanged by left multiplication by $P_+(N)$.

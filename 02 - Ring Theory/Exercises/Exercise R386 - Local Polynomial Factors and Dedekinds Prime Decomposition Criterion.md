@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare factorization over the completed field with residue factorization under the integral index condition.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Let $L=K(\alpha)$, with $\alpha$ integral and monic minimal polynomial $F$. Proposition II (8.2), printed p. 162 / PDF p. 181, identifies the extensions of a valuation $v$ with the irreducible factors $F_j$ in $K_v[X]$, and identifies the corresponding completion with $K_v[X]/(F_j)$. It therefore gives the local degrees $[L_w:K_v]=\deg F_j$.

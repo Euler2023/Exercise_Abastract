@@ -72,6 +72,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track kernels and cokernels through the commutative diagram and check which endpoint hypotheses permit the snake lemma.
+>
+> ### Proof
 > Write the horizontal maps as
 >
 > $$

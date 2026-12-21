@@ -27,18 +27,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use Bezout coefficients to construct two complementary residue selectors and combine the prescribed values.
+>
+> ### Proof
 > By Bézout, choose $r,s\in\mathbb Z$ with
-> 
+>
 > $$
 > ra+sb=1.
 > $$
-> 
+>
 > Set
-> 
+>
 > $$
 > x=vra+usb.
 > $$
-> 
+>
 > Modulo $a$, the first term vanishes and $sb\equiv1$, so $x\equiv u$. Modulo $b$, the second term vanishes and $ra\equiv1$, so $x\equiv v$. This proves existence. Any two solutions differ by a multiple of both $a$ and $b$, hence by a multiple of $ab$, giving uniqueness modulo $ab$.
 
 ## Related Concepts

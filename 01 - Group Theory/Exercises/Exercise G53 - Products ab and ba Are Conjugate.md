@@ -26,18 +26,25 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Move the final factor to the front by inserting its inverse on the right in a conjugation.
+>
+> ### Proof
 > We have
-> 
+>
 > $$
 > b(ab)b^{-1}=ba.
 > $$
-> 
+>
 > Thus $ba$ is conjugate to $ab$. This strengthens Exercise 4.3: conjugate elements have the same order.
 
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Group Definition|Group Definition]]
-- [[01 - Group Theory/Exercises/Exercise G35 - Products ab and ba Have the Same Order|Exercise G35: Products ab and ba Have the Same Order]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G35 - Products ab and ba Have the Same Order|G35]] — Conjugacy explains why reversing two factors preserves the order.
 
 ## Notes
 

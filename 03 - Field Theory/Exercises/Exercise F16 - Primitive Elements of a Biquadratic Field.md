@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test a candidate generator for membership in the three proper quadratic subfields.
+>
+> ### Proof
 > Every element of $K$ has a unique expression
 > $$
 > \theta=a+b\sqrt2+c\sqrt3+d\sqrt6,

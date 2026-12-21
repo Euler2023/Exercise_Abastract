@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Parametrize all factorizations of a fixed product by the intersection $H\cap K$ and divide by the common fiber size.
+>
+> ### Proof
 > Consider
 >
 > $$
@@ -67,7 +71,10 @@ created: 2026-08-28
 
 - [[01 - Group Theory/Concepts/Subgroups|Subgroups]]
 - [[01 - Group Theory/Concepts/Cosets and Lagrange Theorem|Cosets and Lagrange's Theorem]]
-- [[01 - Group Theory/Exercises/Exercise G93 - When a Product Set of Subgroups Is a Subgroup|Exercise G93]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G93 - When a Product Set of Subgroups Is a Subgroup|G93]] — Distinguish the size formula for a product set from the criterion for subgroup closure.
 
 ## Notes
 

@@ -31,6 +31,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Complete the nonlinear row and use inverse images from the cyclic quotient to identify subgroups.
+>
+> ### Proof
 > The class sizes sum to $20$, and the four known degree-one rows leave degree $4$. Orthogonality gives the missing row
 >
 > $$

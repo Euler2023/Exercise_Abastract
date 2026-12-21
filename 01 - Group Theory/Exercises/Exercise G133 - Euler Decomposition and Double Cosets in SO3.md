@@ -35,6 +35,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match the image of the first coordinate vector by two rotations and absorb the residual factor into its stabilizer.
+>
+> ### Proof
 > **(a)** Let $v=Qe_1$. Choose the unique $\beta\in[0,\pi]$ such that
 >
 > $$

@@ -35,7 +35,7 @@ status: not-started
 > Z_{GL_n(F)}(A)=\{P\in GL_n(F):PA=AP\}.
 > $$
 
-Similarity is conjugacy in the general linear group. It represents the same linear operator written in two different bases.
+Similarity is conjugacy in the general linear group. It represents the same linear operator written in [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Change of Basis|two different bases]].
 
 ## Computational Principle
 
@@ -53,7 +53,7 @@ $$
 2. If $A$ has distinct eigenvalues and one-dimensional eigenspaces, its centralizer is diagonal in an eigenbasis.
 3. If an eigenspace has dimension greater than one, the centralizer can act by an arbitrary invertible operator on that eigenspace.
 4. The centralizer of a single Jordan block consists of invertible polynomials in its nilpotent part; in matrix form these are upper triangular Toeplitz matrices.
-5. Similar matrices have the same [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors#Characteristic Polynomial|characteristic polynomial]], [[#Minimal Polynomial|minimal polynomial]], determinant, [[#Trace|trace]], rank data, and Jordan type.
+5. Similar matrices have the same [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors#Characteristic Polynomial|characteristic polynomial]], [[#Minimal Polynomial|minimal polynomial]], determinant, [[#Trace|trace]], and rank data. When the characteristic polynomial splits, they also have the same [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form#Definition|Jordan type]].
 6. Conjugacy in $SL_n(F)$ can be finer than conjugacy in $GL_n(F)$ because the determinant of a conjugating matrix cannot always be adjusted to $1$.
 
 ## Trace

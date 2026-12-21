@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use noncommutativity to rule out the trivial action, then identify the image of a cyclic Sylow generator in $\operatorname{Aut}(C_7)$.
+>
+> ### Proof
 > Sylow III gives $n_7=1$ and $n_2=1$ or $7$. If $n_2=1$, both Sylow subgroups are normal and commute, making $G$ abelian; hence $n_2=7$. Writing $P=\langle a\rangle\cong C_7$, $Q=\langle b\rangle\cong C_4$, the nontrivial action $Q\to\operatorname{Aut}(P)\cong C_6$ has the unique image of order $2$, so
 >
 > $$

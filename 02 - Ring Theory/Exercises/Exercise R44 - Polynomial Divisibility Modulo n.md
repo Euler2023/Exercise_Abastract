@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the linear remainder in the quotient by the monic quadratic and determine when both coefficients vanish modulo $n$.
+>
+> ### Proof
 > Modulo $x^2+x+1$ we have $x^2=-x-1$, $x^3=1$, and $x^4=x$. Therefore the remainder of the dividend is
 >
 > $$

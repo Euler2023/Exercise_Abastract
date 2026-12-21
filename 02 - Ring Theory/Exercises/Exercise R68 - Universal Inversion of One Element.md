@@ -36,6 +36,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Encode the desired inverse by a new variable and compare coefficients to determine the kernel on constants.
+>
+> ### Proof
 > **(a)** For $\beta=\sum_{i=0}^k r_i\alpha^i$, use $a\alpha=1$ to obtain
 >
 > $$

@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate the images of the basis vectors under the operator into relations among polynomial-module generators.
+>
+> ### Proof
 > Let $\mathcal B=(v_1,\ldots,v_n)$ and let $C=(c_{ij})$ be the matrix of multiplication by $t$, so
 >
 > $$

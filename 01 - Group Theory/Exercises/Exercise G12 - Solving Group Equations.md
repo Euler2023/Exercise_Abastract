@@ -20,7 +20,9 @@ created: 2026-08-10
 > Let $x,y,z,w$ be elements of a group $G$.
 >
 > **(a)** Solve for $y$, given that
-> $$xyz^{-1}w=e.$$
+> $$
+> xyz^{-1}w=e.
+> $$
 >
 > **(b)** Suppose that $xyz=e$. Does it follow that $yzx=e$? Does it follow that $zyx=e$?
 
@@ -38,27 +40,47 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
-> ### (a) Solving for $y$
-> Starting from
-> $$xyz^{-1}w=e,$$
-> multiply on the left by $x^{-1}$:
-> $$yz^{-1}w=x^{-1}.$$
-> Next multiply on the right by $w^{-1}$ and then by $z$:
-> $$y=x^{-1}w^{-1}z.$$
-> Substitution verifies the result:
-> $$x(x^{-1}w^{-1}z)z^{-1}w=w^{-1}w=e.$$
+> ### Approach
+> Undo the factors in order and distinguish cyclic reordering from reversal using conjugacy.
 >
-> ### (b) Reordering the Factors
+> ### Proof
+> #### (a) Solving for $y$
+> Starting from
+> $$
+> xyz^{-1}w=e,
+> $$
+> multiply on the left by $x^{-1}$:
+> $$
+> yz^{-1}w=x^{-1}.
+> $$
+> Next multiply on the right by $w^{-1}$ and then by $z$:
+> $$
+> y=x^{-1}w^{-1}z.
+> $$
+> Substitution verifies the result:
+> $$
+> x(x^{-1}w^{-1}z)z^{-1}w=w^{-1}w=e.
+> $$
+>
+> #### (b) Reordering the Factors
 > If $xyz=e$, then conjugating by $x$ gives
-> $$x^{-1}(xyz)x=yzx=e.$$
+> $$
+> x^{-1}(xyz)x=yzx=e.
+> $$
 > Therefore $yzx=e$ always follows. A second cyclic shift also gives $zxy=e$.
 >
 > In contrast, $zyx=e$ need not follow. In $S_3$, using right-to-left composition, take
-> $$x=(12),\qquad y=(23),\qquad z=(xy)^{-1}=yx=(132).$$
+> $$
+> x=(12),\qquad y=(23),\qquad z=(xy)^{-1}=yx=(132).
+> $$
 > By construction,
-> $$xyz=xy(xy)^{-1}=e.$$
+> $$
+> xyz=xy(xy)^{-1}=e.
+> $$
 > However,
-> $$zyx=(yx)(yx)=(132)^2=(123)\ne e.$$
+> $$
+> zyx=(yx)(yx)=(132)^2=(123)\ne e.
+> $$
 > Thus cyclic rearrangements preserve the equation, but reversing the order does not in a general non-abelian group. $\square$
 
 ## Related Concepts
@@ -66,7 +88,10 @@ created: 2026-08-10
 - [[01 - Group Theory/Concepts/Symmetric Groups|Symmetric Groups]]
 - [[01 - Group Theory/Concepts/Group Definition|Group Definition]]
 - [[01 - Group Theory/Concepts/Abelian Groups|Abelian Groups]]
-- [[01 - Group Theory/Exercises/Exercise G10 - Multiplication Table of S3|Exercise G10: Multiplication Table of S3]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G10 - Multiplication Table of S3|G10]] — Use the multiplication table of $S_3$ to test the reversed product.
 
 ## Notes
 

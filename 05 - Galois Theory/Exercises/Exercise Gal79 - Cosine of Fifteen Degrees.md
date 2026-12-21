@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the cosine subtraction formula to two angles with known radical values.
+>
+> ### Proof
 > The subtraction formula gives
 >
 > $$

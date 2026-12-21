@@ -39,6 +39,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Move a point into the fundamental region and decompose the transporting matrix by subgroup cosets.
+>
+> ### Proof
 > **Proof scope:** Independent orbit-and-coset argument using the source-proved Lemma 2.3.1.
 >
 > Let $\Gamma\tau$ be an arbitrary point of $Y(\Gamma)$. The lemma gives $h\in SL_2(\mathbb Z)$ such that

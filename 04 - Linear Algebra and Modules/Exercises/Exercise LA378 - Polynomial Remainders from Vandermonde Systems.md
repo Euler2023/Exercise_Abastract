@@ -72,6 +72,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Divide by the monic polynomial and recover the common remainder coefficients by interpolation at the roots.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Here “entire” means an integral domain, and $d\ge1$.

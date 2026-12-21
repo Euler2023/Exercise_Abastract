@@ -29,6 +29,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Truncate the inverse series using nilpotence and iterate Frobenius until the nilpotent term vanishes.
+>
+> ### Proof
 > **(a)** If $x^m=0$, then
 >
 > $$
@@ -48,7 +52,10 @@ created: 2026-08-27
 ## Related Concepts
 
 - [[02 - Ring Theory/Concepts/Nilpotent and Idempotent Elements|Nilpotent and Idempotent Elements]]
-- [[02 - Ring Theory/Exercises/Exercise R53 - The Frobenius Endomorphism|Exercise R53]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R53 - The Frobenius Endomorphism|R53]] — Iterate the characteristic-$p$ binomial identity for the commuting elements $1$ and $a$.
 
 ## Notes
 

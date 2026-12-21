@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the alternating pairing on a torsion basis and use nondegeneracy to determine the exact order of the basis value.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 >

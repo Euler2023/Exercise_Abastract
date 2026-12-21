@@ -28,6 +28,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the prime divisors of $p-1$ with those of the group order to force the conjugation action to be trivial.
+>
+> ### Proof
 > Conjugation defines $G\to\operatorname{Aut}(H)$, whose target has order $p-1$. Every prime divisor of $p-1$ is smaller than $p$ and hence does not divide $|G|$. The image order divides both $|G|$ and $p-1$, so the image is trivial. Thus every element of $G$ centralizes $H$, and $H\subseteq Z(G)$. $\square$
 
 ## Related Concepts

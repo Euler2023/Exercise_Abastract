@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct small congruence subgroups over the local field and test bounded complex powers through their eigenvalues and nilpotent parts.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For $n\ge1$, $1+\ell^n\mathbb Z_\ell$ is a subgroup: products stay there and $(1+x)^{-1}=\sum_{r\ge0}(-x)^r$ stays there for $x\in\ell^n\mathbb Z_\ell$. It contains $1+\ell^n\ne1$ and these subgroups form a neighborhood basis. The same geometric series for matrices proves that $I+\ell^n\mathrm M_d(\mathbb Z_\ell)$ is a subgroup of $\mathrm{GL}_d(\mathbb Q_\ell)$. It contains $I+\ell^n E_{11}\ne I$, and every identity neighborhood contains one.

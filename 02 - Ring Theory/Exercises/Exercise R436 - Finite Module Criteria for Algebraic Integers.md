@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use a finite stable module to obtain a monic relation and bound powers of integral generators for the converse.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **The finite-module criterion.** If $\alpha$ satisfies a monic polynomial of degree $n$ over $\mathbb Z$, its equation expresses $\alpha^n$ as an integer combination of $1,\alpha,\ldots,\alpha^{n-1}$. Multiplying repeatedly by $\alpha$ proves every higher power is in the same additive span. Hence $\mathbb Z[\alpha]$ is finitely generated as an abelian group. This proves (1)$\Rightarrow$(2), and (2)$\Rightarrow$(3) follows by taking $R=\mathbb Z[\alpha]$.

@@ -28,26 +28,30 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift the subgroup lattice of $S_3$ along the quotient map and identify the three intermediate subgroups of order eight.
+>
+> ### Proof
 > The kernel is the Klein four group
-> 
+>
 > $$
 > K=\{1,(12)(34),(13)(24),(14)(23)\}.
 > $$
-> 
+>
 > The six preimages are $K$, $A_4$, $S_4$, and three order-$8$ subgroups stabilizing the three partitions of $\{1,2,3,4\}$ into two pairs. They may be written
-> 
+>
 > $$
 > D_1=\langle(12),(34),(13)(24)\rangle,
 > $$
-> 
+>
 > $$
 > D_2=\langle(13),(24),(12)(34)\rangle,
 > $$
-> 
+>
 > $$
 > D_3=\langle(14),(23),(12)(34)\rangle.
 > $$
-> 
+>
 > Each $D_i$ is isomorphic to the dihedral group of order $8$. These correspond respectively to the trivial subgroup, the three order-$2$ subgroups, $A_3$, and all of $S_3$.
 
 ## Related Concepts

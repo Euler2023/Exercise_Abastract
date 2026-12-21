@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the triples by their setwise stabilizers and check that the orbit sizes account for all twenty subsets.
+>
+> ### Proof
 > Let $R\le D_3$ be the rotation subgroup of order $3$. Its two left cosets $R$ and $sR$ are three-element subsets and are exchanged transitively by $D_3$. Their stabilizer is $R$, so they form one orbit of size
 >
 > $$

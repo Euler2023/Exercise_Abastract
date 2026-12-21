@@ -26,6 +26,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce equality to vanishing and use infinitude of the real field one variable at a time.
+>
+> ### Proof
 > Yes. The real field is infinite, so a polynomial in $\mathbb R[x_1,\ldots,x_n]$ that vanishes at every point of $\mathbb R^n$ is the zero formal polynomial, by the same induction as in Exercise 3.1.
 >
 > In a permanence argument, subtract the two sides of the proposed identity to obtain a polynomial $F$ with integer coefficients in all formal entries. If the identity holds for every real substitution, then $F$ is the zero polynomial in $\mathbb R[\mathbf x]$. Its integer coefficients are consequently all zero already in $\mathbb Z$, so every substitution homomorphism $\mathbb Z[\mathbf x]\to R$ sends $F$ to zero for any commutative ring $R$. Thus verification over $\mathbb R$ suffices for genuine polynomial identities.
@@ -33,7 +37,10 @@ created: 2026-08-28
 ## Related Concepts
 
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
-- [[02 - Ring Theory/Exercises/Exercise R188 - A Complex Polynomial Is Determined by Its Values|A Complex Polynomial Is Determined by Its Values]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R188 - A Complex Polynomial Is Determined by Its Values|R188]] — Restrict the polynomial identity argument to an infinite set of real inputs.
 
 ## Notes
 

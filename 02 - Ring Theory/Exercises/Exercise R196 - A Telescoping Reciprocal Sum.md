@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose each summand into adjacent reciprocal differences and retain only the two endpoint terms.
+>
+> ### Proof
 > The partial-fraction identity
 >
 > $$

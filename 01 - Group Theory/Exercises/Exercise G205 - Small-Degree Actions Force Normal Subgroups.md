@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the size of the acting group with the maximal possible permutation image to force a nontrivial kernel.
+>
+> ### Proof
 > The action defines a homomorphism $\varphi:G\to S_r$. Since the action is nontrivial, $\varphi(G)\ne1$, so $\ker\varphi$ is proper. If the kernel were trivial, $G$ would embed in $S_r$, forcing $n=|G|\le r!$, contrary to the hypothesis. Thus $\ker\varphi$ is nontrivial as well as proper, and it is normal because it is a kernel. $\square$
 
 ## Related Concepts

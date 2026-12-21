@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the exponents of the power quotients and track the effect of the norm on their classes.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Since $A^n\subseteq A$ always holds, the hypothesis $A\subseteq A^n$ means $n$-divisibility. Kummer theory gives

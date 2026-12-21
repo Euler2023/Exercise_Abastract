@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Isolate the horizontal terms before applying the special-value formula to the resulting Dirichlet series.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > From the principal-series constant coefficient, the constant of the defining triple sum is

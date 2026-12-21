@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the congruence by its common ideal factor and compare the classes of all possible solutions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The source constructs a multiplicative group $\widehat K^*$ with a surjective ideal map $a\mapsto(a)$ and exact sequence

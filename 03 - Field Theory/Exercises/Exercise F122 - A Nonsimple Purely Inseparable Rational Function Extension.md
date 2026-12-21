@@ -34,6 +34,10 @@ created: 2026-10-02
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the degree of the extension computed by monomials with the degree bound for each single generator.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Here $x,y$ are algebraically independent variables over $\mathbb F_p$, and $p$ is prime. Write
@@ -94,6 +98,10 @@ created: 2026-10-02
 - [[03 - Field Theory/Concepts/Degree of Extension|Degree of Extension]]
 - [[03 - Field Theory/Concepts/Minimal Polynomials|Minimal Polynomials]]
 - [[03 - Field Theory/Concepts/Algebraic and Transcendental Elements|Algebraic and Transcendental Elements]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F83 - Infinitely Many Intermediate Purely Inseparable Fields|F83]] — Allow arbitrary constants of characteristic $p$ in the construction of infinitely many intermediate fields.
 
 ## Notes
 

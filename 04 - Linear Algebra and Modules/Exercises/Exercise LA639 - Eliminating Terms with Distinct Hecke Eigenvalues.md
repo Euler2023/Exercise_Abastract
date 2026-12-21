@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the degeneracy terms by their good-prime eigenvalues and apply a shifted Hecke operator to eliminate a selected eigenspace.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** If $F_{i,j}(\tau)=f_i(n_{i,j}\tau)$, conjugating a level-$N$ diamond representative by $\operatorname{diag}(n_{i,j},1)$ gives an integral matrix in $\Gamma_0(M_i)$ with the same lower-right entry. Hence $\langle d\rangle F_{i,j}=\widetilde\chi_i(d)F_{i,j}$. Applying the stated operator yields

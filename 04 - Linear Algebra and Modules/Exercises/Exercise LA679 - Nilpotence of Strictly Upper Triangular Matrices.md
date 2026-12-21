@@ -30,6 +30,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Filter matrices by the number of vanishing initial diagonals and use addition of filtration indices under multiplication.
+>
+> ### Proof
 > **Proof scope:** Independent argument using the filtration by superdiagonal distance. Hall's matrix commutator construction is the only imported Lie algebra result [S10, §3.1, Example 3.3, printed p. 50, PDF p. 62].
 >
 > For each positive integer $r$, let $F_r$ be the subspace of matrices $A$ such that $A_{ij}=0$ whenever $j-i<r$. We have $\mathfrak g=F_1$ and $F_n=0$.

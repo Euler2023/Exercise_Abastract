@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Restrict the possible factor degrees by reduction and eliminate the surviving linear possibility using rational roots.
+>
+> ### Proof
 > Let
 >
 > $$

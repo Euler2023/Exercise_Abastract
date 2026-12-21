@@ -38,7 +38,11 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
-> ### 1. The module and the meaning of a basis
+> ### Approach
+> Compare monomial orbit sums with products of elementary symmetric functions through their leading monomials.
+>
+> ### Proof
+> #### 1. The module and the meaning of a basis
 >
 > Let $R$ be a nonzero commutative ring with identity, let $n\ge1$, and put
 > $$
@@ -57,7 +61,7 @@ created: 2026-08-12
 > $$
 > We define the notation and prove each assertion below.
 >
-> ### 2. First basis: monomial orbit sums
+> #### 2. First basis: monomial orbit sums
 >
 > Write $u^\alpha=u_1^{\alpha_1}\cdots u_n^{\alpha_n}$ for $\alpha\in\mathbf Z_{\ge0}^n$. Permuting the variables permutes the exponents. Every orbit of monomials has exactly one exponent vector in weakly decreasing order,
 > $$
@@ -103,7 +107,7 @@ created: 2026-08-12
 > $$
 > The left side is zero in characteristic $2$, whereas $m_{(1,1,0)}$ is not. The orbit-sum construction uses no division by an orbit size or by $n!$.
 >
-> ### 3. Second basis: monomials in the elementary symmetric polynomials
+> #### 3. Second basis: monomials in the elementary symmetric polynomials
 >
 > Recall
 > $$
@@ -123,7 +127,7 @@ created: 2026-08-12
 >
 > The next steps provide a direct proof of these two assertions, so that the basis argument does not rest on an unexplained appeal to the theorem.
 >
-> ### 4. Leading monomials of the second family
+> #### 4. Leading monomials of the second family
 >
 > Use lexicographic order with $u_1>\cdots>u_n$: compare exponent vectors at their first differing coordinate. For example,
 > $$
@@ -154,7 +158,7 @@ created: 2026-08-12
 > =\lambda_1+\cdots+\lambda_n.
 > $$
 >
-> ### 5. Direct proof that the second family spans
+> #### 5. Direct proof that the second family spans
 >
 > Let $f\in S$ be nonzero, and let $c\,u^\lambda$ be its leading term, with $c\ne0$ in $R$. We first show that $\lambda$ is weakly decreasing. If $\lambda_i<\lambda_{i+1}$ for some $i$, interchanging $u_i$ and $u_{i+1}$ produces a lexicographically larger monomial. Symmetry gives that monomial the same nonzero coefficient $c$, contradicting the choice of the leading term.
 >
@@ -168,7 +172,7 @@ created: 2026-08-12
 >
 > Collecting the subtracted terms expresses $f$ as a finite $R$-linear combination of the $P_\lambda$, hence of the $s_1^{a_1}\cdots s_n^{a_n}$.
 >
-> ### 6. Direct proof of linear independence
+> #### 6. Direct proof of linear independence
 >
 > Suppose there is a finite relation
 > $$
@@ -180,7 +184,7 @@ created: 2026-08-12
 >
 > This proves independence over $R$. In particular, the argument remains valid when $R$ has zero divisors: the relevant leading coefficients are $1$, so multiplying them by a nonzero $r_\lambda$ cannot make them vanish.
 >
-> ### 7. Three variables: the two bases in total degree three
+> #### 7. Three variables: the two bases in total degree three
 >
 > In $R[u_1,u_2,u_3]^{S_3}$, the homogeneous degree-three part has the orbit-sum basis
 > $$

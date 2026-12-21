@@ -30,6 +30,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Build eigencomponents by weighting the orbit of each vector with appropriate roots of unity.
+>
+> ### Proof
 > Since $T(v-Tv)=Tv-v=-(v-Tv)$, the first assertion follows. Over a field of characteristic not $2$,
 >
 > $$

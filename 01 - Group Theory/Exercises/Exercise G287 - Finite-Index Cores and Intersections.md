@@ -32,6 +32,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the kernel of the finite coset action for the core and a product of coset spaces for intersections.
+>
+> ### Proof
 > **(a)** Let $n=[G:H]$ and let $G$ act by left translation on the set $G/H$ of left cosets. This gives a homomorphism
 >
 > $$

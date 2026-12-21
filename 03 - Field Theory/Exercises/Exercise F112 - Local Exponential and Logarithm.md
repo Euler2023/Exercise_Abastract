@@ -43,6 +43,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the denominators in the two series and justify their formal inverse identities in a common convergence range.
+>
+> ### Proof
 > Let $\mathfrak o=\{x\in K:|x|\leq1\}$ and let $k$ be its residue field. If $\operatorname{char}k=0$, every nonzero integer is a unit of $\mathfrak o$, so $|m|=|m!|=1$ for all $m\geq1$. In this case both series converge whenever $|x|<1$.
 >
 > Suppose $\operatorname{char}k=p>0$. An integer prime to $p$ has nonzero residue and hence absolute value $1$, while $|p|<1$. It follows that $|m|=|p|^{v_p(m)}$ for $m\in\mathbb Z\setminus\{0\}$. Counting how many factors of $m!$ are divisible by each $p^j$ gives Legendre's formula

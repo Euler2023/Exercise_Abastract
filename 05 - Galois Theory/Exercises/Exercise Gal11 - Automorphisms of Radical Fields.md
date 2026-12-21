@@ -26,6 +26,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> List possible images of the radicals inside the field and test which choices preserve their relations.
+>
+> ### Proof
 > Put $\alpha=\sqrt[3]2$. The field $\mathbb Q(\alpha)\subset\mathbb R$ contains only one root of $x^3-2$, so its only automorphism is the identity. Its normal closure $L=\mathbb Q(\alpha,\omega)$ has degree $6$. The assignments
 > $$
 > \sigma(\alpha)=\omega\alpha,\ \sigma(\omega)=\omega,\qquad

@@ -42,6 +42,10 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Iterate the one-step radical extension and track the subgroup of division points at each stage.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $K$ be a field of characteristic $\ne p$. We are given:
@@ -51,7 +55,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 1. The Base Extension $K_1 = K(\Gamma^{1/p})$
+> #### 1. The Base Extension $K_1 = K(\Gamma^{1/p})$
 > Since $\Gamma$ is a finitely generated abelian group, $\Gamma \cong \mathbf{Z}^s \times T$ where $T$ is a finite cyclic torsion group (roots of unity in $K$).
 > The quotient $\Gamma / \Gamma^p$ is a finite-dimensional $\mathbf{F}_p$-vector space of dimension $r + 1$.
 >
@@ -75,7 +79,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. The $p$-Division Property of $\Gamma^{1/p}$ in $K_1$
+> #### 2. The $p$-Division Property of $\Gamma^{1/p}$ in $K_1$
 > Let $\Gamma_1 = \Gamma^{1/p} \subset K_1^*$.
 > We must prove that $\Gamma_1$ is its own $p$-division group in $K_1$:
 > $$
@@ -126,7 +130,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. Index of the Division Group
+> #### 3. Index of the Division Group
 > The group homomorphism $x \mapsto x^p$ maps $\Gamma^{1/p} \to \Gamma$ surjectively, with kernel $\boldsymbol{\mu}_p \cap \Gamma^{1/p}$.
 > Since $\boldsymbol{\mu}_p \subset K$ (or $\boldsymbol{\mu}_4 \subset K$), any $p$-th root of unity in $\Gamma^{1/p}$ has its $p$-th power equal to 1, which is in $\Gamma$, so by the division group property it was already in $\Gamma$.
 > Therefore, the torsion subgroups match, and the map induces an isomorphism:
@@ -140,7 +144,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 4. Induction on $m$
+> #### 4. Induction on $m$
 > Define the sequence of fields and groups inductively:
 > $$
 > K_0 = K, \quad \Gamma_0 = \Gamma,

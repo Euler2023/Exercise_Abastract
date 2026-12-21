@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass to fraction fields and compare the rational square classes determining the two quadratic extensions.
+>
+> ### Proof
 > Both defining polynomials are irreducible over $\mathbb Q$, and Gauss's lemma embeds the quotients as orders in their fraction fields. Those fields are
 >
 > $$

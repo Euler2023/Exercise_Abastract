@@ -40,6 +40,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Cancel the change of torsion representative with the additive quasiperiod correction before scaling the lattice.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Define the additive quasiperiod homomorphism $\eta_\Lambda:\Lambda\to\mathbb C$ by $\eta(n_1\omega_1+n_2\omega_2)=n_1\eta_1+n_2\eta_2$. Its additivity follows by successive translations of $Z$. Put $z=(c\omega_1+d\omega_2)/N$.

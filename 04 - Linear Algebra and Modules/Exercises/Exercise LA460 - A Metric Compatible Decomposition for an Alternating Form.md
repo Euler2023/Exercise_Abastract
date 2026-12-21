@@ -47,6 +47,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Represent the alternating form by a skew-adjoint operator and choose two suitably inclined lines in each invariant plane.
+>
+> ### Proof
 > **Proof scope:** Independent construction of the required decomposition
 >
 > The inner product identifies $E$ with its dual, so there is a unique linear map $T$ such that $\Omega(x,y)=\langle Tx,y\rangle$. Alternation implies $T^*=-T$, and nondegeneracy of $\Omega$ implies that $T$ is invertible. Thus $S=-T^2=T^*T$ is self-adjoint and

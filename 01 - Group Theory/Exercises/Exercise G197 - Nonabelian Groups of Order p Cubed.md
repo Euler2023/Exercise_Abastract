@@ -31,6 +31,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the center by excluding a cyclic central quotient, then bound each noncentral centralizer to obtain the class equation.
+>
+> ### Proof
 > Conjugation of $G$ on itself has fixed-point set $Z$, so the fixed-point theorem gives $|Z|\equiv |G|\equiv0\pmod p$. Since $G$ is nonabelian, $|Z|\ne p^3$. If $|Z|=p^2$, then $G/Z$ has order $p$ and is cyclic, contradicting Exercise 3.2. Hence **(a)** $|Z|=p$.
 >
 > For $x\notin Z$, the centralizer $Z(x)$ contains both $Z$ and $x$. It cannot have order $p$ and cannot be all of $G$, so **(b)** $|Z(x)|=p^2$.

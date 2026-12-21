@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the given quadratic relation with Cayley-Hamilton and use invertibility to isolate the trace and determinant data.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** The characteristic polynomial at a good prime is $X^2-a_p(f)X+\chi(p)p^{k-1}$. Thus the determinant there is $\chi(p)p^{k-1}$. On the other hand the Galois character associated to the Dirichlet character has value $\chi(p)$, and $\chi_\ell(\operatorname{Frob}_p)=p$. The two continuous characters therefore agree on the dense set of almost-all-prime Frobenius elements. Since the coefficient field is Hausdorff, they agree on the whole group.

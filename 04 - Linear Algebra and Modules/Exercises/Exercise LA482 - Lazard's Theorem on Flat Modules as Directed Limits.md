@@ -69,6 +69,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Organize finite free modules mapping to the flat module into a directed system using finite relation factorizations.
+>
+> ### Proof
 > **Proof scope:** Independent derivation with an explicit directed partially ordered set
 >
 > All modules and tensor products are over $A$. We use the element description of directed limits proved in LA481: each element has a representative at one stage, and such a representative is zero in the limit exactly when it becomes zero at a later stage.
@@ -171,8 +175,11 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Direct and Inverse Limits|Direct and Inverse Limits]]
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor|Hom Functor]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA480 - Hom and Tensor Comparison for Finite Presentations|Exercise LA480]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA481 - Tensor Products Commute with Directed Limits|Exercise LA481]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA480 - Hom and Tensor Comparison for Finite Presentations|LA480]] — Compare the finite-presentation factorization test with the Hom and tensor comparison map.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA481 - Tensor Products Commute with Directed Limits|LA481]] — Commute tensor products with the directed limit of the finite free modules.
 
 ## Notes
 

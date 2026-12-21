@@ -32,6 +32,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Isolate the torsion-free part of the local pro-$p$ completion to determine all maps to $\mathbb Z_p$.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put $d=[K:\mathbb Q_p]$. The structure theorem II (5.7) gives

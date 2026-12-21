@@ -40,6 +40,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Represent the cyclic quotient by an enlarged lattice and rescale it to the Fricke parameter.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > (a) The field of the nonsingular projective model is $\mathbb Q(j,j_N)$. Giving a morphism over $\mathbb Q$ is equivalent to giving its pullback field map over $\mathbb Q$, so testing these two generators suffices. Since $j(-1/z)=j(z)$,

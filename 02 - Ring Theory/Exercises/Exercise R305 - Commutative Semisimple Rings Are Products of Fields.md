@@ -30,6 +30,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose unity along the simple ideals and use the resulting orthogonal idempotents to identify the field factors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation from simple ideals and idempotents
 >
 > By the definition of a semisimple ring, $R\ne0$ and its regular left module has a decomposition

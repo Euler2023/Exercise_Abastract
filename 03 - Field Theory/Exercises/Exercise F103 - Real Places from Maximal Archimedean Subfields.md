@@ -33,6 +33,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a maximal subfield on which reduction is injective and compare its bounded elements with the valuation ring.
+>
+> ### Proof
 > Let $V=\{x\in K:\varphi(x)\ne\infty\}$ be the valuation ring, $\mathfrak n=\ker(\varphi|_V)$, and $k=V/\mathfrak n\subseteq R$ its real residue field. Since $K$ is quadratically closed and real, its nonzero squares form its unique positive cone, as in Exercise 8.
 >
 > **Step 1: the valuation ring is convex.** In a valuation with real residue field, if $\sum_j y_j^2\in V$, then every $y_j\in V$: if one has negative valuation, divide by a summand of smallest valuation and reduce to a nonzero sum of residue squares equal to zero. Now suppose $0<x<c$ with $c\in V$ positive. Both $x$ and $c-x$ are positive and therefore squares in $K$. Their sum $c$ lies in $V$, so the preceding fact gives $x\in V$. Hence $V$ is convex in the unique ordering of $K$.

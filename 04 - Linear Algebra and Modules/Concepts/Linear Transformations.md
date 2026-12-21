@@ -70,11 +70,11 @@ status: not-started
 ## Matrix Representation
 
 > [!info] Definition (Matrix of a Linear Transformation)
-> Given bases $\mathcal{B} = \{v_1, \ldots, v_n\}$ for $V$ and $\mathcal{C} = \{w_1, \ldots, w_m\}$ for $W$, the **matrix of $T$** is the $m \times n$ matrix $[T]_\mathcal{B}^\mathcal{C}$ whose $j$-th column is $[T(v_j)]_\mathcal{C}$.
+> Given ordered bases $\mathcal{B} = (v_1, \ldots, v_n)$ for $V$ and $\mathcal{C} = (w_1, \ldots, w_m)$ for $W$, the **[[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Definition|matrix]] of $T$** is the $m \times n$ matrix $[T]_\mathcal{B}^\mathcal{C}$ whose $j$-th column is $[T(v_j)]_\mathcal{C}$.
 
 > [!tip] Matrix-Vector Correspondence
 > $$[T(v)]_\mathcal{C} = [T]_\mathcal{B}^\mathcal{C} \cdot [v]_\mathcal{B}$$
-> Linear transformations correspond to matrix multiplication.
+> See [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Why Linear Transformations Have Matrices|why the columns determine the map]] and [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Key Properties|how composition becomes matrix multiplication]].
 
 ## Examples
 
@@ -85,7 +85,7 @@ status: not-started
 > [!example] Example 2: Identity Transformation
 > $I: V \to V$ defined by $I(v) = v$.
 > - $\ker(I) = \{0\}$, $\text{im}(I) = V$
-> - Matrix: identity matrix $I_n$
+> - Matrix: [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Special Matrices|identity matrix]] $I_n$
 
 > [!example] Example 3: Differentiation
 > $D: P_n(\mathbb{R}) \to P_{n-1}(\mathbb{R})$ defined by $D(p) = p'$.

@@ -32,6 +32,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the form equations entrywise and separate the real and imaginary parts of the unitary condition.
+>
+> ### Proof
 > **(a)** Let $P=(p_{ij})$ and $J=\begin{pmatrix}0&I_n\\-I_n&0\end{pmatrix}$. The symplectic group is the common zero set of the quadratic polynomials
 >
 > $$

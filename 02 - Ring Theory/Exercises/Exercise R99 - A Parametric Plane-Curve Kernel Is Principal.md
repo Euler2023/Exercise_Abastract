@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract an irreducible relation and eliminate a variable to rule out a second coprime relation.
+>
+> ### Proof
 > Put $d=\max\{\deg x(t),\deg y(t)\}$. For $0\le i,j\le N$, the $(N+1)^2$ polynomials $x(t)^iy(t)^j$ all have degree at most $2Nd$, so they lie in a vector space of dimension $2Nd+1$. For sufficiently large $N$,
 >
 > $$
@@ -44,7 +48,10 @@ created: 2026-08-27
 
 - [[02 - Ring Theory/Concepts/Irreducible Polynomials|Irreducible Polynomials]]
 - [[02 - Ring Theory/Concepts/Prime and Maximal Ideals|Prime and Maximal Ideals]]
-- [[02 - Ring Theory/Exercises/Exercise R36 - Polynomial Paths Satisfy Algebraic Relations|Exercise R36]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R36 - Polynomial Paths Satisfy Algebraic Relations|R36]] — First obtain a nonzero polynomial relation among the parametrized coordinates.
 
 ## Notes
 

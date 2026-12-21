@@ -27,6 +27,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Generate every nonzero element by powers of a single multiplicative generator.
+>
+> ### Proof
 > Let $K/F$ be a finite extension with $F$ finite. Then $K$ is finite, and its multiplicative group $K^\times$ is cyclic. Choose a generator $\alpha$ of $K^\times$. The subfield $F(\alpha)$ contains $0$ and every nonzero element of $K$, because every such element is a power of $\alpha$. Hence
 > $$
 > F(\alpha)=K.

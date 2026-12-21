@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Arrange three equal-length column vectors at equal angles and choose their common scale to make the rows orthonormal.
+>
+> ### Proof
 > Take
 >
 > $$

@@ -38,6 +38,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Order partial extensions by inclusion and use the ideal extension hypothesis to enlarge any maximal domain missing a vector.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Consider pairs $(N,g)$ with $M'\subseteq N\subseteq M$ and $g:N\to Q$ extending $f$, ordered by extension. This is a set, is nonempty, and every chain has an upper bound: union its domains and use the compatible maps there. Zorn's lemma gives a maximal pair $(N,g)$.

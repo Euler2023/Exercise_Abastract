@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the updated sum to recover the square of the next triangular number.
+>
+> ### Proof
 > For $n=1$, both sides equal $1$. Suppose
 >
 > $$

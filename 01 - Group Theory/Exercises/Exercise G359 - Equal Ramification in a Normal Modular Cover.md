@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate the stabilizers of points in a single fiber and use normality to preserve their indices.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $H_j=\{\pm I\}\Gamma_j$. Normality of $\Gamma_1$ in $\Gamma_2$, and centrality of $\pm I$, imply $H_1\triangleleft H_2$.

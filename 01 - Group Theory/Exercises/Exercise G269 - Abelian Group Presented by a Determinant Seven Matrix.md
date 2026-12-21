@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find a unit minor to settle the initial Smith factors and recover the final factor from the determinant.
+>
+> ### Proof
 > The entries have gcd $1$. Among the $2\times2$ minors there is a minor equal to $1$, so their gcd is also $1$. Finally,
 >
 > $$

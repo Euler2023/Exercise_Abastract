@@ -67,6 +67,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the sum formula to coprime ideals and identify maps between fractional ideals by extending scalars to the fraction field.
+>
+> ### Proof
 > **(a) Relatively prime case.** Assume
 >
 > $$
@@ -181,7 +185,10 @@ created: 2026-08-29
 - [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct Sum]]
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor|Hom Functor]]
 - [[04 - Linear Algebra and Modules/Concepts/Projective Modules and Grothendieck Groups|Projective Modules and Grothendieck Groups]]
-- [[02 - Ring Theory/Exercises/Exercise R223 - Coprime Representatives of Ideal Classes|Exercise R223]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R223 - Coprime Representatives of Ideal Classes|R223]] — Choose coprime representatives before splitting the direct sum of two ideals.
 
 ## Notes
 

@@ -26,6 +26,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Build two quadratic steps whose top field omits a conjugate over the bottom field.
+>
+> ### Proof
 > No. Let
 > $$
 > F=\mathbb Q,\qquad L=\mathbb Q(\sqrt2),\qquad K=\mathbb Q(\sqrt[4]2).

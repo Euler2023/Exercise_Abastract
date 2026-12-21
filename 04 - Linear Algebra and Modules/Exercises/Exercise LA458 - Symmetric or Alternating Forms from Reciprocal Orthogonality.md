@@ -31,6 +31,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the alternating case and use a vector of nonzero self-pairing to compare the two argument orders on its orthogonal complement.
+>
+> ### Proof
 > **Proof scope:** Independent derivation valid in every characteristic
 >
 > If $g(x,x)=0$ for all $x\in E$, the form is alternating and there is nothing further to prove. Otherwise choose $e\in E$ with $c=g(e,e)\ne0$, and put

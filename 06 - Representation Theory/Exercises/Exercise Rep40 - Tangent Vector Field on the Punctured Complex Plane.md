@@ -21,14 +21,24 @@ created: 2026-08-24
 > [!question] Exercise 7.6
 > Sketch the tangent vector field $PA$ to the group $\mathbb C^{\times}$, when $A=1+i$.
 
+> [!info] Left translation
+> Artin's left translation by $P$ sends $Q$ to $PQ$ [S1, §9.7, (9.7.1), printed p. 277, PDF p. 289]. Translating a curve through $1$ with velocity $A$ gives a curve through $P$ with velocity $PA$.
+
 ## Hints
 
 > [!hint]- Hint 1
 > At $P=z=x+iy$, compute $z(1+i)$ in real coordinates.
 
+> [!hint]- Hint 2
+> Decompose the velocity into components parallel and perpendicular to the radius.
+
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Integrate the complex linear velocity field and read the radial growth and angular motion from the two exponential factors.
+>
+> ### Proof
 > At $z=x+iy$, the vector is
 >
 > $$
@@ -41,7 +51,7 @@ created: 2026-08-24
 > z(t)=z_0e^{(1+i)t}=z_0e^te^{it}.
 > $$
 >
-> Thus trajectories are logarithmic spirals: as $t$ increases they rotate counterclockwise while moving radially outward. The vector at every point is the sum of the outward radial vector $z$ and its counterclockwise quarter-turn $iz$. $\square$
+> For example, the arrows at $1,i,-1,-i$ point along $(1,1),(-1,1),(-1,-1),(1,-1)$ respectively. Thus trajectories are logarithmic spirals. As $t$ increases they rotate counterclockwise while moving radially outward. The vector at every point is the sum of the outward radial vector $z$ and its counterclockwise quarter-turn $iz$. $\square$
 
 ## Figure
 
@@ -53,6 +63,11 @@ created: 2026-08-24
 
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep22 - Cosets as Matrix Differential-Equation Solutions|Rep22]] — Compare left and right translates of matrix exponential curves.
+- [[06 - Representation Theory/Exercises/Exercise Rep15 - Self-Intersections of One-Parameter Groups|Rep15]] — A spiral with strictly increasing radius has no self-intersection.
 
 ## Notes
 

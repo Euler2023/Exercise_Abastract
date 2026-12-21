@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Add one to a product of proposed irreducibles and examine an irreducible factor of the result.
+>
+> ### Proof
 > Suppose, for contradiction, that the monic irreducible polynomials in $F[x]$ are exactly
 >
 > $$

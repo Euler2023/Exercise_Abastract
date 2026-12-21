@@ -28,12 +28,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use normality and injectivity of conjugation to pin down the image of the unique nonidentity element.
+>
+> ### Proof
 > For every $g\in G$, normality gives
-> 
+>
 > $$
 > gag^{-1}\in\{1,a\}.
 > $$
-> 
+>
 > It cannot equal $1$ unless $a=1$, in which case the conclusion is immediate. Thus $gag^{-1}=a$ for every $g$, equivalently $ga=ag$. Hence $a\in Z(G)$.
 
 ## Related Concepts

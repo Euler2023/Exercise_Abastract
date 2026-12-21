@@ -32,6 +32,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply Burnside's theorem and the trace pairing on a minimal invariant subspace over an algebraic closure, then descend the fixed-vector equations by rank.
+>
+> ### Proof
 > **Proof scope:** Independent derivation using the source's Burnside theorem
 >
 > Write $d=\dim_k E>0$. The proof uses the following named source theorem, with its hypotheses unchanged: if $K$ is algebraically closed, $W$ is a nonzero finite-dimensional $K$-space, and a multiplicative submonoid $H\subseteq GL(W)$ has no invariant subspaces other than $0,W$, then
@@ -77,7 +81,12 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Semisimple Modules and Rings|Semisimple Modules and Rings]]
 - [[04 - Linear Algebra and Modules/Concepts/Rank and Nullity|Rank and Nullity]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA397 - Nondegeneracy of the Matrix Trace Pairing|Exercise LA397]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA397 - Nondegeneracy of the Matrix Trace Pairing|LA397]] — Recovers every matrix entry from the trace pairing with matrix units.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA422 - Nilpotent Endomorphisms Have Zero Trace|LA422]] — Proves the trace-zero property of nilpotent endomorphisms in arbitrary characteristic.
+- [[06 - Representation Theory/Exercises/Exercise Rep124 - Diagonal Conjugation and Semisimple Matrix Spaces|Rep124]] — Studies diagonal conjugation on the strictly upper triangular algebra occurring in the unipotent group $I+\mathfrak n$.
 
 ## Notes
 

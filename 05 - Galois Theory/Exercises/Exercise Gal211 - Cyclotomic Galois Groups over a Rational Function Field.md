@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend cyclotomic automorphisms by fixing the variable and use transcendence to check the extension degree.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 >

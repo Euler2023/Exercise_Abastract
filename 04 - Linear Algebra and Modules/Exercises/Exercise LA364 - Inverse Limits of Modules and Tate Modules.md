@@ -78,6 +78,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express inverse limits as compatible sequences and compare the torsion coordinates of a direct sum at every level.
+>
+> ### Proof
 > **(a)** Write the transition maps as
 >
 > $$
@@ -194,7 +198,10 @@ created: 2026-08-29
 - [[04 - Linear Algebra and Modules/Concepts/Module Definition|Module Definition]]
 - [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct Sum]]
 - [[08 - Arithmetic Geometry/Concepts/p-adic Numbers|p-adic Numbers]]
-- [[02 - Ring Theory/Exercises/Exercise R224 - The p-Adic Integers as an Inverse Limit|Exercise R224]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R224 - The p-Adic Integers as an Inverse Limit|R224]] — The compatible residue classes defining the $p$-adic integers give a concrete inverse limit.
 
 ## Notes
 

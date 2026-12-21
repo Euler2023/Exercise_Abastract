@@ -37,6 +37,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Differentiate the conjugation action on subgroup one-parameter curves to obtain the ideal condition.
+>
+> ### Proof
 > **Proof scope:** Independent derivation using the definition of the matrix Lie algebra. The converse uses Hall's exponential–adjoint identity and generation by exponentials, cited at their use.
 >
 > **(a)** Take $Y\in\mathfrak h$ and $A\in G$. For each real $t$, the matrix exponential series yields

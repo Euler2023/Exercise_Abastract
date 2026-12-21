@@ -36,6 +36,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor an annihilating polynomial over the constant field and use the absence of zero divisors in the function field.
+>
+> ### Proof
 > Let $u\in\mathbb C(t)\setminus\mathbb C$. Suppose, for contradiction, that $u$ is algebraic over $\mathbb C$. Then there is a nonzero polynomial $f(x)\in\mathbb C[x]$ such that $f(u)=0$.
 >
 > Because $\mathbb C$ is algebraically closed, $f$ splits completely:

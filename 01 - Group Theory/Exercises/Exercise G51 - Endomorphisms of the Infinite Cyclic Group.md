@@ -27,12 +27,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Write each endomorphism as multiplication by an integer and test injectivity and surjectivity through its kernel and image.
+>
+> ### Proof
 > Let $k=\varphi(1)$. Additivity gives
-> 
+>
 > $$
 > \varphi(n)=kn
 > $$
-> 
+>
 > for every $n\in\mathbb Z$, and every integer $k$ defines such a homomorphism. It is injective exactly when $k\ne0$. Its image is $k\mathbb Z$, so it is surjective exactly when $k=\pm1$. Therefore the isomorphisms are precisely $n\mapsto n$ and $n\mapsto-n$.
 
 ## Related Concepts

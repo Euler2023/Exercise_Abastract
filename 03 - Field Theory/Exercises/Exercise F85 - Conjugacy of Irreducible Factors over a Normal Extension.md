@@ -29,6 +29,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend a map between two conjugate roots and use normality to keep the coefficient field stable.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Choose an algebraic closure $\Omega$ containing $K$, a root $\alpha$ of $h$, and a root $\beta$ of $g$. Both are roots of the irreducible polynomial $f$, so the isomorphism

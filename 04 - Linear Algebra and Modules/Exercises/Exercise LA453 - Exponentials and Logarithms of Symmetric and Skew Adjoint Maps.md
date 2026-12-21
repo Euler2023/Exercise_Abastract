@@ -26,7 +26,9 @@ created: 2026-09-29
 > (c) More generally, if $A$ is positive definite, then $\log A$ is symmetric.
 
 > [!info] Terminology and logarithm branch
-> For an operator, “alternating” here means $A^*=-A$, equivalently the real bilinear form $(x,y)\mapsto\langle Ax,y\rangle$ is alternating. “Real unitary” means orthogonal, and positive definite includes symmetry. In (b), use the power-series logarithm of LA452; the explicit condition $\|A-I\|<1/4$ is sufficient. In (c), use the spectral logarithm of a positive definite operator.
+> For an operator, “alternating” means $A^*=-A$, equivalently the real bilinear form $(x,y)\mapsto\langle Ax,y\rangle$ is alternating. “Real unitary” means orthogonal. Lang uses “positive definite” for symmetric $A$ with $\langle Ax,x\rangle>0$ whenever $x\ne0$ [S2, Ch. XV, Ex. 9, printed p. 597, PDF p. 612].
+>
+> Exercise 10 on the same page introduces $\log(I+X)=\sum_{m\ge1}(-1)^{m+1}X^m/m$ near $I$ and asks for a spectral definition on positive definite operators. For (b) we use the local product law proved in LA452 for commuting factors within operator norm $1/4$ of $I$. For (c) the logarithm acts by $\log\lambda$ on the eigenspace of each eigenvalue $\lambda>0$.
 
 ## Hints
 
@@ -39,8 +41,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
-> **Proof scope:** Independent derivation from the convergent series
+> ### Approach
+> Use the spectral theorem for positive definite logarithms, local inversion for orthogonal matrices and polarization for the skew-adjoint criterion.
 >
+> ### Proof
 > Denote by $A^*$ the adjoint for the real positive definite scalar product. The adjoint is a continuous real-linear map on the finite-dimensional operator space, with $(A^m)^*=(A^*)^m$. Thus taking adjoints commutes with the convergent exponential series and with any convergent logarithm series.
 >
 > **(a), symmetric case.** The real symmetric spectral theorem gives an orthonormal basis in which $A=\operatorname{diag}(\lambda_1,\ldots,\lambda_n)$ with $\lambda_i\in\mathbb R$. Evaluation of the exponential series gives $\exp A=\operatorname{diag}(e^{\lambda_1},\ldots,e^{\lambda_n})$ in the same basis. This is symmetric and all its eigenvalues are strictly positive. Explicitly, its quadratic form is $\sum_i e^{\lambda_i}x_i^2>0$ for $x\ne0$.
@@ -92,9 +96,15 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem|Normal Operators and the Spectral Theorem]]
 - [[04 - Linear Algebra and Modules/Concepts/Skew-Symmetric Bilinear Forms|Skew-Symmetric Bilinear Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA452 - Operator Norm Exponential and Local Logarithm|Exercise LA452]]
+- [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA452 - Operator Norm Exponential and Local Logarithm|LA452]] — The power series define the local logarithm and prove its product law.
+- [[06 - Representation Theory/Exercises/Exercise Rep39 - Hermitian Exponentials and the Topology of GL2C|Rep39]] — Artin asks for the corresponding global bijection for Hermitian matrices.
+- [[06 - Representation Theory/Exercises/Exercise Rep18 - Generators in SUn and the Lorentz Group|Rep18]] — The skew-Hermitian generator condition gives the unitary analogue.
 
 ## Notes
 
-- **Source and proof status:** The complete three-part statement, including the page continuation, was checked at [S2, Ch. XV, Ex. 11, printed pp. 597–598, PDF pp. 612–613]. The derivation is independent; it uses the convergent series and product laws proved in LA452 and [S2, Ch. XV, §7, Theorem 7.1 and Corollary 7.2, printed p. 585, PDF p. 600], checked visually.
-- **Boundary:** The exponential statement is global, while the series logarithm statement for orthogonal maps uses a neighborhood of $I$. Part (c) uses the separate spectral definition for positive definite operators. It does not assert that every real matrix has a real logarithm.
+- **Source and proof status:** The complete three-part statement, including the page continuation, was checked at [S2, Ch. XV, Ex. 11, printed pp. 597–598, PDF pp. 612–613]. The independent derivation uses the convergent series and product laws proved in LA452 and [S2, Ch. XV, §7, Theorem 7.1 and Corollary 7.2, printed p. 585, PDF p. 600], checked visually.
+- **Boundary:** The exponential statement is global, while the series logarithm statement for orthogonal maps uses a neighborhood of $I$. Part (c) uses the separate spectral definition for positive definite operators. The choice of branch matters even at $I_2$. For $J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ the identity $J^2=-I_2$ gives $\exp(2\pi J)=I_2$ by separating even and odd powers. The spectral logarithm of $I_2$ is zero, whereas the other logarithm $2\pi J$ is skew-symmetric and nonzero.

@@ -32,6 +32,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Contrast compactness of the real orthogonal group with unbounded boosts in the Lorentz group.
+>
+> ### Proof
 > The group
 > $$
 > O_4=\{P\in M_4(\mathbb R):P^{\mathsf T}P=I\}

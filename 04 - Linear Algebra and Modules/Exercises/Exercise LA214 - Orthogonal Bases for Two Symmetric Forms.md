@@ -36,6 +36,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Solve successive orthogonality equations for the given forms and check independence of the resulting vectors.
+>
+> ### Proof
 > **(a)** Let $v_1=(1,0)^{\mathsf T}$ and $v_2=(1,-1)^{\mathsf T}$. Since the matrix sends $v_2$ to zero,
 >
 > $$

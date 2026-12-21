@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a common eigenvector for the abelian subgroup and span the irreducible module by its coset translates.
+>
+> ### Proof
 > **Proof scope:** Independent derivation by a cyclic vector
 >
 > Let $V\ne0$ carry an irreducible complex representation $\rho$ of $G$. Each $\rho(a)$, for $a\in A$, is diagonalizable: if $a$ has order $m$, then its minimal polynomial divides $X^m-1$, which has distinct roots over $\mathbb C$.

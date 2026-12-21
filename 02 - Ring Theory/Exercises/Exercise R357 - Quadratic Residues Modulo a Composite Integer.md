@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the local square conditions at the odd prime powers with the separate parity condition at powers of two.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Write

@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose one eigenvector per distinct eigenvalue and bound the size of the resulting independent family.
+>
+> ### Proof
 > Suppose $v_1,\ldots,v_r$ correspond to distinct $\lambda_1,\ldots,\lambda_r$. In a shortest nontrivial relation $\sum c_iv_i=0$, apply $T-\lambda_rI$ to obtain a shorter relation $\sum_{i<r}c_i(\lambda_i-\lambda_r)v_i=0$, a contradiction. Thus the $v_i$ are independent, so $r\le\dim V=n$.
 
 ## Related Concepts

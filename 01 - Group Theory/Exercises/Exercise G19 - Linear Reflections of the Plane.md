@@ -31,20 +31,32 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use coordinates along and perpendicular to the mirror to express the reflection in the original basis.
+>
+> ### Proof
 > Let $T:\mathbb R^2\to\mathbb R^2$ be linear.
 >
-> ### If $T$ is a reflection
+> #### If $T$ is a reflection
 > Suppose that $T$ is reflection about a line $L$ through the origin. Choose a nonzero vector $u\in L$ and a nonzero vector $v\in L^\perp$. Reflection fixes the component parallel to $L$ and reverses the perpendicular component, so
-> $$T(u)=u,\qquad T(v)=-v.$$
+> $$
+> T(u)=u,\qquad T(v)=-v.
+> $$
 > Hence $u$ and $v$ are eigenvectors with eigenvalues $1$ and $-1$, respectively. Because $u\in L$ and $v\in L^\perp$, they are orthogonal.
 >
-> ### If the stated eigenvalue condition holds
+> #### If the stated eigenvalue condition holds
 > Conversely, suppose that
-> $$T(u)=u,\qquad T(v)=-v$$
+> $$
+> T(u)=u,\qquad T(v)=-v
+> $$
 > for nonzero orthogonal vectors $u$ and $v$. Since two nonzero orthogonal vectors in $\mathbb R^2$ are linearly independent, they form a basis. Every $x\in\mathbb R^2$ has a unique expression
-> $$x=au+bv.$$
+> $$
+> x=au+bv.
+> $$
 > Linearity gives
-> $$T(x)=aT(u)+bT(v)=au-bv.$$
+> $$
+> T(x)=aT(u)+bT(v)=au-bv.
+> $$
 > Thus $T$ fixes the component on $L=\operatorname{span}(u)$ and negates the component on $L^\perp=\operatorname{span}(v)$. This is exactly reflection about $L$.
 >
 > Therefore the two conditions are equivalent. $\square$

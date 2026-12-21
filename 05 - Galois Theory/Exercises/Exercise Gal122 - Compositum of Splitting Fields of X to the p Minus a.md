@@ -40,13 +40,17 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Analyze each radical extension over its cyclotomic part before comparing the intersections in the compositum.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $a \in \mathbf{Z}$ be square-free, $a \ne 0, \pm 1$.
 >
 > ---
 >
-> ### 1. Degree of $K_p$ over $\mathbf{Q}$
+> #### 1. Degree of $K_p$ over $\mathbf{Q}$
 > The roots of $X^p - a$ are $\zeta_p^j a^{1/p}$ for $j = 0, 1, \dots, p - 1$, where $\zeta_p$ is a primitive $p$-th root of unity and $a^{1/p}$ is a real $p$-th root (or any fixed root).
 > Thus the splitting field is:
 > $$
@@ -76,7 +80,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. Compositum for Square-Free $m$
+> #### 2. Compositum for Square-Free $m$
 > For any square-free integer $m > 0$, let
 > $$
 > F_m = \prod_{p \mid m} \mathbf{Q}(\zeta_p) = \mathbf{Q}(\zeta_m).
@@ -92,7 +96,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. The Case Where $m$ is Odd
+> #### 3. The Case Where $m$ is Odd
 > Suppose $m$ is odd. Then every prime $p \mid m$ is an odd prime.
 >
 > We claim that over $F_m$, the extensions $F_m(a^{1/p})$ are linearly disjoint of degree $p$, so:
@@ -127,7 +131,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 4. The Case Where $m$ is Even: $m = 2n$
+> #### 4. The Case Where $m$ is Even: $m = 2n$
 > Since $m$ is square-free, $n$ must be an odd square-free integer, and $\gcd(2, n) = 1$.
 > The prime factors of $m$ are 2 together with the prime factors of $n$.
 >

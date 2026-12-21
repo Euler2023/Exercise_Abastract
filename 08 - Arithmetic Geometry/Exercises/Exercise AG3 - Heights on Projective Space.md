@@ -17,7 +17,9 @@ created: 2026-01-19
 
 > [!question]
 > The **naive height** on $\mathbb{P}^n(\mathbb{Q})$ is defined as follows: for a point $P = [a_0 : \cdots : a_n]$ with $a_i \in \mathbb{Z}$ and $\gcd(a_0, \ldots, a_n) = 1$:
-> $$H(P) = \max\{|a_0|, \ldots, |a_n|\}$$
+> $$
+> H(P) = \max\{|a_0|, \ldots, |a_n|\}
+> $$
 >
 > **(a)** Compute $H([3 : 4 : 5])$ and $H([6 : 8 : 10])$.
 >
@@ -41,7 +43,10 @@ created: 2026-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce each coordinate pair to primitive integers and identify the two representatives differing by a common sign.
 >
+> ### Proof
 > **(a)**
 > - $[3 : 4 : 5]$: $\gcd(3, 4, 5) = 1$, so $H([3:4:5]) = \max(3, 4, 5) = 5$.
 > - $[6 : 8 : 10]$: $\gcd(6, 8, 10) = 2$, so reduce to $[3:4:5]$. Thus $H([6:8:10]) = 5$.
@@ -61,14 +66,16 @@ created: 2026-01-19
 >
 > Total: **8 points** with $H \leq 2$.
 >
-> **(d)** For $P = [a:b]$ with $\gcd(a,b) = 1$ and $H(P) \leq B$:
+> **(d)** Replacing $B$ by $\lfloor B\rfloor$ does not change the count, so assume $B$ integral. For $P = [a:b]$ with $\gcd(a,b) = 1$ and $H(P) \leq B$:
 > - $a \in \{-B, \ldots, B\}$: $2B + 1$ choices
 > - $b \in \{-B, \ldots, B\}$: $2B + 1$ choices
 > - Constraint: $\gcd(a,b) = 1$ (probability $\approx 6/\pi^2$)
 > - Account for $[a:b] = [-a:-b]$: divide by 2
 >
 > Asymptotically:
-> $$\#\{P \in \mathbb{P}^1(\mathbb{Q}) : H(P) \leq B\} \sim \frac{6}{\pi^2} \cdot \frac{(2B+1)^2}{2} \sim \frac{12}{\pi^2} B^2$$
+> $$
+> \#\{P \in \mathbb{P}^1(\mathbb{Q}) : H(P) \leq B\} \sim \frac{6}{\pi^2} \cdot \frac{(2B+1)^2}{2} \sim \frac{12}{\pi^2} B^2
+> $$
 >
 > This is finite for each $B$!
 
@@ -77,3 +84,7 @@ created: 2026-01-19
 - [[08 - Arithmetic Geometry/Concepts/Heights|Heights]]
 - [[08 - Arithmetic Geometry/Concepts/Rational Points|Rational Points]]
 - [[08 - Arithmetic Geometry/Concepts/Affine and Projective Varieties|Affine and Projective Varieties]]
+
+## Notes
+
+- Finiteness uses only the bound on both coordinates. The asymptotic estimate additionally invokes the density $6/\pi^2$ of coprime pairs.

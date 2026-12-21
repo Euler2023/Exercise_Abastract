@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check that the invariant coordinate separates stabilizer orbits and descends to an open bijection.
+>
+> ### Proof
 > **Proof scope:** Independent proof of the homeomorphism claim. The imported complex-analysis input is the Open Mapping Theorem: a nonconstant holomorphic function on a domain maps open sets to open sets. The finite cyclic stabilizer input is Proposition 2.2.2, stated on printed p. 48 / PDF p. 63 and established in Section 2.3, notably Corollary 2.3.5 on printed p. 56 / PDF p. 71.
 >
 > **The identified fibers.** The denominator of $\delta$ never vanishes on $\mathcal H$, and $\delta$ is a nonconstant fractional linear map. Every element of $\Gamma_{\tau_0}$ fixes both $\tau_0$ and $\bar\tau_0$, since it has real coefficients. Conjugating by $\delta$ therefore gives fractional linear transformations fixing $0$ and $\infty$, hence multiplications $w\mapsto aw$. Their effective group is finite cyclic of order $h$, so its multipliers are exactly the $h$th roots of unity.
@@ -79,6 +83,10 @@ created: 2026-10-28
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 - [[01 - Group Theory/Concepts/Cyclic Groups|Cyclic Groups]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF2 - Fundamental Domain|MF2]] — The stabilizer calculation in the fundamental domain determines the order of the local quotient action.
 
 ## Notes
 

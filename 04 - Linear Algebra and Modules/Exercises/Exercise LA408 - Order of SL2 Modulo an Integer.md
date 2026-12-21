@@ -26,7 +26,7 @@ created: 2026-09-26
 > where the product is taken over all primes dividing $N$.
 
 > [!info] Context
-> As in Exercise 18, $N$ is a positive integer.
+> Exercise 18 takes $N$ to be a positive integer and asks for the surjectivity of reduction $SL_2(\mathbb Z)\to SL_2(\mathbb Z/N\mathbb Z)$ [S2, Ch. XIII, Ex. 18, printed p. 547, PDF p. 562]. The count below needs only lifts between consecutive prime powers.
 
 ## Hints
 
@@ -42,11 +42,17 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Correct the determinant of each lift to prove surjectivity, then count the trace-zero kernels and combine the local orders by the Chinese remainder theorem.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Fix a prime $p$ and $e\ge1$. The reduction map $SL_2(\mathbb Z/p^{j+1}\mathbb Z)\to SL_2(\mathbb Z/p^j\mathbb Z)$ is surjective for every $j\ge1$: lift the four entries of a determinant-one matrix arbitrarily, obtaining a matrix $B$ whose determinant is a unit congruent to $1$ modulo $p^j$, then replace $B$ by $B\operatorname{diag}(1,(\det B)^{-1})$.
 >
-> A matrix in the kernel has the form $I+p^jX$ modulo $p^{j+1}$, where $X\in M_2(\mathbb F_p)$. Its determinant is $1+p^j\operatorname{tr}X$ modulo $p^{j+1}$, because $2j\ge j+1$. Hence it lies in $SL_2$ exactly when $\operatorname{tr}X=0$. There are $p^3$ such matrices, one free choice for each off-diagonal entry and one diagonal entry. Exercise 16 gives $|SL_2(\mathbb F_p)|=p(p^2-1)$, so
+> A matrix in the kernel has the form $I+p^jX$ modulo $p^{j+1}$, where $X\in M_2(\mathbb F_p)$. Its determinant is $1+p^j\operatorname{tr}X$ modulo $p^{j+1}$, because $2j\ge j+1$. Hence it lies in $SL_2$ exactly when $\operatorname{tr}X=0$. There are $p^3$ such matrices, one free choice for each off-diagonal entry and one diagonal entry.
+>
+> Over $\mathbb F_p$, the first column $u$ may be any of the $p^2-1$ nonzero vectors. For each such $u$, the map $v\mapsto\det(u,v)$ is a nonzero linear functional on $\mathbb F_p^2$. It is surjective with one-dimensional kernel, so its fiber over $1$ has $p$ elements. This gives $p(p^2-1)$ choices of the two columns. Multiplying by the $e-1$ kernel orders yields
 >
 > $$
 > |SL_2(\mathbb Z/p^e\mathbb Z)|
@@ -60,8 +66,13 @@ created: 2026-09-26
 
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA405 - Orders of Special and Projective Special Linear Groups|Exercise LA405]]
 - [[02 - Ring Theory/Concepts/Quotient Rings|Quotient Rings]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA405 - Orders of Special and Projective Special Linear Groups|LA405]] — Counts $SL_n$ over a finite field, including the first level $SL_2(\mathbb F_p)$.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA407 - Reduction of SL2 Integers Is Surjective|LA407]] — Proves surjectivity of reduction from $SL_2(\mathbb Z)$ for arbitrary positive $N$.
+- [[01 - Group Theory/Exercises/Exercise G329 - Lifting Full SL2 Modulo Prime Powers|G329]] — Uses the conjugation action on the traceless congruence layers to lift a full subgroup.
 
 ## Notes
 

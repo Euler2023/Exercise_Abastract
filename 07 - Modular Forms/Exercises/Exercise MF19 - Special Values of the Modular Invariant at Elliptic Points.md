@@ -31,6 +31,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the stabilizer of each elliptic point to force one invariant to vanish and use nonsingularity for the other.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The source definitions are $g_2=60G_4$, $g_3=140G_6$, $\Delta=g_2^3-27g_3^2$ and $j=1728g_2^3/\Delta$ [S7, printed pp. 6–7, PDF pp. 21–22]. We use Corollary 1.4.2: $\Delta(\tau)\ne0$ for every $\tau\in\mathcal H$ [S7, printed p. 34, PDF p. 49]. Its proof invokes the distinct roots in Proposition 1.4.1(c), stated on printed p. 32 / PDF p. 47, with a source proof sketch on printed p. 33 / PDF p. 48. This is a named later input rather than a consequence of transformation laws alone.

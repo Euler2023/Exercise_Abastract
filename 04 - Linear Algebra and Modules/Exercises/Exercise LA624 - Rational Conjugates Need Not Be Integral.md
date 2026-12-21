@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate an integral rotation by a rational diagonal scaling and inspect the denominators of its off-diagonal entries.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > No. Take $\Gamma=SL_2(\mathbb Z)$ and

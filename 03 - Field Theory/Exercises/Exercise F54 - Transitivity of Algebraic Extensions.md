@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Descend the coefficients of an annihilating polynomial to a finite intermediate extension.
+>
+> ### Proof
 > Let $\alpha\in L$. Since $L/K$ is algebraic, $\alpha$ satisfies a nonzero polynomial
 >
 > $$

@@ -29,6 +29,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Force the mixed term of a square to vanish in the quadratic basis.
+>
+> ### Proof
 > **(a)** Assume $a$ is a nonsquare, so $E=F(\sqrt a)$ is quadratic. If $z=u+v\sqrt a$ with $u,v\in F$ and $z^2\in F$, then
 >
 > $$

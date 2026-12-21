@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass to the inner automorphism subgroup and use cyclicity of the quotient by the center.
+>
+> ### Proof
 > Every subgroup of a cyclic group is cyclic, so
 >
 > $$
@@ -59,8 +63,11 @@ created: 2026-08-28
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
-- [[01 - Group Theory/Exercises/Exercise G188 - Automorphism Groups and Inner Automorphisms|Exercise G188]]
-- [[01 - Group Theory/Exercises/Exercise G196 - A Cyclic Quotient by the Center Forces Abelianity|Exercise G196]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G188 - Automorphism Groups and Inner Automorphisms|G188]] — Identify the inner automorphism group with the quotient by the center.
+- [[01 - Group Theory/Exercises/Exercise G196 - A Cyclic Quotient by the Center Forces Abelianity|G196]] — Apply the cyclic quotient criterion to the inner automorphism group.
 
 ## Notes
 

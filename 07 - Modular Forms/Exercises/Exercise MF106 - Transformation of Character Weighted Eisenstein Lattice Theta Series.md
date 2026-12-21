@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reindex the residue sum by the invertible matrix entry and follow its inverse through the character.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $\delta=\operatorname{diag}(N,1)$ and $\gamma'=\delta\gamma\delta^{-1}$. Its upper-right entry is $Nb$ and lower-left entry is $c/N$, so $\gamma'\in\Gamma_0(3N,N)$, and its diagonal entries remain $a,d$. Proposition4.11.2 gives $\theta_u[\gamma']_1=(d/3)\theta_{au}$. By associativity of the positive-determinant slash operation,

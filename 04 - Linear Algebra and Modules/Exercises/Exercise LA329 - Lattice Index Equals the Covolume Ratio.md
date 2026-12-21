@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the determinant ratio of the two lattice bases with the product of the Smith invariants.
+>
+> ### Proof
 > Choose a basis $C$ of $M$ and a basis $B$ of $L$. Since $L\subset M$, there is a nonsingular integer matrix $A$ with
 >
 > $$
@@ -61,7 +65,10 @@ created: 2026-08-28
 
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA311 - Picks Theorem and the Lattice Area Index Formula|Pick's Theorem and the Lattice Area-Index Formula]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA311 - Picks Theorem and the Lattice Area Index Formula|LA311]] — Compare the general covolume ratio with the planar lattice area formula.
 
 ## Notes
 

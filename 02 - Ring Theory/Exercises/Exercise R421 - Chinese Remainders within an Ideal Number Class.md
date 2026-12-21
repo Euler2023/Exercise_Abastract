@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Move the given residues into a common scalar class before applying simultaneous congruences to their coefficients.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The source constructs a multiplicative group $\widehat K^*$ with a surjective ideal map $a\mapsto(a)$ and exact sequence

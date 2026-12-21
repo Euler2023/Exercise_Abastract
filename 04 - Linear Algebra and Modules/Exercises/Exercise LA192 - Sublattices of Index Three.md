@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass to the quotient modulo $3L$ and identify the desired sublattices with lines over $\mathbb F_3$.
+>
+> ### Proof
 > Let $H\le L$ have index $3$. The quotient $L/H$ has order $3$, so it is annihilated by $3$; hence $3L\subseteq H$. By the correspondence theorem, such $H$ are in bijection with subspaces $H/3L$ of
 >
 > $$

@@ -37,18 +37,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test existence, uniqueness and commutativity of the proposed factorizations in each group.
+>
+> ### Proof
 > **(a)** Yes. Every $x\ne0$ has the unique factorization $x=\operatorname{sgn}(x)|x|$, and the factors commute with trivial intersection.
-> 
+>
 > **(b)** No. Every matrix has a unique factorization
-> 
+>
 > $$
 > \begin{bmatrix}a&b\\0&d\end{bmatrix}
 > =\begin{bmatrix}a&0\\0&d\end{bmatrix}
 > \begin{bmatrix}1&b/a\\0&1\end{bmatrix},
 > $$
-> 
+>
 > so the multiplication map is bijective, but diagonal matrices do not generally commute with the unipotent factor. This is a semidirect, not direct, product.
-> 
+>
 > **(c)** Yes. Polar form $z=(z/|z|)|z|$ gives a unique commuting factorization with trivial intersection.
 
 ## Related Concepts

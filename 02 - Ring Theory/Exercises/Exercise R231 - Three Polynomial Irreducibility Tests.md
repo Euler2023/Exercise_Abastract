@@ -57,10 +57,14 @@ created: 2026-09-06
 - [[02 - Ring Theory/Concepts/Irreducible Polynomials|Irreducible Polynomials]]
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]
-- [[02 - Ring Theory/Exercises/Exercise R232 - The Integral Root Test over a UFD|R232 — The Integral Root Test over a UFD]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R232 - The Integral Root Test over a UFD|R232]] — The integral root test narrows the rational roots to check in the cubic case.
+- [[02 - Ring Theory/Exercises/Exercise R135 - Irreducibility of a Complex Affine Conic|R135]] — Test irreducibility of the complex affine conic by ruling out line components.
 
 ## Notes
 
-- **Imported inputs:** Gauss’s lemma and Eisenstein’s criterion [S2, Ch. IV, §2, Theorem 2.1 and Corollary 2.2, printed pp. 181-182, PDF pp. 196-197; §3, Theorem 3.1, printed pp. 183-184, PDF pp. 198-199]. The integral root test is proved in R232. The affine-conic argument can also be compared with [[02 - Ring Theory/Exercises/Exercise R135 - Irreducibility of a Complex Affine Conic|R135]].
+- **Imported inputs:** Gauss’s lemma and Eisenstein’s criterion [S2, Ch. IV, §2, Theorem 2.1 and Corollary 2.2, printed pp. 181-182, PDF pp. 196-197; §3, Theorem 3.1, printed pp. 183-184, PDF pp. 198-199]. The integral root test is proved in R232.
 
 - **Source status:** The complete numbered statement and its subparts were checked against the original PDF at [S2, Ch. IV, Ex. 5, printed p. 213, PDF p. 228]. The solution is independently derived; any imported theorem or corrected hypothesis is identified above.

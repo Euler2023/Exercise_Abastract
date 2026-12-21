@@ -35,6 +35,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the two Borel double cosets to count independent intertwiners of the induced representation.
+>
+> ### Proof
 > **Proof scope:** Independent double-coset calculation using the proved kernel isomorphism
 >
 > Put $q=|F|$ and
@@ -97,8 +101,11 @@ created: 2026-09-29
 - [[06 - Representation Theory/Concepts/Induced Representations and Frobenius Reciprocity|Induced representations]]
 - [[06 - Representation Theory/Concepts/Characters|Characters]]
 - [[06 - Representation Theory/Concepts/Isotypic Components and Clifford Theory|Isotypic decomposition]]
-- [[06 - Representation Theory/Exercises/Exercise Rep139 - Equivariant Kernels between Induced Modules|Equivariant kernels]]
-- [[06 - Representation Theory/Exercises/Exercise Rep135 - Character Tables of SL2 over Finite Fields|Complete SL2 character tables]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep139 - Equivariant Kernels between Induced Modules|Rep139]] — Describe the intertwining space by kernels supported on Borel double cosets.
+- [[06 - Representation Theory/Exercises/Exercise Rep135 - Character Tables of SL2 over Finite Fields|Rep135]] — Locate the principal series among the irreducible characters of the full group.
 
 ## Notes
 

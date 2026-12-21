@@ -37,6 +37,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine precisely which differentials must vanish for a derivation to factor through the quotient.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Identify $B\otimes_A\Omega^1_{A/R}$ with $\Omega^1_{A/R}/I\Omega^1_{A/R}$. The rule $\bar i\mapsto di\bmod I\Omega$ kills $I^2$, since $d(ij)=i\,dj+j\,di$. It is $B$-linear: $d(ai)=a\,di+i\,da\equiv a\,di$. Let $Q$ be its cokernel. The map

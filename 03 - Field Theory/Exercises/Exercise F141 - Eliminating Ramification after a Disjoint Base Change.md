@@ -31,6 +31,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Prescribe local factors at the ramified places and approximate them simultaneously while enforcing disjointness.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $S$ be the finite set of places ramified in $L/K$. If splitting at all real places is required, include the real places that become complex. For each finite $v\in S$, choose a primitive polynomial for $L_w/K_v$. Choose an integer $N\ge2$ divisible by all these local degrees. At $v$, take a product of distinct translates of primitive polynomials, of total degree $N$. At real places that must become complex, take $N$ even and choose a separable polynomial with no real roots.

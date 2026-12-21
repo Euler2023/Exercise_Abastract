@@ -29,6 +29,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Locate the quadratic intermediate fields by testing how the sign-changing automorphism acts on their generators.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Eisenstein's criterion at $2$ makes $X^4-2$ irreducible. Hence $E=\mathbb Q(\alpha)$ has basis $1,\alpha,\alpha^2,\alpha^3$ and degree four. Any proper nontrivial intermediate field $M$ has degree two.

@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the Cauchy criterion on consecutive powers by factoring out the smaller decimal power.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > The successive differences satisfy

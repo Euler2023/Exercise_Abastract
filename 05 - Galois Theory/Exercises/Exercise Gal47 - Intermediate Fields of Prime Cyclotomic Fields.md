@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match the subgroups of the cyclic Galois group with sums over their exponent orbits.
+>
+> ### Proof
 > For every divisor $d\mid p-1$, let $H_d$ be the unique subgroup of $(\mathbb Z/p)^\times$ of order $d$, and set
 > $$
 > \eta_d=\sum_{a\in H_d}\zeta_p^a.

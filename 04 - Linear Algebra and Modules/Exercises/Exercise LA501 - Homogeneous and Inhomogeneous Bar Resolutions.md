@@ -43,6 +43,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Replace successive tuple entries by their group differences and track how each deletion changes the new coordinates.
+>
+> ### Proof
 > **Proof scope:** Independent verification of the corrected bar differential
 >
 > Use lower indices for chain degrees. Define the $\mathbb Z[G]$-linear map

@@ -38,6 +38,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check which scalar arguments use only commuting powers and test the remaining claims on explicit matrices.
+>
+> ### Proof
 > (a) This holds for every square complex matrix $A$. The power-series proof of the scalar identity uses only powers of the single matrix $A$, which commute.
 >
 > (b) Euler's identity also holds for every square complex matrix, directly by separating the even and odd terms of the exponential series.
@@ -64,7 +68,10 @@ created: 2026-08-24
 ## Related Concepts
 
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA179 - Exponential of a Sum of Commuting Matrices|Exercise LA179]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA179 - Exponential of a Sum of Commuting Matrices|LA179]] — Check the commutativity assumption before using the exponential addition law.
 
 ## Notes
 

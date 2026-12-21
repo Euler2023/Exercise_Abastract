@@ -40,11 +40,15 @@ The complete mathematical task, including both parts, is restated above. The [of
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sum powers of a primitive thirteenth root over subgroup orbits and compute the stabilizers of these sums.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Write $\zeta=\zeta_{13}$ throughout.
 >
-> ### (a) The order of $2$ modulo $13$
+> #### (a) The order of $2$ modulo $13$
 >
 > The successive powers of $2$, reduced modulo $13$, are
 >
@@ -58,7 +62,7 @@ The complete mathematical task, including both parts, is restated above. The [of
 >
 > Thus $2$ has order $12$ and generates the entire group $(\mathbb Z/13\mathbb Z)^\times$.
 >
-> ### (b1) Identify the Galois group and all possible intermediate fields
+> #### (b1) Identify the Galois group and all possible intermediate fields
 >
 > The polynomial
 >
@@ -78,7 +82,7 @@ The complete mathematical task, including both parts, is restated above. The [of
 >
 > A cyclic group of order $12$ has exactly one subgroup $H_h=\langle2^{12/h}\rangle$ of order $h$ for each divisor $h$ of $12$. By the fundamental theorem of Galois theory, the nontrivial proper intermediate fields correspond exactly to $h=2,3,4,6$. Their degrees over $\mathbb Q$ are $12/h$.
 >
-> ### (b2) Prove that the orbit sums are primitive elements
+> #### (b2) Prove that the orbit sums are primitive elements
 >
 > For any subgroup $H\leq(\mathbb Z/13\mathbb Z)^\times$, define
 >
@@ -102,7 +106,7 @@ The complete mathematical task, including both parts, is restated above. The [of
 >
 > Galois correspondence now gives $\mathbb Q(\theta_H)=K^H$. This establishes generation of the full fixed field, rather than merely membership in it.
 >
-> ### (b3) List the fields and their generators
+> #### (b3) List the fields and their generators
 >
 > Write $E_d$ for the unique intermediate field of degree $d$ over $\mathbb Q$. The subgroup computations and the preceding proof yield the following complete list:
 >
@@ -115,7 +119,7 @@ The complete mathematical task, including both parts, is restated above. The [of
 >
 > In each row $E_d=\mathbb Q(\theta_d)$ and $[\mathbb Q(\theta_d):\mathbb Q]=d$. The subscripts on $H_h$ record subgroup orders, while those on $E_d$ and $\theta_d$ record field degrees.
 >
-> ### (b4) Determine the complete containment lattice
+> #### (b4) Determine the complete containment lattice
 >
 > In a cyclic group, $H_h\subseteq H_k$ exactly when $h$ divides $k$. Galois correspondence reverses inclusion. Thus the strict inclusions among the four nontrivial proper fields are exactly
 >

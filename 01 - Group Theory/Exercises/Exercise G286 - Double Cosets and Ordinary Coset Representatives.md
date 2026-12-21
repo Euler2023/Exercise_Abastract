@@ -44,6 +44,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Partition into double cosets first and identify ordinary cosets inside each block via a conjugate intersection.
+>
+> ### Proof
 > **(a)** Define $x\sim y$ when $y=hxh'$ for some $h\in H$ and $h'\in H'$. Reflexivity and symmetry are immediate, and products of two such expressions prove transitivity. Its equivalence class through $x$ is exactly $HxH'$. Therefore the double cosets partition $G$.
 >
 > **(b)** Since the $c$ represent all double cosets,
@@ -73,8 +77,11 @@ created: 2026-08-28
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Cosets and Lagrange Theorem|Cosets and Lagrange's Theorem]]
-- [[01 - Group Theory/Exercises/Exercise G103 - Double Cosets Form a Partition|Exercise G103]]
-- [[01 - Group Theory/Exercises/Exercise G259 - Double Cosets and Orbits on Ordered Pairs|Exercise G259]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G103 - Double Cosets Form a Partition|G103]] — Begin with the partition into double cosets before refining it into ordinary cosets.
+- [[01 - Group Theory/Exercises/Exercise G259 - Double Cosets and Orbits on Ordered Pairs|G259]] — Interpret double cosets through orbits on pairs of cosets.
 
 ## Notes
 

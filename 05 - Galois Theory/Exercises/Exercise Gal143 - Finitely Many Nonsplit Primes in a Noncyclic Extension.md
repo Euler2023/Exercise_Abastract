@@ -34,6 +34,10 @@ In the source, nonsplit means that there is only one prime of $L$ above the base
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the cyclic decomposition groups at unramified primes with the full noncyclic group.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $G=\operatorname{Gal}(L/K)$, assumed noncyclic, and let $\mathfrak p$ be unramified. For a prime $\mathfrak P$ above it, the decomposition-inertia exact sequence is

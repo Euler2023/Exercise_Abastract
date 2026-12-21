@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the factorial ratio from below by a geometric progression and compare it with the contribution of the complex places.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 >
@@ -57,8 +61,11 @@ created: 2026-10-20
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Minkowski Lattices and Covolumes]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA539 - Minkowskis Bound for Elements of an Ideal|Minkowski's Norm Bound]]
 - [[02 - Ring Theory/Concepts/Orders and Conductors|Field Discriminants]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA539 - Minkowskis Bound for Elements of an Ideal|LA539]] — Keep the degree dependence in the norm bound to estimate the discriminant.
 
 ## Notes
 

@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Regard congruence as two invertible changes of coordinates and track the dimension of the image.
+>
+> ### Proof
 > Yes. Left or right multiplication by an invertible matrix preserves rank. Since $P$ is invertible, so is $P^{\mathsf T}$, and therefore
 >
 > $$

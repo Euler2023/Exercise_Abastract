@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract a transposition from a squarefree modular factorization and combine it with transitivity of the quintic action.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Irreducibility from the preceding exercise makes $G\le S_5$ transitive on the five roots. Modulo $2$, one has

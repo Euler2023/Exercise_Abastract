@@ -28,6 +28,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify the involutions through the multiplicities of the two possible real eigenvalues.
+>
+> ### Proof
 > Since the minimal polynomial divides $(t-1)(t+1)$, $A$ is diagonalizable. Thus either $A=I$, $A=-I$, or $A$ is similar to $\operatorname{diag}(1,-1)$. In entries, the nontrivial case is exactly
 >
 > $$

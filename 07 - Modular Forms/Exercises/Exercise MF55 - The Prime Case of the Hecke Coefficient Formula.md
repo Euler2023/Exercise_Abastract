@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Specialize the divisor formula to a prime and check the constant coefficient independently.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Set $n=p$ in the divisor sum. The divisor $d=1$ always occurs and contributes $a_{mp}(f)$, since $\chi(1)=1$.

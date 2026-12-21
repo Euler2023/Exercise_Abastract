@@ -27,18 +27,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the unique potentially nonzero entry in each row or column of the diagonal factor.
+>
+> ### Proof
 > Since $D_{ik}=d_i\delta_{ik}$,
-> 
+>
 > $$
 > (DA)_{ij}=d_i a_{ij}.
 > $$
-> 
+>
 > Thus row $i$ of $A$ is multiplied by $d_i$. Similarly,
-> 
+>
 > $$
 > (AD)_{ij}=a_{ij}d_j,
 > $$
-> 
+>
 > so column $j$ is multiplied by $d_j$.
 
 ## Related Concepts

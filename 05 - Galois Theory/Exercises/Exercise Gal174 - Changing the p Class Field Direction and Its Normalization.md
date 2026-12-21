@@ -34,6 +34,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rescale the degree map by a unit and check what happens to the distinguished copy of the integers in its value group.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Source issue / normalization of the value group.** The original definition in IV.§5, Exercise 2 requires the value subgroup to contain the standard $\mathbb Z\subseteq\mathbb Z_p$. The literal assertion for an arbitrary surjection $d'$ need not preserve this normalization. Take $G=\mathbb Z_p$, the additive module $A=\mathbb Z$ with trivial action, $d=\mathrm{id}$, and $v=\mathrm{id}$. Norms in finite extensions of index $p^r$ are multiplication by $p^r$, and the Tate group orders satisfy the class field axiom. If $d'=u d$ and $u\in\mathbb Z_p^\times\setminus\mathbb Q$, the definition in the exercise gives $v'=u v$, whose image $u\mathbb Z$ does not contain $1$. Thus the intended unconditional statement requires allowing a new choice of $\mathbb Z_p$ coordinate or relaxing the normalization that the value group contain the standard integers.

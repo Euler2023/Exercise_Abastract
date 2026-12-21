@@ -40,6 +40,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Parametrize the first unit column by an angle and use orientation to choose between the two possible perpendicular columns.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let the columns be $u,v$. Orthogonality says $\|u\|=\|v\|=1$ and $u^{\mathrm{tr}}v=0$. Write $u=(\cos\theta,\sin\theta)^{\mathrm{tr}}$. The perpendicular space is one-dimensional, spanned by $(-\sin\theta,\cos\theta)^{\mathrm{tr}}$, so its only unit vectors are this vector and its negative. Hence the two displayed matrices exhaust $O(2)$.

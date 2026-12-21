@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the square of the outer product and use its rank to count the two eigenspaces.
+>
+> ### Proof
 > Let $u=(1,-1,1)^t$ and $v=(1,1,1)^t$. Then $A=uv^t$ and $v^tu=1$, so $A^2=u(v^tu)v^t=A$. Its rank is one. Since an idempotent is diagonalizable with eigenvalues $0,1$, its Jordan form is
 >
 > $$

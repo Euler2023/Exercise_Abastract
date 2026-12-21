@@ -22,6 +22,11 @@ created: 2026-09-29
 > $$
 > Similarly, define $H$ to be positive and formulate the similar condition with $s_i>0$.
 
+> [!info] Notation from Exercises 26 and 27
+> For $H=\operatorname{diag}(h_1,\ldots,h_n)$ with $\sum_j h_j=0$, Exercise 26 uses $\alpha_i(H)=h_i-h_{i+1}$ and $H_i=E_{ii}-E_{i+1,i+1}$, where $E_{jj}$ is the diagonal matrix unit. The $\alpha_i$ form a basis of $\mathfrak a^\vee$. The basis dual to the $H_i$ consists of the partial sums $\alpha_i'(H)=\sum_{j=1}^i h_j$, so $\alpha_i'(H_j)=\delta_{ij}$.
+>
+> Exercise 27 defines $B_t(X,Y)=\operatorname{tr}(XY^{\mathsf T})$ on real matrices. Its restriction to $\mathfrak a$ is the dot product of the diagonals [S2, Ch. XV, Exs. 26–27, printed p. 600, PDF p. 615].
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -33,9 +38,13 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Represent the dual basis by the trace form so that the chamber inequalities become sign conditions on coordinates.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
-> Use the notation of [[04 - Linear Algebra and Modules/Exercises/Exercise LA468 - Coordinate Differences and Dual Bases on Trace Zero Diagonals|Exercise LA468]]. The restriction of $B_t$ is positive definite by [[04 - Linear Algebra and Modules/Exercises/Exercise LA469 - The Positive Definite Trace Pairing|Exercise LA469]]. Its map $\mathfrak a\to\mathfrak a^\vee$ is injective and hence, by equal dimensions, an isomorphism. This gives existence and uniqueness of every representative $H_\alpha$.
+> For $H\in\mathfrak a$, the value $B_t(H,H)=\sum_j h_j^2$ vanishes only for $H=0$. Thus the map $H\mapsto B_t(H,\cdot)$ from $\mathfrak a$ to $\mathfrak a^\vee$ is injective and, by equal dimensions, an isomorphism. This gives existence and uniqueness of every representative $H_\alpha$.
 >
 > Since $\operatorname{tr}(H_jH)=h_j-h_{j+1}=\alpha_j(H)$, we have $H_{\alpha_j}=H_j$. Put $W_i=H_{\alpha_i'}$. Then
 > $$
@@ -61,6 +70,12 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
 - [[06 - Representation Theory/Concepts/Root Systems|Root Systems]]
 - [[06 - Representation Theory/Concepts/Weights and Weight Spaces|Weights and Weight Spaces]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA468 - Coordinate Differences and Dual Bases on Trace Zero Diagonals|LA468]] — Derives the partial-sum formula for the basis dual to the $H_i$.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA469 - The Positive Definite Trace Pairing|LA469]] — Proves positivity of the twisted trace form on all real matrices.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA472 - A Fundamental Domain for Coordinate Permutations|LA472]] — Shows that the resulting closed chamber meets each permutation orbit once.
 
 ## Notes
 

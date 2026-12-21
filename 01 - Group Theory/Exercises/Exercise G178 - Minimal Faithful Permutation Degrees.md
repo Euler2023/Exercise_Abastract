@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct small faithful actions and rule out smaller degrees using order and subgroup restrictions.
+>
+> ### Proof
 > **(a)** $D_4$ acts faithfully on the four vertices of a square, so $n\le4$. It cannot embed in $S_3$ because $8\nmid6$. Hence $n=4$.
 >
 > **(b)** Since

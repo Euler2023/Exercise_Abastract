@@ -40,20 +40,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute each defined product in its own row and column dimensions by pairing rows with columns.
+>
+> ### Proof
 > For the first pair, direct row-by-column multiplication gives
-> 
+>
 > $$
 > AB=\begin{bmatrix}1&0\\0&1\end{bmatrix},\qquad
 > BA=\begin{bmatrix}-20&-28&-28\\24&33&32\\-9&-12&-11\end{bmatrix}.
 > $$
-> 
+>
 > For the second pair,
-> 
+>
 > $$
 > AB=\begin{bmatrix}18&4\\12&0\end{bmatrix},\qquad
 > BA=\begin{bmatrix}2&16\\5&16\end{bmatrix}.
 > $$
-> 
+>
 > Thus even for square matrices, changing the order usually changes the product.
 
 ## Related Concepts

@@ -37,10 +37,14 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reverse and concatenate paths to establish equivalence, then use coordinate signs to separate the branches of the hyperbola.
+>
+> ### Proof
 > **(a)** Reflexivity follows from the constant path. If $X$ joins $a$ to $b$, then $t\mapsto X(1-t)$ joins $b$ to $a$. If $X$ joins $a$ to $b$ and $Y$ joins $b$ to $c$, concatenate them by using $X(2t)$ for $0\le t\le1/2$ and $Y(2t-1)$ for $1/2\le t\le1$. Each constructed path stays in $S$.
-> 
+>
 > **(b)** The equivalence classes from (a) are precisely the path components. Each class is path-connected, and a path joining two different classes would make their endpoints equivalent, a contradiction.
-> 
+>
 > **(c)** The circle is path-connected, for example by circular arcs. The locus $xy=0$ is the union of the two coordinate axes; any point can be joined to the origin along its axis, so it is path-connected. The hyperbola $xy=1$ is not path-connected: its branches lie in $x>0$ and $x<0$, and a continuous path between them would have to pass through $x=0$. Each branch separately is path-connected.
 
 ## Related Concepts

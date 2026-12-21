@@ -35,6 +35,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Dualize tensor sequences with an injective cogenerator and identify the dual maps through the tensor-Hom adjunction.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Give the character dual its $A$-action by $(a\lambda)(x)=\lambda(ax)$.

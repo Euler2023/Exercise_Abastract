@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split a commuting permutation into independent actions on the transposed pair and its complement.
+>
+> ### Proof
 > A permutation commuting with $(12)$ preserves its support, acts there as $1$ or $(12)$, and permutes $\{3,4,5\}$ arbitrarily. Conversely these all commute. Hence
 >
 > $$

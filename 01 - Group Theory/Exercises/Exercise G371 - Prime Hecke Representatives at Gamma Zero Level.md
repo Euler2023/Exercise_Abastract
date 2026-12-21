@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify the prime-index representatives by checking the lower-left congruence and the allowable diagonal units.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $G=\Gamma_0(N)$ and $H=\alpha^{-1}G\alpha\cap G$. For $g=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in G$, the conjugate $\alpha g\alpha^{-1}=\begin{pmatrix}a&b/p\\pc&d\end{pmatrix}$ is in $G$ exactly when $p\mid b$. Thus $H=G\cap\Gamma^0(p)$.

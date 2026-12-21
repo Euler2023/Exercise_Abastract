@@ -26,6 +26,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use reversal of factors under inversion to match composition of the right multiplications with the left action law.
+>
+> ### Proof
 > Yes. The identity acts trivially because $1*x=x1^{-1}=x$. For $g,h,x\in G$,
 >
 > $$

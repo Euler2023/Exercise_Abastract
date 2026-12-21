@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Intersect the kernels of the linear rows by reading off the columns where all their entries are one.
+>
+> ### Proof
 > Every one-dimensional character kills $[G,G]$, and the characters of $G/[G,G]$ separate points of that finite abelian group. Therefore
 >
 > $$

@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Partition cosets into microprime orbits and add their sizes by the orbit-stabilizer formula.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Under the hypotheses of the preceding exercise, choose a primitive Frobenius element $s$ in $G_K$ representing the microprime downstairs, and write $H=G_L$ and $C=\overline{\langle s\rangle}$. The right action $s$ partitions the finite left-coset set $H\backslash G_K$ into orbits indexed by $H\backslash G_K/C$.

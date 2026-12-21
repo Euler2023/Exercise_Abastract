@@ -28,14 +28,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce multiplicativity of squaring to commutativity and use Cauchy's theorem to detect nontrivial elements of its kernel.
+>
+> ### Proof
 > The identity
-> 
+>
 > $$
 > (xy)^2=x^2y^2
 > $$
-> 
+>
 > for all $x,y$ is equivalent, after cancellation, to $xy=yx$. Thus squaring is a homomorphism exactly when $G$ is abelian.
-> 
+>
 > For finite abelian $G$, this homomorphism is bijective exactly when its kernel is trivial, i.e. when $x^2=1$ implies $x=1$. By Cauchy's theorem this is equivalent to $|G|$ being odd. Therefore squaring is an automorphism exactly for finite abelian groups of odd order.
 
 ## Related Concepts

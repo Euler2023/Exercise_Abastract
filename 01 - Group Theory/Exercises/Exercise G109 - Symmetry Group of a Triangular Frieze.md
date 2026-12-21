@@ -38,6 +38,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the images of an individual triangle under shifts and reflections to identify the generating symmetries.
+>
+> ### Proof
 > Let $t$ be translation by the distance between adjacent triangles, and let $r$ be reflection in the horizontal line through their vertices and centers. Each triangle is symmetric about this horizontal line, so both $t$ and $r$ preserve the pattern. They satisfy
 >
 > $$

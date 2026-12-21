@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the orbit-size sum modulo $p$ to isolate the contribution of the fixed points.
+>
+> ### Proof
 > Let the finite $p$-group $G$ act on the finite set $S$, and let $S^G$ be the set of points fixed by every element of $G$. By orbit-stabilizer, each orbit has order $[G:G_s]$, hence is a power of $p$. The orbits of order $1$ are exactly the points of $S^G$; every other orbit has order divisible by $p$. Summing orbit sizes gives
 >
 > $$

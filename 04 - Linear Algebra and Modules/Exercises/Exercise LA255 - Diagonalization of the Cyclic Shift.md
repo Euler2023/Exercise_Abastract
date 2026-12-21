@@ -42,6 +42,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use roots of unity to build an eigenbasis whose coordinates change by a fixed factor under the shift.
+>
+> ### Proof
 > The columns of $S$ are a permutation of the standard basis, so $S^*S=I$ and $S$ is unitary.
 >
 > Let $\zeta=e^{2\pi i/n}$ and, for $0\le k<n$, define
@@ -67,7 +71,10 @@ created: 2026-08-24
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem|Normal Operators and the Spectral Theorem]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA252 - Unitarity of the Fourier Matrix|Exercise LA252]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA252 - Unitarity of the Fourier Matrix|LA252]] — The normalized Fourier columns give an orthonormal eigenbasis for the shift.
 
 ## Notes
 

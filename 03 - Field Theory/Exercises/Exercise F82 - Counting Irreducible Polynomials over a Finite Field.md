@@ -40,6 +40,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the roots of the finite-field defining polynomial by their exact extension degrees and invert the divisor sum.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Let $K_n$ be the roots of $X^{q^n}-X$ in an algebraic closure of $k$. The derivative is $-1$, so it has $q^n$ distinct roots. Frobenius shows that the roots are closed under addition and multiplication; a nonzero root has its inverse among them. They contain $k$, because $a^q=a$ for $a\in k$. Thus $K_n$ is a field and $[K_n:k]=n$.
@@ -60,6 +64,10 @@ created: 2026-09-06
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]
 - [[03 - Field Theory/Concepts/Minimal Polynomials|Minimal Polynomials]]
 - [[02 - Ring Theory/Concepts/Dirichlet Convolution and Mobius Inversion|Dirichlet Convolution and Mobius Inversion]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R251 - Mobius Inversion with Abelian Group Values|R251]] — Invert the divisor sum over degrees of irreducible factors by the abelian-group version of Möbius inversion.
 
 ## Notes
 

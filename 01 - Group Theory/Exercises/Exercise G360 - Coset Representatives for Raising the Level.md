@@ -44,6 +44,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Normalize a primitive row over each prime-power ring using an invertible coordinate.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Both matrix families have determinant one and lower-left entry divisible by $M$; the displayed upper-right entry of $\beta_j$ is integral by $m_jp\equiv1\pmod M$. For $g,h\in\Gamma_0(M)$, their left cosets modulo $\Gamma_0(p^eM)$ agree exactly when their primitive bottom rows are proportional by a unit modulo $p^e$. To see this, $gh^{-1}$ already has lower-left entry divisible by $M$; divisibility also by $p^e$ is equivalent to vanishing of the determinant of the two bottom rows modulo $p^e$. Since each row is unimodular over this local ring, determinant zero is equivalent to unit proportionality. Coprimality of $M,p$ then gives divisibility by $p^eM$.

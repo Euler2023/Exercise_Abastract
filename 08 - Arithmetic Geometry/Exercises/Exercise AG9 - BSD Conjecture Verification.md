@@ -43,12 +43,19 @@ created: 2026-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Fix the signs in the CM trace formula by counting points directly. For the analytic rank, use a positive Mellin integrand before applying the rank theorem.
 >
+> ### Proof
 > **(a)** Let $\phi(x, y) = (-x, iy)$.
 >
 > Check: If $(x, y) \in E(\mathbb{C})$, i.e., $y^2 = x^3 - x$, then:
-> $$(iy)^2 = -y^2 = -(x^3 - x) = -x^3 + x$$
-> $$(-x)^3 - (-x) = -x^3 + x$$ ✓
+> $$
+> (iy)^2 = -y^2 = -(x^3 - x) = -x^3 + x
+> $$
+> $$
+> (-x)^3 - (-x) = -x^3 + x
+> $$
 >
 > So $\phi$ maps $E \to E$.
 >
@@ -58,34 +65,22 @@ created: 2026-01-19
 >
 > Thus $\text{End}(E) \supseteq \mathbb{Z}[\phi] \cong \mathbb{Z}[i]$.
 >
-> In fact, $\text{End}(E) = \mathbb{Z}[i]$ (this curve has CM by $\mathbb{Q}(i)$).
+> The projective linear change fixes infinity and preserves collinearity, hence the chord-and-tangent group law. For equality of endomorphism rings, use complex uniformization. Endomorphisms are complex scalars preserving a rank-two lattice, so their rational span has dimension at most two by evaluation at a nonzero lattice vector. Since $i$ occurs, the span is $\mathbb Q(i)$. Every such scalar is integral by its integer matrix on the lattice, and $\mathbb Z[i]$ is the full ring of integers.
 >
-> **(b)** For CM curves, if $p \equiv 1 \pmod 4$, write $p = \pi \bar{\pi}$ where $\pi = a + bi \in \mathbb{Z}[i]$.
+> **(b)** For each prime there are three zeros of $x^3-x$ and one point at infinity. Test the remaining $x$ against the nonzero squares modulo $p$. Since $-1$ is a square, it suffices to list $1\le x\le(p-1)/2$ giving a nonzero square. Each listed $x$ and its negative together give four points.
 >
-> Then $a_p = \pi + \bar{\pi} = 2a$ (with appropriate normalization).
+> | $p$ | Accepted $x$ in the half interval | Point count | $a_p$ | Compatible $\pi$ |
+> |---|---|---|---|---|
+> | 5 | 2 | 8 | $-2$ | $-1+2i$ |
+> | 13 | 5 | 8 | $6$ | $3+2i$ |
+> | 17 | 4, 5, 7 | 16 | $2$ | $1+4i$ |
+> | 29 | 2, 3, 5, 6, 9, 10, 12, 13, 14 | 40 | $-10$ | $-5+2i$ |
 >
-> | $p$ | $p = a^2 + b^2$ | $\pi$ | $a_p = 2a$ | $\#E(\mathbb{F}_p)$ |
-> |-----|-----------------|-------|------------|---------------------|
-> | 5 | $1^2 + 2^2$ | $1 + 2i$ | $\pm 2$ | $5 + 1 - (\pm 2)$ |
-> | 13 | $2^2 + 3^2$ | $2 + 3i$ | $\pm 4$ | $13 + 1 - (\pm 4)$ |
-> | 17 | $1^2 + 4^2$ | $1 + 4i$ | $\pm 2$ | $17 + 1 - (\pm 2)$ |
-> | 29 | $2^2 + 5^2$ | $2 + 5i$ | $\pm 4$ | $29 + 1 - (\pm 4)$ |
->
-> The sign depends on normalization (choosing $\pi \equiv 1 \pmod{2+2i}$).
->
-> For $E: y^2 = x^3 - x$:
-> - $p = 5$: $\#E(\mathbb{F}_5) = 4$ (from direct count), so $a_5 = 2$
-> - $p = 13$: $a_{13} = -4$ (direct computation shows $\#E = 18$)
->
-> **(c)** Since $E$ has CM, its L-function equals a Hecke L-function:
-> $$L(E, s) = L(\psi, s)$$
-> for a Hecke character $\psi$ of $\mathbb{Q}(i)$.
->
-> The value $L(\psi, 1)$ can be computed explicitly and is nonzero.
->
-> Specifically: $L(E, 1) = \frac{\Omega}{\sqrt{4}} \cdot L(\psi, 1) \neq 0$
->
-> (The explicit value involves the period $\Omega = \int_E \omega$.)
+> **(c)** The existence of a Hecke character alone does not imply nonvanishing. Use the explicit CM modular form identification for this curve as an external input, $L(E,s)=L(f,s)$ for $f(\tau)=\eta(4\tau)^2\eta(8\tau)^2$. The Mellin formula for a cusp form at $s=1$ gives
+> $$
+> L(E,1)=2\pi\int_0^\infty f(iy)\,dy>0.
+> $$
+> Cusp decay gives convergence at both ends. Each eta factor is positive for $y>0$ by its convergent product with real parameter in $(0,1)$.
 >
 > **(d)** By Gross-Zagier and Kolyvagin's theorem:
 >
@@ -97,7 +92,7 @@ created: 2026-01-19
 >
 > This means $E(\mathbb{Q})$ is finite, consisting only of torsion points.
 >
-> Indeed: $E(\mathbb{Q}) = E(\mathbb{Q})_{\text{tors}} = \{(0, 0), (1, 0), (-1, 0), \mathcal{O}\} \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$
+> To determine the torsion, use injectivity of prime-to-$p$ torsion under good reduction. The count at $5$ excludes all odd prime divisors except possibly $5$, which is excluded by the count at $13$. At $3$ the cubic vanishes for all three residues, giving four points including infinity. Hence rational $2$-primary torsion has order at most four. The three roots give three nonidentity points of order two. Thus $E(\mathbb{Q}) = E(\mathbb{Q})_{\text{tors}} = \{(0, 0), (1, 0), (-1, 0), \mathcal{O}\} \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$
 
 ## Related Concepts
 
@@ -105,3 +100,11 @@ created: 2026-01-19
 - [[08 - Arithmetic Geometry/Concepts/Elliptic Curves Arithmetic|Elliptic Curves Arithmetic]]
 - [[08 - Arithmetic Geometry/Concepts/Galois Representations|Galois Representations]]
 - [[07 - Modular Forms/Concepts/L-functions|L-functions]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG4 - Points on Elliptic Curves|AG4]] — The list over $\mathbb F_5$ and the rational points of order two provide checks on both calculations.
+
+## Notes
+
+- **Correction.** The counts at $5$ and $13$ are both eight. A Gaussian integer of norm $p$ without a choice of associate does not fix the trace. The CM modular form identification and the analytic rank-zero theorem are imported results.

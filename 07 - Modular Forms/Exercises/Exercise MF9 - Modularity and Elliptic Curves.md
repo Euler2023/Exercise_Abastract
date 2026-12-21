@@ -44,6 +44,10 @@ created: 2026-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Insert the cusp and genus counts in the weight-two formula and compare the two levels via the quotient map.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > This is an independent derivation using the book's genus and dimension theorems. All substitutions, normalizations, and the quotient argument for $\Gamma_1(N)$ are supplied below. Page references refer to Fred Diamond and Jerry Shurman, *A First Course in Modular Forms*, GTM 228, 2005, corrected fourth printing, 2016.
@@ -191,12 +195,18 @@ created: 2026-01-19
 - [[07 - Modular Forms/Concepts/Eta Function|Eta Function]]
 - [[07 - Modular Forms/Concepts/Discriminant Function|Discriminant Function]]
 
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF2 - Fundamental Domain|MF2]] — Use the two elliptic stabilizers of the full modular group to count elliptic points at prime level.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA581 - Three Eigenforms in a Four Dimensional Oldspace|LA581]] — Exercise 5.8.3 uses the level-eleven cusp form to construct a four-dimensional oldspace.
+- [[07 - Modular Forms/Exercises/Exercise MF13 - Hecke Eigenvalues of Generalized Eisenstein Series|MF13]] — Generalized Eisenstein eigenvalues provide examples related to the weight-two Eisenstein complement.
+
 ## Notes
 
 - **Source and proof status:** The problem is the complete Exercise 3.5.4(a)–(c) in Fred Diamond and Jerry Shurman, *A First Course in Modular Forms*, GTM 228, Springer, 2005, corrected fourth printing, 2016, §3.5, printed p. 89, PDF p. 103. The solution is an independent derivation in this vault.
 - **Inputs and scope:** The genus formula is Theorem 3.1.1, printed p. 68, PDF p. 82; the even-weight dimension theorem is Theorem 3.5.1, printed pp. 87–88, PDF pp. 101–102; the eta-product quotient argument is Proposition 3.2.2, printed pp. 75–76, PDF pp. 89–90. The first two theorems are explicitly named inputs. The book leaves part of the proof of the genus theorem to Exercise 3.1.3(b). The prime-level index, cusp classification, and elliptic-point root counts needed here are proved directly in this note, followed by all five dimension substitutions. The quotient argument is also supplied in full. No proof of Riemann–Roch is claimed here.
 - **Source issue — typographical errors in a prerequisite proof:** On printed p. 76, PDF p. 90, the proof of Proposition 3.2.2 gives the width of a cusp above 0 as $N+1$; it should be $N$. The number $N+1$ is the vanishing order of $g_N$. The root of unity used after taking $(N+1)$st roots is also indexed by $N$, where order $N+1$ is required. The solution above checks widths with stabilizer matrices and uses connectedness for the finite root set. Exercise 3.5.4 itself needs no correction.
 - **Appendix:** Appendix A, printed p. 417, PDF p. 428, gives hints for the neighboring Exercises 3.5.3 and 3.5.5 but no separate hint for 3.5.4. The hints here are independently written.
-- **Further exercises:** [[04 - Linear Algebra and Modules/Exercises/Exercise LA581 - Three Eigenforms in a Four Dimensional Oldspace|Exercise LA581]] contains the complete original Exercise 5.8.3. [[07 - Modular Forms/Exercises/Exercise MF13 - Hecke Eigenvalues of Generalized Eisenstein Series|Exercise MF13]] treats the Hecke eigenvalues of generalized Eisenstein series and provides related examples for the weight-two complement studied here.
+
 - **Finite verification:** The root counts, genera, and integer arithmetic in all five dimension rows have been independently checked. This finite verification supports the substitutions; the genus and dimension theorems remain the named inputs stated above.
 - **Archive navigation:** [[00 - Home/Diamond-Shurman Modular Forms Exercise Archive|Diamond–Shurman exercise archive]]. This note is counted as the single original Exercise 3.5.4. Its learning status remains `not-started`.

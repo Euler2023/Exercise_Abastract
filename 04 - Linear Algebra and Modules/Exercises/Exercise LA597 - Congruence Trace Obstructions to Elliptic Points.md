@@ -56,6 +56,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine the elliptic trace bound with the defining congruences and test which traces remain possible modulo each prime.
+>
+> ### Proof
 > **Proof scope:** Independent derivation, including the small levels. The uniqueness of the two quotient elliptic points in (b) is supplied by the problem. The finite-group input in (c) is Lagrange's theorem.
 >
 > **A fixed-point trace bound.** Let $\gamma=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in SL_2(\mathbb Z)$ fix $\tau\in\mathcal H$ and induce a nonidentity transformation. If $c=0$, the equation $(d-a)\tau=b$ and the nonzero imaginary part give $a=d,b=0$; determinant $1$ then gives $\gamma=\pm I$, a contradiction. Thus $c\ne0$, and

@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate the translation powers and test each sign against the level conditions to determine cusp regularity.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $T=\begin{pmatrix}1&1\\0&1\end{pmatrix}$. Because $\Gamma\subset SL_2(\mathbb Z)$, any element of its infinity stabilizer has the form $\epsilon T^n$, where $\epsilon\in\{1,-1\}$ and $n\in\mathbb Z$.

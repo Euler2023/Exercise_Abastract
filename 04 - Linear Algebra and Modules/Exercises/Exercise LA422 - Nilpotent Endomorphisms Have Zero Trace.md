@@ -30,6 +30,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Order a basis by the kernels of successive powers to obtain a triangular matrix with zero diagonal.
+>
+> ### Proof
 > Choose $m\geq1$ with $A^m=0$ and put $K_j=\ker A^j$, including $K_0=0$. Choose a basis of $K_1$, extend it to a basis of $K_2$, and continue until obtaining a basis of $K_m=E$.
 >
 > If a basis vector $v$ is added at step $j$, then $A^jv=0$, so $Av\in K_{j-1}$. All basis vectors spanning $K_{j-1}$ precede $v$. Thus the matrix of $A$ in this ordered basis has nonzero entries only strictly above the diagonal. Its diagonal entries are all zero, and its trace is zero.
@@ -48,6 +52,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 - [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form|Jordan Canonical Form]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA425 - Nilpotence Detected by Traces of Powers|LA425]] — Compare the single trace condition with the characteristic-zero converse using traces of powers.
 
 ## Notes
 

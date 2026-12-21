@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Remove inverse letters at the two ends by conjugation and compare the resulting cyclic words up to rotation.
+>
+> ### Proof
 > Every word is conjugate to a cyclically reduced word: if its first letter is inverse to its last, remove that pair by conjugation and repeat. A cyclically reduced word placed on an oriented circle has no preferred starting point. Changing the starting point cyclically permutes the word and corresponds to conjugation by the removed initial segment. Conversely, if two cyclically reduced words are conjugate, the cancellation lemma for free groups shows that one is a cyclic permutation of the other. Thus reduced oriented closed words, read up to choice of starting point, correspond bijectively to conjugacy classes. $\square$
 
 ## Related Concepts

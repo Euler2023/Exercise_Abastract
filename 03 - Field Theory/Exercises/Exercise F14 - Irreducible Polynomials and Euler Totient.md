@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count elements of each multiplicative order and group those of the desired degree into Frobenius orbits.
+>
+> ### Proof
 > Let $I_p(n)$ denote the number of monic irreducible polynomials of degree $n$ over $\mathbb F_p$. A nonzero element $\alpha\in\mathbb F_{p^n}$ of multiplicative order $d$ has degree
 > $$
 > [\mathbb F_p(\alpha):\mathbb F_p]=\operatorname{ord}_d(p),

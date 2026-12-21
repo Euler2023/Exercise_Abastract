@@ -70,7 +70,10 @@ created: 2026-09-06
 
 - [[02 - Ring Theory/Concepts/Lambda and Gamma Operations|Lambda and Gamma Operations]]
 - [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]
-- [[02 - Ring Theory/Exercises/Exercise R246 - Gamma Operations and the Missing Normalization|R246 — Gamma Operations and the Missing Normalization]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R246 - Gamma Operations and the Missing Normalization|R246]] — Check the normalization of the gamma series before evaluating it on a line element minus one.
 
 ## Notes
 

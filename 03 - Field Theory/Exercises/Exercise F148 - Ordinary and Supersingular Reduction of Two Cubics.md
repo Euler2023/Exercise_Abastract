@@ -51,6 +51,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check minimality using the discriminant valuations and reduce the point counts to power maps on the residue field.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > (a) The invariants are $c_4=0$, $c_6=864$, $\Delta=-432=-2^4\cdot3^3$. Every integral isomorphic equation changes the discriminant exponent by a multiple of $12$. The displayed exponents are between zero and eleven at every prime, so none can be lowered while remaining nonnegative. The equation is globally minimal. Its bad primes are $2,3$; at both $\Delta=0$ and $c_4=0$ in the residue field, so the reduction is cuspidal, hence additive. Every $p>3$ is good.

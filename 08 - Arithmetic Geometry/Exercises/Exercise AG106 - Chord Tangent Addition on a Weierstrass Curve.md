@@ -47,6 +47,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate the line coordinate and recover the third intersection by Vieta's formula before applying negation.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 >

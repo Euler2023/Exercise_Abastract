@@ -42,8 +42,12 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the lift of the quadratic involution and determine when its square acts nontrivially on the extra radical.
 >
-> ### Equivalence of Conditions (1), (2), and (3)
+> ### Proof
+>
+> #### Equivalence of Conditions (1), (2), and (3)
 >
 > **(1) $\implies$ (2):**
 > Suppose $E/k$ is Galois. Let $\tau \in \operatorname{Gal}(F/k)$ be the non-trivial automorphism, sending $\sqrt{c} \mapsto -\sqrt{c}$ and therefore $\alpha = a + b\sqrt{c} \mapsto \alpha' = a - b\sqrt{c}$.
@@ -80,7 +84,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Cyclicity of Degree 4
+> #### Cyclicity of Degree 4
 >
 > Assume $[E:k] = 4$, so $[E:F] = 2$ and $\operatorname{Gal}(E/k)$ is a group of order 4.
 > Any automorphism $\sigma \in \operatorname{Gal}(E/k)$ that does not fix $F$ restricts to $\tau$ on $F$, meaning $\sigma(\sqrt{c}) = -\sqrt{c}$.

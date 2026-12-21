@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Fix the denominator gcd and count remaining numerator classes under the stabilizing unit action.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > First, $c'\equiv yc\pmod N$ with $y$ a unit implies $\gcd(c',N)=\gcd(c,N)$. Conversely let both gcds equal $d$ and put $M=N/d$, $c=dt$, $c'=dt'$. Then $t,t'$ are units modulo $M$, and the congruence is $y\equiv y_0=t't^{-1}\pmod M$. This unit class modulo $M$ lifts to a unit modulo $N$: at primes dividing $N$ but not $M$, choose a nonzero residue separately by the Chinese remainder theorem.

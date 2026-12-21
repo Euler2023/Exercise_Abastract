@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Divide the alternating difference by the Vandermonde product, use the degrees to force a constant quotient and fix its magnitude by one coefficient.
+>
+> ### Proof
 > Even permutations fix $p-q$, while odd permutations negate it. Thus every $u_i-u_j$ divides $p-q$, so
 > $$
 > \delta=\prod_{i<j}(u_i-u_j)\mid p-q.

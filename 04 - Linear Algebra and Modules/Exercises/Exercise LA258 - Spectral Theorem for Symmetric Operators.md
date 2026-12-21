@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find a real eigenvector and restrict the symmetric operator to its invariant orthogonal complement for induction.
+>
+> ### Proof
 > Let $T$ be symmetric on a finite-dimensional Euclidean space $V$. After complexification, its matrix is Hermitian, so its eigenvalues are real. A complex eigenvector $x+iy$ for a real eigenvalue $\lambda$ satisfies
 >
 > $$

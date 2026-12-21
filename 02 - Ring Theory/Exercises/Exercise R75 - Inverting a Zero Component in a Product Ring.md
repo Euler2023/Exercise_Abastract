@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find which factor is annihilated by the new unit and localize the surviving component.
+>
+> ### Proof
 > In the localized ring, $(2,0)$ is a unit. Since
 >
 > $$

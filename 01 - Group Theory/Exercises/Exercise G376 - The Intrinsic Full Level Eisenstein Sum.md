@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Parametrize the summation cosets by primitive bottom rows and compare the resulting summands.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > If $\gamma=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$ has determinant one, every common divisor of $c,d$ divides $ad-bc=1$, so its bottom row is primitive. Left multiplication by $\left(\begin{smallmatrix}1&n\\0&1\end{smallmatrix}\right)$ leaves this row unchanged. Thus the row map is defined on left cosets of $P_+$.

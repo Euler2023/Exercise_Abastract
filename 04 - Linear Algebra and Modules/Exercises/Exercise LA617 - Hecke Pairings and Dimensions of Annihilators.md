@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use Fourier coefficient extraction to establish perfection of the Hecke pairing and compute annihilator dimensions by duality.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** If $g$ pairs to zero with every Hecke operator, then $a_n(g)=a_1(T_ng)=0$ for every $n\ge1$. Its convergent Fourier series vanishes, so $g=0$. Nondegeneracy in the first component follows as well: if $a_1(Tg)=0$ for all $g$, then $a_n(Tg)=a_1(TT_ng)=0$ for all $n,g$, so $T=0$. Finite dimensionality therefore makes the pairing perfect and gives the Hecke-equivariant isomorphism $S_2\cong\mathbb T_{\mathbb C}^{\vee}$.

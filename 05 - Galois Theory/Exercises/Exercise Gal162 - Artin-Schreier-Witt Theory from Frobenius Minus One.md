@@ -37,6 +37,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Solve the Frobenius-minus-identity equation successively in the Witt coordinates and identify its kernel.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $\operatorname{char}k=p$ and $\bar k=k^{sep}$. Over a coefficient ring of characteristic $p$, Witt Frobenius is $F(a_0,\ldots,a_{n-1})=(a_0^p,\ldots,a_{n-1}^p)$ and is an additive homomorphism. Thus $\wp=F-1$ is an additive homomorphism commuting with the Galois action.

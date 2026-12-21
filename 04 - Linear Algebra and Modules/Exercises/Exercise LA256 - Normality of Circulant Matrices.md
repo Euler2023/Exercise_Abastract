@@ -38,6 +38,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the Fourier eigenbasis of the cyclic shift to diagonalize every circulant matrix unitarily.
+>
+> ### Proof
 > With the source's indexing, the displayed matrix has size $n+1$. Let $S$ be the cyclic shift of that size. Then
 >
 > $$
@@ -57,7 +61,10 @@ created: 2026-08-24
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem|Normal Operators and the Spectral Theorem]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA255 - Diagonalization of the Cyclic Shift|Exercise LA255]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA255 - Diagonalization of the Cyclic Shift|LA255]] — Write a circulant matrix as a polynomial in the cyclic shift and use its Fourier basis.
 
 ## Notes
 

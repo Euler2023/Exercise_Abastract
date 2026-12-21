@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compose the finite transforms and use the alternating pairing to collapse the inner character sum.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Character orthogonality and invertibility of $S$ modulo $N$ give

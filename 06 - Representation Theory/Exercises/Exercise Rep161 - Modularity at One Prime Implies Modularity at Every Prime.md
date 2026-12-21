@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transfer equality of good-prime traces across the coefficient fields and apply the relevant multiplicity and comparison theorems.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > At every prime outside the finite set dividing $\ell NM_f$, the two equivalent representations are unramified and have respective characteristic polynomials $X^2-a_p(f)X+p$ and $X^2-a_p(E)X+p$. Equality of traces gives $a_p(f)=a_p(E)$ in $K_{f,\lambda}$; its field embedding is injective, so this is equality of the algebraic number $a_p(f)$ with the rational integer $a_p(E)$.

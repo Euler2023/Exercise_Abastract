@@ -26,6 +26,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use finiteness to invert the injective Frobenius endomorphism.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > For $x,y\in K$, if $x^p=y^p$, then $(x-y)^p=0$. A field has no nonzero nilpotents, so $x=y$. Thus $F:x\mapsto x^p$ is injective and, since $K$ is finite, bijective. Every $a\in K$ consequently has exactly one $p$th root in $K$.

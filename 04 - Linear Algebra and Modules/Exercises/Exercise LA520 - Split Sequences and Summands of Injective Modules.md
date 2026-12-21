@@ -35,6 +35,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend the identity of an injective submodule to obtain a retraction and use projections to transfer injectivity to summands.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **(a)** Identify $I_1$ with its image in $I_2$. Injectivity of $I_1$ extends $\operatorname{id}_{I_1}$ to $r:I_2\to I_1$. Then $I_2=I_1\oplus\ker r$: write $x=r(x)+(x-r(x))$, and the intersection is zero. The quotient map restricts to an isomorphism $\ker r\to I_3$. Its inverse supplies a section, so the sequence splits.

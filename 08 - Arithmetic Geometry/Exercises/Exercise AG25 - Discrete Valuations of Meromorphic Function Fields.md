@@ -46,6 +46,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the valuation on holomorphic functions with one prescribed zero to locate its center.
+>
+> ### Proof
 > **Proof scope:** Derivation from stated analytic inputs
 >
 > Let $v:K^\times\to\mathbb Z$ be the normalized valuation of $\mathfrak o$. Nonzero constants lie in $\mathfrak o$ together with their inverses, so $v(c)=0$ for every $c\in\mathbb C^\times$.

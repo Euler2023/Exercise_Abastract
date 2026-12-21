@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the action on row vectors in coordinates and recover each matrix entry by evaluating a basis vector.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** Give $L^d$ the product topology and define $v^\sigma=v\rho(\sigma)$, with right actions and composition as in the source. The homomorphism identity gives the module law. The map $(v,\sigma)\mapsto(v,\rho(\sigma))$ is continuous, and vector-by-matrix multiplication is a polynomial map in entries, hence continuous over the topological field $L$. Their composite is the required joint action.

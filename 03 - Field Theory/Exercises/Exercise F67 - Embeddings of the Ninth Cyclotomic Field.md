@@ -31,6 +31,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Prove irreducibility by translating the cyclotomic polynomial and enumerate the possible images of a primitive ninth root.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Let $f(X)=X^6+X^3+1$. Since

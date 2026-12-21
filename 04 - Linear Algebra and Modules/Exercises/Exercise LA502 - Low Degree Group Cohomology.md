@@ -48,6 +48,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Write out the first two cochain differentials and identify their kernels and images with invariants and crossed homomorphisms.
+>
+> ### Proof
 > **Proof scope:** Independent calculation with the bar resolution
 >
 > Let $R=\mathbb Z[G]$. The corrected bar resolution has $F_q$ free over $R$ on $[x_1|\cdots|x_q]$, including one empty basis vector in degree $0$. Consequently

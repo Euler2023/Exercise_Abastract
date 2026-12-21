@@ -37,6 +37,10 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Form the polynomial of a finite orbit and compare its degree with that of the minimal polynomial over the fixed field.
+>
+> ### Proof
 >
 > Let $k^a$ be an algebraic closure of $k$, let $\sigma \in \operatorname{Aut}_k(k^a)$, and let
 > $$
@@ -44,7 +48,7 @@ created: 2026-09-12
 > $$
 > be the fixed field of $\sigma$.
 >
-> ### 1. Finiteness of $\sigma$-Orbits and Invariant Polynomials
+> #### 1. Finiteness of $\sigma$-Orbits and Invariant Polynomials
 >
 > Let $\alpha \in k^a$ be any element. Because $k^a$ is algebraic over $k$, $\alpha$ has a minimal polynomial $m_\alpha(X) \in k[X]$.
 > The polynomial $m_\alpha(X)$ has only finitely many roots in $k^a$, say $R \subset k^a$.
@@ -78,7 +82,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. Separability and Simple Extensions
+> #### 2. Separability and Simple Extensions
 >
 > Since the elements $\alpha_1, \dots, \alpha_m$ are pairwise distinct by construction, $P_\alpha(X)$ has no multiple roots.
 > Since $P_\alpha(\alpha) = 0$, the minimal polynomial of $\alpha$ over $F$, denoted $\operatorname{Irr}(\alpha, F)$, divides $P_\alpha(X)$ in $F[X]$.
@@ -99,7 +103,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. General Finite Extensions of $F$
+> #### 3. General Finite Extensions of $F$
 >
 > Let $E/F$ be an arbitrary finite extension of $F$ inside $k^a$.
 > By Section 2, every element of $E$ is separable over $F$.
@@ -121,8 +125,11 @@ created: 2026-09-12
 - [[05 - Galois Theory/Concepts/Cyclic Extensions|Cyclic Extensions]]
 - [[05 - Galois Theory/Concepts/Fixed Fields|Fixed Fields]]
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
-- [[05 - Galois Theory/Exercises/Exercise Gal110 - Maximal Subfields Omission and Cyclic Extensions|Exercise Gal110]]
 - [[03 - Field Theory/Concepts/Separable Extensions|Separable Extensions]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal110 - Maximal Subfields Omission and Cyclic Extensions|Gal110]] — Compare the cyclic extensions of a fixed field with those of a maximal field omitting an algebraic number.
 
 ## Notes
 

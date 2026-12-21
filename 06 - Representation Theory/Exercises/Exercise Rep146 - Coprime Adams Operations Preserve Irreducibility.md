@@ -36,6 +36,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the missing coprimality hypothesis, then use the bijective power map to preserve the virtual character norm.
+>
+> ### Proof
 > **Proof scope:** Independent counterexample and proof under the corrected hypothesis
 >
 > **1. The printed claim fails.** Let $\chi$ be the character of the standard two-dimensional representation of $S_3$, obtained by removing the constant line from the permutation representation on three letters. Counting fixed letters and subtracting $1$ gives its values $2,0,-1$ on the identity, transpositions, and three-cycles. The corresponding class sizes are $1,3,2$, so its squared norm is $(4+0+2)/6=1$, confirming irreducibility.
@@ -68,8 +72,11 @@ created: 2026-09-29
 
 - [[06 - Representation Theory/Concepts/Character Rings and Adams Operations|Character Rings and Adams Operations]]
 - [[06 - Representation Theory/Concepts/Characters|Characters]]
-- [[06 - Representation Theory/Exercises/Exercise Rep144 - Recognizing an Irreducible Virtual Character|Recognizing an Irreducible Virtual Character]]
-- [[06 - Representation Theory/Exercises/Exercise Rep145 - Symmetric and Exterior Character Series and Newton Identities|Character Newton Identities]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep144 - Recognizing an Irreducible Virtual Character|Rep144]] — Use the norm and degree to recognize an irreducible character among virtual characters.
+- [[06 - Representation Theory/Exercises/Exercise Rep145 - Symmetric and Exterior Character Series and Newton Identities|Rep145]] — Use the Newton identities to express power operations in the character ring.
 
 ## Notes
 

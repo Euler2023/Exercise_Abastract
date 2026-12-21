@@ -42,6 +42,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct a lattice basis using short independent vectors and compute the dual and discriminant through the basis matrix.
+>
+> ### Proof
 > **(a)** Choose a shortest nonzero $v_1\in L$. Then $L\cap\mathbb Rv_1=\mathbb Zv_1$; otherwise subtracting a nearest integer multiple would give a shorter nonzero vector. Orthogonally project $L$ to $v_1^\perp$. The image is discrete: any sequence of projected points tending to zero can be adjusted by multiples of $v_1$ into a bounded set, which contains only finitely many points of $L$. Induction on $k$ gives a basis of the projected lattice; lifting it and adjoining $v_1$ gives a $\mathbb Z$-basis of $L$.
 >
 > **(b)** Regard $B$ as the invertible matrix with columns $v_i$. The columns of

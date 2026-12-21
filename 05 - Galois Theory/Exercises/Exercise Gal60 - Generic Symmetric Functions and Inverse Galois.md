@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply fixed-field theory to the permutation action on independent variables and identify the invariant rational functions.
+>
+> ### Proof
 > The permutations of the algebraically independent $u_i$ give $n!$ automorphisms. The fundamental theorem of symmetric functions shows the fixed field is $F(s_1,\ldots,s_n)$, and the generic polynomial $\prod(x-u_i)$ splits upstairs, proving (a).
 >
 > For (b), the stabilizer in $S_5$ of the cycle-edge sum $w$ consists exactly of the symmetries of the pentagon: the five rotations and five reflections. Hence

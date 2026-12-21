@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Place the line on a coordinate axis and restrict both the orthogonal and translation parts of a preserving isometry.
+>
+> ### Proof
 > Put $\ell=\{(x,0):x\in\mathbb R\}$. If $m(x)=Ax+u$ preserves $\ell$ setwise, then $u=(a,0)$ lies on $\ell$, and the orthogonal matrix $A$ preserves both $\mathbb Re_1$ and $\mathbb Re_2$. Therefore
 >
 > $$

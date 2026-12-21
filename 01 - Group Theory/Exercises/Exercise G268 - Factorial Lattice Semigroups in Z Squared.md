@@ -38,6 +38,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Remove the unit directions and test uniqueness of the nonnegative combinations of irreducible generators.
+>
+> ### Proof
 > Write
 >
 > $$
@@ -93,9 +97,12 @@ created: 2026-08-28
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Semigroups Monoids and Units|Semigroups, Monoids, and Units]]
-- [[01 - Group Theory/Exercises/Exercise G267 - Unique Factorization in Cancellative Commutative Semigroups|Unique Factorization in Cancellative Commutative Semigroups]]
-- [[01 - Group Theory/Exercises/Exercise G266 - Embedding a Cancellative Commutative Semigroup in a Group|Embedding a Cancellative Commutative Semigroup in a Group]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G267 - Unique Factorization in Cancellative Commutative Semigroups|G267]] — Test the factorization criterion on the lattice generators.
+- [[01 - Group Theory/Exercises/Exercise G266 - Embedding a Cancellative Commutative Semigroup in a Group|G266]] — Embed the additive semigroup in a group to compare lattice relations.
 
 ## Notes
 

@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the small ramified ideals and their product to relate their classes before applying the class bound.
+>
+> ### Proof
 > **(a)** Evaluation at $\delta=0$ gives surjective homomorphisms
 >
 > $$
@@ -78,7 +82,10 @@ created: 2026-08-28
 
 - [[02 - Ring Theory/Concepts/Ideal Classes and Class Groups|Ideal Classes and Class Groups]]
 - [[02 - Ring Theory/Concepts/Prime Splitting in Quadratic Fields|Prime Splitting in Quadratic Fields]]
-- [[02 - Ring Theory/Exercises/Exercise R156 - Ideal Lattice Shapes in Five Quadratic Orders|Ideal Lattice Shapes in Five Quadratic Orders]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R156 - Ideal Lattice Shapes in Five Quadratic Orders|R156]] — Compare the ideal lattices with those representing the classes of this quadratic order.
 
 ## Notes
 

@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test for a second square root inside the intermediate quadratic field by comparing coefficients.
+>
+> ### Proof
 > Put $u=\sqrt[4]{a}$. Since $a$ is not a rational square,
 >
 > $$

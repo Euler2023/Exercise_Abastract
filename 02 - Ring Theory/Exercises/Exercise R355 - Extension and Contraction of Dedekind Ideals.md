@@ -34,6 +34,10 @@ In the section's setting, $\mathfrak o$ is an arbitrary Dedekind domain with fra
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply by the inverse ideal to turn contraction membership into a test for integrality in the base field.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Since every element of $\mathcal O\cap K$ is integral over $\mathfrak o$ and $\mathfrak o$ is integrally closed, $\mathcal O\cap K=\mathfrak o$.

@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Fix a lattice point by translation and inspect the induced permutations of its six nearest neighbors.
+>
+> ### Proof
 > Choose equal-length lattice generators $a,b$ with angle $60^\circ$. Rotation through $60^\circ$ sends
 >
 > $$

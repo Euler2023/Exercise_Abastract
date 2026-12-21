@@ -51,7 +51,13 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track how multiplication shifts the first possible nonzero diagonal, then use nilpotence to truncate the inverse exponential and logarithm series.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
+>
+> Take $k$ to be a field of characteristic zero. For $n=1$ we have $\mathfrak n=\{0\}$ and $U=\{I\}$, with $\exp(0)=I$ and $\log(I)=0$. Assume $n\ge2$ below.
 >
 > **(a) The subalgebras and their nilpotence.** The diagonal $D_d$ consists of positions $(r,s)$ satisfying
 >
@@ -118,14 +124,23 @@ created: 2026-08-29
 > \exp(X)=\sum_{m=0}^{n-1}\frac{X^m}{m!}.
 > $$
 >
-> Characteristic $0$ ensures that all displayed denominators are invertible in $k$. The nonconstant part is strictly upper triangular, so $\exp(X)\in U$. Conversely, for $I+Y\in U$, define
+> The denominators are nonzero in the field $k$, hence invertible. The nonconstant part is strictly upper triangular, so $\exp(X)\in U$. Conversely, for $I+Y\in U$, define
 >
 > $$
 > \log(I+Y)
 > =\sum_{m=1}^{n-1}(-1)^{m+1}\frac{Y^m}{m}.
 > $$
 >
-> This too is a finite polynomial and lies in $\mathfrak n$. Over the characteristic-zero field $k$, the usual one-variable formal identities imply
+> This too is a finite polynomial and lies in $\mathfrak n$. To verify the inverse identities, first work with full formal power series in one variable over $k$. Write $E(t)=\sum_{m\ge0}t^m/m!$ and $L(t)=\sum_{m\ge1}(-1)^{m+1}t^m/m$. Termwise differentiation gives $E'=E$ and $L'=1/(1+t)$. Since $E(t)-1$ and $L(t)$ have zero constant term, only finitely many summands contribute to each coefficient of the compositions. Applying the chain rule term by term gives
+>
+> $$
+> \frac{d}{dt}L(E(t)-1)=\frac{E'(t)}{E(t)}=1,
+> \qquad
+> \frac{d}{dt}\frac{E(L(t))}{1+t}
+> =\frac{E(L(t))((1+t)L'(t)-1)}{(1+t)^2}=0.
+> $$
+>
+> The two series being differentiated have constant terms $0$ and $1$, respectively. In characteristic zero, the derivative determines all coefficients of positive degree, so these series are $t$ and $1$. Reducing the resulting identities modulo $t^n$ gives
 >
 > $$
 > \log(\exp(t))\equiv t\pmod{t^n},
@@ -150,10 +165,16 @@ created: 2026-08-29
 - [[02 - Ring Theory/Concepts/Filtered and Graded Algebras|Filtered and Graded Algebras]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA490 - Strictly Upper Triangular Nilpotent Algebra|LA490]] — Shows that every product of $n$ strictly upper triangular matrices vanishes.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA417 - Strictly Upper Triangular Matrices Are Nilpotent|LA417]] — Establishes the same nilpotence bound over a commutative ring.
+- [[06 - Representation Theory/Exercises/Exercise Rep123 - A Common Fixed Vector for a Unipotent Group|Rep123]] — Proves a common fixed-vector theorem for unipotent groups. Here $U$ fixes the first coordinate vector.
+
 ## Notes
 
 - **Routing rationale:** Although the exercise also constructs an algebra and a group, the decisive tools are upper-triangular matrix multiplication, diagonal support, nilpotence, and matrix polynomials, so it is archived under Linear Algebra and Modules.
 - **Source issue:** The printed $x_{nn}$ was preserved in the Problem Statement. The intended $x_{1n}$ is forced both by the diagonal indexing and by strict upper triangularity; the solution uses the corrected entry explicitly.
 - **Algebra convention:** Each $\mathfrak n_i$ is a nonunital subalgebra of the full matrix algebra.
-- **Claim boundary:** For noncommuting $X,Y\in\mathfrak n$, one generally does not have $\exp(X+Y)=\exp(X)\exp(Y)$. The exercise asks for a polynomial bijection, not a group homomorphism from the additive group of $\mathfrak n$.
+- For $X=E_{12}$ and $Y=E_{23}$ in size three, the $(1,3)$ entry of $\exp(X+Y)$ is $1/2$, whereas that of $\exp(X)\exp(Y)$ is $1$. Thus the polynomial bijection need not be a group homomorphism. The same example over $\mathbb Z$ shows why characteristic zero alone would be insufficient for an arbitrary coefficient ring.
 - **Source status:** The statement, including the printed $x_{nn}$, was visually checked at [S2, Ch. III, Ex. 29, printed p. 172, PDF p. 187]. The correction and all proofs are independent.

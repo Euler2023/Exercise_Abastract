@@ -32,6 +32,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Relate a simple residual root to a distinguished local factor and test uniqueness of valuation extensions in the converse.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > If $K$ is henselian, the reduction of $f$ has the simple root zero because $\bar a_1\ne0$. The factor $X$ is relatively prime to the remaining factor. The source's monic Hensel factorization property, (6.7), printed p. 148 / PDF p. 167, lifts that linear factor to $X-b$ with $b\in\mathfrak p$, proving the forward implication.

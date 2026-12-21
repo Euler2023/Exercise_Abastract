@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate the diagonal eigenvalue matrix by the change of basis formed from the corresponding eigenvectors.
+>
+> ### Proof
 > With $P=\begin{pmatrix}1&1\\1&2\end{pmatrix}$ and $D=\operatorname{diag}(2,3)$,
 >
 > $$

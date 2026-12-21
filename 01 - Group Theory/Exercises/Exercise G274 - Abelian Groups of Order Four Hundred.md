@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify the two primary components independently by partitions and combine each possible pair.
+>
+> ### Proof
 > Since
 >
 > $$

@@ -51,6 +51,10 @@ created: 2026-10-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Map each group element to its difference from unity and recover the coefficient-weighted group sum modulo the ideal square.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of the purely algebraic part of Lemma 2.26, extended to arbitrary commutative coefficient rings and abelian groups. No delta-ring structure or finiteness assumption is used.
 >
 > **(a) A basis and its first-order relations.** If $z=\sum_m a_m[m]\in J$, then $\sum_m a_m=0$. Therefore

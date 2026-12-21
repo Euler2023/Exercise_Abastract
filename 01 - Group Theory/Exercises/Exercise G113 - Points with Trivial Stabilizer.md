@@ -31,6 +31,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Exclude the fixed points of rotations and the mirror lines of reflections to find a free orbit.
+>
+> ### Proof
 > A plane isometry has a fixed point only in the following nonidentity cases: a rotation fixes its center, and a reflection fixes its axis. Nonzero translations and glide reflections have no fixed points. Thus, for each $g\in G\setminus\{1\}$, the fixed set $\operatorname{Fix}(g)$ is empty, one point, or one line.
 >
 > The isometry group $M$ is a finite-dimensional metric space. Any discrete subset of such a space is countable: cover $M$ by countably many compact coordinate boxes and, within each box, use the isolating neighborhoods of the discrete points. Hence $G$ is countable.

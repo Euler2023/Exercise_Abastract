@@ -39,13 +39,17 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce matrix products using the quadratic relation and verify inverses among the three nonzero elements.
+>
+> ### Proof
 > The set is $\{0,I,A,A+I\}$, so it is closed under addition. Direct multiplication gives
-> 
+>
 > $$
 > A^2=A+I=B,
 > \qquad A^3=I.
 > $$
-> 
+>
 > Thus $A^{-1}=A^2=B$ and $B^{-1}=A$. The set is also closed under multiplication, and matrix associativity and distributivity are inherited from $M_2(\mathbb F_2)$. Its multiplication is commutative because every element is a polynomial in $A$. Hence these four matrices form a field, isomorphic to $\mathbb F_2[x]/(x^2+x+1)$.
 
 ## Related Concepts

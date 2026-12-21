@@ -31,6 +31,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the entries of the Lorentz Gram matrix of the columns with those of the defining signature matrix.
+>
+> ### Proof
 > Let
 > $$
 > I_{3,1}=\operatorname{diag}(1,1,1,-1)

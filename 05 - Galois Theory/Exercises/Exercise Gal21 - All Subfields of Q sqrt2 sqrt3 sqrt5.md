@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> List lines and planes in the group of sign changes and identify the radicals fixed by each.
+>
+> ### Proof
 > The Galois group is the vector space $\mathbb F_2^3$. Its seven planes give the seven quadratic fields
 > $$
 > \mathbb Q(\sqrt d),\qquad d\in\{2,3,5,6,10,15,30\}.

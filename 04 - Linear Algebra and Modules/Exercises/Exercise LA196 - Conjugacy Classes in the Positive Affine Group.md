@@ -40,6 +40,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the effect of affine conjugation on the translation coordinate and distinguish pure translations by sign.
+>
+> ### Proof
 > The multiplication and inverse laws are
 >
 > $$

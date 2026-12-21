@@ -34,6 +34,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the permitted column with a vector and use left multiplication to send any nonzero column to any other.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > **(a)** For $A\in R$, the product $AE_{11}$ has first column equal to the first column of $A$ and all other columns zero. Thus $L=RE_{11}$. It is closed under addition and additive inverses, and $B(AE_{11})=(BA)E_{11}\in L$ for every $B\in R$, so it is a left ideal.

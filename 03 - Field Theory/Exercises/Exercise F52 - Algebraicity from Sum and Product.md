@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Adjoin the sum and product first, then use the quadratic with those elementary symmetric coefficients.
+>
+> ### Proof
 > Set $s=\alpha+\beta$ and $p=\alpha\beta$. By hypothesis, $s$ and $p$ are algebraic over $\mathbb Q$, so $E=\mathbb Q(s,p)$ is a finite extension of $\mathbb Q$.
 >
 > Both $\alpha$ and $\beta$ are roots of

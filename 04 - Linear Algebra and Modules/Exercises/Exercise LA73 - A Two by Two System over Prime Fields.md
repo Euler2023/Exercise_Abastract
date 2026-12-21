@@ -41,14 +41,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use determinant formulas away from the prime divisors of the determinant and reduce the exceptional systems directly.
+>
+> ### Proof
 > For $p\ne2,3,7$, Cramer's rule gives
-> 
+>
 > $$
 > x_1=\frac{21}{42}=\frac12,\qquad x_2=\frac{-6+6}{42}=0.
 > $$
-> 
+>
 > Thus the solutions are
-> 
+>
 > $$
 > (x_1,x_2)=
 > \begin{cases}
@@ -57,7 +61,7 @@ created: 2026-08-23
 > (9,0)&\text{in }\mathbb F_{17}.
 > \end{cases}
 > $$
-> 
+>
 > In $\mathbb F_7$, the first row and right side are three times the second row and right side. There is one independent equation, $2x_1-x_2=1$. Choosing $x_2$ arbitrarily determines $x_1=4(1+x_2)$, so there are exactly $7$ solutions.
 
 ## Related Concepts

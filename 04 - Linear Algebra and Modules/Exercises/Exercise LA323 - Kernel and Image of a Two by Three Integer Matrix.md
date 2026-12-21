@@ -33,6 +33,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read both subgroups from the diagonalized map and transport the kernel basis back to the original coordinates.
+>
+> ### Proof
 > From Exercise 4.1(c),
 >
 > $$
@@ -62,7 +66,10 @@ created: 2026-08-28
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Rank and Nullity|Rank and Nullity]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA321 - Smith Forms of Three Integer Matrices|Smith Forms of Three Integer Matrices]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA321 - Smith Forms of Three Integer Matrices|LA321]] — Compute generators for the kernel and image by integral changes of basis.
 
 ## Notes
 

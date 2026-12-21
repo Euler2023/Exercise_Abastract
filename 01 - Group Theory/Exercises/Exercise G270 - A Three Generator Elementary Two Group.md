@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Divide successive determinantal divisors to recover the three cyclic summands.
+>
+> ### Proof
 > The gcd of all entries is $2$, the gcd of all $2\times2$ minors is $4$, and
 >
 > $$

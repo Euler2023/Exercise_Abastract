@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass to the Gaussian integers by evaluation and pull their ideals back through the quotient map.
+>
+> ### Proof
 > The evaluation homomorphism $\mathbb Z[x]\to\mathbb Z[i]$, $x\mapsto i$, is surjective with kernel $(x^2+1)$. Thus
 >
 > $$

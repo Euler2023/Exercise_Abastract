@@ -35,8 +35,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply group operations pointwise to paths and conjugate paths from the identity to verify normality.
+>
+> ### Proof
 > If $X(t)$ joins $A$ to $B$ and $Y(t)$ joins $C$ to $D$, then $Z(t)=X(t)Y(t)$ is continuous, stays in $G$, and joins $AC$ to $BD$.
-> 
+>
 > Let $G^0$ be the set of matrices joinable to $I$. Part (a) shows closure under products. If $X(t)$ joins $I$ to $A$, then $X(t)^{-1}$ joins $I$ to $A^{-1}$, so $G^0$ is a subgroup. For $g\in G$, the path $gX(t)g^{-1}$ joins $I$ to $gAg^{-1}$ and stays in $G$. Hence $gG^0g^{-1}=G^0$, so $G^0\trianglelefteq G$.
 
 ## Related Concepts

@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate at the identity to restrict a cocycle and use coset representatives to reconstruct its class.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Following the definition in this section of the book, write $I=\operatorname{Ind}_G^{\mathfrak g}(A)$. Its elements are all functions $f:G\to A$ satisfying $f(xh)=f(x)^h$, with right action $f^\sigma(x)=f(\sigma x)$. Use multiplicative notation for the abelian modules and the right-cocycle convention.

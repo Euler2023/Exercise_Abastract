@@ -33,6 +33,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the permutation trace as a fixed-point count and average it over the group.
+>
+> ### Proof
 > **Proof scope:** Independent trace and double-counting proof
 >
 > **(a).** By definition, $\mathbb C[S]$ has the basis $\{e_s:s\in S\}$ and $\sigma e_s=e_{\sigma s}$. The matrix entry on the diagonal at $s$ is $1$ if $\sigma s=s$, and $0$ otherwise. Therefore

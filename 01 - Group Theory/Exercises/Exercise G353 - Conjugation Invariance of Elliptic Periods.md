@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify conjugate point stabilizers and compare their orders after removing the ineffective center.
+>
+> ### Proof
 > **Proof scope:** Independent proof by conjugating stabilizers and their effective quotients.
 >
 > Set $\Gamma'=\gamma\Gamma\gamma^{-1}$ and $\tau'=\gamma\tau$. Every $g'\in\Gamma'$ has the form $g'=\gamma g\gamma^{-1}$ for a unique $g\in\Gamma$. For these elements,

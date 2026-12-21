@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the elements in the inert quotient and use comaximality to separate the split factors.
+>
+> ### Proof
 > **(a)** Since $R$ has an integral basis of two elements,
 >
 > $$

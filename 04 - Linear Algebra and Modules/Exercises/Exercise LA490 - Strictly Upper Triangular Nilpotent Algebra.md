@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the length of a nonzero product by the number of available indices and test sharpness on a single shift matrix.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Assume $n\ge1$. A matrix $X=(x_{ij})$ lies in $\mathfrak n$ exactly when $x_{ij}=0$ for $i\ge j$. This condition is preserved by addition and scalar multiplication, so $\mathfrak n$ is an $F$-vector subspace of $\operatorname{Mat}_n(F)$.
@@ -58,6 +62,12 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 - [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form|Jordan Canonical Form]]
 - [[02 - Ring Theory/Concepts/Nilpotent and Idempotent Elements|Nilpotent and Idempotent Elements]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA373 - Nilpotent Upper-Triangular Algebras and Exponential Coordinates|LA373]] — Uses the diagonal filtration to construct polynomial exponential and logarithm maps.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA417 - Strictly Upper Triangular Matrices Are Nilpotent|LA417]] — Proves nilpotence of an individual strictly upper triangular matrix over a commutative ring.
+- [[06 - Representation Theory/Exercises/Exercise Rep124 - Diagonal Conjugation and Semisimple Matrix Spaces|Rep124]] — Describes diagonal conjugation on this algebra in the matrix-unit basis.
 
 ## Notes
 

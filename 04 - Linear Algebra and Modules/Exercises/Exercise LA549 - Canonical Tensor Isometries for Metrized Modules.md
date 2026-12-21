@@ -37,6 +37,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check the canonical module maps on pure tensors and compare the induced products of inner products at each archimedean place.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $K$ be a number field and $\mathfrak o=\mathcal O_K$. Use the book's Hermitian metrics over $K_{\mathbb C}=K\otimes_{\mathbb Q}\mathbb C$. Each embedding component can be checked separately; the tensor product and direct sum metrics are defined in [Jürgen Neukirch, Algebraic Number Theory, English ed., 1999, Ch. III, §4, printed p. 228, PDF p. 247].

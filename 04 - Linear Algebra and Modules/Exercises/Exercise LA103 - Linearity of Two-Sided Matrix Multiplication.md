@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pull the two scalar coefficients through the fixed left and right matrix factors.
+>
+> ### Proof
 > The sizes make $AMB$ an $\ell\times p$ matrix. For $M,N\in F^{m\times n}$ and $c,d\in F$, associativity and distributivity give
 >
 > $$

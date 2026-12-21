@@ -36,6 +36,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Analyze the action on the normal line and its complement, then choose a normal along the difference of the two vectors.
+>
+> ### Proof
 > **(a)** The matrix is symmetric, and
 >
 > $$

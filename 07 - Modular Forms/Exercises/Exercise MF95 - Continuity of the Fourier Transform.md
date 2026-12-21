@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the change in the Fourier kernel by an integrable multiple of the original function.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > If $x_n\to x$, continuity of the exponential gives pointwise convergence $f(y)e^{-2\pi i\langle y,x_n\rangle}\to f(y)e^{-2\pi i\langle y,x\rangle}$. Every integrand has absolute value at most $|f(y)|$, which is integrable. The dominated convergence theorem therefore gives $\widehat f(x_n)\to\widehat f(x)$. Sequential continuity equals continuity in Euclidean space, proving the assertion.

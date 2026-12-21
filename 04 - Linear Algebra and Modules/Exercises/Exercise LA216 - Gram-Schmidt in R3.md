@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Remove projections onto each preceding orthogonal vector and normalize the three resulting directions.
+>
+> ### Proof
 > Put $v_1=(1,1,0)^{\mathsf T}$, $v_2=(1,0,1)^{\mathsf T}$, and $v_3=(0,1,1)^{\mathsf T}$. First,
 >
 > $$

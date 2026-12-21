@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the induced character on each coset and compare the two character inner products.
+>
+> ### Proof
 > Multiplying the two block types in the four possible coset cases verifies the homomorphism law. The character is
 >
 > $$

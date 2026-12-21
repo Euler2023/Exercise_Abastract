@@ -27,12 +27,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pull a product with an inverse through the conjugation map to apply the subgroup criterion in the original subgroup.
+>
+> ### Proof
 > The identity is $g1g^{-1}$. If $gh_1g^{-1}$ and $gh_2g^{-1}$ lie in the set, then
-> 
+>
 > $$
 > (gh_1g^{-1})(gh_2g^{-1})^{-1}=g(h_1h_2^{-1})g^{-1}.
 > $$
-> 
+>
 > Since $h_1h_2^{-1}\in H$, the subgroup test applies. Therefore $gHg^{-1}\le G$.
 
 ## Related Concepts

@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Vary the eigenvalue phases continuously from zero to their target arguments while keeping the eigenbasis fixed.
+>
+> ### Proof
 > The spectral theorem gives
 >
 > $$

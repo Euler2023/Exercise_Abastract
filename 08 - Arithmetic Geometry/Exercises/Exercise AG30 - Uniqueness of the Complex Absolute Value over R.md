@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Amplify a coarse estimate on the real and imaginary parts by applying it to high powers.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Write $\|\ \|$ for an extension of the ordinary real absolute value. Since $i^2=-1$, multiplicativity gives $\|i\|^2=1$ and hence $\|i\|=1$. For $z=a+bi$ the triangle inequality gives

@@ -36,6 +36,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Minimize a squared residual for the inequality and collect cross terms in the norm expansions for the identities.
+>
+> ### Proof
 > **(a)** If $w=0$, the result is immediate. Otherwise choose $c=(w,v)/|w|^2$. Then
 >
 > $$

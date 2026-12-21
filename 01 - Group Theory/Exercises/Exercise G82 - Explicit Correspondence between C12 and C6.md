@@ -28,14 +28,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift each cyclic subgroup of the target by taking all exponents whose residues lie in that subgroup.
+>
+> ### Proof
 > The kernel is
-> 
+>
 > $$
 > K=\langle x^6\rangle=\{1,x^6\}.
 > $$
-> 
+>
 > The correspondence between subgroups of $G'$ and subgroups of $G$ containing $K$ is
-> 
+>
 > $$
 > \begin{array}{c|c}
 > H'\le G'&\varphi^{-1}(H')\\ \hline
@@ -45,7 +49,7 @@ created: 2026-08-23
 > \langle y\rangle&\langle x\rangle.
 > \end{array}
 > $$
-> 
+>
 > Their respective orders are $(1,2)$, $(2,4)$, $(3,6)$, and $(6,12)$ in the target/source columns.
 
 ## Related Concepts

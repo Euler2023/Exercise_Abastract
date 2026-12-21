@@ -28,18 +28,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Relate successive tridiagonal determinants through cofactor expansion and solve the recurrence.
+>
+> ### Proof
 > Expansion along the first row gives
-> 
+>
 > $$
 > D_n=2D_{n-1}-D_{n-2}.
 > $$
-> 
+>
 > The initial values are $D_1=2$ and $D_2=3$. We claim $D_n=n+1$. It holds for the initial values, and if it holds for the two preceding indices, then
-> 
+>
 > $$
 > D_n=2n-(n-1)=n+1.
 > $$
-> 
+>
 > Therefore the determinant is $n+1$.
 
 ## Related Concepts

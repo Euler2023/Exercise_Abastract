@@ -39,6 +39,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply orthonormalization to the columns and separate the triangular factor into its positive diagonal and unipotent parts.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Work over $\mathbb F=\mathbb R$ or $\mathbb C$, with $\langle x,y\rangle=\sum_\ell x_\ell\overline{y_\ell}$, linear in the first variable. Let $r_1,\ldots,r_n$ be the independent rows of $g\in GL_n(\mathbb F)$. Recursively for $i=n,n-1,\ldots,1$, set

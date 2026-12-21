@@ -30,6 +30,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the generalized eigenspaces using relatively prime annihilating polynomials.
+>
+> ### Proof
 > (a) In finite dimension the increasing kernels stabilize, so $V_\lambda=\ker(T-\lambda I)^N$ for some $N$. Since $T$ commutes with every polynomial in $T$, this kernel is $T$-invariant.
 >
 > (b) Put $f_i(t)=(t-\lambda_i)^{m_i}$ and $p(t)=\prod_i f_i(t)$. The factors are pairwise coprime. By the polynomial Chinese remainder theorem, choose $e_i(t)$ satisfying

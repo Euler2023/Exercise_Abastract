@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate valuation and unit coordinates before comparing power subgroups with neighborhoods of unity.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Choose a uniformizer $\pi$. The unit group $U=\mathfrak o^*$ is an open neighborhood of $1$ in the usual valuation topology. For every positive $n$, $\pi^n\in K^{*n}$ has nonzero valuation and is outside $U$. Consequently no $K^{*n}$ is contained in this neighborhood, so the printed basis assertion is false. Each such subgroup is nevertheless open: the logarithm construction in II.5.4 exhibits a deep principal-unit group inside it.

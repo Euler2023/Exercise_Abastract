@@ -29,24 +29,28 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the gcd with the nonnegative generator of the group of all integral linear combinations.
+>
+> ### Proof
 > Let
-> 
+>
 > $$
 > I=a_1\mathbb Z+\cdots+a_n\mathbb Z.
 > $$
-> 
+>
 > Every subgroup of $\mathbb Z$ is $d\mathbb Z$ for a unique $d\ge0$. This $d$ divides every $a_i$, and every common divisor of the $a_i$ divides every element of $I$, hence divides $d$. Thus $d$ is the gcd. Since $d\in I$, there are integers $r_i$ with
-> 
+>
 > $$
 > d=r_1a_1+\cdots+r_na_n.
 > $$
-> 
+>
 > If $d\ne0$, divide by $d$ to obtain
-> 
+>
 > $$
 > 1=r_1(a_1/d)+\cdots+r_n(a_n/d).
 > $$
-> 
+>
 > Any common divisor of the normalized integers divides $1$, so their gcd is $1$.
 
 ## Related Concepts

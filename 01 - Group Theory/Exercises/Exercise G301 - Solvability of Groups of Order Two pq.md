@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the space left for elements of the smaller odd prime order, then pass to a quotient of order twice a prime.
+>
+> ### Proof
 > We may assume $p<q$. The Sylow number $n_q$ divides $2p$ and is congruent to $1$ modulo $q$. If $n_q\ne1$, the only possible divisor is $2p$, so the Sylow $q$-subgroups contribute
 >
 > $$

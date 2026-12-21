@@ -43,6 +43,10 @@ Here $\mathcal O=\mathcal O_L$ and $G_{\mathfrak P}$ is the decomposition group.
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the Frobenius exponent against the size of the base residue field using an inert prime.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **1. Refute the printed exponent.** In $L=\mathbb Q(i)$ one has $\mathcal O=\mathbb Z[i]$. The polynomial $X^2+1$ is irreducible modulo $3$, so $\mathcal O/(3)\cong\mathbb F_9$. The ideal $(3)$ is prime and occurs to exponent one in $3\mathcal O$, hence is unramified, with residue degree $2$. Every $\mathbb Q$-automorphism fixes the integer $2$. The printed congruence with $q=2$ would force $2\equiv2^2=1\bmod(3)$, impossible. Thus the literal printed claim is false.

@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct kernels and cokernels objectwise and verify that restrictions and transfers descend to them.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $\eta:A\to B$ be a homomorphism of $G$-modulations. Define $K(X)=\ker\eta_X$ and $C(X)=\operatorname{coker}\eta_X$ object by object. Since $\eta$ commutes with both $f^*,f_*$, every restriction and transfer preserves the kernels and induces a map on the quotients. Thus both $K,C$ have double-functor structures.

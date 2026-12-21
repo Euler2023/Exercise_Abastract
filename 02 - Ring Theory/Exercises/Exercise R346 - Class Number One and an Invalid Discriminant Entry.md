@@ -35,20 +35,24 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check which proposed numbers are quadratic discriminants before testing the small ideals allowed by the class bound.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 >
-> ### 1. Identify the source issue
+> #### 1. Identify the source issue
 > For a quadratic field $\mathbb Q(\sqrt d)$ with squarefree $d\ne1$, its discriminant is $d$ if $d\equiv1\pmod4$ and $4d$ otherwise. In particular it is $0$ or $1$ modulo $4$. Since $11\equiv3\pmod4$, no quadratic field has discriminant $11$. We prove the claim for the seven valid entries without assigning a field to that impossible entry.
 >
-> ### 2. Apply the representative bound
+> #### 2. Apply the representative bound
 > Write $D$ for the field discriminant. The independently proved Minkowski ideal-class bound gives a nonzero integral representative of each class with norm at most
 > $$
 > B_D=\begin{cases}\sqrt D/2,&D>0,\\2\sqrt{|D|}/\pi,&D<0.\end{cases}
 > $$
 > This is Exercise I.6.3, proved independently using I.5.3; it does not assume any of the class-number assertions here. For $D=5,8$, one has $B_D<2$ because $D<16$. For $D=-3,-4,-7,-8$, one also has $B_D<2$: use $\pi>3>\sqrt8\ge\sqrt{|D|}$. An integral ideal has positive integer norm, so in all six cases every class has a norm-one representative. Such an ideal equals $\mathcal O_K$, since its additive index is one. Hence each class group is trivial.
 >
-> ### 3. Treat discriminant $-11$
+> #### 3. Treat discriminant $-11$
 > Here $B_{-11}=2\sqrt{11}/\pi<3$ (already $2\sqrt{11}<9<3\pi$). Thus every class has an ideal of norm $1$ or $2$. The integer-ring formula gives
 > $$
 > \mathcal O_K=\mathbb Z[\theta],\qquad
@@ -62,7 +66,10 @@ created: 2026-10-20
 
 - [[02 - Ring Theory/Concepts/Ideal Classes and Class Groups|Ideal Classes and Class Groups]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Integer Rings]]
-- [[02 - Ring Theory/Exercises/Exercise R347 - The Minkowski Bound for Ideal Class Representatives|The Minkowski Ideal-Class Bound]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R347 - The Minkowski Bound for Ideal Class Representatives|R347]] — Test the valid discriminants by bounding the norm of a representative in each class.
 
 ## Notes
 

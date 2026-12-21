@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the equations by their two coordinate blocks and identify the simultaneous zero set with the Cartesian product.
+>
+> ### Proof
 > A point $(x,y)\in\mathbb C^m\times\mathbb C^n$ satisfies all the displayed equations exactly when $f_i(x)=0$ for every $i$ and $g_j(y)=0$ for every $j$. The first condition says $x\in U$ and the second says $y\in V$. Therefore the common zero set is precisely $U\times V$.
 
 ## Related Concepts

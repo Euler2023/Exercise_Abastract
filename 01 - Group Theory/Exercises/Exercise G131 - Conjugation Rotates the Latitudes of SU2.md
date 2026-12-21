@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Hold the scalar coordinate fixed and identify the induced spatial rotation on the imaginary coordinates.
+>
+> ### Proof
 > Identify $SU_2$ with the unit quaternions. A latitude is a set
 >
 > $$

@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the annihilator of a cyclic quotient with the annihilator of a nonzero free module.
+>
+> ### Proof
 > Suppose $R$ is not the zero ring. Let $I$ be a proper ideal. The cyclic module $R/I$ is finitely generated, hence free by hypothesis. It is nonzero. A nonzero free module is faithful: if an element of $R$ annihilates every basis vector, it is zero. But the annihilator of $R/I$ is exactly $I$. Therefore $I=0$.
 >
 > Thus the only ideals of $R$ are $0$ and $R$. In a nonzero commutative ring with identity, this means every nonzero element generates $R$ and is invertible. Hence $R$ is a field. The zero ring separately has the stated property, because its only module is the zero free module.

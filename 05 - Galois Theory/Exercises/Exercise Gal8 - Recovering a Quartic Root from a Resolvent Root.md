@@ -40,6 +40,10 @@ created: 2026-08-11
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the resolvent to recover pairwise sums and products, reducing the original equation to quadratics.
+>
+> ### Proof
 > Assume $\operatorname{char}F\ne2$ and use Artin's coefficient convention
 > $$
 > f(x)=x^4-a_1x^3+a_2x^2-a_3x+a_4.

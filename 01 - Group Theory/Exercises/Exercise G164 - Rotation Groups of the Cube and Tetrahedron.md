@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply the vertex count by the number of rotations about a fixed vertex axis.
+>
+> ### Proof
 > For a cube, the orbit of a vertex has size $8$. Its stabilizer consists of the identity and the two rotations through $\pm120^\circ$ about the body diagonal through that vertex, so it has order $3$. Hence
 >
 > $$

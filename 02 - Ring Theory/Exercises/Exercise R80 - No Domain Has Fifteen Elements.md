@@ -27,12 +27,19 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the proposed order with the prime-power cardinality forced by the vector space structure of a finite field.
+>
+> ### Proof
 > A domain with $15$ elements would be a field by Exercise 7.1. A finite field has characteristic $p$ and is a finite-dimensional vector space over $\mathbb F_p$, so its order is $p^d$ for some prime $p$ and integer $d\ge1$. Since $15=3\cdot5$ is not a prime power, no such domain exists.
 
 ## Related Concepts
 
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]
-- [[02 - Ring Theory/Exercises/Exercise R78 - Every Finite Domain Is a Field|Exercise R78]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R78 - Every Finite Domain Is a Field|R78]] — Field structure forces the cardinality to be a prime power.
 
 ## Notes
 

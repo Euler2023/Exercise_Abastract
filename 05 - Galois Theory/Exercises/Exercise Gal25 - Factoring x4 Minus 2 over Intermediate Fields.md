@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the four linear factors into orbits under the subgroup fixing each intermediate field.
+>
+> ### Proof
 > The factorizations into irreducibles are
 > $$
 > \begin{array}{c|l}

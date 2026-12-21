@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Impose orthogonality of the residual and invert the Gram matrix of the form restricted to the target subspace.
+>
+> ### Proof
 > Let $M$ have full column rank, and assume the Gram matrix
 >
 > $$

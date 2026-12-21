@@ -26,8 +26,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract the common scalar independently from each of the $n$ rows.
+>
+> ### Proof
 > The matrix $-A$ is obtained by multiplying each of the $n$ rows of $A$ by $-1$. Multilinearity of the determinant gives
-> 
+>
 > $$
 > \det(-A)=(-1)^n\det A.
 > $$

@@ -28,18 +28,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count unordered pairs of letters and partitions into two unordered pairs separately.
+>
+> ### Proof
 > There are $\binom42=6$ single transpositions. A product of two disjoint transpositions corresponds to a partition of four letters into two unordered pairs; there are
-> 
+>
 > $$
 > \frac{1}{2}\binom42=3
 > $$
-> 
+>
 > such elements. Therefore $S_4$ has
-> 
+>
 > $$
 > 6+3=9
 > $$
-> 
+>
 > elements of order $2$.
 
 ## Related Concepts

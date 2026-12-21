@@ -54,6 +54,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the vanishing criterion for module fractions to clear denominators before applying exactness in the original sequence.
+>
+> ### Proof
 > **(a) Construction.** On $M\times S$, define
 >
 > $$

@@ -32,6 +32,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the polynomial part from the principal parts at finite poles and compare highest pole orders.
+>
+> ### Proof
 > **(a)** Let $r=f/g\in\mathbb C(x)$ with $g\neq0$. Polynomial division gives
 >
 > $$

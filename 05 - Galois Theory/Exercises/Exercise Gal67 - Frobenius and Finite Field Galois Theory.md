@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine fixed fields of Frobenius powers from the periods of their elements.
+>
+> ### Proof
 > In characteristic $p$, $(x+y)^p=x^p+y^p$, so Frobenius is a homomorphism; it is injective and hence bijective on the finite field. It fixes $\mathbb F_p$.
 >
 > Every $\mathbb F_p$-automorphism sends an element to a conjugate under Frobenius. The powers $1,\varphi,\ldots,\varphi^{r-1}$ are distinct, while $\varphi^r=1$, so

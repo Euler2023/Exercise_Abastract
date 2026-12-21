@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Subtract the shifted generating functions to cancel the denominator before extracting the desired coefficient.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use the source's convention

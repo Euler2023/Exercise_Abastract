@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Create a nonzero diagonal pivot by a simultaneous row and column operation, then clear its row and column and induct.
+>
+> ### Proof
 > We argue by induction on the size $n$. If $A=0$, there is nothing to prove. Suppose first that some diagonal entry is nonzero. A simultaneous permutation of rows and columns puts it in position $(1,1)$, so assume $a_{11}\ne0$.
 >
 > For each $j>1$, perform the column operation

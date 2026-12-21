@@ -31,6 +31,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Add the transposition counts of the disjoint cycles and reduce the total modulo two.
+>
+> ### Proof
 > If the nontrivial disjoint cycles have lengths $k_1,\ldots,k_r$, then
 >
 > $$

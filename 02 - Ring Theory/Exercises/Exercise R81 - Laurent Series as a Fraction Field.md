@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Remove the unit from each denominator and interpret the remaining negative power as a finite shift of a power series.
+>
+> ### Proof
 > Every nonzero $g\in F[[x]]$ has a unique form $g=x^n u$, where $u$ has nonzero constant term and is therefore a unit. Thus for $f/g$,
 >
 > $$

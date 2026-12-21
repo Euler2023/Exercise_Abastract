@@ -28,18 +28,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the vanishing trace of every commutator with the trace of the identity.
+>
+> ### Proof
 > For all square matrices,
-> 
+>
 > $$
 > \operatorname{tr}(AB-BA)=\operatorname{tr}(AB)-\operatorname{tr}(BA)=0.
 > $$
-> 
+>
 > But over $\mathbb R$,
-> 
+>
 > $$
 > \operatorname{tr}(I_n)=n\ne0.
 > $$
-> 
+>
 > Therefore $AB-BA$ cannot equal $I_n$.
 
 ## Related Concepts

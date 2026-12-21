@@ -32,6 +32,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Restrict one operator to a nonzero eigenspace of its commuting partner and find an eigenvector of that restriction.
+>
+> ### Proof
 > **Proof scope:** Independent solution of the nonzero version
 >
 > Assume $E\ne0$. Its characteristic polynomial $\det(tI-A)$ has positive degree and hence has a root $\lambda\in k$, since $k$ is algebraically closed. Thus $A-\lambda I$ is singular and $E_\lambda=\ker(A-\lambda I)$ is nonzero.

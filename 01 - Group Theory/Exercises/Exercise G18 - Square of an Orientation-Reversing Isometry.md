@@ -30,14 +30,24 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Square the affine normal form and decompose the translation into components parallel and perpendicular to the reflection axis.
+>
+> ### Proof
 > By Artin's classification of plane isometries, an orientation-reversing isometry has the unique form
-> $$m=t_v\rho_\theta r.$$
+> $$
+> m=t_v\rho_\theta r.
+> $$
 > Put $q=\rho_\theta r$. Using $r\rho_\theta=\rho_{-\theta}r$ and $r^2=1$,
-> $$q^2=\rho_\theta r\rho_\theta r
-> =\rho_\theta\rho_{-\theta}r^2=1.$$
+> $$
+> q^2=\rho_\theta r\rho_\theta r
+> =\rho_\theta\rho_{-\theta}r^2=1.
+> $$
 >
 > Since $q$ is linear, the translation rule gives
-> $$qt_v=t_{q(v)}q.$$
+> $$
+> qt_v=t_{q(v)}q.
+> $$
 > Therefore
 > $$
 > \begin{aligned}
@@ -48,7 +58,9 @@ created: 2026-08-10
 > \end{aligned}
 > $$
 > Thus $m^2$ is translation by the vector
-> $$v+\rho_\theta r(v).$$
+> $$
+> v+\rho_\theta r(v).
+> $$
 > This vector may be zero; in that case $m^2=1$, which is translation by the zero vector. $\square$
 
 ## Related Concepts

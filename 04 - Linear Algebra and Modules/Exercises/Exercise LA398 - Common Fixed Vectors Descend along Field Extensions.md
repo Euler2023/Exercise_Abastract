@@ -31,6 +31,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Replace the full family of fixed-vector equations by a finite row basis and compare ranks before and after field extension.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > A common fixed vector is an element of

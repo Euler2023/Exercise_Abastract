@@ -34,6 +34,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Start with the ordered product rule and isolate the inverse derivative from the identity product.
+>
+> ### Proof
 > Suppress the argument $t$ and write $A'=dA/dt$, $B'=dB/dt$. Repeated use of the product rule gives
 >
 > $$
@@ -62,8 +66,11 @@ created: 2026-08-24
 
 ## Related Concepts
 
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA172 - Product Rule for Matrix-Valued Functions|Exercise LA172]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA172 - Product Rule for Matrix-Valued Functions|LA172]] — Keep the order of the factors when applying the matrix product rule.
 
 ## Notes
 

@@ -39,6 +39,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Diagonalize complex conjugation and compare traces of products to recover the matrix entries up to a common diagonal change of basis.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $c_\infty$ for complex conjugation. Since $c_\infty^2=1$, its minimal polynomial divides $(X-1)(X+1)$, which has distinct roots in every characteristic-zero field, including $\mathbb Q_2$. Determinant $-1$ forces both eigenvalues, so conjugate each representation to make $\rho(c_\infty)=\rho'(c_\infty)=C=\operatorname{diag}(1,-1)$.

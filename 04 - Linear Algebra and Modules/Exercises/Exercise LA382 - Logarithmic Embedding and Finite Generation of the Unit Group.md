@@ -42,11 +42,15 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the finite kernel of the logarithmic map from its discrete image and lift a basis of the latter.
+>
+> ### Proof
 > Let $E/\mathbb Q$ be a number field of degree $n=[E:\mathbb Q]$, and let $\mathfrak o_E$ be its ring of algebraic integers. Let $U=\mathfrak o_E^\times$ denote the multiplicative group of units of $\mathfrak o_E$.
-> 
+>
 > Let $\sigma_1,\ldots,\sigma_n: E \hookrightarrow \mathbb C$ be the $n$ distinct embeddings of $E$ into $\mathbb C$.
-> 
-> ### Step 1: The logarithmic map $l$ is a homomorphism
+>
+> #### Step 1: The logarithmic map $l$ is a homomorphism
 > For any two units $u,v\in U$ and each index $i\in\{1,\ldots,n\}$:
 > $$
 > |\sigma_i(uv)| = |\sigma_i(u)\sigma_i(v)| = |\sigma_i(u)|\cdot|\sigma_i(v)|.
@@ -60,83 +64,83 @@ created: 2026-09-15
 > l: U \longrightarrow \mathbb R^n,\qquad l(u) = (\log|\sigma_1(u)|,\ldots,\log|\sigma_n(u)|)
 > $$
 > is a group homomorphism from the multiplicative group $(U,\cdot)$ to the additive group $(\mathbb R^n,+)$.
-> 
+>
 > Furthermore, since $u\in U$, its norm satisfies $N_{E/\mathbb Q}(u) = \prod_{i=1}^n \sigma_i(u) = \pm 1$. Taking absolute values and logarithms:
 > $$
 > \sum_{i=1}^n \log|\sigma_i(u)| = \log\left(\prod_{i=1}^n |\sigma_i(u)|\right) = \log|N_{E/\mathbb Q}(u)| = \log(1) = 0.
 > $$
 > Thus the image $l(U)$ is contained in the trace-zero hyperplane $H = \{(x_1,\ldots,x_n)\in\mathbb R^n : \sum_{i=1}^n x_i = 0\}$, which has dimension $n-1$.
-> 
-> ### Step 2: Finiteness of $l(U)$ in bounded regions
+>
+> #### Step 2: Finiteness of $l(U)$ in bounded regions
 > Let $B\subset\mathbb R^n$ be an arbitrary bounded region (a finite region of space). There exists a real constant $C>0$ such that for all $x=(x_1,\ldots,x_n)\in B$:
 > $$
 > |x_i| \le C\qquad\text{for all }i=1,\ldots,n.
 > $$
-> 
+>
 > If $u\in U$ satisfies $l(u)\in B$, then:
 > $$
 > |\log|\sigma_i(u)|| \le C \iff -C \le \log|\sigma_i(u)| \le C \iff e^{-C} \le |\sigma_i(u)| \le e^C
 > $$
 > for all $i=1,\ldots,n$.
-> 
+>
 > In particular, setting $M=e^C$, every conjugate of $u$ is bounded in absolute value:
 > $$
 > |\sigma_i(u)| \le M\qquad\text{for all }i=1,\ldots,n.
 > $$
-> 
+>
 > By Exercise 4, any bounded region of Euclidean space contains only a finite number of elements of the integer ring $\mathfrak o_E$. Since $U\subseteq\mathfrak o_E$, the set:
 > $$
 > \{u\in U : |\sigma_i(u)| \le M\text{ for all }i=1,\ldots,n\}
 > $$
 > is a finite subset of $\mathfrak o_E$.
-> 
+>
 > Because the preimage $l^{-1}(B)$ is contained in this finite set, there can only be a **finite number of elements** $u\in U$ such that $l(u)\in B$.
-> 
+>
 > Consequently, the intersection $l(U)\cap B$ is finite.
-> 
-> ### Step 3: $l(U)$ is a finitely generated free abelian group
+>
+> #### Step 3: $l(U)$ is a finitely generated free abelian group
 > Since every bounded subset of $\mathbb R^n$ contains only finitely many points of $l(U)$, $l(U)$ has no accumulation points. Thus $l(U)$ is a **discrete subgroup** of $\mathbb R^n$.
-> 
+>
 > By Exercise 5 of Chapter III, every discrete subgroup of a finite-dimensional real vector space is a lattice in its real span, and hence is a **free abelian group** of finite rank:
 > $$
 > l(U) \cong \mathbb Z^r,\qquad\text{with }r \le n-1.
 > $$
-> 
-> ### Step 4: The kernel of $l$ is the group of roots of unity
+>
+> #### Step 4: The kernel of $l$ is the group of roots of unity
 > The kernel of $l$ is:
 > $$
 > \ker(l) = \{u\in U : l(u) = 0\} = \{u\in U : |\sigma_i(u)| = 1\text{ for all }i=1,\ldots,n\}.
 > $$
-> 
+>
 > Applying the finiteness result of Step 2 to the bounded set $\{0\}\subset\mathbb R^n$ (where $C=0$), the set $\ker(l)=l^{-1}(\{0\})$ is **finite**.
-> 
+>
 > As a finite subgroup of the multiplicative group $E^\times$ of a field, $\ker(l)$ must be **cyclic**, and every element of $\ker(l)$ must have finite order.
-> 
+>
 > An element $u\in E^\times$ has finite order if and only if $u^m=1$ for some integer $m\ge1$, meaning $u$ is a root of unity in $E$.
-> 
+>
 > Conversely, if $\zeta\in E$ is a root of unity with $\zeta^m=1$, then for every embedding $\sigma_i$:
 > $$
 > |\sigma_i(\zeta)|^m = |\sigma_i(\zeta^m)| = |1| = 1 \implies |\sigma_i(\zeta)| = 1,
 > $$
 > so $\log|\sigma_i(\zeta)|=0$ for all $i$, whence $\zeta\in\ker(l)$.
-> 
+>
 > Therefore:
 > $$
 > \ker(l) = \mu(E),
 > $$
 > where $\mu(E)$ is the finite cyclic group of roots of unity contained in $E$.
-> 
-> ### Step 5: Finite generation of $U$
+>
+> #### Step 5: Finite generation of $U$
 > We have the short exact sequence of abelian groups:
 > $$
 > 1 \longrightarrow \mu(E) \longrightarrow U \xrightarrow{\quad l\quad} l(U) \longrightarrow 0.
 > $$
-> 
+>
 > Because $l(U)\cong\mathbb Z^r$ is a free abelian group, it is a projective $\mathbb Z$-module. Every short exact sequence ending in a free abelian group splits:
 > $$
 > U \cong \mu(E) \times l(U) \cong \mu(E) \times \mathbb Z^r.
 > $$
-> 
+>
 > Since $\mu(E)$ is finite and $l(U)\cong\mathbb Z^r$ is generated by $r$ elements, $U$ is a **finitely generated abelian group**.
 
 

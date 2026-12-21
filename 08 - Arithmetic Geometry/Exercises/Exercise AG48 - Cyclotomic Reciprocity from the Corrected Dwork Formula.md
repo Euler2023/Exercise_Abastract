@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the Dwork series to produce a norm and read the cyclotomic action from the corrected formula.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > It suffices to treat a primitive $p^n$-th root, since the general case follows by restriction. Write $K=\mathbb Q_p$, $L=K(\zeta)$, $\lambda=\zeta-1$, and $d=[L:K]=p^{n-1}(p-1)$. First let $u$ be a positive integer prime to $p$, and define $\sigma\in G(L/K)$ by $\sigma(\zeta)=\zeta^{u^{-1}}$.

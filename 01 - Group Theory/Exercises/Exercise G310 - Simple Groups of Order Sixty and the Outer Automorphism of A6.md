@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Embed the group through its action on six Sylow subgroups and compare the resulting transitive copy of $A_5$ with a point stabilizer.
+>
+> ### Proof
 > **(a)** Sylow theory gives $n_5\mid12$ and $n_5\equiv1\pmod5$. Simplicity excludes $n_5=1$, so $n_5=6$. Conjugation therefore gives $\rho:H\to S_6$. Its kernel is normal; the action is nontrivial, so simplicity gives $\ker\rho=1$. Moreover $\operatorname{sgn}\circ\rho:H\to C_2$ must be trivial, since a nontrivial map would have a proper normal kernel. Hence $\rho(H)\le A_6$.
 >
 > **(b)** The embedded subgroup $\rho(H)$ has order $60$ and therefore index $6$ in $A_6$. Exercise 40 supplies an automorphism of $A_6$ carrying a natural point stabilizer $A_5$ onto $\rho(H)$. Thus $H\cong\rho(H)\cong A_5$.
@@ -44,7 +48,10 @@ created: 2026-08-28
 
 - [[01 - Group Theory/Concepts/Sylow Theorems|Sylow Theorems]]
 - [[01 - Group Theory/Concepts/Simple Groups|Simple Groups]]
-- [[01 - Group Theory/Exercises/Exercise G309 - Index n Subgroups of Alternating Groups|Exercise G309]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G309 - Index n Subgroups of Alternating Groups|G309]] — Apply the index-six subgroup result to the image in $A_6$.
 
 ## Notes
 

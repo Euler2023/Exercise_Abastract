@@ -71,6 +71,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose a projective module into fractional ideals and combine the nonfree factors to isolate its rank and ideal class.
+>
+> ### Proof
 > Let $K$ be the quotient field of $\mathfrak o$.
 >
 > **(a)** Since $M$ is a direct summand of a finite free module, it is torsion-free. Set
@@ -215,8 +219,11 @@ created: 2026-08-29
 - [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct Sum]]
 - [[02 - Ring Theory/Concepts/Dedekind Rings and Fractional Ideals|Dedekind Rings and Fractional Ideals]]
 - [[02 - Ring Theory/Concepts/Ideal Classes and Class Groups|Ideal Classes and Class Groups]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA359 - Torsion-Free Modules over Dedekind Rings Are Projective|Exercise LA359]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA360 - Direct Sums Duals and Fractional Ideals|Exercise LA360]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA359 - Torsion-Free Modules over Dedekind Rings Are Projective|LA359]] — Apply projectivity to torsion-free modules over a Dedekind ring.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA360 - Direct Sums Duals and Fractional Ideals|LA360]] — Reduce sums of ideals to a free summand and a single ideal class.
 
 ## Notes
 

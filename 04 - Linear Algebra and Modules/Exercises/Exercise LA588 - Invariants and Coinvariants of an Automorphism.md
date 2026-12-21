@@ -61,6 +61,10 @@ created: 2026-10-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the comparison map through the kernel and image of $T-I$ and test their sum and intersection.
+>
+> ### Proof
 > **Proof provenance:** Independent algebraic derivation of an adaptation of Lemma 2.1.3. The proof uses the ascending-chain definition of a Noetherian module and elementary quotient maps.
 >
 > **(a) Surjective endomorphisms.** Let $N$ be Noetherian and let $f:N\to N$ be surjective. There is an $n\ge1$ such that $\ker f^n=\ker f^{n+1}$. For $x\in\ker f$, surjectivity of $f^n$ supplies $y\in N$ with $f^ny=x$. Then $f^{n+1}y=fx=0$, so $y\in\ker f^{n+1}=\ker f^n$. Consequently $x=f^ny=0$. This proves injectivity. This property is often called the **Hopfian property**.

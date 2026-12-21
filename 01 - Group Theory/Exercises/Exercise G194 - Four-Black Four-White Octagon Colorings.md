@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count unions of edge cycles of total size four for each symmetry type and average the counts.
+>
+> ### Proof
 > The identity fixes all $70$ colorings. Rotations by $1,3,5,7$ steps fix none. Rotations by $2$ or $6$ steps have two four-cycles, so each fixes $2$ colorings. The half-turn has four two-cycles and fixes $\binom42=6$ colorings.
 >
 > Four reflections have four transposed edge pairs and fix $\binom42=6$ colorings each. The other four have two fixed edges and three transposed pairs. To obtain four black edges, either choose two black pairs or both fixed edges and one black pair, giving
@@ -51,9 +55,12 @@ created: 2026-08-27
 
 ## Related Concepts
 
-- [[01 - Group Theory/Exercises/Exercise G193 - Burnside Formula by Double Counting|Exercise G193]]
 - [[01 - Group Theory/Concepts/Dihedral Groups|Dihedral Groups]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G193 - Burnside Formula by Double Counting|G193]] — Average fixed-coloring counts over the symmetries of the octagon.
 
 ## Notes
 

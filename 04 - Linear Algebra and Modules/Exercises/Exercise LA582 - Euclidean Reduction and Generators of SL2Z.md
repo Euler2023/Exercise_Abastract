@@ -41,6 +41,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the first column by translations and inversion until the remaining upper triangular matrix can be written in the generators.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put $T=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ and $S=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$. If $c\ne0$, choose $n\in\mathbb Z$ with $|n+d/c|\leq1/2$. Then right multiplication by $T^n$ changes the bottom row to

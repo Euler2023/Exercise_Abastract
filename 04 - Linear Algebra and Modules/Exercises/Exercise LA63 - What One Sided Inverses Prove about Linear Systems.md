@@ -27,7 +27,7 @@ created: 2026-08-23
 ## Hints
 
 > [!hint]- Hint 1
-> Use $A=\begin{bmatrix}1\0\end{bmatrix}$ and $L=[1\ 0]$.
+> Use $A=\begin{bmatrix}1\\0\end{bmatrix}$ and $L=[1\ 0]$.
 
 > [!hint]- Hint 2
 > Distinguish a necessary condition from a sufficient condition.
@@ -35,34 +35,38 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test each proposed implication on rectangular matrices where an inverse exists on only one side.
+>
+> ### Proof
 > Take
-> 
+>
 > $$
 > A=\begin{bmatrix}1\\0\end{bmatrix},\qquad L=\begin{bmatrix}1&0\end{bmatrix}.
 > $$
-> 
+>
 > Then $LA=[1]$, but
-> 
+>
 > $$
 > AL=\begin{bmatrix}1&0\\0&0\end{bmatrix}\ne I_2.
 > $$
-> 
+>
 > For $B=(0,1)^{\mathsf T}$ the formula gives $X=LB=0$, yet $AX=0\ne B$.
-> 
+>
 > In general, the steps
-> 
+>
 > $$
 > AX=B\Longrightarrow LAX=LB\Longrightarrow X=LB
 > $$
-> 
+>
 > prove only that **if** a solution exists, it must equal $LB$. Thus a left inverse proves uniqueness, not existence.
-> 
+>
 > If $R$ is a right inverse, $AR=I_m$, then for every $B$ the vector $X=RB$ satisfies
-> 
+>
 > $$
 > AX=ARB=B.
 > $$
-> 
+>
 > Thus a right inverse proves existence for every right-hand side, not uniqueness.
 
 ## Related Concepts

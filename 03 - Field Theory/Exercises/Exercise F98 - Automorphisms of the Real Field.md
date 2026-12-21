@@ -30,6 +30,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the order from nonzero squares and use rational density to pin down the image of each real number.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Let $\varphi:\mathbb R\to\mathbb R$ be a field automorphism. If $x>0$, then $x=y^2$ for some $y\in\mathbb R^\times$. Thus $\varphi(x)=\varphi(y)^2>0$. For any $a<b$, the difference $b-a$ is positive, so

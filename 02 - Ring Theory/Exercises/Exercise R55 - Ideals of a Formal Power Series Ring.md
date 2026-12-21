@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract the lowest power of $t$ occurring in the ideal and compare divisibility of every other series by that power.
+>
+> ### Proof
 > For a nonzero series $f$, let $\operatorname{ord}(f)$ be the least exponent with nonzero coefficient. Then
 >
 > $$

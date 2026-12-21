@@ -50,6 +50,8 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 > [!question] Exercise
 > State the problem here.
 
+<!-- If the question refers to an earlier passage, add its verified hypotheses, notation, result and printed/PDF locator above. -->
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -62,10 +64,10 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 
 > [!success]- Solution
 > ### Approach
-> Describe the approach here.
+> Identify the key step for this problem.
 >
 > ### Proof
-> Write the detailed proof here.
+> Derive the result for each part and identify imported results.
 >
 > $$
 > \text{Mathematical expressions here}
@@ -76,7 +78,11 @@ created: <% tp.date.now("YYYY-MM-DD") %>
 - [[<% tp.file.cursor(1) %>]]
 - [[<% tp.file.cursor(2) %>]]
 
+<!-- Include this section only when a related exercise has been verified.
+## Related Exercises
 
+Use a vault-relative link with the exercise ID as alias and one sentence on the shared method or the difference in hypotheses.
+-->
 
 ## Notes
 

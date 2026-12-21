@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Move the invertible factor to the opposite end of the product by a change of basis.
+>
+> ### Proof
 > Directly,
 >
 > $$
@@ -38,7 +42,10 @@ created: 2026-08-23
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA65 - The Push Through Inverse Identity|Exercise LA65]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA65 - The Push Through Inverse Identity|LA65]] — Compare similarity for an invertible factor with the nonzero eigenvalue argument for rectangular factors.
 
 ## Notes
 

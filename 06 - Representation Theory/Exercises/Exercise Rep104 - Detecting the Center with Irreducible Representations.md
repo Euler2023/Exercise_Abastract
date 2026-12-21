@@ -23,14 +23,21 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Detect centrality by testing scalar action on every irreducible summand of the faithful regular representation.
+>
+> ### Proof
 > If $z\in Z(G)$, then $\rho(z)$ commutes with every $\rho(g)$, so Schur's lemma makes it scalar on every irreducible complex representation.
 >
 > Conversely, suppose $z$ acts scalarly on every irreducible. The regular representation is a direct sum of irreducibles, with multiplicities. On each isotypic block, left multiplication by $z$ is scalar on the irreducible factor and therefore commutes with every left multiplication $L_g$. Hence $L_zL_g=L_gL_z$ for all $g$. Faithfulness of the regular representation gives $zg=gz$, so $z\in Z(G)$. $\square$
 
 ## Related Concepts
 
-- [[06 - Representation Theory/Exercises/Exercise Rep1 - Schurs Lemma|Exercise Rep1: Schur's Lemma]]
 - [[01 - Group Theory/Concepts/Conjugacy Classes Centralizers and the Class Equation|Conjugacy Classes, Centralizers, and the Class Equation]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep1 - Schurs Lemma|Rep1]] — A central element acts as a scalar on each irreducible complex representation.
 
 ## Notes
 

@@ -34,6 +34,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the long exact cohomology sequence of the two-periodic complex and take the alternating product over one period.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The precise meaning of multiplicativity is as follows. Let $0\to A\to B\to C\to0$ be a short exact sequence of abelian groups. Equip all three groups with endomorphisms $f,g$, require every arrow to commute with $f,g$, and assume $fg=gf=0$ on each group. Set

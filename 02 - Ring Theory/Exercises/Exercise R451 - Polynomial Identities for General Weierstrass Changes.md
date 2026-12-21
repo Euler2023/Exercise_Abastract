@@ -73,6 +73,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Substitute the general coordinate change and group the transformed coefficients by their scaling weights.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > All assertions in (a),(b) are polynomial identities over $\mathbb Z$, so verification in the polynomial ring proves them in every characteristic in which the divisions used are permitted.

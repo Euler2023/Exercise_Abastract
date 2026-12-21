@@ -28,14 +28,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor $35$ and use Cauchy's theorem to obtain both element orders without classifying the group.
+>
+> ### Proof
 > Yes to both. Since
-> 
+>
 > $$
 > 35=5\cdot7,
 > $$
-> 
+>
 > Cauchy's theorem gives an element of order $5$ and an element of order $7$.
-> 
+>
 > The exact imported input is Cauchy's theorem: if a prime $p$ divides the order of a finite group, then the group contains an element of order $p$.
 
 ## Related Concepts

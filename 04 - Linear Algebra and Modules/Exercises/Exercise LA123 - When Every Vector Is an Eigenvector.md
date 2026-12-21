@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply linearity to sums of independent vectors to force a common eigenvalue.
+>
+> ### Proof
 > If $\dim V\le1$, the result is immediate. Otherwise choose independent $u,v$. Write $Tu=\alpha u$, $Tv=\beta v$, and $T(u+v)=\gamma(u+v)$. Linearity gives $\alpha u+\beta v=\gamma u+\gamma v$, so independence forces $\alpha=\beta=\gamma$. Repeating with a fixed nonzero vector and any other vector shows that one scalar $\alpha$ works on all of $V$. Thus $T=\alpha I$.
 
 ## Related Concepts

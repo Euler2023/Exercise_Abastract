@@ -57,11 +57,15 @@ Here $K$ is a number field of degree $n\ge1$ with $r$ real embeddings and $s$ pa
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the real signs and complex angles, then evaluate the weighted integral over the remaining simplex.
+>
+> ### Proof
 > **Proof scope:** Independent derivation by elementary integration
 >
 > Let $n=r+2s\ge1$. We first assume $t>0$ and calculate with the canonical metric and measure. The cases $t\le0$ will be handled separately.
 >
-> ### 1. Express the canonical measure in real coordinates
+> #### 1. Express the canonical measure in real coordinates
 > Enumerate the real embeddings as $\rho_1,\ldots,\rho_r$ and choose one embedding $\sigma_j$ from each of the $s$ conjugate pairs. A point of $K_{\mathbb R}$ has real coordinates $x_i=z_{\rho_i}$ and complex coordinates $w_j=z_{\sigma_j}$, with
 > $$
 > z_{\overline\sigma_j}=\overline{w_j}.
@@ -82,7 +86,7 @@ Here $K$ is a number field of degree $n\ge1$ with $r$ real embeddings and $s$ pa
 > $$
 > This is the canonical-to-Lebesgue normalization in the source.
 >
-> ### 2. Account for both members of each complex pair
+> #### 2. Account for both members of each complex pair
 > Since $|w_j|=|\overline{w_j}|$, the defining sum is
 > $$
 > \sum_\tau|z_\tau|
@@ -108,7 +112,7 @@ Here $K$ is a number field of degree $n\ge1$ with $r$ real embeddings and $s$ pa
 > $$
 > Here $du=du_1\cdots du_r$ and $d\rho=d\rho_1\cdots d\rho_s$, with empty products interpreted as $1$ when $r=0$ or $s=0$.
 >
-> ### 3. Reduce to a weighted simplex integral
+> #### 3. Reduce to a weighted simplex integral
 > Put $v_j=2\rho_j$. For every complex pair,
 > $$
 > \rho_j\,d\rho_j=\frac{v_j\,dv_j}{4}.
@@ -127,7 +131,7 @@ Here $K$ is a number field of degree $n\ge1$ with $r$ real embeddings and $s$ pa
 >       \prod_{j=1}^s v_j\,du\,dv.
 > $$
 >
-> ### 4. Evaluate the weighted integral without a general simplex formula
+> #### 4. Evaluate the weighted integral without a general simplex formula
 > Consider the ordinary $n$-dimensional simplex, with $n=r+2s$,
 > $$
 > \Delta_n(t)=
@@ -165,7 +169,7 @@ Here $K$ is a number field of degree $n\ge1$ with $r$ real embeddings and $s$ pa
 > $$
 > as required in the intended positive range.
 >
-> ### 5. Settle the parameter boundary
+> #### 5. Settle the parameter boundary
 > For $t\le0$, the nonnegative sum $\sum_\tau|z_\tau|$ cannot be strictly smaller than $t$. Thus $X=\varnothing$ and its volume is zero. For $t=0$ this agrees with the printed expression because $n\ge1$; for $t<0$ the expression is nonzero and cannot equal the volume. Equivalently, for every real $t$ one can write
 > $$
 > \operatorname{vol}(X)

@@ -33,6 +33,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Intersect the line through the pole and a given point of the projection space with the unit sphere a second time.
+>
+> ### Proof
 > Let $v=(v_1,v_2,v_3)\in\mathbb R^3$ and put $r^2=\lVert v\rVert^2$. A point on the line through the north pole $p=(1,0,0,0)$ and $(0,v)$ is
 >
 > $$

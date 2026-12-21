@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift a word representing the image of an arbitrary element, then express the remaining kernel factor in the second generating set.
+>
+> ### Proof
 > For $g\in G$, write $\varphi(g)$ as a word in $\varphi(S)$ and let $w(S)$ be the corresponding element of $G$. Then $\varphi(gw(S)^{-1})=1$, so $gw(S)^{-1}\in\ker\varphi=\langle T\rangle$. Hence $g$ is a product of a word in $T$ and the word $w(S)$, proving $G=\langle S\cup T\rangle$. $\square$
 
 ## Related Concepts

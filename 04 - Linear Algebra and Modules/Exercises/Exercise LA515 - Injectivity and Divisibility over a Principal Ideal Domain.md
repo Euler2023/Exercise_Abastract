@@ -31,6 +31,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate extension from a principal ideal into division by its generator and apply Baer's criterion.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **(a)** For $n\ge1$ and $t\in T$, define $f:n\mathbb Z\to T$ by $f(nk)=kt$. Injectivity extends it to $F:\mathbb Z\to T$. Then $nF(1)=F(n)=t$. Thus multiplication by every positive integer is onto.

@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Change to a basis of the ambient lattice and compute the index from the integral coordinate matrix.
+>
+> ### Proof
 > **Proof scope:** Solution of the intended statement
 >
 > Let the columns of $C$ be a basis of $M$ and the columns of $B$ a basis of $L$. Because $L\subset M$, there is an integer matrix $A$ such that

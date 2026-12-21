@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce to two rotations with prescribed orders for each generator and their product, then identify the corresponding spherical symmetry group.
+>
+> ### Proof
 > Eliminating $z=(xy)^{-1}$ gives $\langle x,y:x^p=y^q=(xy)^r=1\rangle$. For $(2,2,n)$ this is the standard dihedral presentation. For $(2,3,4)$ and $(2,3,5)$, rotations about vertices of spherical triangles with angles $\pi/2,\pi/3,\pi/4$ and $\pi/2,\pi/3,\pi/5$ give surjections onto the octahedral and icosahedral rotation groups. Todd–Coxeter enumeration gives upper bounds $24$ and $60$ respectively; the geometric images have those orders, so the maps are isomorphisms. $\square$
 
 ## Related Concepts

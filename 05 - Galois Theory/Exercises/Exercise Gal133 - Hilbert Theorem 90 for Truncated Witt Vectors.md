@@ -39,13 +39,17 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct a Witt vector of trace one and use it to turn the cocycle identity into an explicit coboundary.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $K/k$ be a finite Galois extension with Galois group $G = \operatorname{Gal}(K/k)$, and let $W_n(K)$ be the additive group of truncated Witt vectors of length $n$ with entries in $K$.
 >
 > ---
 >
-> ### 1. Galois Action and 1-Cocycles on $W_n(K)$
+> #### 1. Galois Action and 1-Cocycles on $W_n(K)$
 > For each $\sigma \in G$ and $x = (x_0, \dots, x_{n-1}) \in W_n(K)$, the action
 > $$
 > \sigma x = (\sigma x_0, \dots, \sigma x_{n-1})
@@ -67,7 +71,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. Existence of a Vector of Trace 1
+> #### 2. Existence of a Vector of Trace 1
 > Define the trace map on $W_n(K)$ by:
 > $$
 > \operatorname{Tr}: W_n(K) \longrightarrow W_n(k), \quad \operatorname{Tr}(y) = \sum_{\tau \in G} \tau y.
@@ -104,7 +108,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. Construction of the Coboundary Element $\gamma$
+> #### 3. Construction of the Coboundary Element $\gamma$
 > Given the 1-cocycle $\{\alpha_\sigma\}_{\sigma \in G}$, define the element $\gamma \in W_n(K)$ by:
 > $$
 > \gamma = \sum_{\tau \in G} \alpha_\tau \cdot \tau(\beta).

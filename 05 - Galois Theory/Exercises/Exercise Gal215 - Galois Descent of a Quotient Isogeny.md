@@ -48,6 +48,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute how Galois conjugation permutes translations and apply this to the field of invariant functions.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Work in characteristic zero as in the chapter, so all finite torsion and fixed-field extensions below are separable. Put $A=l(E)$.

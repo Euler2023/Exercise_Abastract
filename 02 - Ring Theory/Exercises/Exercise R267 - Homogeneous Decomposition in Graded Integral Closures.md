@@ -33,9 +33,13 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Introduce a scaling parameter and compare coefficients after two successive rescalings to identify the homogeneous pieces.
+>
+> ### Proof
 > Let $R=\bigoplus_{d\ge0}R_d$, $K=\operatorname{Frac}(R)$, and $f\in I$. The zero element has the required decomposition, so we may assume $f\ne0$.
 >
-> ### Step 1: Obtain a polynomial in the scaling parameter
+> #### Step 1: Obtain a polynomial in the scaling parameter
 >
 > Since $\mathfrak{p}$ is homogeneous, scaling the coordinates defines a homomorphism
 > $$
@@ -57,7 +61,7 @@ created: 2026-09-15
 > $$
 > This step proves both finiteness of the expansion and nonnegativity of its exponents.
 >
-> ### Step 2: Prove that each coefficient is homogeneous
+> #### Step 2: Prove that each coefficient is homogeneous
 >
 > Let $s,t$ be algebraically independent over $K$. Apply the coordinate scaling $x\mapsto sx$ to the preceding identity, leaving $t$ fixed. Comparing with substitution $t\mapsto st$ gives
 > $$
@@ -70,7 +74,7 @@ created: 2026-09-15
 > $$
 > Hence each nonzero $a_i$ is homogeneous of degree $i$ in the source's sense.
 >
-> ### Step 3: Prove that the coefficients lie in the integral closure
+> #### Step 3: Prove that the coefficients lie in the integral closure
 >
 > The polynomial $f(tx)\in K[t]$ is integral over $R[t]$. Exercise 4(a) therefore implies that every coefficient $a_i(x)$ is integral over $R$. As $a_i(x)\in K$, this means $a_i\in I$.
 >
@@ -84,7 +88,10 @@ created: 2026-09-15
 
 - [[02 - Ring Theory/Concepts/Integral Ring Extensions and Integrally Closed Domains|Integral Ring Extensions and Integrally Closed Domains]]
 - [[02 - Ring Theory/Concepts/Filtered and Graded Algebras|Filtered and Graded Algebras]]
-- [[02 - Ring Theory/Exercises/Exercise R265 - Normality of Polynomial Rings over Integrally Closed Domains|Exercise R265 (Normality of Polynomial Rings)]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R265 - Normality of Polynomial Rings over Integrally Closed Domains|R265]] — Use normality after adjoining a variable to isolate the homogeneous components.
 
 ## Notes
 

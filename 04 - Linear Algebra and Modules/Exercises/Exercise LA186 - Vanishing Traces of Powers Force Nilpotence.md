@@ -28,6 +28,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the characteristic polynomial from the vanishing eigenvalue power sums and apply Cayley-Hamilton.
+>
+> ### Proof
 > Let $\lambda_1,\ldots,\lambda_n$ be the eigenvalues counted with algebraic multiplicity. Triangularizing $A$ shows that
 >
 > $$
@@ -51,7 +55,10 @@ created: 2026-08-24
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
-- [[02 - Ring Theory/Exercises/Exercise R9 - Newton Identities and Power Sums|Exercise R9]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R9 - Newton Identities and Power Sums|R9]] — Translate traces of powers into coefficients of the characteristic polynomial.
 
 ## Notes
 

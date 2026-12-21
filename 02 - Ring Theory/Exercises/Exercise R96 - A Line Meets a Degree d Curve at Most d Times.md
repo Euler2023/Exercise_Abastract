@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the univariate root bound to the restriction along a line and identify the exceptional case of identically zero restriction.
+>
+> ### Proof
 > Parametrize $L$ by affine-linear functions $(x(t),y(t))$. Then
 >
 > $$

@@ -40,6 +40,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Normalize by a shortest ideal vector and use the lattice index bound to enumerate possible superlattices.
+>
+> ### Proof
 > Let $A$ be a nonzero ideal and choose $\alpha\in A$ of least nonzero absolute value. Put $B=\alpha^{-1}A$. Then $R\subseteq B$, because $\alpha R\subseteq A$, and $1$ is a shortest nonzero vector of $B$.
 >
 > We use the elementary lattice estimate

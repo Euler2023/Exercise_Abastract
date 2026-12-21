@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare invariance under inner automorphisms with invariance under permutations of the quaternion axes.
+>
+> ### Proof
 > A characteristic subgroup is fixed by every automorphism, hence by every inner automorphism, so it is normal. Automorphisms preserve commutation, so they preserve the center.
 >
 > The subgroups of $Q_8$ are $1$, $\{\pm1\}$, $\langle i\rangle$, $\langle j\rangle$, $\langle k\rangle$, and $Q_8$; all are normal. The three order-$4$ subgroups are permuted by automorphisms, so none is characteristic. Thus the characteristic subgroups are exactly $1$, $\{\pm1\}$, and $Q_8$. $\square$

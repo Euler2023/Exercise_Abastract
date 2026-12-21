@@ -28,8 +28,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the divisors of $22$ with the order of $\langle x\rangle$ and the enlargement forced by adjoining $y$.
+>
+> ### Proof
 > Let $H=\langle x,y\rangle$. If $|x|=22$, then $\langle x\rangle=G$. If $|x|=11$, then $y\notin\langle x\rangle$, so $|H|>11$ and Lagrange forces $|H|=22$.
-> 
+>
 > If $|x|=2$, then $H$ properly contains $\langle x\rangle$, so $|H|$ is $11$ or $22$. It cannot be $11$ because it contains an element of order $2$. Hence again $|H|=22$. Thus $H=G$.
 
 ## Related Concepts

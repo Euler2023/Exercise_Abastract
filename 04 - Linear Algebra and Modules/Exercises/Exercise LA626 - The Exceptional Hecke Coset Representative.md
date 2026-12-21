@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply by the inverse exceptional representative and use the divisibility of $a$ to verify the extra upper-right congruence.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The identity $mp-nN=1$ gives determinant $1$ and $mp\equiv1\pmod N$. Hence $\gamma_{2,\infty}\in\Gamma_1(N)$. Its inverse and the required product are

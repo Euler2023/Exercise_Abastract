@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the action of $u$ as a linear combination of the identity and $\gamma$ and check its lower row modulo $N$.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $\delta=\det m\in\{1,-1\}$. Matrix multiplication gives

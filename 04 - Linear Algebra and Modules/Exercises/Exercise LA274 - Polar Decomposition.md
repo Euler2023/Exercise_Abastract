@@ -39,6 +39,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract the positive square root of $A^*A$ and remove it from $A$ to recover the unitary factor.
+>
+> ### Proof
 > **(a)** Since $A$ is nonsingular,
 >
 > $$

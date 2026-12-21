@@ -44,6 +44,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift the sign changes of the biquadratic field to the new radical and compute their squares and commutator.
+>
+> ### Proof
 > Put $p=\sqrt2$ and $q=\sqrt3$. The field
 > $$
 > M=\mathbb Q(p,q)

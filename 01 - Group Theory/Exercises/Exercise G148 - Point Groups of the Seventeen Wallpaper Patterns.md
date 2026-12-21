@@ -40,6 +40,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Distinguish the possible point groups by the highest rotation order and the presence of orientation-reversing isometries.
+>
+> ### Proof
 > The patterns are arranged according to the standard seventeen wallpaper types. Reading by rows gives:
 >
 > | row | wallpaper types | point groups |

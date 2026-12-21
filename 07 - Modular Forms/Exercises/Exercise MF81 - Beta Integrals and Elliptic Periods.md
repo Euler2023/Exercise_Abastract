@@ -40,6 +40,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the radial and angular integrals and choose substitutions that put each period in beta-integral form.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The substitution $t=u^2$, $dt=2u\,du$, immediately gives the stated Gaussian-form integral. For real $a,b>0$ its product has nonnegative integrand, so Tonelli and polar coordinates $u=r\sin\theta$, $v=r\cos\theta$ yield

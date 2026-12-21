@@ -33,6 +33,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair opposite residue classes and check the continued constant term separately when the first coordinate vanishes.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The printed claims are not both valid under the section's definitions. The corrected identities are

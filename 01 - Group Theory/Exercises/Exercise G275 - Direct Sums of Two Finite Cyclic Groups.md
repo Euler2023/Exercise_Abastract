@@ -29,6 +29,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the invariant factors of the diagonal presentation from the entry gcd and the product of the two orders.
+>
+> ### Proof
 > Let $g=\gcd(a,b)$ and $\ell=\operatorname{lcm}(a,b)=ab/g$. The entry gcd of $\operatorname{diag}(a,b)$ is $g$, and its determinant is $ab=g\ell$. Hence its Smith form is
 >
 > $$

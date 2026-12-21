@@ -34,6 +34,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift residue units to totally positive elements and compute the kernel of the map from their principal ideals to ray classes.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use Neukirch's convention here: every ray modulus includes positivity conditions at all real places, so $\mathrm{Cl}_K^1$ is the narrow ideal class group. Set $E_+=\mathcal O_{K,+}^\times$ and $E_\mathfrak m=E_+\cap(1+\mathfrak m)$.

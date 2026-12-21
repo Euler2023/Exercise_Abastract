@@ -31,16 +31,20 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Model the normalized recipes as points of a triangle and express each mixture in barycentric coordinates.
+>
+> ### Proof
 > Normalized recipes form the two-dimensional simplex
-> 
+>
 > $$
 > \Delta^2=\{(x,y,z)\in\mathbb R_{≥0}^3:x+y+z=1\}.
 > $$
-> 
+>
 > Recipes obtainable from $k$ fixed bottles form the convex hull of their $k$ recipe points. The convex hull of at most two points is a point or a line segment, so it cannot fill the two-dimensional simplex. Thus at least three bottles are necessary.
-> 
+>
 > Three suffice: keep the three vertex recipes $(1,0,0)$, $(0,1,0)$, and $(0,0,1)$. Any recipe $(x,y,z)$ is their convex combination with coefficients $x,y,z$. Therefore the minimum is
-> 
+>
 > $$
 > 3.
 > $$

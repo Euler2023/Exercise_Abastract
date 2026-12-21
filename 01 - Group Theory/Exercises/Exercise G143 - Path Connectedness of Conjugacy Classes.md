@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Connect two conjugating elements by a path and apply the orbit map to that path.
+>
+> ### Proof
 > Yes. Fix $x\in G$ and consider
 >
 > $$

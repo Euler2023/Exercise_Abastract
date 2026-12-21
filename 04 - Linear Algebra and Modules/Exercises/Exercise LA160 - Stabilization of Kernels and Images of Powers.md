@@ -32,6 +32,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the monotone chains of kernels and images and compare their dimensions at stabilization.
+>
+> ### Proof
 > (a) Both inclusions follow immediately from $T^{r+1}=T\,T^r=T^rT$.
 >
 > For every $V$, (1) and (3) are equivalent: stabilization implies $K_{2r}=K_r$, so $T^rx\in W_r\cap K_r$ forces $T^rx=0$; conversely, if $x\in K_{r+1}$, then $T^rx\in W_r\cap K_1\subseteq W_r\cap K_r$, hence $x\in K_r$. Similarly, (2) and (4) are equivalent: stabilization of images lets one write every $v$ as an element of $W_r$ plus one of $K_r$, and applying $T^r$ to such a decomposition proves the converse.

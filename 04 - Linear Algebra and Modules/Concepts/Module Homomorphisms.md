@@ -160,6 +160,7 @@ and it preserves scalars because $\bar f(r(m+K))=f(rm)=r\bar f(m+K)$. Its compos
 
 ## Related Concepts
 
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Beyond Finite-Dimensional Vector Spaces|Matrices of Module Homomorphisms]]
 - [[04 - Linear Algebra and Modules/Concepts/Module Definition|Module Definition]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[02 - Ring Theory/Concepts/Ring Definition|Ring Definition]]

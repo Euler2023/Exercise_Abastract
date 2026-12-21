@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the conjugated error by a fixed multiple of the original norm error.
+>
+> ### Proof
 > Since $P$ and $P^{-1}$ are fixed,
 >
 > $$

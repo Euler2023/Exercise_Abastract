@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Fix the first coordinate of an ordered pair and count the remaining stabilizer orbits using double cosets.
+>
+> ### Proof
 > **(a)** After sending the first entry of an ordered pair to $s$, the remaining freedom is precisely the action of $H$ on the second entry. Thus transitivity on ordered pairs of distinct points is equivalent to transitivity of $H$ on $S\setminus\{s\}$.
 >
 > A doubly transitive action is primitive: if a block contains $s$ and some $t\ne s$, then transitivity of $H$ on the complement of $s$ forces that block to contain every point. Consequently every nontrivial normal subgroup of $G$ is transitive, because its orbits form a stable partition; faithfulness rules out singleton orbits for a nontrivial subgroup.
@@ -57,7 +61,10 @@ created: 2026-08-28
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
-- [[01 - Group Theory/Exercises/Exercise G315 - Primitive Actions and Maximal Stabilizers|Exercise G315]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G315 - Primitive Actions and Maximal Stabilizers|G315]] — Compare maximality of a point stabilizer with transitivity on the other points.
 
 ## Notes
 

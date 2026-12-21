@@ -56,6 +56,10 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the generic hyperplane at each projective zero and compare the resulting linear factors with the common resultant divisors.
+>
+> ### Proof
 > Let $k$ be algebraically closed, and write the distinct projective zeros of $\mathfrak a$ as $[x^{(1)}],\ldots,[x^{(d)}]$, choosing nonzero representatives. Put
 > $$
 > L_j(u)=L_u(x^{(j)}),\qquad

@@ -40,6 +40,10 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose each member of a finite generating family and collect the resulting homogeneous generators.
+>
+> ### Proof
 > Let $R = k[x_1, \ldots, x_n] = k[X]/\mathfrak{p}$ be the coordinate ring of the homogeneous affine variety in the shared setup.
 > The ring $R$ is a graded integral domain:
 > $$
@@ -55,7 +59,7 @@ created: 2026-09-15
 > I = \bigoplus_{m=0}^\infty I_m, \qquad I_m = I \cap k(x)_m.
 > $$
 >
-> ### Step 1: Finite Generation of $I$ over $R$
+> #### Step 1: Finite Generation of $I$ over $R$
 >
 > We use the finite-normalization result posed as Chapter VIII, Exercise 7 [S2, printed p. 375, PDF p. 390], with a proof supplied independently in [[02 - Ring Theory/Exercises/Exercise R261 - Finite Generation of Integral Closures over Affine Domains|Exercise R261]]. It states that the integral closure of an affine domain over a field in a finite extension of its fraction field is a finite module over that domain. Here $R$ is an affine domain and the extension is $K/K$, of degree one. Thus $I$ is a finitely generated $R$-module.
 >
@@ -64,7 +68,7 @@ created: 2026-09-15
 > I = R w_1 + R w_2 + \cdots + R w_r.
 > $$
 >
-> ### Step 2: Extracting Homogeneous Generators
+> #### Step 2: Extracting Homogeneous Generators
 >
 > The generators $w_1, \ldots, w_r$ are not necessarily homogeneous.
 > However, by Exercise 6, each element $w_j \in I$ can be written uniquely as a finite sum of its homogeneous components:
@@ -105,8 +109,11 @@ created: 2026-09-15
 
 - [[02 - Ring Theory/Concepts/Integral Ring Extensions and Integrally Closed Domains|Integral Ring Extensions and Integrally Closed Domains]]
 - [[02 - Ring Theory/Concepts/Filtered and Graded Algebras|Filtered and Graded Algebras]]
-- [[02 - Ring Theory/Exercises/Exercise R261 - Finite Generation of Integral Closures over Affine Domains|Exercise R261 (Finite Generation of Integral Closures)]]
-- [[02 - Ring Theory/Exercises/Exercise R267 - Homogeneous Decomposition in Graded Integral Closures|Exercise R267 (Homogeneous Decomposition)]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R261 - Finite Generation of Integral Closures over Affine Domains|R261]] — Start from finite generation of the integral closure over the affine domain.
+- [[02 - Ring Theory/Exercises/Exercise R267 - Homogeneous Decomposition in Graded Integral Closures|R267]] — Replace each generator by its homogeneous components in the integral closure.
 
 ## Notes
 

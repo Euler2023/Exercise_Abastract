@@ -44,6 +44,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express a differential in a local coordinate and track its coefficient and derivative separately under substitution.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > We work with holomorphic maps between domains that are nonconstant, and therefore with well-defined meromorphic pullbacks; disconnected open sets are treated componentwise under this condition.

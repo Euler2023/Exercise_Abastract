@@ -37,6 +37,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand both pairings as character evaluations and apply the compatibility of local reciprocity with norms.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Under Kummer theory the indicated map on the second factor sends the class of $b\in L^*$ to that of $N_{L/K}b$. This is also the corestriction map: choosing a root $\beta^n=b$, multiplying its conjugates over representatives of $G_K/G_L$ gives an $n$-th root of $N_{L/K}b$, and the associated Kummer cocycle is the product defining corestriction.

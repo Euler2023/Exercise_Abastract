@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the degree of each root over the enlarged field through the two towers in the compositum.
+>
+> ### Proof
 > Let $\alpha$ be any root of $f$ in an extension field and put $E=F(\alpha)$. Since $f$ is irreducible of degree $6$,
 > $$
 > [E:F]=6.

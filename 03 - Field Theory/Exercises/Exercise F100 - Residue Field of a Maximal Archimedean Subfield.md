@@ -34,6 +34,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift a hypothetical transcendental residue to enlarge the archimedean subfield and contradict maximality.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > The ordered-field construction of Chapter XI, §1 makes $\mathfrak o$ the ring of elements of $K$ that are not infinitely large over $F$, and $\mathfrak m$ the ideal of elements infinitely small over $F$. Its residue field $\mathfrak o/\mathfrak m$ contains an embedded copy of $F$: every $a\in F$ is in $\mathfrak o$, and a nonzero $a\in F$ is not in $\mathfrak m$ because $|a|$ is not smaller than every positive element of $F$.

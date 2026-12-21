@@ -83,6 +83,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Induct along a regular sequence and use the exact Ext sequence to combine injectivity with nilpotence of the scalar action.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Here $A$ is commutative and $\mathfrak Z(I)=\{\mathfrak p:I\subseteq\mathfrak p\}$. Ext indices are nonnegative; we set negative Ext groups equal to zero. We first justify the inputs, without assuming a depth theorem.

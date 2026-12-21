@@ -29,6 +29,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Project triangular matrices onto their diagonals and track how products shift the first possible nonzero superdiagonal.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Define $\delta:R\to k^n$ by $\delta(A)=(a_{11},\ldots,a_{nn})$, with coordinatewise operations on $k^n$. For upper triangular $A,B$,

@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Equate the two powers of a variable point to obtain and locate the radical axis.
+>
+> ### Proof
 > Write the circles as
 >
 > $$

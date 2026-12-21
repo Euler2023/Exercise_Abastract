@@ -65,6 +65,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Unfold a Fourier coefficient to a horizontal line integral and choose the closing half-plane by frequency.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Analytic setup.** On a compact subset of $\mathcal H$, the summands and all their derivatives have tails bounded by constant multiples of $|d|^{-k-r}$, so $f$ is holomorphic. Translation reindexes an absolutely convergent sum, giving period $1$. To check decay uniformly in the real part, first reduce $x=\operatorname{Re}\tau$ to $[-1/2,1/2]$. For $y\geq1$, the $O(y)$ terms with $|x+d|\leq y$ contribute $O(y^{1-k})$. The remaining tail is bounded by a constant times $\sum_{n>y}n^{-k}=O(y^{1-k})$. Thus $f(x+iy)\to0$. The removable singularity theorem applied to its periodic $q$-coordinate gives the asserted expansion with zero constant term.
@@ -110,11 +114,14 @@ created: 2026-10-24
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF16 - Partial Fractions and Fourier Series for the Cotangent|MF16]] — Compare the cotangent expansion with the independent residue calculation of the Fourier coefficients.
+
 ## Notes
 
 - **External inputs:** The coefficient integral, removable singularity theorem and residue theorem are elementary complex-analysis inputs. Poisson summation is explicitly supplied without proof by part (d); all of its application-specific hypotheses have been verified here.
 - **Appendix:** The zero and negative frequency hints were checked at [S7, Appendix A, printed p. 413, PDF p. 424].
-- **Comparison:** [[07 - Modular Forms/Exercises/Exercise MF16 - Partial Fractions and Fourier Series for the Cotangent|Exercise 1.1.5]] gives the alternate cotangent route, which is not used in the residue proof above.
 
 - **Source and proof status:** The complete numbered exercise was checked against the original PDF at [S7, Ch. 1, §1.1, Exercise 1.1.6, printed pp. 8–9, PDF pp. 23–24]. The solution is an independent derivation in this vault; named external inputs are identified above.
 - **Archive navigation:** [[00 - Home/Diamond-Shurman Modular Forms Exercise Archive#Chapter 1|Diamond–Shurman Chapter 1]]. Learning status remains `not-started`.

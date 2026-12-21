@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the diamond-operator multiplication law on a common eigenvector to obtain a character of the residue units.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The hypothesis that $f$ is an eigenform includes $f\ne0$. On units modulo $N$, diamond operators satisfy $\langle1\rangle=I$, depend only on the residue class, and obey $\langle mn\rangle=\langle m\rangle\langle n\rangle$; these follow by multiplying representatives in $\Gamma_0(N)/\Gamma_1(N)\simeq(\mathbb Z/N\mathbb Z)^*$.

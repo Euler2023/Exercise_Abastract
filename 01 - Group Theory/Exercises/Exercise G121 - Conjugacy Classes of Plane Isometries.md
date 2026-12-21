@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transport each normal form under a change of coordinates and identify the geometric data that survive conjugation.
+>
+> ### Proof
 > Conjugation preserves geometric type and all metric invariants. Conversely, an ambient isometry can move any point to any point, any line to any line, and any vector to any vector of the same length. The classes are therefore:
 >
 > 1. the identity by itself;

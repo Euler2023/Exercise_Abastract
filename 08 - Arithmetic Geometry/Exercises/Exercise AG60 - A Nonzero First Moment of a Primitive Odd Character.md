@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use character orthogonality to isolate the linear term in the special-value formula.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $\chi$ be primitive of conductor $m$ and odd, so $\chi(-1)=-1$. It is nontrivial. Choose a unit $u$ with $\chi(u)\ne1$ and permute the units modulo $m$ by multiplication by $u$; this proves

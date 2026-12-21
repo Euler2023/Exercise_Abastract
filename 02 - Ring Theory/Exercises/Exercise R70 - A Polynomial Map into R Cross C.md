@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Prescribe compatible evaluation data at the real point and the pair of complex conjugate points.
+>
+> ### Proof
 > We have $\varphi(f)=(f(1),f(i))$. Thus $f$ lies in the kernel exactly when it vanishes at $1,i$, and then also at $-i$. The three corresponding factors are coprime, so
 >
 > $$

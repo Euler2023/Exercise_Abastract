@@ -40,6 +40,10 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare extension and contraction using the saturation condition imposed by the multiplicative set.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Put $B=S^{-1}A$, and write $J^c=\varphi_S^{-1}(J)$ for contraction. For every ideal $I\subseteq A$, the fraction membership criterion gives
@@ -86,7 +90,10 @@ created: 2026-09-22
 - [[02 - Ring Theory/Concepts/Primary Ideals and Primary Decomposition|Primary Ideals and Primary Decomposition]]
 - [[02 - Ring Theory/Concepts/Localization and Laurent Polynomials|Localization and Laurent Polynomials]]
 - [[02 - Ring Theory/Concepts/Prime and Maximal Ideals|Prime and Maximal Ideals]]
-- [[02 - Ring Theory/Exercises/Exercise R284 - Localization Preserves Primary Ideals Away from Their Radical|Exercise R284]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R284 - Localization Preserves Primary Ideals Away from Their Radical|R284]] — First show that extension preserves primary ideals whose radicals avoid the denominators.
 
 ## Notes
 

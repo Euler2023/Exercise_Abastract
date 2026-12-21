@@ -79,6 +79,10 @@ Artin realizes this $D_4$ inside $S_4$ using the generators $(1234)$ and $(24)$.
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Square the sum and difference of the conjugate radicals to exploit their known product.
+>
+> ### Proof
 > Using the identities from the referenced example,
 > $$
 > (\alpha\pm\alpha')^2=8\pm2\sqrt{11},
@@ -135,7 +139,10 @@ Artin realizes this $D_4$ inside $S_4$ using the generators $(1234)$ and $(24)$.
 
 - [[05 - Galois Theory/Concepts/Quartic Resolvents and Galois Groups|Quartic Resolvents and Galois Groups]]
 - [[05 - Galois Theory/Concepts/Solvability by Radicals|Solvability by Radicals]]
-- [[05 - Galois Theory/Exercises/Exercise Gal37 - Two Even Quartics and Their Intermediate Fields|Exercise Gal37: Two Even Quartics and Their Intermediate Fields]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal37 - Two Even Quartics and Their Intermediate Fields|Gal37]] — Compare the quadratic subfields obtained by squaring sums of roots of even quartics.
 
 ## Notes
 

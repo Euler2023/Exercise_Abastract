@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute both matrix conjugations and check that the divisibility conditions make each inverse substitution integral.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For $\gamma=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)\in\Gamma_1(M)$, $M\mid c$ and $a,d\equiv1\pmod M$. Direct multiplication gives

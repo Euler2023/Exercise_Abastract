@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reformulate the factorization argument using only the multiplicative law, units and cancellation.
+>
+> ### Proof
 > Let $e$ denote the identity of $S$. The appropriate multiplicative definitions are:
 >
 > - $u$ is a **unit** if $uv=e$ for some $v\in S$.
@@ -69,8 +73,11 @@ created: 2026-08-28
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Semigroups Monoids and Units|Semigroups, Monoids, and Units]]
-- [[01 - Group Theory/Exercises/Exercise G266 - Embedding a Cancellative Commutative Semigroup in a Group|Embedding a Cancellative Commutative Semigroup in a Group]]
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G266 - Embedding a Cancellative Commutative Semigroup in a Group|G266]] — The group of fractions lets one compare factorizations by cancellation.
 
 ## Notes
 

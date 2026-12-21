@@ -39,6 +39,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair each theta integral with its reciprocal-scale transform and combine the two parameter contributions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For arbitrary functions $a,t$ on $G$, direct expansion gives

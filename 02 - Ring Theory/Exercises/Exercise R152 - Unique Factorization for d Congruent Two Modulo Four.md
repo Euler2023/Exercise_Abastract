@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the possible norms of factors of two with its divisibility behavior on products involving the quadratic generator.
+>
+> ### Proof
 > Under the chapter's square-free convention, the answer is
 >
 > $$

@@ -33,6 +33,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the characteristic determinant and compute a nullspace for each distinct root.
+>
+> ### Proof
 > (a) $p(t)=(t-2)(t+1)$. Eigenvectors may be chosen as $(1,2)^t$ for $2$ and $(2,1)^t$ for $-1$.
 >
 > (b) $p(t)=t(t-2)$. Eigenvectors are $(1,i)^t$ for $0$ and $(1,-i)^t$ for $2$.

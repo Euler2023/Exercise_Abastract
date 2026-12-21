@@ -38,6 +38,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express form preservation as a matrix identity and use the involutory signature matrix to isolate the inverse.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > By Hall's definition,

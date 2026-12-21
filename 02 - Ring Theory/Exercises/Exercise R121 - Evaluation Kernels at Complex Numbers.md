@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Distinguish transcendental evaluation from algebraic evaluation and take the primitive integral form of the minimal polynomial.
+>
+> ### Proof
 > Let
 >
 > $$

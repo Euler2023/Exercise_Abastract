@@ -39,6 +39,10 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Clear denominators in the primary ideal test and use disjointness of the denominators from its radical.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Since $\mathfrak q\subseteq\mathfrak p$, an element of $S\cap\mathfrak q$ also lies in $S\cap\mathfrak p$. Conversely, if $s\in S\cap\mathfrak p$, then $\mathfrak p=\sqrt{\mathfrak q}$ gives $s^n\in\mathfrak q$ for some $n\ge1$. As $s^n\in S$, this yields $S\cap\mathfrak q\ne\varnothing$.

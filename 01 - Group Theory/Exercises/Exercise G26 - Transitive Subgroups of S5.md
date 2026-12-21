@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split according to normality of a Sylow $5$-subgroup and use its normalizer or the count of its conjugates to restrict the possibilities.
+>
+> ### Proof
 > Up to conjugacy the transitive subgroups are
 > $$
 > C_5,\quad D_5,\quad F_{20}=C_5\rtimes C_4,\quad A_5,\quad S_5.

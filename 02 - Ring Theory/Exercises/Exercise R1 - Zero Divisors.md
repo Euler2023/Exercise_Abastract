@@ -34,6 +34,9 @@ created: 2025-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the common divisor of the representative and modulus to construct an annihilator and test the converse by cancellation.
+>
 > ### Proof
 > **($\Rightarrow$)** Suppose $\bar{a}$ is a zero divisor, so $\bar{a} \cdot \bar{b} = \bar{0}$ for some $\bar{b} \neq \bar{0}$.
 >

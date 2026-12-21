@@ -40,6 +40,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Induct on the dimension of the span by removing multiples of a vector with minimal positive last coordinate.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Put $V=\operatorname{span}_{\mathbb R}A$ and $m=\dim_{\mathbb R}V\le n$. We prove by induction on $m$ that $A$ is free of rank $m$. The case $m=0$ is immediate.

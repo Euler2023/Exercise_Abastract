@@ -40,6 +40,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the pole expansion of the cotangent with its geometric expansion in the exponential variable.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Partial fractions.** Use Euler's sine product

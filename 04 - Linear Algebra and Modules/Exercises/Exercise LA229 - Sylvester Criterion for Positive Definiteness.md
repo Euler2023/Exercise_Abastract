@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Relate the successive diagonal pivots in symmetric elimination to ratios of leading principal minors.
+>
+> ### Proof
 > Let $A_k$ be the leading $k\times k$ principal submatrix and put $\Delta_k=\det A_k$, with $\Delta_0=1$.
 >
 > If $A$ is positive definite, its restriction to $V_k=\operatorname{span}(e_1,\ldots,e_k)$ is positive definite. By choosing an orthonormal basis of $V_k$, $A_k$ is congruent to $I_k$, so

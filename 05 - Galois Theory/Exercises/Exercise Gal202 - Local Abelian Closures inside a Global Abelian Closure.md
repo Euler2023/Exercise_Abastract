@@ -31,6 +31,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare completions of finite abelian extensions with local extensions obtained from global characters.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Place all fields in one chosen local algebraic closure. The right side means the local compositum of all finite global abelian subextensions. If $L/K$ is finite abelian, the Galois group of $L_w/K_v$ is a decomposition subgroup of $G(L/K)$ and remains abelian. Hence $K^{\mathrm{ab}}K_v\subseteq K_v^{\mathrm{ab}}$.

@@ -28,6 +28,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose scalar square roots on the two distinct eigenlines preserved by every candidate root.
+>
+> ### Proof
 > If $X^2=A$, then
 >
 > $$

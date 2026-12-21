@@ -33,6 +33,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor each fraction at the prime generating the center of the valuation and test the remaining factors for invertibility.
+>
+> ### Proof
 > Put $P=A\cap\mathfrak m_{\mathcal O}$. This is a prime ideal of $A$. It is nonzero: if $P=0$, every nonzero $a\in A$ lies outside $\mathfrak m_{\mathcal O}$ and is therefore a unit of the local ring $\mathcal O$. All fractions of $A$ then belong to $\mathcal O$, giving $\mathcal O=K$, contrary to the hypothesis.
 >
 > Since $A$ is a principal ideal domain, $P=(p)$ for a prime element $p\in A$. Every $s\in A\setminus(p)$ is a unit of $\mathcal O$, so the localization $A_{(p)}$ is contained in $\mathcal O$.

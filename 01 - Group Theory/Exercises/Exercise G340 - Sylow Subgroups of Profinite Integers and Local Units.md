@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Isolate the pro-$p$ factors in the decompositions of the profinite integers and the local unit groups.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **The additive group $\widehat{\mathbb Z}$.** The Chinese remainder theorem gives $\widehat{\mathbb Z}\simeq\prod_\ell\mathbb Z_\ell$. The subgroup

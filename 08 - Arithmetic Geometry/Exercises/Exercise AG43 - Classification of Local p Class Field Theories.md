@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transport each candidate degree map through local reciprocity and distinguish the possible valuation images.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use arithmetic local reciprocity $\operatorname{rec}_K$ as a fixed reference. All choices are as follows. Choose any continuous surjection $d:G_K\to\mathbb Z_p$ and put $\chi=d\circ\operatorname{rec}_K$.

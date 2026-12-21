@@ -29,6 +29,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct the pullback as a subset of the product and translate its universal property into a natural bijection on Hom sets.
+>
+> ### Proof
 > **(a)** For maps $f:X\to Z$ and $g:Y\to Z$, set
 >
 > $$
@@ -57,7 +61,10 @@ created: 2026-08-28
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor|Hom Functor]]
-- [[01 - Group Theory/Exercises/Exercise G319 - Pullbacks of Abelian Groups|Exercise G319]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G319 - Pullbacks of Abelian Groups|G319]] — The abelian-group construction gives a concrete model of a fiber product.
 
 ## Notes
 

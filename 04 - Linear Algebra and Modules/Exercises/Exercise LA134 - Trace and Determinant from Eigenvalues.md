@@ -28,6 +28,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read the same two coefficients from the determinant expansion and the factorization into eigenvalue terms.
+>
+> ### Proof
 > From $p_A(t)=\det(tI-A)$, its $t^{n-1}$ coefficient is $-\operatorname{tr}A$ and its constant term is $(-1)^n\det A$. Expanding the product gives corresponding coefficients $-(\sum_i\lambda_i)$ and $(-1)^n\prod_i\lambda_i$. Equality of coefficients proves both formulas.
 
 ## Related Concepts

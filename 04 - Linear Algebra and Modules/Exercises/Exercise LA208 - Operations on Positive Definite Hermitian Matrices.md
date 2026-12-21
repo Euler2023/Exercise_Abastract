@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test positivity by quadratic forms and spectra, checking Hermitian symmetry separately for a product of noncommuting factors.
+>
+> ### Proof
 > The matrices $A^2$, $A^{-1}$, and $A+B$ are necessarily positive definite Hermitian. The product $AB$ is not necessarily Hermitian.
 >
 > Since $A^*=A$,

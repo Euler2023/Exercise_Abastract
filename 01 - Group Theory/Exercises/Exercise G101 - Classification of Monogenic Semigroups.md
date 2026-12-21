@@ -31,20 +31,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Locate the earliest repetition in the power sequence to separate its initial segment from its periodic tail.
+>
+> ### Proof
 > If the powers $1,s,s^2,\ldots$ are all distinct, the semigroup is the free monogenic monoid $\mathbb N_0$ under addition of exponents.
-> 
+>
 > Otherwise there are unique integers $m\ge0$ and $r\ge1$, chosen with $m$ minimal and then $r$ minimal, such that
-> 
+>
 > $$
 > s^{m+r}=s^m.
 > $$
-> 
+>
 > Then
-> 
+>
 > $$
 > S=\{1,s,\ldots,s^{m+r-1}\},
 > $$
-> 
+>
 > these elements are distinct, and every exponent $n\ge m$ is reduced by repeatedly replacing $n$ with $n-r$. Thus multiplication is addition of exponents followed, once the exponent reaches $m$, by reduction modulo $r$. Conversely every pair $(m,r)$ with $m\ge0$, $r\ge1$ defines such an associative monoid. These pairs, together with the infinite case, give the classification.
 
 ## Related Concepts

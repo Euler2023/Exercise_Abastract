@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Enumerate lattice points through the Eisenstein norm and include the rational primes that remain prime.
+>
+> ### Proof
 > The range $|a+b\omega|\le10$ is equivalent to
 >
 > $$

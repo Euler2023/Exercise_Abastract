@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Regroup the coefficients of the fixed vectors after adding and scaling coordinate columns.
+>
+> ### Proof
 > If $X=(x_i)$ and $Y=(y_i)$, then
 >
 > $$

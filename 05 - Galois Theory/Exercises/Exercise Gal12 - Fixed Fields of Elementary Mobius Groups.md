@@ -24,6 +24,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find an invariant rational function whose degree equals the number of transformations.
+>
+> ### Proof
 > In (a) the group is $C_2$, and $t$ satisfies $X^2-(t+t^{-1})X+1$, so the fixed field is $\mathbb C(t+t^{-1})$.
 >
 > In (b) the group is $C_4$, and the fixed field is $\mathbb C(t^4)$.

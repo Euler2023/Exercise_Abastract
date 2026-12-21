@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate a modular inverse into an integral linear combination of the representative and modulus equal to one.
+>
+> ### Proof
 > The residue class $[a]$ is a unit modulo $n$ exactly when there are integers $b,k$ with $ab+nk=1$, equivalently when $\gcd(a,n)=1$. Therefore
 >
 > $$

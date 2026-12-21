@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the action on each finite layer of roots of unity and pass to the compatible limit.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $p\ne\ell$. For every $n$, the field $\mathbb Q(\mu_{\ell^n})$ is unramified at $p$. Reduction of its $\ell^n$th roots of unity is injective at a prime above $p$: roots remain distinct because $X^{\ell^n}-1$ has derivative prime to $p$ at every root. Arithmetic Frobenius raises the residue of $\mu_{\ell^n}$ to its $p$th power. By injectivity it therefore sends the actual root to $\mu_{\ell^n}^p$. By definition the $n$th component of $\chi_\ell(\operatorname{Frob}_p)$ is $p\pmod{\ell^n}$. These compatible components are exactly the embedded $\ell$-adic integer $p$. Hence $\chi_\ell(\operatorname{Frob}_p)=p$. The computation is independent of the prime above $p$ and of the inertia lift, since all the finite cyclotomic quotients are unramified there.

@@ -38,6 +38,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify the forms by inertia and use the determinant cone to locate each rank and sign type.
+>
+> ### Proof
 > The six inertia types are represented by
 >
 > $$
@@ -70,8 +74,11 @@ created: 2026-08-24
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Quadratic Forms|Quadratic Forms]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA230 - Sylvesters Law of Inertia|Exercise LA230]]
 - [[04 - Linear Algebra and Modules/Concepts/Indefinite Bilinear Forms and Lorentz Groups|Indefinite Bilinear Forms and Lorentz Groups]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA230 - Sylvesters Law of Inertia|LA230]] — Count the possible positive, negative and zero indices in dimension two.
 
 ## Notes
 

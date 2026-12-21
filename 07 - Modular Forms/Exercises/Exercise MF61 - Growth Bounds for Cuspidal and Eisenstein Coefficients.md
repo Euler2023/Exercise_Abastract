@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Estimate cusp coefficients by Fourier integration and Eisenstein coefficients by reindexing the divisor sum.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** For $\gamma=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)\in\Gamma_1(N)$, $\operatorname{Im}(\gamma\tau)=y/|c\tau+d|^2$ and $|f(\gamma\tau)|=|c\tau+d|^k|f(\tau)|$. Thus $\phi(\gamma\tau)=\phi(\tau)$.

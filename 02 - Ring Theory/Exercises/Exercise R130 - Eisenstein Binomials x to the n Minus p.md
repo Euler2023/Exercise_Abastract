@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the prime dividing the constant term against all three Eisenstein divisibility conditions.
+>
+> ### Proof
 > Let $p$ be any prime and let $n\ge1$. In
 >
 > $$

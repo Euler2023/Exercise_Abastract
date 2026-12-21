@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express both irreducibility conditions as the same equality for the degree of the compositum.
+>
+> ### Proof
 > Put $M=KL=\mathbb Q(\alpha,\beta)$. The polynomial $f$ remains irreducible over $L$ exactly when the minimal polynomial of $\alpha$ over $L$ still has degree $\deg f=[K:\mathbb Q]$. Equivalently,
 >
 > $$

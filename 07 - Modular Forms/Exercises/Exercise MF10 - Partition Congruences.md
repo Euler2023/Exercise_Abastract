@@ -16,7 +16,9 @@ created: 2026-01-19
 
 > [!question] Problem
 > The partition function $p(n)$ counts the number of ways to write $n$ as a sum of positive integers. It has generating function:
-> $$\sum_{n=0}^{\infty} p(n) q^n = \prod_{n=1}^{\infty} \frac{1}{1-q^n} = \frac{1}{\eta(\tau)/q^{1/24}}$$
+> $$
+> \sum_{n=0}^{\infty} p(n) q^n = \prod_{n=1}^{\infty} \frac{1}{1-q^n} = \frac{1}{\eta(\tau)/q^{1/24}}
+> $$
 >
 > **(a)** Compute $p(n)$ for $n = 0, 1, 2, \ldots, 10$.
 >
@@ -35,11 +37,15 @@ created: 2026-01-19
 > For part (b), compute $p(4), p(9), p(14), p(19)$ and check divisibility by 5.
 
 > [!hint]- Hint 3
-> For part (c), the key is that the generating function $\sum p(5n+4)q^n$ can be expressed in terms of this eta quotient, which has special vanishing properties.
+> Use the eta quotient in its product expansion modulo $5$. For the fourth power of the Euler product, multiply the pentagonal series by the Jacobi series for its cube.
 
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the small partition counts using the pentagonal recurrence. Then reduce the eta product modulo $5$ and track the exponent class $4$.
+>
+> ### Proof
 > **(a)** Computing $p(n)$:
 >
 > | $n$ | Partitions | $p(n)$ |
@@ -63,18 +69,15 @@ created: 2026-01-19
 > - $p(14) = 135 = 27 \times 5 \equiv 0 \pmod 5$ ✓
 > - $p(19) = 490 = 98 \times 5 \equiv 0 \pmod 5$ ✓
 >
-> **(c)** Modular forms proof sketch:
->
-> Consider the generating function for $p(5n+4)$:
-> $$\sum_{n=0}^{\infty} p(5n+4) q^n$$
->
-> Ramanujan showed this equals $5 \cdot \frac{\eta(5\tau)^5}{\eta(\tau)^6}$ (up to normalization).
->
-> The key insight is that $\eta(\tau)^5/\eta(5\tau)$ is a modular form for $\Gamma_0(5)$, and when we extract the coefficients $p(5n+4)$, we get:
->
-> $$\sum_{n=0}^{\infty} p(5n+4) q^{n+1} = 5 \cdot \frac{\prod_{n=1}^{\infty}(1-q^{5n})^5}{\prod_{n=1}^{\infty}(1-q^n)^6}$$
->
-> Since the RHS has a factor of 5, all coefficients $p(5n+4)$ are divisible by 5.
+> **(c)** Put $F(q)=\prod_{j\ge1}(1-q^j)$. The modularity assertion alone supplies no coefficient congruence. Use the indicated eta quotient in product form. The binomial theorem gives
+> $$
+> \frac{\eta(\tau)^5}{\eta(5\tau)}=\frac{F(q)^5}{F(q^5)}\equiv1\pmod5,\qquad \frac1{F(q)}\equiv \frac{F(q)^4}{F(q^5)}\pmod5.
+> $$
+> Use Euler's pentagonal theorem and Jacobi's cubic identity as inputs.
+> $$
+> F(q)=\sum_{k\in\mathbb Z}(-1)^k q^{k(3k-1)/2},\qquad F(q)^3=\sum_{m\ge0}(-1)^m(2m+1)q^{m(m+1)/2}.
+> $$
+> The respective exponent residues modulo $5$ are $\{0,1,2\}$ and $\{0,1,3\}$. Only $1+3$ gives $4$, and $m(m+1)/2\equiv3$ forces $m\equiv2$, so the coefficient $2m+1$ vanishes modulo $5$. The factor $1/F(q^5)$ only shifts exponents by multiples of $5$. This proves the congruence for all $n\ge0$.
 >
 > **(d)** The other Ramanujan congruences:
 >
@@ -89,11 +92,17 @@ created: 2026-01-19
 > - $p(28) = 3718 = 338 \times 11 \equiv 0 \pmod{11}$ ✓
 >
 > **Summary of Ramanujan's congruences:**
-> $$\boxed{p(5n+4) \equiv 0 \pmod 5}$$
-> $$\boxed{p(7n+5) \equiv 0 \pmod 7}$$
-> $$\boxed{p(11n+6) \equiv 0 \pmod{11}}$$
+> $$
+> \boxed{p(5n+4) \equiv 0 \pmod 5}
+> $$
+> $$
+> \boxed{p(7n+5) \equiv 0 \pmod 7}
+> $$
+> $$
+> \boxed{p(11n+6) \equiv 0 \pmod{11}}
+> $$
 >
-> These are the only "simple" congruences of this form (by work of Ahlgren and Boylan).
+> The two congruences in (d) are stated here without proof.
 
 ## Related Concepts
 
@@ -101,3 +110,11 @@ created: 2026-01-19
 - [[07 - Modular Forms/Concepts/Eta Function|Eta Function]]
 - [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep10 - Euler Pentagonal Theorem|Rep10]] — Use the pentagonal recurrence to compute the partition counts in the tables.
+
+## Notes
+
+- **Correction.** The earlier shifted generating series had zero constant term but the proposed right side began with $5$. The coefficient argument avoids that shift.

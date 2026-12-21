@@ -37,6 +37,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the two residue characters for fixed first argument and use additivity to control the proportionality factor.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put $B_K(x,a)=\operatorname{Tr}_{\kappa/\mathbb F_p}\operatorname{Res}(x\,d\log a)$. It is additive in $x$ and multiplicative-additive in $a$. We prove that it is the class-field symbol, including its sign.

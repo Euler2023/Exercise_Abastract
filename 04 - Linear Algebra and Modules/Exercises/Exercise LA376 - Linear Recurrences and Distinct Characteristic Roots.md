@@ -47,6 +47,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Parametrize recurrence solutions by their initial values and test independence of the root sequences with the Vandermonde determinant.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > The order $d$ is positive. We use $0^0=1$, so a zero root gives the sequence $(1,0,0,\ldots)$. When the roots are not in $K$, the root-sequence statements are interpreted over a field $L$ containing them; take $L=K$ if they already lie in $K$.

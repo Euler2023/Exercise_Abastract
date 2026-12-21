@@ -38,6 +38,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Simplify the coordinate functions on the source curve, then locate the kernel through the poles of the new abscissa.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > On $E$ put $u=(x^2-1)/(4x)$ and $v=y(x^2+1)/(8x^2)$. The equation of $E$ gives

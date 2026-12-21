@@ -33,6 +33,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the roots of unity and square classes preserved by any proposed field isomorphism.
+>
+> ### Proof
 > **Odd primes.** Let $p$ be odd. The reduction map $\mathbb Z_p^\times\to\mathbb F_p^\times$ maps roots of unity of order prime to $p$ injectively: if $u^m=1$, $p\nmid m$, and $u\equiv1\pmod p$, then
 >
 > $$

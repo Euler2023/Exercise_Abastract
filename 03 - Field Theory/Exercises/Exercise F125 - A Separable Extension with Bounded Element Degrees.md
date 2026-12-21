@@ -40,6 +40,10 @@ created: 2026-10-02
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the primitive element theorem to finite subextensions to convert the elementwise degree bound into a dimension bound.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > **1. Obtain a uniform bound for simple subextensions.** For each $\alpha\in K$, the assumed nonzero annihilating polynomial proves that $\alpha$ is algebraic over $F$. Let $m_\alpha\in F[X]$ be its monic minimal polynomial. Polynomial division gives $m_\alpha\mid f_\alpha$, hence
@@ -83,6 +87,10 @@ created: 2026-10-02
 - [[03 - Field Theory/Concepts/Minimal Polynomials|Minimal Polynomials]]
 - [[03 - Field Theory/Concepts/Degree of Extension|Degree of Extension]]
 - [[03 - Field Theory/Concepts/Algebraic Extensions|Algebraic Extensions]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F122 - A Nonsimple Purely Inseparable Rational Function Extension|F122]] — The purely inseparable example has degree $p^2$ with each element of degree at most $p$, showing why separability matters.
 
 ## Notes
 

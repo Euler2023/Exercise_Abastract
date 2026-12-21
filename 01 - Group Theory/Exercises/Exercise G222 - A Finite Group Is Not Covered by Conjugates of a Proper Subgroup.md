@@ -28,6 +28,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the identity's excess fixed points to force a fixed-point-free coset permutation and translate this condition into avoidance of all conjugates.
+>
+> ### Proof
 > The average number of fixed points in the transitive action on $G/H$ is $1$. The identity fixes $[G:H]>1$ points, so some $g$ fixes none. Now $g$ fixes $xH$ exactly when $x^{-1}gx\in H$, equivalently $g\in xHx^{-1}$. Thus $g$ lies in no conjugate of $H$, proving **(a)**. If $C(g)$ met $H$, then a conjugate of $g$ would lie in $H$, contradicting **(a)**. This proves **(b)**. $\square$
 
 ## Related Concepts

@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count quadratic characters factor by factor and identify the quadratic fields contributed by the odd primes.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Write $n=\prod_{i=1}^r p_i^{e_i}$ with distinct odd primes. For every nonempty subset $I$ put
@@ -67,6 +71,10 @@ created: 2026-10-20
 - [[05 - Galois Theory/Concepts/Fundamental Theorem|Fundamental Theorem of Galois Theory]]
 - [[01 - Group Theory/Concepts/Cyclic Groups|Cyclic Groups]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Number Fields and Rings of Integers]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F127 - Every Quadratic Number Field Lies in a Cyclotomic Field|F127]] — Use quadratic Gauss sums to construct the signed prime square roots in the cyclotomic field.
 
 ## Notes
 

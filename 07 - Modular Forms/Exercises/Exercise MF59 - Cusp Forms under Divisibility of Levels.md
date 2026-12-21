@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare cusp parameters for nested subgroups by the ratio of their translation widths.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $\Gamma_1(L)=\{\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)\in\mathrm{SL}_2(\mathbb Z):a,d\equiv1,\ c\equiv0\pmod L\}$. Since $M\mid N$, $\Gamma_1(N)\subset\Gamma_1(M)$, so every weight-$k$ transformation law for the larger group also holds for the smaller one.

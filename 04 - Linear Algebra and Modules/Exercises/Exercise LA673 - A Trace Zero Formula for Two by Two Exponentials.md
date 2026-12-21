@@ -48,6 +48,10 @@ $$
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the scalar square of a traceless matrix to evaluate the even and odd series in each determinant case.
+>
+> ### Proof
 > **Proof scope:** Independent entry calculation and power-series derivation; no diagonalization or Cayley–Hamilton theorem is required.
 >
 > Write

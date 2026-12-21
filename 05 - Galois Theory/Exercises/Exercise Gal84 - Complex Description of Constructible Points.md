@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate complex constructibility into the corresponding quadratic constructions for the two coordinates.
+>
+> ### Proof
 > Let $\mathcal R_c$ denote the field of constructible real numbers: the smallest subfield of $\mathbb R$ containing $\mathbb Q$ and closed under taking square roots of positive elements. A point $(x,y)$ is constructible exactly when both coordinates $x$ and $y$ lie in $\mathcal R_c$. Under the identification $(x,y)\leftrightarrow x+iy$, the set of constructible points is therefore
 >
 > $$

@@ -37,6 +37,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the exponential in the Bernoulli generating function and multiply the two exponential series.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The apparent singularity of $F(t)=te^t/(e^t-1)$ at zero is removable, and it is also a well-defined element of $\mathbb Q[[t]]$. In $\mathbb Q[x][[t]]$ we have

@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use residue classes modulo powers of $p$ to define compatible powers in the finite quotients.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > For each open normal subgroup $N$, write $\exp(G/N)=p^{m_N}$. Define

@@ -40,6 +40,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Alternate the two allowed reductions according to the bottom-row sizes to obtain a strictly decreasing integer measure.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > Write $T=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ and $V=\begin{pmatrix}1&0\\4&1\end{pmatrix}$. Both and their negatives lie in $\Gamma_0(4)$, proving $\Gamma_\theta\subseteq\Gamma_0(4)$. For every matrix in $\Gamma_0(4)$, the relation $ad-bc=1$ shows $ad\equiv1\pmod4$, so $a,d$ are odd and in particular $d\ne0$.

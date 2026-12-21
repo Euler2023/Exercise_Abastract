@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match every prime ideal valuation with a product of prime ideal numbers and inspect the remaining unit.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The source constructs a multiplicative group $\widehat K^*$ with a surjective ideal map $a\mapsto(a)$ and exact sequence

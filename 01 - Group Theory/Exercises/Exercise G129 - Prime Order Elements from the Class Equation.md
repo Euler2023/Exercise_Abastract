@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use a central quotient when the center is nontrivial and analyze the remaining class sizes otherwise.
+>
+> ### Proof
 > If $p=q$, any nonidentity element has order $p$ or $p^2$; in the latter case its $p$th power has order $p$. Assume $p\ne q$ and, for contradiction, that $G$ has no element of order $p$.
 >
 > If $Z(G)$ contains $z\ne1$, then $z$ has order $q$ unless its order is $pq$, in which case a power of $z$ has order $p$. Thus $\langle z\rangle$ has order $q$. The quotient $G/\langle z\rangle$ has order $p$. For $x\notin\langle z\rangle$, the coset $x\langle z\rangle$ has order $p$. Hence $x^p\in\langle z\rangle$. The order of $x$ cannot be $q$, since then its image in the quotient would have order dividing both $p$ and $q$; therefore $x$ has order $pq$, and $x^q$ has order $p$, again a contradiction.

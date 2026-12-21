@@ -31,18 +31,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Exhaust the span by finite-dimensional subspaces and count the independent vectors in each stage.
+>
+> ### Proof
 > Let $V=\operatorname{Span}(s_1,s_2,\ldots)$ and set $V_n=\operatorname{Span}(s_1,\ldots,s_n)$. Every vector is a finite linear combination, so
-> 
+>
 > $$
 > V=\bigcup_{n\ge1}V_n.
 > $$
-> 
+>
 > If $L\subseteq V$ is independent, then $L\cap V_n$ is an independent subset of a space of dimension at most $n$, hence has at most $n$ elements. Therefore
-> 
+>
 > $$
 > L=\bigcup_{n\ge1}(L\cap V_n)
 > $$
-> 
+>
 > is a countable union of finite sets. It is consequently finite or countably infinite.
 
 ## Related Concepts

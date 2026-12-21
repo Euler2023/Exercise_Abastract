@@ -31,6 +31,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the global pairing map in the Poitou-Tate sequence and read mutual annihilation from exactness and local duality.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $K$ be a number field and $A$ a finite discrete continuous $G_K$-module. Since the characteristic is $0$, its order is unrestricted. Equip $A'=\operatorname{Hom}(A,\overline K^\times)$ with the natural Galois action; evaluation gives $A\otimes A'\to\overline K^\times$.

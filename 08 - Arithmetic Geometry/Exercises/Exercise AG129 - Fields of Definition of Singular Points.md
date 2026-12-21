@@ -39,6 +39,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Solve the singularity equations over the base field and isolate the characteristics where a derivative coefficient vanishes.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > (a) First suppose the characteristic is not two. Complete the square to write $Y^2=f(x)$, a monic cubic. Singular points have $Y=0$ and $f(x)=f'(x)=0$. If the cubic has one double root and one distinct simple root, the monic gcd of $f,f'$ is linear, so the repeated root belongs to $k$. The other multiplicity pattern is a triple root. For a triple root and characteristic not three, comparing the quadratic coefficient gives $x=-a_2/3\in k$. In characteristic three a triple root need not lie in $k$; under the added perfectness assumption it does, since cubing is surjective. The original $y$ coordinate is $Y-(a_1x+a_3)/2\in k$.

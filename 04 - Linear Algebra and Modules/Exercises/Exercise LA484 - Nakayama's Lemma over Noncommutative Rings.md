@@ -35,6 +35,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use invertibility modulo the radical to eliminate a generator from a minimal generating set.
+>
+> ### Proof
 > **Proof scope:** Independent derivation by eliminating a generator
 >
 > By R301, $N$ is a two-sided ideal. We first establish exactly the inverse property needed for left modules.
@@ -74,7 +78,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Finitely Generated Modules|Finitely Generated Modules]]
 - [[02 - Ring Theory/Concepts/Jacobson Radical and Artinian Rings|Jacobson Radical and Artinian Rings]]
 - [[04 - Linear Algebra and Modules/Concepts/Module Definition|Module Definition]]
-- [[02 - Ring Theory/Exercises/Exercise R301 - The Jacobson Radical and Simple Modules|Exercise R301]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R301 - The Jacobson Radical and Simple Modules|R301]] — Identify the radical through its action on simple quotients of a finitely generated module.
 
 ## Notes
 

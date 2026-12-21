@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor continuous abelian quotients through the quotient by the closure of the commutator subgroup.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $D=[G,G]$ be the abstract commutator subgroup and put $G'=\overline D$. This is a closed normal subgroup, so the preceding exercise makes $G^{ab}=G/G'$ profinite. The quotient $G/G'$ is abelian because all commutators become the identity.

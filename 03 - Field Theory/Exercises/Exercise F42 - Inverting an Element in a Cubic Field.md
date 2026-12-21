@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply by a general quadratic expression and equate coefficients after reduction modulo the defining cubic.
+>
+> ### Proof
 > Write the inverse as $a+b\alpha+c\alpha^2$. Using $\alpha^3=3\alpha-4$ and $\alpha^4=3\alpha^2-4\alpha$, multiplication gives
 >
 > $$

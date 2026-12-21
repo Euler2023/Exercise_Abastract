@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify left multiplication by the row space and conjugation by the Jordan type and eigenvalues.
+>
+> ### Proof
 > **(a)** Two matrices are related by invertible left multiplication exactly when they have the same row space. Thus there is one zero orbit, one full-rank orbit, and one rank-one orbit for every line in $\mathbb C^2$. Representatives may be chosen as
 >
 > $$

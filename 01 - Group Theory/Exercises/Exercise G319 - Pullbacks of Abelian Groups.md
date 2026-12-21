@@ -35,6 +35,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair the two compatible maps to construct the universal lift, then examine the fibers of the projection using surjectivity.
+>
+> ### Proof
 > **(a)** The displayed set is a subgroup of $X\oplus Y$, and its projections $p_X,p_Y$ satisfy $fp_X=gp_Y$. If $u:T\to X$ and $v:T\to Y$ satisfy $fu=gv$, then
 >
 > $$

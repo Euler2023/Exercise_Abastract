@@ -34,6 +34,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor out the scalar exponential and truncate the series for the nilpotent part of each block.
+>
+> ### Proof
 > Every solution has the form $X(t)=e^{tA}C$ for a constant column $C$.
 >
 > (a) Here $A=2I+N$ and $N^2=0$, so

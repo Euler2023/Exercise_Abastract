@@ -32,18 +32,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Take more powers of the matrix than the dimension of its ambient vector space.
+>
+> ### Proof
 > The $n^2+1$ matrices
-> 
+>
 > $$
 > I,A,A^2,\ldots,A^{n^2}
 > $$
-> 
+>
 > lie in the $n^2$-dimensional vector space $M_n(\mathbb R)$, so they are linearly dependent. Choose a dependence and let $N$ be the largest exponent with nonzero coefficient. Dividing by that leading coefficient produces
-> 
+>
 > $$
 > A^N+c_{N-1}A^{N-1}+\cdots+c_0I=0.
 > $$
-> 
+>
 > Thus one may take $N\le n^2$. This argument proves existence but not the sharper Cayley–Hamilton bound $N\le n$.
 
 ## Related Concepts

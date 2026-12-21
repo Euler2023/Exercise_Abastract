@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the diagonal residue homomorphism to compare the product of two chosen lifts with a lift of the product.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $A_d,A_e\in\Gamma_0(N)$ represent the two operators. The bottom left entries are divisible by $N$, so the lower right entry of either $A_dA_e$ or $A_eA_d$ is congruent to $de$ modulo $N$. Both products therefore represent $\langle de\rangle$.

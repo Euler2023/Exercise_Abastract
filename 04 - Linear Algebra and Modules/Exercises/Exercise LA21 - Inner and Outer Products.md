@@ -27,14 +27,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply in both orders to compare a scalar contraction with a matrix of pairwise products.
+>
+> ### Proof
 > The first product is the scalar inner product
-> 
+>
 > $$
 > AB=\sum_{k=1}^n a_kb_k.
 > $$
-> 
+>
 > The reverse product is the outer-product matrix
-> 
+>
 > $$
 > BA=(b_i a_j)_{1\le i,j\le n}
 > =\begin{bmatrix}

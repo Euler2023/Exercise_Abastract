@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Change variables in the Fourier integral and track both the absolute Jacobian and the inverse transpose on frequencies.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > At frequency $\xi$, the defining integral is $\int f(x\gamma r)e^{-2\pi i x\xi^T}\,dx$. Set $y=x\gamma r$, so $x=y\gamma^{-1}/r$. The Jacobian is $r^{-2}$ because $\det\gamma=1$. Moreover

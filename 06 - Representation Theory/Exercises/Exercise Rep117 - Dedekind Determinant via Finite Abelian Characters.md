@@ -44,6 +44,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use multiplicative characters as a common eigenbasis for the translation operators in the group matrix.
+>
+> ### Proof
 > The structure theorem for finite abelian groups writes $G$ as a product of cyclic groups. On a cyclic factor of order $m$, the $m$ functions sending a generator to the $m$ distinct $m$-th roots of unity are characters. Their products give $|G|$ distinct characters of $G$. Distinct characters are orthogonal for the inner product
 >
 > $$

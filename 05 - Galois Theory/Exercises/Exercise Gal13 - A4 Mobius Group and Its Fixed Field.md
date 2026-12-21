@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the permutation group of the transformations and certify a fixed-field generator by its degree.
+>
+> ### Proof
 > Matrix representatives in $\operatorname{PGL}_2(\mathbb C)$ show $\sigma^3=\tau^3=(\sigma\tau)^2=1$. The resulting presentation is the standard $\langle a,b\mid a^3=b^3=(ab)^2=1\rangle$ presentation of $A_4$; direct reduction gives twelve distinct transformations.
 >
 > Let $G=\langle\sigma,\tau\rangle$ and define the orbit sum

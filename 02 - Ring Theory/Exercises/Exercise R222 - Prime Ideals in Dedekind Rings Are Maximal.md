@@ -38,6 +38,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare prime and maximal ideal powers using comaximality and the available factorization of ideals.
+>
+> ### Proof
 > Let $\mathfrak p\subseteq\mathfrak m\subsetneq\mathfrak o$, where $\mathfrak m$ is an ideal. Put
 >
 > $$

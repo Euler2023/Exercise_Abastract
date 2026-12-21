@@ -32,6 +32,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute both preserved forms on the paired eigenbasis and use reciprocal eigenvalues on nonzero symplectic pairings.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The hypotheses from Theorem 1.6 are an orthonormal basis $u_1,\ldots,u_n,v_1,\ldots,v_n$, with $Ju_j=v_j$, and real $\theta_j$ such that

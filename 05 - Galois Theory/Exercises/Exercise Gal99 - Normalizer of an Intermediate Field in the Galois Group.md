@@ -34,6 +34,10 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the stabilizer of the field by conjugating its pointwise stabilizer, then restrict the automorphisms.
+>
+> ### Proof
 >
 > Let $G = \operatorname{Gal}(K/k)$, and let $J = \operatorname{Gal}(K/F) = \{\tau \in G : \tau(x) = x \text{ for all } x \in F\}$.
 > By definition, the set of automorphisms mapping $F$ into itself is
@@ -42,7 +46,7 @@ created: 2026-09-12
 > $$
 > We seek to show that $H = N_G(J)$, where $N_G(J) = \{\sigma \in G : \sigma J \sigma^{-1} = J\}$.
 >
-> ### 1. Conjugate Subgroups and Field Images
+> #### 1. Conjugate Subgroups and Field Images
 >
 > For any $\sigma \in G$, consider the subfield $\sigma(F) \subseteq K$.
 > An automorphism $\tau \in G$ fixes $\sigma(F)$ pointwise if and only if for all $x \in F$,
@@ -62,7 +66,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. The Normalizer is Contained in $H$: $N_G(J) \subseteq H$
+> #### 2. The Normalizer is Contained in $H$: $N_G(J) \subseteq H$
 >
 > Let $\sigma \in N_G(J)$, so that $\sigma J \sigma^{-1} = J$.
 > Taking the fixed fields of these two equal subgroups:
@@ -74,7 +78,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. $H$ is Contained in the Normalizer: $H \subseteq N_G(J)$
+> #### 3. $H$ is Contained in the Normalizer: $H \subseteq N_G(J)$
 >
 > Let $\sigma \in H$, so $\sigma(F) \subseteq F$.
 >
@@ -99,7 +103,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Conclusion
+> #### Conclusion
 >
 > Both inclusions hold, so
 > $$

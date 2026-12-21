@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Correct one base-seven digit at a time by linearizing the square at the previous approximation.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > We construct compatible roots modulo $7^n$ directly, rather than assuming Hensel's lemma.

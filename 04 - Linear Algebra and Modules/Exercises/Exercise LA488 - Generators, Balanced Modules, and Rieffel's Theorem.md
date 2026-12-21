@@ -47,6 +47,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate the generator condition into a finite splitting and use a dual basis over the endomorphism ring for the converse.
+>
+> ### Proof
 > **Proof scope:** Independent complete proof of Morita's criterion and its Rieffel consequence
 >
 > All modules are left modules. Set $S=\operatorname{End}_R(E)$ with its ordinary composition product. Its evaluation action on $E$ commutes with the given $R$-action, which defines $\lambda:R\to\operatorname{End}_S(E)$.

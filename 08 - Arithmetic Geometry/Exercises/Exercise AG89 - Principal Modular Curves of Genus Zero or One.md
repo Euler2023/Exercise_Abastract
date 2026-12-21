@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the sign of the genus correction to bound the possible levels before evaluating the small cases.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For $N>2$,

@@ -29,12 +29,17 @@ created: 2025-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct integer scalar multiplication by repeated addition and show that the module axioms force exactly this action.
+>
 > ### Proof
 > **Part 1: Abelian group $\to$ $\mathbb{Z}$-module**
 >
 > Let $(G, +)$ be an abelian group. Define scalar multiplication $\mathbb{Z} \times G \to G$ by:
 >
-> $$n \cdot g = \begin{cases} \underbrace{g + g + \cdots + g}_{n \text{ times}} & \text{if } n > 0 \\ 0_G & \text{if } n = 0 \\ \underbrace{(-g) + (-g) + \cdots + (-g)}_{|n| \text{ times}} & \text{if } n < 0 \end{cases}$$
+> $$
+> n \cdot g = \begin{cases} \underbrace{g + g + \cdots + g}_{n \text{ times}} & \text{if } n > 0 \\ 0_G & \text{if } n = 0 \\ \underbrace{(-g) + (-g) + \cdots + (-g)}_{|n| \text{ times}} & \text{if } n < 0 \end{cases}
+> $$
 >
 > Verify the module axioms:
 >

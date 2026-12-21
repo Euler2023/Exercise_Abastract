@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the resultant with the derivative for the general trinomial and specialize the signed expression to each degree.
+>
+> ### Proof
 > The resultant calculation gives
 > $$
 > \operatorname{disc}(x^n+px+q)=(-1)^{n(n-1)/2}

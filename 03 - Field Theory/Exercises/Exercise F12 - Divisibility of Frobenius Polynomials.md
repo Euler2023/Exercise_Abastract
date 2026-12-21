@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce polynomial divisibility to divisibility of the two exponents after removing the common linear factor.
+>
+> ### Proof
 > Since
 > $$
 > x^q-x=x(x^{q-1}-1),\qquad x^{q'}-x=x(x^{q'-1}-1),

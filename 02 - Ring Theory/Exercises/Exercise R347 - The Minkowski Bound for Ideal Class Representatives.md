@@ -36,6 +36,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a short nonzero element in an ideal representing the inverse class and divide out that ideal.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 >
@@ -64,7 +68,10 @@ created: 2026-10-20
 
 - [[02 - Ring Theory/Concepts/Ideal Classes and Class Groups|Ideal Classes and Class Groups]]
 - [[02 - Ring Theory/Concepts/Dedekind Rings and Fractional Ideals|Invertible Fractional Ideals]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA539 - Minkowskis Bound for Elements of an Ideal|Minkowski's Bound for Ideal Elements]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA539 - Minkowskis Bound for Elements of an Ideal|LA539]] — Apply the bound for a nonzero element of an ideal representing the inverse class.
 
 ## Notes
 

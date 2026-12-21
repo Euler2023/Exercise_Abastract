@@ -72,6 +72,10 @@ created: 2026-10-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the divisor sums in the normalized Fourier coefficients with the prime Hecke recurrence.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > This is an independent derivation of (a)–(d). The input consists of the modular forms and Fourier expansions established in Theorem 4.5.1 (printed p. 129 / PDF p. 143), §4.6 (printed pp. 132–133 / PDF pp. 146–147), §4.8 (printed pp. 140–141 / PDF pp. 154–155), and Proposition 5.2.2(b), formula (5.4) (printed pp. 171–172 / PDF pp. 185–186). The conclusion of Proposition 5.2.3 is not assumed.
@@ -180,7 +184,10 @@ created: 2026-10-23
 
 - [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
-- [[07 - Modular Forms/Exercises/Exercise MF5 - Hecke Operators|Exercise MF5 - Hecke Operators]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF5 - Hecke Operators|MF5]] — Compare the divisor-sum identities with the recurrence for normalized Hecke eigenforms.
 
 ## Notes
 

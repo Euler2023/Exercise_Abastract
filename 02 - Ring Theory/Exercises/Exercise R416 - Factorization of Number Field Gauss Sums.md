@@ -42,6 +42,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose the residue classes and the additive character simultaneously along the coprime modulus factors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $K$ be the number field, $\mathfrak o$ its integer ring, and $\mathfrak d$ its different. The Chinese remainder ring isomorphism sends $x\bmod\mathfrak m$ to $(x\bmod\mathfrak m_i)_i$. Taking units gives the first displayed decomposition.

@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> View the equation as a quadratic in one coordinate and test the other polynomial for odd-order zeros.
+>
+> ### Proof
 > Yes. Regard
 >
 > $$

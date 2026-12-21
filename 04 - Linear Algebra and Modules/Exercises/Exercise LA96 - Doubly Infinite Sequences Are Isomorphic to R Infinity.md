@@ -28,13 +28,17 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reindex the coordinates along a bijection between the natural numbers and the integers.
+>
+> ### Proof
 > Choose the bijection
-> 
+>
 > $$
 > \mathbb N\longrightarrow\mathbb Z,
 > \qquad 1,2,3,4,5,\ldots\longmapsto0,1,-1,2,-2,\ldots.
 > $$
-> 
+>
 > Send a doubly infinite sequence to the one-sided sequence obtained by reading its entries in this order. Reindexing commutes with coordinatewise addition and scalar multiplication, so the map is linear. The inverse reindexes the coordinates back along the inverse bijection. Hence it is a vector-space isomorphism.
 
 ## Related Concepts

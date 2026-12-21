@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pull characters back along the homomorphism and identify those trivial on its image.
+>
+> ### Proof
 > Define $\widehat\varphi(\chi)=\chi\circ\varphi$. This reverses arrows and is a homomorphism. A character lies in its kernel exactly when it is trivial on $\varphi(G)$, so
 >
 > $$

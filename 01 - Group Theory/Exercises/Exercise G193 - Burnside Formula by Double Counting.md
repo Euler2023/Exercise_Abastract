@@ -49,6 +49,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count fixed pairs once by group elements and once by points, then sum the stabilizer sizes orbit by orbit.
+>
+> ### Proof
 > **(a)** Let $r,r^2$ be the nontrivial rotations and let $s_i$ be the reflection fixing vertex $v_i$:
 >
 > | $g\backslash v$ | $v_1$ | $v_2$ | $v_3$ |

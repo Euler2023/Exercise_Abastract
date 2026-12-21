@@ -33,6 +33,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check whether one vector and its first iterate span the whole space under the polynomial action.
+>
+> ### Proof
 > Let $v=e_2=(0,1)^{\mathsf T}$. Then
 >
 > $$

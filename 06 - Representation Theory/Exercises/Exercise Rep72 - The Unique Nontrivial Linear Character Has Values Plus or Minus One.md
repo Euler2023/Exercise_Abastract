@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the order of the group of linear characters to constrain every character value.
+>
+> ### Proof
 > One-dimensional characters form a group under pointwise multiplication. Since this group has exactly two elements, its nonidentity element $\chi$ has order $2$. Thus $\chi(g)^2=1$ for every $g$, and hence $\chi(g)=\pm1$. $\square$
 
 ## Related Concepts

@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate level dilations into Dirichlet factors and compare their vanishing orders with the possible pole at one.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a), weight two.** Apart from the trivial pair, the Eisenstein basis theorem in weight two (Theorem 4.6.2, printed p.133/PDF p.147) gives the same pair blocks as in Exercise 5.9.6. Its annihilating-operator proof of existence and componentwise proof of block membership apply unchanged. Uniqueness uses primes in each unit residue class and division by $p$, so it also applies unchanged.

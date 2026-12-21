@@ -32,6 +32,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Round the two coordinates in the real quadratic field and test ideal membership by the parity of the constant coefficient.
+>
+> ### Proof
 > **(a)** Let $\alpha,\beta\in R$ with $\beta\ne0$, and write
 >
 > $$

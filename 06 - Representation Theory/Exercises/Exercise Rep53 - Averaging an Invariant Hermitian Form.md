@@ -31,6 +31,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Average the standard inner product over the three powers of the generator and inspect the resulting Gram matrix.
+>
+> ### Proof
 > Since
 >
 > $$

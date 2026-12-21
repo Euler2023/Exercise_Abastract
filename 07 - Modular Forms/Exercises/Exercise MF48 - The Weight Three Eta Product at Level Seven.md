@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the cusp types and genus at level seven before applying the weight-three dimension formula.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The prime-level calculation for $\Gamma_1(7)$ gives effective index $(7^2-1)/2=24$, no elliptic points, six cusps and genus $(7-5)(7-7)/24=0$. Also $-I\notin\Gamma_1(7)$.

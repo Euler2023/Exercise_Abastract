@@ -28,12 +28,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Move the first factor past the second by conjugation and interpret the resulting cycles as relabeled orbits.
+>
+> ### Proof
 > It is not an accident. For any permutations $p,q$,
-> 
+>
 > $$
 > p(qp)p^{-1}=pq.
 > $$
-> 
+>
 > Thus $pq$ and $qp$ are conjugate. Conjugating a permutation merely relabels every entry in its disjoint cycles, so conjugate permutations have the same cycle lengths. In Artin's particular example $qp=(135)$ and $pq=(234)$; both must therefore be $3$-cycles.
 
 ## Related Concepts

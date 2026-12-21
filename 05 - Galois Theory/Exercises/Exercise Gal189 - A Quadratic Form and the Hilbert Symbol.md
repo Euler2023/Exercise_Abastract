@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rewrite isotropy as a norm equation in a quadratic algebra and use the norm criterion for the Hilbert symbol.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The ambient hypotheses of the Hilbert-symbol section include $\operatorname{char}K\ne2$ and $a,b\in K^*$. By V (3.2)(iii), the left side says that $a$ is a norm from $K(\sqrt b)$.

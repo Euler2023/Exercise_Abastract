@@ -34,6 +34,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Turn the absence of a common zero into a finite sum of squares that is invertible everywhere.
+>
+> ### Proof
 > **(a)** Let $s=\sum_i f_i^2$. It is continuous and strictly positive on compact $X$, so $1/s$ is continuous. Therefore
 >
 > $$

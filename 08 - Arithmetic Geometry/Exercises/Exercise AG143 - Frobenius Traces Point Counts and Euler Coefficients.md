@@ -56,6 +56,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare power sums of the Frobenius eigenvalues with coefficients of the reciprocal Euler polynomial.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** Write $A=\rho_{E,\ell}(\operatorname{Frob}_p)$ at a good prime $p\ne\ell$. The Section 8.3 endomorphism identity for the $p^e$-power Frobenius, transported to prime-to-$p$ torsion by the reduction isomorphism, gives $A^e+p^eA^{-e}=t_{p^e}(E)I$. The two eigenvalues of $A$ have product $p$, so the two eigenvalues of the left side are both $\lambda_1^e+\lambda_2^e$. Thus $t_{p^e}=\lambda_1^e+\lambda_2^e=\operatorname{tr}(A^e)$; this also holds for $e=0$, since both sides are two. Expanding the product in the displayed identity cancels its two mixed terms and proves it even for repeated eigenvalues. Substituting $\lambda_1+\lambda_2=t_p$ and $\lambda_1\lambda_2=p$ gives the recurrence. For each fixed good $p$, choose any $\ell\ne p$; hence there is no remaining exclusion.

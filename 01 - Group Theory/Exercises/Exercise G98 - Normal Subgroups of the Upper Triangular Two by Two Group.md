@@ -28,24 +28,28 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test diagonal matrices by shear conjugation and realize the remaining conditions as kernels of multiplicative functions of the diagonal entries.
+>
+> ### Proof
 > **(i)** The diagonal matrices form a subgroup, but not a normal one. Conjugating a nonscalar diagonal matrix by a unipotent upper-triangular matrix produces a nonzero upper-right entry.
-> 
+>
 > **(ii)** The map
-> 
+>
 > $$
 > \delta:G\to\mathbb R^\times,\qquad
 > \begin{bmatrix}a&b\\0&d\end{bmatrix}\mapsto d
 > $$
-> 
+>
 > is surjective, and its kernel is the subset $d=1$. Hence this subset is normal and $G/S\cong\mathbb R^\times$.
-> 
+>
 > **(iii)** The map
-> 
+>
 > $$
 > \rho:G\to\mathbb R^\times,\qquad
 > \begin{bmatrix}a&b\\0&d\end{bmatrix}\mapsto a/d
 > $$
-> 
+>
 > is surjective, and its kernel is the subset $a=d$. Hence it is normal and again $G/S\cong\mathbb R^\times$.
 
 ## Related Concepts

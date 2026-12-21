@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend the prescribed assignment to a permutation and use the two unused targets to correct its parity.
+>
+> ### Proof
 > Let $(s_1,\ldots,s_{n-2})$ and $(t_1,\ldots,t_{n-2})$ be ordered tuples of distinct points. Extend the assignment $s_i\mapsto t_i$ to some $\pi\in S_n$. Exactly two source points and two target points remain unused. If $\pi$ is even, then $\pi\in A_n$ already works. If $\pi$ is odd, compose it on the left with the transposition of the two unused target points. This changes the parity but leaves every prescribed image $t_i$ unchanged. The resulting even permutation sends each $s_i$ to $t_i$, proving $(n-2)$-transitivity.
 
 ## Related Concepts

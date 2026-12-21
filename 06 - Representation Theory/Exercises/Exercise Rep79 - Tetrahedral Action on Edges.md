@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read the edge permutation character from the rotation axes and decompose it by character inner products.
+>
+> ### Proof
 > On the four classes of $T\cong A_4$, with sizes $1,3,4,4$, the fixed-edge counts are
 >
 > $$

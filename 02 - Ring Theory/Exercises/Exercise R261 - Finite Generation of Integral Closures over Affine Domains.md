@@ -34,55 +34,59 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
-> ### Step 1: Reduction to a polynomial ring via Noether normalization
-> 
+> ### Approach
+> Apply Noether normalization and transfer the finiteness problem to the integral closure of a polynomial subring.
+>
+> ### Proof
+> #### Step 1: Reduction to a polynomial ring via Noether normalization
+>
 > Let $R = k[x_1, \ldots, x_n]$ be an affine domain over $k$, with quotient field $K = k(x)$.
 > Let $L$ be a finite field extension of $K$, and let $I$ be the integral closure of $R$ in $L$.
-> 
+>
 > By Noether's Normalization Lemma (Lang, Chapter VIII, §2, Theorem 2.1):
 > There exist elements $y_1, \ldots, y_r \in R$, algebraically independent over $k$ (where $r = \operatorname{tr.deg}_k K$), such that $R$ is integral over the polynomial subring
 > $$
 > S = k[y_1, \ldots, y_r].
 > $$
 > Because $R$ is a finitely generated $k$-algebra and is integral over $S$, $R$ is a **finitely generated $S$-module**.
-> 
+>
 > Let $F = k(y_1, \ldots, y_r)$ be the fraction field of $S$.
 > Since $S \subset R \subset K$, the field extension $K/F$ is finite algebraic.
 > Since $L/K$ is a finite extension, $L/F$ is also a finite field extension.
-> 
+>
 > Furthermore:
 > - Every element of $R$ is integral over $S$.
 > - By transitivity of integral extensions, an element $\alpha \in L$ is integral over $R$ if and only if $\alpha$ is integral over $S$.
 > - Therefore, $I$ is precisely the **integral closure of $S$ in $L$**.
-> 
+>
 > Moreover, if we show that $I$ is a finitely generated $S$-module:
 > since $S \subset R$, any finite generating set of $I$ over $S$ also generates $I$ over $R$.
 > Thus, it suffices to prove that **$I$ is a finite $S$-module**, where $S = k[y_1, \ldots, y_r]$ is a polynomial ring over a field.
-> 
+>
 > Note that $S$ is a unique factorization domain, hence $S$ is **integrally closed** in its fraction field $F = k(y)$, and $S$ is a **Noetherian ring** by Hilbert's Basis Theorem.
-> 
-> ### Step 2: The case where $L/F$ is separable
-> 
+>
+> #### Step 2: The case where $L/F$ is separable
+>
 > Assume first that $L/F$ is a finite separable field extension, of degree $m = [L : F]$.
-> 
+>
 > 1. **Non-degenerate trace form**:
 >    Because $L/F$ is separable, the trace bilinear form
 >    $$
 >    B(u, v) = \operatorname{Tr}_{L/F}(uv)
 >    $$
 >    is non-degenerate.
-> 
+>
 > 2. **Integral basis of $L/F$**:
 >    Let $\{v_1, \ldots, v_m\}$ be any $F$-basis of $L$.
 >    Each $v_i$ satisfies a monic polynomial equation with coefficients in $F$.
 >    By clearing denominators (multiplying by a suitable nonzero element $d_i \in S$), we may assume without loss of generality that each $v_i \in I$ (i.e. each $v_i$ is integral over $S$).
-> 
+>
 > 3. **Trace dual basis**:
 >    Since the trace form is non-degenerate, there exists a unique dual basis $\{v_1^*, \ldots, v_m^*\}$ of $L$ over $F$ satisfying:
 >    $$
 >    \operatorname{Tr}_{L/F}(v_i v_j^*) = \delta_{ij} \quad (1 \le i, j \le m).
 >    $$
-> 
+>
 > 4. **Containment in the dual module**:
 >    Let $\alpha \in I$.
 >    Since $\{v_j^*\}$ is an $F$-basis of $L$, we can express $\alpha$ as
@@ -103,13 +107,13 @@ created: 2026-09-15
 >    $$
 >    I \subset S v_1^* + S v_2^* + \cdots + S v_m^*.
 >    $$
-> 
+>
 > 5. **Noetherian submodule finiteness**:
 >    The $S$-module $M = \sum_{j=1}^m S v_j^*$ is finitely generated.
 >    Since $S$ is a Noetherian ring, every submodule of a finitely generated $S$-module is finitely generated.
 >    Since $I$ is an $S$-submodule of $M$, $I$ is a **finitely generated $S$-module**.
-> 
-> ### Step 3: The general inseparable case
+>
+> #### Step 3: The general inseparable case
 >
 > Suppose $\operatorname{char}k=p>0$. Choose finitely many elements $\alpha_1,\ldots,\alpha_s$ with $L=F(\alpha_1,\ldots,\alpha_s)$. For an algebraic element in characteristic $p$, its irreducible polynomial has the form $h(T^{p^a})$ with $h$ separable. Thus some $p$-power of each $\alpha_i$ is separable over $F$. Choose one common $q=p^e$ such that every $\alpha_i^q$ is separable over $F$.
 >

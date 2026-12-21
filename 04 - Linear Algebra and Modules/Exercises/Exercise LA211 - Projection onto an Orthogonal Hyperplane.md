@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Remove the component parallel to the normal vector and verify that the remainder lies in the hyperplane.
+>
+> ### Proof
 > For $x\in V$, set
 >
 > $$

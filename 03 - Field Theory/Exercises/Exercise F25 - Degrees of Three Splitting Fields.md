@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Generate each splitting field from its roots and count the necessary successive adjunctions.
+>
+> ### Proof
 > (a) With $\alpha=\sqrt[3]2$ and $\omega=e^{2\pi i/3}$, the splitting field is $\mathbb Q(\alpha,\omega)$. Eisenstein gives degree $3$ for $\alpha$, and the real field $\mathbb Q(\alpha)$ does not contain $\omega$, so the degree is $6$.
 >
 > (b) $x^4-1$ has roots $\pm1,\pm i$; its splitting field is $\mathbb Q(i)$, of degree $2$.

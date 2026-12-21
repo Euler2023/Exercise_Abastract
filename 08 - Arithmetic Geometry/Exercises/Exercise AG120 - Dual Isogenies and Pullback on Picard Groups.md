@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the pullback as a difference of translated kernel sums and evaluate the resulting elliptic divisor class.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > We work in the characteristic-zero setting of this chapter. The identification $E\simeq\operatorname{Pic}^0(E)$ sends $P$ to $[(P)-(0_E)]$; on a degree-zero divisor its inverse is the group sum of the points with their multiplicities. The analogous statement holds for $E'$. These are the elliptic Abel–Jacobi identifications.

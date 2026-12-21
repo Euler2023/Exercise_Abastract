@@ -36,13 +36,19 @@ created: 2025-01-19
 > Suppose $e$ and $e'$ are both identity elements in $G$.
 >
 > By definition of $e'$ being an identity:
-> $$e \cdot e' = e$$
+> $$
+> e \cdot e' = e
+> $$
 >
 > By definition of $e$ being an identity:
-> $$e \cdot e' = e'$$
+> $$
+> e \cdot e' = e'
+> $$
 >
 > Therefore:
-> $$e = e \cdot e' = e'$$
+> $$
+> e = e \cdot e' = e'
+> $$
 >
 > Hence the identity element is unique. $\square$
 

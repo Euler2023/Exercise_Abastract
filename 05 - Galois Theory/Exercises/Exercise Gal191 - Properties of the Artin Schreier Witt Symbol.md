@@ -46,6 +46,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transfer the symbol identities to identities for the corresponding Witt characters and the reciprocity map.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Throughout take $L/K$ to be the maximal abelian extension of exponent dividing $p^n$, as required by the correction in Exercise 4.

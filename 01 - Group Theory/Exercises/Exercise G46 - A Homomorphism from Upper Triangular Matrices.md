@@ -28,18 +28,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the map through the first diagonal entry and compute the kernel and image of squaring on nonzero real numbers.
+>
+> ### Proof
 > If $A,A'$ have upper-left entries $a,a'$, then $AA'$ has upper-left entry $aa'$. Hence
-> 
+>
 > $$
 > \varphi(AA')=(aa')^2=a^2(a')^2=\varphi(A)\varphi(A').
 > $$
-> 
+>
 > The kernel consists of matrices with $a^2=1$:
-> 
+>
 > $$
 > \ker\varphi=\left\{\begin{bmatrix}\varepsilon&b\\0&d\end{bmatrix}:\varepsilon=\pm1,\ b\in\mathbb R,\ d\ne0\right\}.
 > $$
-> 
+>
 > The image is exactly $\mathbb R_{>0}$, since every positive $r$ is $(\sqrt r)^2$.
 
 ## Related Concepts

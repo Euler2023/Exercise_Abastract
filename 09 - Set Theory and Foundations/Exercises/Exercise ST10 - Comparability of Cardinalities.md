@@ -35,6 +35,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply Zorn's lemma to partial injections and extend a maximal one if both sets have unused elements.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Let $\mathcal S$ be the set of pairs $(C,f)$ with $C\subseteq A$ and $f:C\to B$ injective. Order it by $(C,f)\le(D,g)$ if $C\subseteq D$ and $g|_C=f$. It is nonempty because the empty map is allowed.

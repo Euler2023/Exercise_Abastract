@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate the Hermitian and unitary identities into scalar conditions on a unitary diagonalization.
+>
+> ### Proof
 > Since $A$ is normal, $A=UDU^*$ for a unitary $U$ and diagonal $D=\operatorname{diag}(\lambda_i)$.
 >
 > We have

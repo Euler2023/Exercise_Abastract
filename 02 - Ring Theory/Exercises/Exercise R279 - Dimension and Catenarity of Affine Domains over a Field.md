@@ -40,7 +40,7 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
-> ### Approach and proof inputs
+> ### Approach
 > We use universal catenarity of the base field and the dimension formula for finite-type inclusions of domains. Their exact hypotheses and external sources are stated in [[02 - Ring Theory/Concepts/Krull Dimension and Catenarity#External dimension-theory inputs|External dimension-theory inputs]]: [Stacks, Tag 00NM](https://stacks.math.columbia.edu/tag/00NM) and [Tag 02IJ](https://stacks.math.columbia.edu/tag/02IJ). These inputs are not proved in this note.
 >
 > ### Proof

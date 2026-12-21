@@ -33,6 +33,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the kernel of the induced quotient map using elements killed by $f$ and apply the index formula for nested subgroups.
+>
+> ### Proof
 > Define
 >
 > $$

@@ -45,8 +45,12 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
-> ### Part (a): Characterization of Logarithmic Derivatives via $(D + x)$
-> 
+> ### Approach
+> Conjugate the derivation by multiplication and compare the kernels of successive powers.
+>
+> ### Proof
+> #### Part (a): Characterization of Logarithmic Derivatives via $(D + x)$
+>
 > 1. **The operator identity**:
 >    Let $y \in K^\times$, and let $x = \frac{Dy}{y}$.
 >    For any element $f \in K$, applying the derivation $D$ to the product $yf$:
@@ -61,7 +65,7 @@ created: 2026-09-15
 >    $$
 >    D + x = y^{-1} \circ D \circ y.
 >    $$
-> 
+>
 > 2. **Powers of the operator**:
 >    Composing this operator $k$ times:
 >    $$
@@ -71,14 +75,14 @@ created: 2026-09-15
 >    $$
 >    (D + x)^k(1) = y^{-1} D^k(y \cdot 1) = y^{-1} D^k(y).
 >    $$
-> 
+>
 > 3. **Equivalence of kernel conditions**:
 >    Since $y \neq 0$, the scalar factor $y^{-1} \in K^\times$ is invertible.
 >    Therefore, for any integer $k \ge 0$:
 >    $$
 >    (D + x)^k(1) = 0 \iff y^{-1} D^k(y) = 0 \iff D^k(y) = 0 \iff y \in \operatorname{Ker} D^k = P_k.
 >    $$
-> 
+>
 >    Setting $k = n$ and $k = n - 1$:
 >    $$
 >    \begin{aligned}
@@ -87,7 +91,7 @@ created: 2026-09-15
 >    \end{aligned}
 >    $$
 >    Thus, $y \in P_n \setminus P_{n-1}$ if and only if $(D + x)^n(1) = 0$ and $(D + x)^{n-1}(1) \neq 0$.
-> 
+>
 > 4. **Converse: construct the required element**:
 >    Conversely, start only with $T^n(1)=0$ and $T^{n-1}(1)\ne0$, where $T=D+x$. Put $z=T^{n-1}(1)\ne0$. Then $Tz=0$, hence $Dz+xz=0$. Therefore, for $y=z^{-1}$,
 >    $$
@@ -96,29 +100,29 @@ created: 2026-09-15
 >    The already proved identity $T^j(1)=y^{-1}D^j(y)$ now gives $D^n(y)=0$ and $D^{n-1}(y)\ne0$. Thus $y\in P_n\setminus P_{n-1}$, including the case $n=1$, where $P_0=\ker D^0=\{0\}$. This proves the missing direction without assuming the existence of $y$ in advance.
 >
 > ---
-> 
-> ### Part (b): Descent of Logarithmic Derivatives from $K$ to $F$
-> 
+>
+> #### Part (b): Descent of Logarithmic Derivatives from $K$ to $F$
+>
 > Let $F$ be a subfield of $K$ such that $D(F) \subset F$.
 > Let $x \in F$.
-> 
+>
 > 1. **Trivial direction**:
 >    If $x$ is a logarithmic derivative in $F$, then there exists $u \in F^\times \subset K^\times$ such that $x = Du/u$.
 >    Then $x$ is immediately a logarithmic derivative in $K$.
-> 
+>
 > 2. **Nontrivial direction**:
 >    Conversely, assume $x \in F$ and $x$ is a logarithmic derivative in $K$:
 >    there exists $y \in K^\times$ such that $x = Dy/y$.
->    
+>
 >    By the hypothesis $K = \bigcup_{n \ge 1} P_n$, the element $y$ belongs to some $P_n$.
 >    Let $n \ge 1$ be the **minimal** integer such that $y \in P_n$.
 >    Then $y \in P_n$ but $y \notin P_{n-1}$ (where $P_0 = \{0\}$).
->    
+>
 >    By Part (a), we have:
 >    $$
 >    (D + x)^n(1) = 0 \quad \text{and} \quad (D + x)^{n-1}(1) \neq 0.
 >    $$
-> 
+>
 > 3. **Location of the element in $F$**:
 >    Consider the element
 >    $$
@@ -132,7 +136,7 @@ created: 2026-09-15
 >      z = (D + x)^{n-1}(1) \in F.
 >      $$
 >    - By Part (a), $z \neq 0$, so $z \in F^\times$.
-> 
+>
 > 4. **Extracting the logarithmic derivative**:
 >    Now apply $(D + x)$ to $z$:
 >    $$

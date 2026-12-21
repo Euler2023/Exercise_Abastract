@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Follow the remainders in division by three and compare the resulting repeating blocks under negation.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The denominator $3$ is prime to $5$, so both numbers are in $\mathbb Z_5$ and have no negative-power digits. We list digits from the constant term toward higher powers.
@@ -70,10 +74,15 @@ created: 2026-10-20
 - [[08 - Arithmetic Geometry/Concepts/p-adic Numbers|p-adic Numbers]]
 - [[02 - Ring Theory/Concepts/Quotient Rings|Quotient Rings]]
 
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R370 - Rational p-adic Numbers and Eventually Periodic Digits|R370]] — The rational-periodicity criterion explains the repeating tails of both expansions.
+- [[02 - Ring Theory/Exercises/Exercise R374 - Arithmetic with p-adic Digits|R374]] — The four digit algorithms track carries in the arithmetic of the two expansions.
+
 ## Notes
 
 - **Source verification:** The entire numbered exercise was visually checked at [S4, Ch. II, §1, Exercise 4, printed p. 106, PDF p. 125]. The §2 body heading below the sixth exercise confirms the end of this group. No source figure is required.
 - **Source fidelity:** The original page clearly prints $2/3$ and $-2/3$. The text extraction drops the numerators and can misleadingly suggest $3$ and $-3$; the statement above follows the rendered original. This is an extraction issue, not an error in the source.
 - **Proof inputs:** Canonical digit representatives and the inverse-limit ring construction are from [S4, Ch. II, §1, Proposition (1.2), printed pp. 100–101 / PDF pp. 119–120; Proposition (1.3) and ring discussion, printed pp. 103–104 / PDF pp. 122–123]. The explicit tails, repeating blocks and geometric checks are independent calculations.
-- **Related exercises:** [[02 - Ring Theory/Exercises/Exercise R370 - Rational p-adic Numbers and Eventually Periodic Digits|R370]] proves the general rational-periodicity criterion; [[02 - Ring Theory/Exercises/Exercise R374 - Arithmetic with p-adic Digits|R374]] gives all four digit algorithms, including the necessary carries.
+
 - **Routing:** Ring Theory is primary because modular digits and an inverse geometric series compute the two elements.

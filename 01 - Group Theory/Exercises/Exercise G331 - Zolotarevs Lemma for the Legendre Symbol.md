@@ -34,6 +34,10 @@ The prime $p$ is odd, as in the source's Legendre-symbol discussion.
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the sign of multiplication by a generator with its quadratic character and extend to all powers.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Since $a$ is invertible modulo $p$, distinct $\nu$ have distinct $r_\nu$, so these representatives form the stated permutation. Identify $1,\ldots,p-1$ with the nonzero residue classes. Under this identification, $\pi$ is the multiplication permutation

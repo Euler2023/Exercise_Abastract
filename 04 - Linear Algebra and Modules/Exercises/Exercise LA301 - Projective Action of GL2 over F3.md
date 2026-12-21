@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the projective lines and determine the permutation image by identifying the kernel on those lines.
+>
+> ### Proof
 > The four lines are
 >
 > $$

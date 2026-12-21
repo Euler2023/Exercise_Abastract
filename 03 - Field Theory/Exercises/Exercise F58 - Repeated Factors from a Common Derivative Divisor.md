@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the product rule modulo the common irreducible divisor to detect its second occurrence.
+>
+> ### Proof
 > Since $g\mid f$, write $f=gq$. Differentiating gives
 >
 > $$

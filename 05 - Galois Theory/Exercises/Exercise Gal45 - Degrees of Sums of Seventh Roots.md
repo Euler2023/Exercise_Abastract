@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify which units modulo seven permute the chosen exponents, then take the subgroup index.
+>
+> ### Proof
 > Distinct subset sums of fewer than seven powers are equal only when their coefficient vectors differ by a multiple of $1+x+\cdots+x^6$, which is impossible here. Thus the degree is the orbit size of the exponent subset.
 >
 > The sets $\{1,5\}$ and $\{3,4\}$ have trivial stabilizer in $(\mathbb Z/7)^\times$, so (a) and (b) have degree $6$. The set $\{3,5,6\}$ is the coset of quadratic nonresidues and is stabilized by the three quadratic residues, so (c) has degree $6/3=2$.

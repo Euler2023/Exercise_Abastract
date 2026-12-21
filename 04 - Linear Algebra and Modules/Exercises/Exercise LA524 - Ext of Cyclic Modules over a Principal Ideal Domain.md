@@ -36,6 +36,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Resolve the cyclic source by multiplication by its defining element and simplify the resulting cokernel.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **(a), corrected range.** Since $R$ is a domain, multiplication by $a\ne0$ is injective. Thus

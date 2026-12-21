@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Precompose the desired identity by the original isogeny and use its surjectivity.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Let $n=\deg\varphi$. The defining dual identity is $\psi\varphi=[n]_E$. Since isogenies are homomorphisms, $\varphi[n]_E=[n]_{E'}\varphi$. Therefore

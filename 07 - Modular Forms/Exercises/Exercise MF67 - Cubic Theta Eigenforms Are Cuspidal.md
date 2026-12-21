@@ -47,6 +47,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the cubic theta eigenvalues at split and inert primes with those of a possible Eisenstein constituent.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Set $L=3N^2$ and write $\eta(n)=(n/3)$ on $(\mathbb Z/L\mathbb Z)^*$. The given triviality of $\chi$ on rational primes outside $N$ implies $\chi(n)=1$ for every rational integer coprime to $N$, by ordinary prime factorization and multiplicativity. Thus $\psi=\eta$ on units modulo $L$.

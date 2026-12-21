@@ -26,6 +26,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the modulus into prime powers and compute the corresponding groups of invertible exponents.
+>
+> ### Proof
 > The groups are the unit groups modulo the respective exponents:
 > $$
 > \begin{aligned}

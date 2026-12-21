@@ -66,6 +66,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read compatible residues as successive digits and use prime-power decompositions to compare the inverse systems.
+>
+> ### Proof
 > **(a) The inverse system and its projections.** For $n\ge m$, reduction modulo $p^m$ gives a surjective ring homomorphism
 >
 > $$

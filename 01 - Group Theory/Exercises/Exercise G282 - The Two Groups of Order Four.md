@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Exclude the cyclic case first, then use two distinct involutions to identify the multiplication law in the remaining group.
+>
+> ### Proof
 > Let $G$ have order $4$. If some $a\in G$ has order $4$, then $G=\langle a\rangle\cong C_4$.
 >
 > Otherwise every nonidentity element has order $2$. Choose distinct nonidentity elements $a,b$. Then $ab$ is neither $e$, $a$, nor $b$, so

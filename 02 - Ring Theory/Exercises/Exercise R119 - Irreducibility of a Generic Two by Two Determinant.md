@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Treat the determinant as a linear polynomial in one entry and check primitivity over the ring of remaining entries.
+>
+> ### Proof
 > Put
 >
 > $$

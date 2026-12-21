@@ -52,6 +52,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract rational factors where available and certify the remaining factors with suitable prime reductions or coefficient comparisons.
+>
+> ### Proof
 > The irreducible factorizations are as follows.
 >
 > **(a)** The polynomial is irreducible. Modulo $2$ it becomes $x^2+x+1$, which has no root in $\mathbb F_2$.

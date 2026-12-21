@@ -16,7 +16,9 @@ created: 2026-01-19
 
 > [!question] Problem
 > The modular discriminant is defined as:
-> $$\Delta(\tau) = q \prod_{n=1}^{\infty}(1-q^n)^{24}$$
+> $$
+> \Delta(\tau) = q \prod_{n=1}^{\infty}(1-q^n)^{24}
+> $$
 > where $q = e^{2\pi i \tau}$.
 >
 > **(a)** Using the identity $\Delta = \frac{E_4^3 - E_6^2}{1728}$, verify that $\Delta$ has weight 12.
@@ -39,6 +41,10 @@ created: 2026-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the weights of the two Eisenstein monomials. Use the product for $\Delta/q$ through degree $5$ to obtain the coefficients needed in both numerical parts.
+>
+> ### Proof
 > **(a)** Weight calculation:
 > - $E_4$ has weight 4, so $E_4^3$ has weight $3 \times 4 = 12$
 > - $E_6$ has weight 6, so $E_6^2$ has weight $2 \times 6 = 12$
@@ -61,18 +67,25 @@ created: 2026-01-19
 > $= 1 - 1008q + (254016 - 33264)q^2 + \cdots$
 > $= 1 - 1008q + 220752q^2 + \cdots$
 >
-> $E_4^3 - E_6^2 = 1728q + (179280 - 220752 + \text{correction})q^2 + \cdots$
->
-> After careful computation:
-> $$\Delta = q - 24q^2 + 252q^3 - 1472q^4 + \cdots$$
+> Hence the first two coefficients after division by $1728$ are $1$ and $(179280-220752)/1728=-24$. For the remaining terms expand the defining product. Each multiplication by $(1-q^r)^{24}$ replaces coefficient $c_j$ by $\sum_{i=0}^{\lfloor j/r\rfloor}(-1)^i\binom{24}{i}c_{j-ir}$. The rows below give coefficients of degrees $0$ through $5$ before multiplying by the leading $q$.
+> $$
+> \begin{array}{c|rrrrrr}
+> r&0&1&2&3&4&5\\\hline
+> 1&1&-24&276&-2024&10626&-42504\\
+> 2&1&-24&252&-1448&4278&-552\\
+> 3&1&-24&252&-1472&4854&-6600\\
+> 4&1&-24&252&-1472&4830&-6024\\
+> 5&1&-24&252&-1472&4830&-6048
+> \end{array}
+> $$
 >
 > So: $\tau(1) = 1$, $\tau(2) = -24$, $\tau(3) = 252$, $\tau(4) = -1472$
 >
 > **(c)** Verifying multiplicativity:
 > - $\tau(2) \cdot \tau(3) = (-24)(252) = -6048$
-> - From tables or computation: $\tau(6) = -6048$ ✓
+> - From the final row at degree $5$: $\tau(6) = -6048$ ✓
 >
-> This confirms $\tau(mn) = \tau(m)\tau(n)$ when $\gcd(m,n) = 1$.
+> Thus $\tau(6)=\tau(2)\tau(3)$.
 
 ## Related Concepts
 
@@ -80,3 +93,7 @@ created: 2026-01-19
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 - [[07 - Modular Forms/Concepts/Cusp Forms|Cusp Forms]]
 - [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
+
+## Notes
+
+- Part (c) verifies a single coprime pair. General multiplicativity requires a further argument, for example Hecke eigenform theory.

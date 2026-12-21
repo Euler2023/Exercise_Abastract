@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Integrate the absolute values of the exponential terms and test the resulting shifted power sum for convergence.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $\sigma=\operatorname{Re}s>1$. At a fixed positive $t$, using $|t^{s-1}|=t^{\sigma-1}$ gives

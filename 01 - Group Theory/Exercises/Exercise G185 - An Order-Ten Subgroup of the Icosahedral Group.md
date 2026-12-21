@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the stabilizer of an unoriented fivefold axis and inspect the rotations that reverse its direction.
+>
+> ### Proof
 > Choose an axis through a pair $\{v,-v\}$ of opposite vertices of the icosahedron. Rotations about this axis form a cyclic subgroup $C_5$. There are also five half-turns about axes perpendicular to it that preserve the unordered pair and conjugate a generator $r$ of $C_5$ to $r^{-1}$.
 >
 > Thus the setwise stabilizer has presentation

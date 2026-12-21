@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine which automorphisms of the normal cyclic subgroup can be induced by an involution and treat $p=2$ separately.
+>
+> ### Proof
 > For odd $p$, the Sylow $p$-subgroup $P=\langle r\rangle$ is unique. By Cauchy's theorem choose an involution $s$. Conjugation by $s$ is an automorphism of $P$ of order dividing $2$. The only possibilities compatible with $s^2=1$ are $r\mapsto r$ and $r\mapsto r^{-1}$: in the first case $G\cong C_p\times C_2\cong C_{2p}$; in the second $G\cong D_p$. For $p=2$, the groups $C_4$ and $C_2^2=D_2$ give the same conclusion. $\square$
 
 ## Related Concepts

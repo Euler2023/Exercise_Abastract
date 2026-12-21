@@ -28,6 +28,9 @@ created: 2026-01-19
 >
 > **(e)** Compute $\#E(\mathbb{F}_5)$ by listing all points.
 
+> [!warning] Statement clarification
+> The value $4$ in part (d) is the discriminant of the cubic polynomial. The discriminant of the Weierstrass model is $16\cdot4=64$.
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -45,7 +48,10 @@ created: 2026-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the involution $y\mapsto-y$ for the points of order two. Then inspect the singular fiber and count square roots in the good fiber at $5$.
 >
+> ### Proof
 > **(a)**
 > - $P = (0, 0)$: $0^2 = 0^3 - 0 = 0$ ✓
 > - $Q = (1, 0)$: $0^2 = 1^3 - 1 = 0$ ✓
@@ -58,16 +64,16 @@ created: 2026-01-19
 > Since $P$ and $Q$ have $y = 0$, we have $2P = 2Q = \mathcal{O}$.
 >
 > **(c)** 2-torsion points have $y = 0$, so we solve:
-> $$x^3 - x = x(x-1)(x+1) = 0$$
+> $$
+> x^3 - x = x(x-1)(x+1) = 0
+> $$
 > Solutions: $x = 0, 1, -1$.
 >
 > 2-torsion points: $\{(0, 0), (1, 0), (-1, 0)\}$
 >
 > Together with $\mathcal{O}$, these form $E[2] \cong (\mathbb{Z}/2\mathbb{Z})^2$.
 >
-> **(d)** Discriminant $\Delta = 4 = 2^2$.
-> - At $p = 2$: $p | \Delta$, so **bad reduction** (actually additive since this is the CM curve with $j = 1728$)
-> - At $p = 3$: $p \nmid \Delta$, so **good reduction**
+> **(d)** The model has discriminant $-16(4(-1)^3)=64$, a unit at $3$, so the reduction at $3$ is good. At $2$ the valuation is $6<12$, so the model is minimal by the discriminant change-of-variables law. Modulo $2$ the singularity is $(1,0)$. Setting $u=x-1$ gives $y^2=u^2+u^3$ with repeated tangent $(y-u)^2=0$. The cusp gives additive reduction by the reduction criterion for minimal Weierstrass models.
 >
 > **(e)** Over $\mathbb{F}_5$: check each $x$ value.
 >
@@ -90,3 +96,11 @@ created: 2026-01-19
 - [[08 - Arithmetic Geometry/Concepts/Elliptic Curves Arithmetic|Elliptic Curves Arithmetic]]
 - [[08 - Arithmetic Geometry/Concepts/Reduction mod p|Reduction mod p]]
 - [[08 - Arithmetic Geometry/Concepts/Mordell-Weil Theorem|Mordell-Weil Theorem]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG9 - BSD Conjecture Verification|AG9]] — The count over $\mathbb F_5$ determines the sign of the Frobenius trace in the CM example.
+
+## Notes
+
+- The finite-field count includes the point at infinity. Each nonzero square contributes two ordinates, while zero contributes one.

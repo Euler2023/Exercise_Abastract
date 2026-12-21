@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check discreteness of the proposed subgroup in the idele topology before identifying a valid density statement.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Source issue.** The printed $D\subseteq N_{L/K}L^\times$ places $D$ inside the principal idèle subgroup $K^\times$, forcing $K^\times D=K^\times$. This subgroup is discrete and closed in $I_K$, not dense, so the hypotheses cannot hold simultaneously. The intended version with nonvacuous hypotheses should be $D\subseteq N_{L/K}I_L$.

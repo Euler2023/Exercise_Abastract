@@ -34,6 +34,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use an orthogonal basis to compute which ordered Clifford monomials occur as supercommutators.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Here “generated” is understood as real linear span. Set $n=2m$. First suppose $n>0$. A nondegenerate real symmetric form has an orthogonal basis with $g(e_j,e_j)=c_j\in\{1,-1\}$. One can construct it inductively: some $v$ has $g(v,v)\ne0$, since otherwise polarization would give $g=0$; split off $\mathbb Rv$, whose orthogonal complement is again nondegenerate, and rescale each resulting vector.

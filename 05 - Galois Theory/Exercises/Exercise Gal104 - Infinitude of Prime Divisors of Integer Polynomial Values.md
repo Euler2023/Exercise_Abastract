@@ -36,6 +36,10 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose the input so that a normalized polynomial value avoids every prime on a proposed finite list.
+>
+> ### Proof
 >
 > Let $f(X) = c_d X^d + \dots + c_1 X + c_0 \in \mathbb Z[X]$ be a non-constant polynomial of degree $d \ge 1$ with integer coefficients.
 > Let
@@ -44,7 +48,7 @@ created: 2026-09-12
 > $$
 > We seek to prove that $\mathcal P$ is an infinite set.
 >
-> ### Case 1: $c_0 = 0$
+> #### Case 1: $c_0 = 0$
 >
 > If $c_0 = 0$, then $X$ divides $f(X)$, so $f(X) = X^r g(X)$ for some $r \ge 1$ and $g(X) \in \mathbb Z[X]$ with $g(0) \neq 0$.
 > For any prime number $p$, evaluate $f$ at $a = p \in \mathbb Z^+$:
@@ -56,7 +60,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Case 2: $c_0 = c \neq 0$
+> #### Case 2: $c_0 = c \neq 0$
 >
 > Suppose, for contradiction, that $\mathcal P = \{p_1, p_2, \dots, p_k\}$ is finite.
 > Define the non-zero integer

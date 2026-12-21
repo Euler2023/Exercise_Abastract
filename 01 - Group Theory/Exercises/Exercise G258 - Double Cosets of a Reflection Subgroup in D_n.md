@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce to rotation representatives and pair each exponent with its negative, treating self-inverse rotations separately.
+>
+> ### Proof
 > Every double coset has a representative $x^i$, and
 >
 > $$

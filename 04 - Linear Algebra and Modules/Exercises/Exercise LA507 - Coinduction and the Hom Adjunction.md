@@ -48,6 +48,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate equivariant maps at the identity and reconstruct their function values using the action of the group.
+>
+> ### Proof
 > **Proof scope:** Independent proof of the natural adjunction
 >
 > Write $\operatorname{Coind}_S^G B=M_G^S(B)$ with the function convention in the info callout. If $\varphi:A\to B$ is $S$-linear, define

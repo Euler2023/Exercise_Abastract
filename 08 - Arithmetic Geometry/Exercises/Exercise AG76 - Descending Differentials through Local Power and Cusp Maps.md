@@ -41,6 +41,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand in a local parameter and use invariance to select precisely the terms that descend.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** For $q=z^h$, direct pullback gives

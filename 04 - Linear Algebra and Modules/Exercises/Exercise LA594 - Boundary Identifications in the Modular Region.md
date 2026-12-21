@@ -45,6 +45,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Exploit equality in the fundamental-region height bounds to restrict the lower row and determine the boundary transformations.
+>
+> ### Proof
 > **Proof scope:** An independent completion of the source proof sketch, using only the determinant and the imaginary-part formula.
 >
 > Write $\tau_1=x+iy$ and $\tau_2=x_2+iy_2$. Membership in $\mathcal D$ gives

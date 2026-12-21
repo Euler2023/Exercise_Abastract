@@ -34,6 +34,10 @@ created: 2026-10-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand one using the ideal and its inverse and lift the finitely many required generator images.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Write $A=\mathfrak o$ and $K=\operatorname{Frac}(A)$. By the source definition, a fractional ideal $\mathfrak a$ is nonzero. The ideal-group theorem for a Dedekind domain gives

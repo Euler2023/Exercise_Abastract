@@ -37,6 +37,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate the two square formations into a Pell equation and select the powers with integral formation sizes.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of all positive Pell solutions
 >
 > **1. Model the formations.** Let $x\ge1$ be the side length of each of the thirteen original square formations, and $y\ge1$ the side length after Harold joins. Then
@@ -122,6 +126,10 @@ created: 2026-10-20
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Number Fields and Rings of Integers]]
 - [[02 - Ring Theory/Concepts/Orders and Conductors|Orders and Conductors]]
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R350 - Fundamental Units from Pell Equations|R350]] — Use the least unit greater than one to generate all positive units by division by its powers.
 
 ## Notes
 

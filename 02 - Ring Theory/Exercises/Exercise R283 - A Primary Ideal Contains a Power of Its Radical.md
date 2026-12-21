@@ -31,6 +31,10 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use finite generation of the radical to turn individual nilpotence exponents modulo the ideal into a uniform exponent.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Because $\mathfrak q$ is $\mathfrak p$-primary,
@@ -48,7 +52,10 @@ created: 2026-09-22
 
 - [[02 - Ring Theory/Concepts/Primary Ideals and Primary Decomposition|Primary Ideals and Primary Decomposition]]
 - [[04 - Linear Algebra and Modules/Concepts/Noetherian Modules|Noetherian Modules]]
-- [[02 - Ring Theory/Exercises/Exercise R282 - A Uniform Power in the Primary Ideal Product Criterion|Exercise R282]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R282 - A Uniform Power in the Primary Ideal Product Criterion|R282]] — Compare the uniform product exponent with the exponent needed for the whole radical.
 
 ## Notes
 

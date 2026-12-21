@@ -38,14 +38,18 @@ created: 2026-09-26
 > The off-diagonal units span all off-diagonal entries. The adjacent diagonal differences span the trace-zero diagonal matrices.
 
 > [!hint]- Hint 2
-> For $t=\operatorname{diag}(t_1,\ldots,t_n)$, calculate $tE_{ij}t^{-1}=(t_i/t_j)E_{ij}$. Choose one $t\in T$ whose off-diagonal eigenvalues are pairwise distinct and different from $1$.
+> For $t=\operatorname{diag}(t_1,\ldots,t_n)$, calculate $tE_{ij}t^{-1}=(t_i/t_j)E_{ij}$. The diagonal subspace is fixed pointwise. Look for elements of $G$ that can move a nonzero trace-zero diagonal matrix out of that subspace.
 
 > [!hint]- Hint 3
-> From $V$ stable under $I+sE_{ij}$ for all $s\in F$, differentiate the conjugation polynomial at $s=0$ to get $[E_{ij},V]\subseteq V$. Isolate a matrix unit using the diagonal action, then move it to all other positions by determinant-one signed permutations.
+> For $Y\in V$, inspect both the linear and the quadratic coefficient of $(I+sE_{ij})Y(I-sE_{ij})$. Which entry of $Y$ survives in $E_{ij}YE_{ij}$? Move one resulting matrix unit to all other off-diagonal positions by determinant-one signed permutations.
 
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract a matrix unit from elementary conjugations and use signed permutations and bracket stability to generate a full trace-zero basis.
+>
+> ### Proof
 > **Proof scope:** Independently derived proof
 >
 > Assume $n\ge2$. The case $n=1$ is addressed in Notes.
@@ -68,19 +72,32 @@ created: 2026-09-26
 >
 > Thus the off-diagonal $E_{ij}$ are weight vectors for the extended $GL_n$ action, and also for its restriction to $T=A\cap G$. The original $E_{ii}$ do not belong to $\mathfrak g$.
 >
-> **(c): invariant subspaces are Lie ideals.** Let $0\ne V\subseteq\mathfrak g$ be stable under conjugation by $G$. For $i\ne j$, $E_{ij}^2=0$, so $u_{ij}(s)=\exp(sE_{ij})=I+sE_{ij}\in G$ and $u_{ij}(s)^{-1}=I-sE_{ij}$. For $Y\in V$,
+> **(c) Recovering the bracket from conjugation.** Let $0\ne V\subseteq\mathfrak g$ be stable under conjugation by $G$. For $i\ne j$, $E_{ij}^2=0$, so $u_{ij}(s)=\exp(sE_{ij})=I+sE_{ij}$ and $u_{ij}(s)^{-1}=I-sE_{ij}$. Both matrices are triangular with diagonal entries $1$, hence belong to $G$. For $Y\in V$,
 >
 > $$
-> u_{ij}(s)Yu_{ij}(s)^{-1}
+> P(s)=u_{ij}(s)Yu_{ij}(s)^{-1}
 > =Y+s[E_{ij},Y]-s^2E_{ij}YE_{ij}\in V
 > \qquad(s\in F).
 > $$
 >
-> Passing to the quotient $\mathfrak g/V$, this polynomial vanishes for every $s$ in the infinite field $F$, so each coefficient vanishes. In particular $[E_{ij},Y]\in V$. This is exactly the derivative identity in the source hint for $X=E_{ij}$. More generally, $\exp(tX)=I+tX+O(t^2)$ and its formal inverse is $I-tX+O(t^2)$, so the coefficient of $t$ in $\exp(tX)Y\exp(-tX)$ is $[X,Y]$ for any $X$.
+> Since $2$ is invertible in $F$, both coefficients can be recovered inside $V$.
 >
-> **Isolate a matrix unit.** The subspace $V$ is stable under the determinant-one diagonal group $T$. Because $F$ contains $\mathbb Q$, one can choose $t=\operatorname{diag}(2^{b_1},\ldots,2^{b_n})\in T$ with integers $b_1,\ldots,b_n$ such that all differences $b_i-b_j$ for $i\ne j$ are distinct and nonzero. For example, set $b_i=2^{i-1}$ for $i<n$ and $b_n=-\sum_{i<n}b_i$: differences among the first $n-1$ powers of $2$ are distinct by their $2$-adic valuations, while differences involving $b_n$ have larger absolute value and are mutually distinct. The eigenvalues $2^{b_i-b_j}$ of $\operatorname{Ad}(t)$ on the off-diagonal lines are therefore pairwise distinct and different from the eigenvalue $1$ on the diagonal subspace.
+> $$
+> \begin{aligned}
+> [E_{ij},Y]&=\frac{P(1)-P(-1)}{2}\in V,\\
+> E_{ij}YE_{ij}&=Y-\frac{P(1)+P(-1)}{2}\in V.
+> \end{aligned}
+> $$
 >
-> Apply Lagrange interpolation polynomials in the single operator $\operatorname{Ad}(t)$ to any nonzero $Y\in V$. Since $V$ is stable under this operator, it contains either some nonzero multiple of an $E_{ij}$ or a nonzero trace-zero diagonal matrix $D=\operatorname{diag}(d_1,\ldots,d_n)$. In the latter case $D$ is not scalar: characteristic $0$ and $\operatorname{tr}D=0$ would force a scalar $D$ to be zero. Choose $i\ne j$ with $d_i\ne d_j$. The preceding bracket stability gives
+> The first coefficient agrees with Lang's formal derivative. Indeed, for any $X$, the expansions $\exp(tX)\equiv I+tX$ and $\exp(-tX)\equiv I-tX$ modulo $t^2$ give the coefficient $XY-YX$ in the conjugation series. Bracket stability extends from the off-diagonal units to the $H_i$ because $H_i=[E_{i,i+1},E_{i+1,i}]$ and Jacobi gives
+>
+> $$
+> [H_i,Y]=[E_{i,i+1},[E_{i+1,i},Y]]-[E_{i+1,i},[E_{i,i+1},Y]]\in V.
+> $$
+>
+> Part (a) therefore shows that $V$ is a Lie ideal.
+>
+> **Isolating a matrix unit.** Choose $0\ne Y=(y_{rs})\in V$. If $y_{ji}\ne0$ for some $i\ne j$, the quadratic coefficient is $-E_{ij}YE_{ij}=-y_{ji}E_{ij}$, hence $E_{ij}\in V$. Otherwise $Y=D=\operatorname{diag}(d_1,\ldots,d_n)$. A scalar matrix of trace zero in characteristic zero is zero, so we can choose $i\ne j$ with $d_i\ne d_j$. The first coefficient gives
 >
 > $$
 > [E_{ij},D]=(d_j-d_i)E_{ij}\in V,
@@ -97,7 +114,13 @@ created: 2026-09-26
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep124 - Diagonal Conjugation and Semisimple Matrix Spaces|Rep124]] — Describes the weights of the full diagonal group on every matrix unit.
+- [[06 - Representation Theory/Exercises/Exercise Rep41 - Conjugation Representation and PSL2 as an Algebraic Group|Rep41]] — Computes the conjugation representation on the full matrix space for $SL_2(\mathbb C)$.
+- [[06 - Representation Theory/Exercises/Exercise Rep122 - Invariant Trace Forms and Casimir Elements|Rep122]] — Examines the same conjugation action and why the scalar line matters when the characteristic divides $n$.
+
 ## Notes
 
-- **Source and proof status:** The three subparts, printed $A$ convention, and formal derivative hint were checked on [S2, Ch. XIII, Ex. 36, printed p. 552, PDF p. 567]. The proof above is independent; it does not import the cited [JoL 01] argument. Formal differentiation, diagonal spectral projection, and matrix-unit commutators are carried out explicitly.
+- **Source and proof status.** The three subparts, printed $A$ convention, and formal derivative hint were checked at [S2, Ch. XIII, Ex. 36, printed p. 552, PDF p. 567]. The proof uses Lang's first-order calculation and extracts a matrix unit from the quadratic term. It is independent of the sketch cited as [JoL 01].
 - **Boundary:** At $n=1$, $\mathfrak{sl}_1(F)=0$. Part (a) has the empty basis and (b) has no off-diagonal units, while (c) is not an irreducibility assertion under the usual convention that an irreducible representation must be nonzero.

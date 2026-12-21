@@ -39,13 +39,17 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify each finite quotient with a cyclic group and check compatibility of the chosen generators under restriction.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $k$ be a field satisfying the hypothesis: for each integer $n \ge 1$, there exists a unique extension $k_n$ of degree $n$ within a fixed algebraic closure $k^{\mathrm{a}}$, and $k_n/k$ is cyclic. Such fields are called **quasi-finite fields** (finite fields $\mathbf{F}_q$ are the primary example).
 >
 > ---
 >
-> ### 1. Subfield Inclusions and Galois Groups
+> #### 1. Subfield Inclusions and Galois Groups
 > - **Uniqueness and Inclusions:**
 >   Let $m, n \ge 1$. If $m \mid n$, then $k_n$ contains an intermediate subfield of degree $m$ over $k$. By uniqueness of the extension of degree $m$, this subfield must be $k_m$.
 >   Conversely, if $k_m \subseteq k_n$, the tower law $[k_n : k] = [k_n : k_m] [k_m : k]$ implies $m \mid n$.
@@ -66,7 +70,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. The Absolute Galois Group as $\widehat{\mathbf{Z}}$
+> #### 2. The Absolute Galois Group as $\widehat{\mathbf{Z}}$
 > Since every finite extension of $k$ is contained in $k_n$ for some $n$, the algebraic closure is the directed union:
 > $$
 > k^{\mathrm{a}} = \bigcup_{n=1}^\infty k_n.
@@ -82,7 +86,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. Decomposition into the Product of $p$-Adic Integers
+> #### 3. Decomposition into the Product of $p$-Adic Integers
 > We now prove that $\varprojlim_{m} \mathbf{Z}/m\mathbf{Z} \cong \prod_p \mathbf{Z}_p$.
 >
 > 1. **Chinese Remainder Theorem for Finite Quotients:**

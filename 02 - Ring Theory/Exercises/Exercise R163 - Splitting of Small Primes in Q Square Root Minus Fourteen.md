@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the defining quadratic modulo each prime and express the corresponding prime ideals using lattice generators.
+>
+> ### Proof
 > The complete table is:
 >
 > | $p$ | $-14\pmod p$ | Behavior | A lattice basis for a prime factor |

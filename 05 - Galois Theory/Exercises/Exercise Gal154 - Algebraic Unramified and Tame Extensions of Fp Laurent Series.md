@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate extensions of the constant field from the prime-to-characteristic roots of a uniformizer.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > The algebraic maximal unramified extension is

@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Correct negative valuations away from the chosen prime by a denominator that stays a unit there.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > List the finitely many distinct extensions $w_1=w,w_2,\ldots,w_r$ of $v$ to $L$; their existence and finiteness follow from the local-embedding description in II §8. We first justify the integrality test: $z\in L$ is integral over $\mathfrak o$ if and only if $w_i(z)\ge0$ for all $i$. A root of a monic equation with integral coefficients cannot have negative value, since its leading term would be the unique term of least value. Conversely, if all these values are nonnegative, place all conjugates of $z$ in an algebraic closure with one extension of $v$. Their values are nonnegative, since every conjugate embedding induces one of the listed extensions. The coefficients of the minimal polynomial are elementary symmetric functions of these roots, counting inseparable multiplicities if necessary, so have nonnegative value and lie in $\mathfrak o$. This proves the test without assuming separability.

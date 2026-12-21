@@ -33,14 +33,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the surviving permutations into independent choices on the two diagonal blocks.
+>
+> ### Proof
 > Suppose $A$ is $r\times r$ and $D$ is $s\times s$. In the Leibniz expansion, a nonzero term cannot assign any of the last $s$ rows to one of the first $r$ columns, because the lower-left block is zero. Therefore those last rows must be matched bijectively with the last $s$ columns, and the first rows must be matched with the first columns.
-> 
+>
 > Thus every nonzero permutation splits uniquely into a permutation for $A$ and one for $D$; its sign and product of entries split in the same way. Summing first over the two independent permutations gives
-> 
+>
 > $$
 > \det\begin{bmatrix}A&B\\0&D\end{bmatrix}=\det A\det D.
 > $$
-> 
+>
 > The block $B$ never occurs in a nonzero determinant term.
 
 ## Related Concepts

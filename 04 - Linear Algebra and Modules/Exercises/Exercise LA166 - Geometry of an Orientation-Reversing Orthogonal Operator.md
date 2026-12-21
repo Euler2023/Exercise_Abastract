@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split off a reversed line and identify the orientation-preserving action on its orthogonal complement.
+>
+> ### Proof
 > Let $A\in O_3$ with $\det A=-1$. Its eigenvalues have absolute value $1$, and the nonreal ones occur as a conjugate pair. Their product is $1$, so the remaining real eigenvalue is $-1$. Choose a unit vector $u$ with $Au=-u$.
 >
 > The plane $u^\perp$ is $A$-invariant. The restriction $A|_{u^\perp}$ has determinant $1$, hence is a planar rotation through some angle $\theta$. Therefore $A$ reverses the axis $\mathbb Ru$ and rotates its perpendicular plane. Equivalently, it is a rotation about $\mathbb Ru$ followed by reflection in the plane $u^\perp$.

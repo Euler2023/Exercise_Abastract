@@ -32,12 +32,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Characterize the resulting sequences by their behavior outside a finite set of indices.
+>
+> ### Proof
 > A finite linear combination has the form
-> 
+>
 > $$
 > aw+\sum_{i\in I}b_ie_i
 > $$
-> 
+>
 > for a finite set $I$. Outside $I$, every coordinate equals $a$. Thus the span consists exactly of the eventually constant real sequences. Conversely, if a sequence is equal to $a$ from some point onward, subtracting $aw$ leaves a finitely supported sequence, which is a finite linear combination of the $e_i$.
 
 ## Related Concepts

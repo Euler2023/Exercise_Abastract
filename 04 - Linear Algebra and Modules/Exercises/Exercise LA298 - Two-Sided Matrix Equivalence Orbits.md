@@ -34,6 +34,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce by independent basis changes on the domain and codomain and use rank to distinguish the orbits.
+>
+> ### Proof
 > **(a)** The identity pair fixes every $A$, and
 >
 > $$

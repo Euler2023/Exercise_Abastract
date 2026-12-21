@@ -30,6 +30,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Truncate the exponential at the quadratic term and solve for the central coordinate after reading off the two linear coordinates.
+>
+> ### Proof
 > Let $E_{ij}$ be the matrix unit with its $1$ in row $i$ and column $j$. Hall's equation (1.13) describes the real Heisenberg group $H$ as the set of matrices $I+aE_{12}+bE_{13}+cE_{23}$ for real $a,b,c$ [S10, §1.2.6, printed p. 11, PDF p. 23]. Proposition 3.26 gives its Lie algebra as the set of matrices $X=xE_{12}+yE_{13}+zE_{23}$ for real $x,y,z$ [S10, §3.4, printed p. 59, PDF p. 71].
 >
 > The matrix-unit product is $E_{ij}E_{k\ell}=\delta_{jk}E_{i\ell}$. Of the nine products entering $X^2$, only $E_{12}E_{23}=E_{13}$ is nonzero. Thus $X^2=xzE_{13}$ and $X^3=0$. The exponential series gives

@@ -69,6 +69,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Place the roots of unity in one abelian extension and compare its subfields with those forced by the radicals.
+>
+> ### Proof
 > **Proof scope:** Complete solution
 >
 > Put
@@ -88,7 +92,7 @@ created: 2026-08-12
 > a=674^2\cdot5389=2\,448\,093\,364.
 > $$
 >
-> ### 1. The field-theoretic meaning of the hypothesis
+> #### 1. The field-theoretic meaning of the hypothesis
 >
 > An algebraic number $x$ is a rational linear combination of finitely many roots of unity if and only if
 > $$
@@ -102,7 +106,7 @@ created: 2026-08-12
 > $$
 > is abelian, all of its subgroups are normal. Hence every intermediate field is an abelian Galois extension of $\mathbb Q$. Moreover, $K\subseteq\mathbb R$. Thus $K/\mathbb Q$ is a totally real abelian Galois extension.
 >
-> ### 2. The inner exponent must be $q=2$
+> #### 2. The inner exponent must be $q=2$
 >
 > We have
 > $$
@@ -123,7 +127,7 @@ created: 2026-08-12
 > \qquad \alpha=(A+\sqrt a)^{1/p}.
 > $$
 >
-> ### 3. The case $p=2$
+> #### 3. The case $p=2$
 >
 > Assume that
 > $$
@@ -216,7 +220,7 @@ created: 2026-08-12
 > \qquad 1\le r\le2020.
 > $$
 >
-> ### 4. The case of an odd prime $p$
+> #### 4. The case of an odd prime $p$
 >
 > Again put $K=\mathbb Q(\alpha)$. The extension $K/\mathbb Q$ is totally real and abelian Galois, and $E\subseteq K$. Hence $K/E$ is Galois. If
 > $$
@@ -343,7 +347,7 @@ created: 2026-08-12
 > $$
 > Since $73^2<5389<74^2$, this $a$ is not a square. Conversely, $\alpha\in\mathbb Q(\sqrt{5389})$, and the quadratic Kronecker-Weber theorem proved in [[05 - Galois Theory/Concepts/Cyclotomic Extensions#The Quadratic Case of Kronecker-Weber|Cyclotomic Extensions]] places this quadratic field inside a cyclotomic field. Thus this candidate really satisfies the original condition.
 >
-> ### 5. Conclusion
+> #### 5. Conclusion
 >
 > All solutions are
 > $$

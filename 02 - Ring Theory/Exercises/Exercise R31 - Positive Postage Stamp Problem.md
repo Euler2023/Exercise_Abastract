@@ -35,16 +35,20 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a coefficient by reduction modulo one denomination and check carefully when both coefficients can be positive.
+>
+> ### Proof
 > For any $n>ab$, multiplication by $a$ permutes the residue classes modulo $b$, so there is a unique $r\in\{1,\ldots,b\}$ with $ra\equiv n\pmod b$. Then
-> 
+>
 > $$
 > s=\frac{n-ra}{b}
 > $$
-> 
+>
 > is an integer, and $n-ra>n-ab>0$, so $s>0$. Thus every $n>ab$ has the required form.
-> 
+>
 > The integer $ab$ does not. If $ab=ra+sb$ with $r,s>0$, reducing modulo $a$ gives $a\mid s$. Hence $s\ge a$, so $sb\ge ab$, leaving $ra\le0$, a contradiction. Therefore the largest nonrepresentable integer, under Artin's requirement that both coefficients be positive, is
-> 
+>
 > $$
 > ab.
 > $$

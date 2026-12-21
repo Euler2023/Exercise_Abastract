@@ -36,6 +36,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check the product description first on finite composita and use the topology to pass to the full family.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The compositum $K/k$ of the Galois extensions $K_i/k$ is Galois. Restriction gives a continuous homomorphism

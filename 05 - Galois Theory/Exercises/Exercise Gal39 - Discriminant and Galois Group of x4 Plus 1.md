@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the cyclotomic description of the splitting field to read off the automorphisms.
+>
+> ### Proof
 > The formula for $x^4+px+q$ gives $\Delta=256q^3-27p^4=256$. Its splitting field is $\mathbb Q(\zeta_8)=\mathbb Q(i,\sqrt2)$, of degree $4$. Therefore
 > $$
 > \operatorname{Gal}(\mathbb Q(\zeta_8)/\mathbb Q)\cong(\mathbb Z/8\mathbb Z)^\times\cong C_2\times C_2=D_2.

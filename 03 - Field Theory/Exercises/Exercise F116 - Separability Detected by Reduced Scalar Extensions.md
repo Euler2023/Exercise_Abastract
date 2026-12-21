@@ -30,6 +30,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass to an algebraic closure and test for nilpotents arising from repeated factors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of the three equivalent conditions
 >
 > As usual, “has no nilpotent elements” means no **nonzero** nilpotent elements, or equivalently that the algebra is reduced. We prove the equivalence of:
@@ -66,6 +70,11 @@ created: 2026-09-29
 - [[03 - Field Theory/Concepts/Algebraic Closure|Algebraic Closure]]
 - [[02 - Ring Theory/Concepts/Nilpotent and Idempotent Elements|Nilpotent and Idempotent Elements]]
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F114 - Separable Tensor Products as Products of Fields|F114]] — The product of fields obtained after separable base change has no nonzero nilpotents.
+- [[03 - Field Theory/Exercises/Exercise F115 - Base Change of a Simple Algebraic Extension|F115]] — The polynomial quotient model exposes nilpotents from repeated factors after scalar extension.
 
 ## Notes
 

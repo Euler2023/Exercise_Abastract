@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Restrict the proposed conjugation to $\langle x\rangle$ and compare the order of inversion with the odd order of the conjugating element.
+>
+> ### Proof
 > Suppose $gxg^{-1}=x^{-1}$. Conjugation by $g$ restricts to inversion on $\langle x\rangle$. If $g$ has odd order $m$, applying this conjugation $m$ times gives
 >
 > $$

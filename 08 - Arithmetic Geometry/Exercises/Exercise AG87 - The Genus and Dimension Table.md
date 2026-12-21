@@ -41,6 +41,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Organize the dimension calculations by elliptic orbits and cusp types, separating the exceptional cusp at level four.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The needed input data are

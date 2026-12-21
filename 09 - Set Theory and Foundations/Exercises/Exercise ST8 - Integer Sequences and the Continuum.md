@@ -28,6 +28,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Encode each sequence as a subset of a countable grid and embed binary sequences in the opposite direction.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Let $B=\{0,1\}^{\mathbb Z^+}$. The map $b\mapsto(j\mapsto b_j+1)$ injects $B$ into $(\mathbb Z^+)^{\mathbb Z^+}$. Conversely the graph map
@@ -43,7 +47,10 @@ created: 2026-09-29
 ## Related Concepts
 
 - [[Cardinality and Cardinal Arithmetic]]
-- [[Exercise ST7 - Finite Alphabet Sequences and the Continuum]]
+
+## Related Exercises
+
+- [[09 - Set Theory and Foundations/Exercises/Exercise ST7 - Finite Alphabet Sequences and the Continuum|ST7]] — Encode natural-number sequences using a finite alphabet to compare their cardinalities.
 
 ## Notes
 

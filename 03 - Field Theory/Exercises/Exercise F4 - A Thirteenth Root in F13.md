@@ -27,6 +27,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the thirteenth-power equation using the identity action of Frobenius on the prime field.
+>
+> ### Proof
 > The Frobenius map is the identity on the prime field $\mathbb F_{13}$, so every $a\in\mathbb F_{13}$ satisfies $a^{13}=a$. In particular,
 > $$
 > 2^{13}=2.

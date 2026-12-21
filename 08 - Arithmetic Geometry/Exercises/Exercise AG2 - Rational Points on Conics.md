@@ -40,31 +40,48 @@ created: 2026-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the known intersection to factor the quadratic for a line of slope $t$. Reduce the parameter to lowest terms before clearing denominators.
 >
+> ### Proof
 > **(a)** Check: $(-1)^2 + 0^2 = 1$ ✓
 >
 > **(b)** Line through $P = (-1, 0)$ with slope $t$: $y = t(x + 1)$.
 >
 > Substitute into $x^2 + y^2 = 1$:
-> $$x^2 + t^2(x+1)^2 = 1$$
-> $$(1 + t^2)x^2 + 2t^2 x + (t^2 - 1) = 0$$
+> $$
+> x^2 + t^2(x+1)^2 = 1
+> $$
+> $$
+> (1 + t^2)x^2 + 2t^2 x + (t^2 - 1) = 0
+> $$
 >
 > We know $x = -1$ is one root. By Vieta's formulas, the product of roots is $\frac{t^2 - 1}{1 + t^2}$.
 > So the other root is:
-> $$x = \frac{t^2 - 1}{1 + t^2} \cdot \frac{1}{-1} = \frac{1 - t^2}{1 + t^2}$$
+> $$
+> x = \frac{t^2 - 1}{1 + t^2} \cdot \frac{1}{-1} = \frac{1 - t^2}{1 + t^2}
+> $$
 >
 > Then:
-> $$y = t\left(\frac{1 - t^2}{1 + t^2} + 1\right) = t \cdot \frac{2}{1 + t^2} = \frac{2t}{1 + t^2}$$
+> $$
+> y = t\left(\frac{1 - t^2}{1 + t^2} + 1\right) = t \cdot \frac{2}{1 + t^2} = \frac{2t}{1 + t^2}
+> $$
 >
 > The second intersection point is $\left(\frac{1 - t^2}{1 + t^2}, \frac{2t}{1 + t^2}\right)$.
 >
 > **(c)** Every rational point on $C$ (except $P$) corresponds to a unique $t \in \mathbb{Q}$:
-> $$C(\mathbb{Q}) = \left\{\left(\frac{1 - t^2}{1 + t^2}, \frac{2t}{1 + t^2}\right) : t \in \mathbb{Q}\right\} \cup \{(-1, 0)\}$$
+> $$
+> C(\mathbb{Q}) = \left\{\left(\frac{1 - t^2}{1 + t^2}, \frac{2t}{1 + t^2}\right) : t \in \mathbb{Q}\right\} \cup \{(-1, 0)\}
+> $$
 >
 > Writing $t = m/n$ with $\gcd(m, n) = 1$:
-> $$\left(\frac{n^2 - m^2}{n^2 + m^2}, \frac{2mn}{n^2 + m^2}\right)$$
+> $$
+> \left(\frac{n^2 - m^2}{n^2 + m^2}, \frac{2mn}{n^2 + m^2}\right)
+> $$
 >
-> **(d)** If $(a/c, b/c)$ is a rational point, then from part (c):
+> **(d)** Exchange the legs if necessary to make $b$ even. Indeed they cannot both be odd modulo $4$ or both be even in a primitive triple. Then $a,c$ are odd. The exceptional point $(-1,0)$ gives $(-1,0,1)$ directly.
+>
+> For a finite slope $t=m/n$ in lowest terms, no odd prime divides both $n^2-m^2$ and $n^2+m^2$, since it would divide $2n^2$ and $2m^2$. If $m,n$ were both odd the common factor of the triple would be exactly $2$, and cancellation would give the odd second leg $mn$. Thus $m,n$ have opposite parity and the triple is already primitive. Up to the signs of the legs we obtain
 > - $a = n^2 - m^2$ (or $m^2 - n^2$)
 > - $b = 2mn$
 > - $c = m^2 + n^2$
@@ -78,3 +95,7 @@ created: 2026-01-19
 - [[08 - Arithmetic Geometry/Concepts/Rational Points|Rational Points]]
 - [[08 - Arithmetic Geometry/Concepts/Affine and Projective Varieties|Affine and Projective Varieties]]
 - [[08 - Arithmetic Geometry/Concepts/Local-Global Principles|Local-Global Principles]]
+
+## Notes
+
+- For $x\ne-1$ the inverse parameter is $t=y/(x+1)$. The omitted point $(-1,0)$ corresponds to the vertical tangent.

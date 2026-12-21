@@ -31,6 +31,10 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the local unit criterion to an idempotent and its complement, whose product vanishes.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Let $\mathfrak m$ be the unique maximal ideal of $A$, and let $e^2=e$.

@@ -38,9 +38,14 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use consecutive differences as coordinates on the trace-zero hyperplane and recover the coefficients in the diagonal basis by partial sums.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Identify diagonal matrices with their diagonal vectors in $\mathbb R^n$. The trace map is the nonzero functional $(h_1,\ldots,h_n)\mapsto\sum_i h_i$, so its kernel $\mathfrak a$ has dimension $n-1$.
+> For $n=1$, both $\mathfrak a$ and its dual are zero and all the displayed bases are empty. Assume $n\ge2$ below.
 >
 > (a) Consider $D:\mathfrak a\to\mathbb R^{n-1}$ with coordinates $\alpha_i(H)$. If $D(H)=0$, all the $h_i$ have a common value $c$, and $0=\operatorname{tr}H=nc$ forces $c=0$. Thus $D$ is injective, hence an isomorphism between spaces of equal dimension. Pulling back the coordinate functionals gives a basis $\alpha_1,\ldots,\alpha_{n-1}$ of $\mathfrak a^\vee$.
 >
@@ -51,8 +56,6 @@ created: 2026-09-29
 > Indeed the first entry is $s_1=h_1$, each middle entry is $s_i-s_{i-1}=h_i$, and the last is $-s_{n-1}=h_n$ by trace zero. These $n-1$ matrices span a space of dimension $n-1$, so form a basis.
 >
 > (c) Applying the dual basis functional $\alpha_i'$ to this expansion gives $\alpha_i'(H)=s_i=h_1+\cdots+h_i$. Equivalently, the sum of the first $i$ diagonal entries of $H_j$ is $1$ precisely when $i=j$ and is otherwise zero.
->
-> For $n=1$, both vector spaces are zero and all the displayed bases are empty; the assertions remain valid.
 
 ## Related Concepts
 
@@ -60,6 +63,12 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor|Hom Functor]]
 - [[06 - Representation Theory/Concepts/Root Systems|Root Systems]]
 - [[06 - Representation Theory/Concepts/Weights and Weight Spaces|Weights and Weight Spaces]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA470 - Positive Chambers and Trace Dual Cones|LA470]] — Represents the two dual-space bases by diagonal matrices using the trace form.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA471 - Integral Expansion of Fundamental Weights|LA471]] — Expresses $n\alpha_i'$ as a positive integral combination of the differences $\alpha_j$.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA472 - A Fundamental Domain for Coordinate Permutations|LA472]] — Uses the signs of the consecutive differences to choose a permutation-orbit representative.
 
 ## Notes
 

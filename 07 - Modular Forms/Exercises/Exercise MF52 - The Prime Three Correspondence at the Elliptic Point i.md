@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> List the degree-three neighbors of $i$ and reduce them by inversion and translation, retaining multiplicities.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $[z]=SL_2(\mathbb Z)z$. The divisor formula gives

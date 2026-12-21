@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify nonzero residues by their two square classes and use the resulting alternatives to produce factors.
+>
+> ### Proof
 > **(a)** The homomorphism $s:\mathbb F_p^\times\to\mathbb F_p^\times$, $x\mapsto x^2$, has kernel $\{1,-1\}$. Its image therefore has $(p-1)/2$ elements. The quotient $\mathbb F_p^\times/(\mathbb F_p^\times)^2$ has order $2$, so the product of the two nontrivial square classes is the trivial class: a product of two nonsquares is a square.
 >
 > **(b)** The same proof works in every finite field $\mathbb F_q$ of odd order: $x^2=1$ has exactly the roots $\pm1$, so the square subgroup has index $2$.

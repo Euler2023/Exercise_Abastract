@@ -35,6 +35,10 @@ Here $\mathcal Z(I)=\{\mathfrak p:I\subseteq\mathfrak p\}$, as recalled immediat
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine the local annihilators of a finite generating set into one scalar outside the prime.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > If $\operatorname{ann}(M)\nsubseteq\mathfrak p$, take $s\in\operatorname{ann}(M)\setminus\mathfrak p$. Multiplication by $s/1$ on $M_{\mathfrak p}$ is both zero and invertible, so $M_{\mathfrak p}=0$. Contrapositively,

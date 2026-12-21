@@ -30,7 +30,11 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
-> ### (a) Order $8$
+> ### Approach
+> Constrain the possible center and centralizer orders to determine the class sizes.
+>
+> ### Proof
+> #### (a) Order $8$
 > A nontrivial finite $2$-group has nontrivial center. A nonabelian group of order $8$ cannot have center of order $4$, because then $G/Z(G)$ would be cyclic of order $2$, forcing $G$ to be abelian. Hence $|Z(G)|=2$.
 >
 > A noncentral class has size $2$ or $4$. Size $4$ would give a centralizer of order $2$, but that centralizer contains both $Z(G)$ and the noncentral element, so it cannot equal $Z(G)$. Thus all six noncentral elements occur in classes of size $2$, and the only equation is
@@ -39,7 +43,7 @@ created: 2026-08-24
 > 8=1+1+2+2+2.
 > $$
 >
-> ### (b) Order $21$
+> #### (b) Order $21$
 > If the center of a nonabelian group had order $3$ or $7$, then the quotient by the center would be cyclic, again forcing the group to be abelian. Thus $Z(G)=\{1\}$.
 >
 > A nonidentity element cannot have order $21$, since then $G$ would be cyclic. Its centralizer is therefore a proper subgroup whose order is divisible by $3$ or $7$, so a noncentral conjugacy class has size $7$ or $3$. Write the class equation as

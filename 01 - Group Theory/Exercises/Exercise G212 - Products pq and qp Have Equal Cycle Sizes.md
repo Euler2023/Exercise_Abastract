@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transport the cycles of $pq$ by relabeling their entries with $q$ to obtain the cycles of $qp$.
+>
+> ### Proof
 > The identity $q(pq)q^{-1}=qp$ shows that the products are conjugate. Conjugation only relabels entries in the disjoint cycles, so their cycle sizes agree. $\square$
 
 ## Related Concepts

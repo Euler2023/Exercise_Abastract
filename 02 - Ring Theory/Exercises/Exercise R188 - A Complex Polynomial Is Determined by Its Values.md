@@ -26,6 +26,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Fix all variables except one and apply the univariate root bound before inducting on the coefficient polynomials.
+>
+> ### Proof
 > For $n=1$, a nonzero polynomial of degree $d$ over the field $\mathbb C$ has at most $d$ roots, so it cannot vanish everywhere.
 >
 > Assume the assertion for $n-1$ variables and write

@@ -37,6 +37,10 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose powers of the individual generators and bound the total degree needed to force one of those powers.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > If $\mathfrak a\subseteq\mathfrak q$, there is nothing further to prove. Otherwise choose $a\in\mathfrak a\setminus\mathfrak q$ and a finite generating set

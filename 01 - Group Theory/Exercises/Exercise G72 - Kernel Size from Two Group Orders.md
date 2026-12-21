@@ -28,8 +28,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the greatest common divisor of the two group orders to pin down the nontrivial image, then recover the kernel size.
+>
+> ### Proof
 > The image order divides $18$ by the First Isomorphism Theorem and divides $15$ as a subgroup of $G'$. Thus it divides $\gcd(18,15)=3$. Since the homomorphism is nontrivial, the image order is not $1$, so it is $3$. Therefore
-> 
+>
 > $$
 > |\ker\varphi|=\frac{|G|}{|\operatorname{im}\varphi|}=\frac{18}{3}=6.
 > $$

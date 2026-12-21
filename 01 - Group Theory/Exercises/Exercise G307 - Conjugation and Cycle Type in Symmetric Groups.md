@@ -33,6 +33,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Follow each letter through conjugation and construct a relabeling by matching cycles of equal lengths.
+>
+> ### Proof
 > **(a)** For each $j$ (indices modulo $m$),
 >
 > $$

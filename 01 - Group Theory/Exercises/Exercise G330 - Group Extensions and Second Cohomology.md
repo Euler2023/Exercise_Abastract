@@ -40,6 +40,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use associativity of lifted products to derive the cocycle condition and track the effect of changing the section.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > We prove the corrected classification: fix a $G$-action on the abelian group $A$, and consider extensions inducing that action, with equivalences fixing both $A$ and $G$.

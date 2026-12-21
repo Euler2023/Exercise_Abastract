@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use self-adjointness to multiply the inner product by either one of the two real eigenvalues.
+>
+> ### Proof
 > Let $AX=\lambda X$ and $AY=\mu Y$, with $\lambda\ne\mu$. Hermitian eigenvalues are real, and
 >
 > $$

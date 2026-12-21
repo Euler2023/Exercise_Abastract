@@ -36,6 +36,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match maps into the inverse limit with compatible families by evaluating each coordinate on an arbitrary source element.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Write the transition maps of the inverse system as

@@ -28,20 +28,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate addition into multiplication of phases and recover the kernel and image from the possible angles.
+>
+> ### Proof
 > The exponential identity gives
-> 
+>
 > $$
 > f(x+y)=e^{i(x+y)}=e^{ix}e^{iy}=f(x)f(y).
 > $$
-> 
+>
 > Moreover, $e^{ix}=1$ exactly when $x\in2\pi\mathbb Z$, so
-> 
+>
 > $$
 > \ker f=2\pi\mathbb Z.
 > $$
-> 
+>
 > Every complex number of absolute value $1$ is $e^{ix}$ for some real $x$, hence
-> 
+>
 > $$
 > \operatorname{im}f=\{z\in\mathbb C:|z|=1\}.
 > $$

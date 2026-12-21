@@ -39,6 +39,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce to elementary matrices modulo $N$ by obtaining a unit pivot and lift the elementary factors individually.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Put $R=\mathbb Z/N\mathbb Z$. The case $N=1$ has a trivial target, so suppose $N>1$. Let $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in SL_2(R)$. Because $ad-bc=1$, the pair $(a,c)$ generates the unit ideal of $R$. For every prime $p\mid N$, at least one of $a,c$ is nonzero modulo $p$. If $c\equiv0\pmod p$, then $a+tc\ne0\pmod p$ for every $t$; if $c\not\equiv0\pmod p$, choose $t$ to avoid the single residue $-a/c$. The Chinese remainder theorem supplies one $t\in R$ meeting these conditions for all $p\mid N$. Therefore $u=a+tc$ is a unit of $R$.

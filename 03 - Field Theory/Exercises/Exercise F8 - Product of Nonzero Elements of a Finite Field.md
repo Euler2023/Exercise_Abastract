@@ -29,6 +29,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Cancel reciprocal pairs and compute the product of the elements fixed by inversion.
+>
+> ### Proof
 > Pair every $a\in K^\times$ with $a^{-1}$. Each pair with $a\ne a^{-1}$ contributes $1$. The self-inverse elements satisfy
 > $$
 > a^2=1,

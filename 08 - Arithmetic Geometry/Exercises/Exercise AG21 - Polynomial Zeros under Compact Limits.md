@@ -36,6 +36,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Normalize homogeneous coordinates by a maximal entry before extracting a convergent subsequence.
+>
+> ### Proof
 > Write
 >
 > $$

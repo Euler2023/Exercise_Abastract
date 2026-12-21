@@ -36,6 +36,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose the second direction using the given Gram matrix and normalize both vectors in that metric.
+>
+> ### Proof
 > Since $(e_1,e_1)_A=2$, take
 >
 > $$

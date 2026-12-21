@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Generate the extension by combining two distinct quadratic fixed fields.
+>
+> ### Proof
 > Assume $\operatorname{char}F\ne2$. Choose two distinct order-two subgroups $H_1,H_2$. Their fixed fields are distinct quadratic extensions $F(\sqrt a)$ and $F(\sqrt b)$. Since $H_1\cap H_2=\{1\}$, their compositum has fixed subgroup trivial and therefore equals $K$:
 > $$
 > K=F(\sqrt a,\sqrt b).

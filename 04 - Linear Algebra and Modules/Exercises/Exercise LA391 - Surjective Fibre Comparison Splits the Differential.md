@@ -59,6 +59,10 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift residue-field cycles using cohomology surjectivity and separate the part of the differential that remains invertible on the fiber.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Put $k=A/\mathfrak m$, $E=K^i$, $F=K^{i+1}$, $f=d^i$, and $a=d^{i-1}$. Write a bar for tensoring with $k$, and extend the complex by zero at its endpoints.

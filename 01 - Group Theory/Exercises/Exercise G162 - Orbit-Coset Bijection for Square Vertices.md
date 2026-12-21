@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Send each coset of the vertex stabilizer to the image of the chosen vertex under any representative.
+>
+> ### Proof
 > Write
 >
 > $$

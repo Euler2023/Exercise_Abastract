@@ -31,6 +31,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the central elements and use centralizer indices to account for the remaining conjugacy classes.
+>
+> ### Proof
 > The group has order
 >
 > $$

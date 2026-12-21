@@ -41,6 +41,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Establish continuity on a small open subgroup and use divisibility to extend the homomorphism.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Write $V=\overline{\mathbb Q}_p$ and

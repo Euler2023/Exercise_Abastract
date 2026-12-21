@@ -31,6 +31,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Deal with a square parameter directly and interpret the remaining equation as a norm from a cyclic extension.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Here $K$ is the number field of this chapter. A global solution gives local solutions by embedding into every $K_v$. Conversely, if $a=c^2\in K^{\times2}$, take

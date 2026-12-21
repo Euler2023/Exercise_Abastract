@@ -29,6 +29,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Project each matrix to its diagonal and identify the unitriangular subgroup as the kernel.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > The matrices are over the field $k$ of the surrounding matrix exercises. Define
@@ -49,7 +53,10 @@ created: 2026-09-26
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[01 - Group Theory/Concepts/Normal Subgroups|Normal Subgroups]]
 - [[01 - Group Theory/Concepts/Quotient Groups|Quotient Groups]]
-- [[02 - Ring Theory/Exercises/Exercise R298 - Strictly Upper Triangular Ideal and Diagonal Quotient|Exercise R298]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R298 - Strictly Upper Triangular Ideal and Diagonal Quotient|R298]] — Restrict the diagonal projection of triangular rings to the groups of units.
 
 ## Notes
 

@@ -34,20 +34,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the matrix to the identity and record the corresponding product of elementary factors.
+>
+> ### Proof
 > The three operations and matrices are
-> 
+>
 > $$
 > E_1=\begin{bmatrix}1&0\\-2&1\end{bmatrix},\qquad
 > E_2=\begin{bmatrix}1&0\\0&-\frac14\end{bmatrix},\qquad
 > E_3=\begin{bmatrix}1&-5\\0&1\end{bmatrix}.
 > $$
-> 
+>
 > They satisfy $E_3E_2E_1A=I$. Their product is
-> 
+>
 > $$
 > E_3E_2E_1=\begin{bmatrix}-\frac32&\frac54\\\frac12&-\frac14\end{bmatrix}.
 > $$
-> 
+>
 > The $2\times2$ inverse formula gives the same matrix, so this product is $A^{-1}$.
 
 ## Related Concepts

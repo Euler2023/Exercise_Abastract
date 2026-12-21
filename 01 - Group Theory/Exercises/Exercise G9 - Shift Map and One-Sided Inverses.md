@@ -18,7 +18,9 @@ created: 2026-08-10
 
 > [!question] Exercise
 > Let $\mathbb N$ denote the natural numbers, and let $s:\mathbb N\to\mathbb N$ be the shift map
-> $$s(n)=n+1.$$
+> $$
+> s(n)=n+1.
+> $$
 > Prove that $s$ has no right inverse but has infinitely many left inverses.
 
 We use the convention that a right inverse $r$ satisfies $s\circ r=\operatorname{id}_{\mathbb N}$, while a left inverse $\ell$ satisfies $\ell\circ s=\operatorname{id}_{\mathbb N}$.
@@ -34,16 +36,24 @@ We use the convention that a right inverse $r$ satisfies $s\circ r=\operatorname
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare which compositions can be identities by tracing the missing point in the image of the shift.
+>
+> ### Proof
 > Take $\mathbb N=\{0,1,2,\ldots\}$.
 >
-> ### No Right Inverse
+> #### No Right Inverse
 > Suppose that a map $r:\mathbb N\to\mathbb N$ satisfied
-> $$s\circ r=\operatorname{id}_{\mathbb N}.$$
+> $$
+> s\circ r=\operatorname{id}_{\mathbb N}.
+> $$
 > Evaluating at $0$ would give
-> $$s(r(0))=0.$$
+> $$
+> s(r(0))=0.
+> $$
 > But every value of $s$ is at least $1$, so this is impossible. Therefore $s$ has no right inverse.
 >
-> ### Infinitely Many Left Inverses
+> #### Infinitely Many Left Inverses
 > For each $k\in\mathbb N$, define $\ell_k:\mathbb N\to\mathbb N$ by
 > $$
 > \ell_k(n)=
@@ -53,9 +63,13 @@ We use the convention that a right inverse $r$ satisfies $s\circ r=\operatorname
 > \end{cases}
 > $$
 > Then for every $n\in\mathbb N$,
-> $$(\ell_k\circ s)(n)=\ell_k(n+1)=n.$$
+> $$
+> (\ell_k\circ s)(n)=\ell_k(n+1)=n.
+> $$
 > Hence
-> $$\ell_k\circ s=\operatorname{id}_{\mathbb N},$$
+> $$
+> \ell_k\circ s=\operatorname{id}_{\mathbb N},
+> $$
 > so every $\ell_k$ is a left inverse of $s$. The maps $\ell_k$ are pairwise distinct because they have different values at $0$. Thus $s$ has infinitely many left inverses. $\square$
 
 ## Related Concepts

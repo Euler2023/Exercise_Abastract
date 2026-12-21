@@ -32,6 +32,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare Witt decompositions and isolate the hyperbolic summands lost on passage to the Witt group.
+>
+> ### Proof
 > **Proof scope:** Independent construction, with the kernel identified
 >
 > Use $[g]_G$ for the class of $g$ in $WG(k)$ and $[g]_W$ for its class in $W(k)$. Every element of $WG(k)$ is a formal difference $[g]_G-[h]_G$. Define

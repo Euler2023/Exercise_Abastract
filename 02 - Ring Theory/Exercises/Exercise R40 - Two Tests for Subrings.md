@@ -33,6 +33,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track denominators for the rational example and new frequencies produced by multiplication for the trigonometric example.
+>
+> ### Proof
 > **(a)** The set contains $0$ and $1$, is closed under negatives, and
 >
 > $$

@@ -27,12 +27,19 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce each matrix polynomial relation to a scalar equation on an eigenline.
+>
+> ### Proof
 > If $Tv=\lambda v$ with $v\ne0$, then (a) gives $(\lambda^r-1)v=0$, so $\lambda$ is an $r$th root of unity. In (b), $(\lambda^2-5\lambda+6)v=0$, so $(\lambda-2)(\lambda-3)=0$ and $\lambda\in\{2,3\}$.
 
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA100 - A Matrix Satisfies a Polynomial Relation|Exercise LA100]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA100 - A Matrix Satisfies a Polynomial Relation|LA100]] — Apply an annihilating polynomial to an eigenvector to constrain its eigenvalue.
 
 ## Notes
 

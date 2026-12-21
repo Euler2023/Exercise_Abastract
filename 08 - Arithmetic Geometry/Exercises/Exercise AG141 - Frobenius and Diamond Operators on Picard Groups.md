@@ -62,6 +62,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check the operator identities on point divisors, keeping the multiplicities of the Frobenius pullback.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Write $D=\operatorname{Div}^0(\widetilde S_1(N)')$, $X=\widetilde X_1(N)$ and let $u:D\to\operatorname{Pic}^0(X)$ be the moduli-to-curve map followed by divisor class. All formulas are on the common open set obtained by the priming convention; the finitely many exceptional points are omitted consistently. The planar map is $[E_j,Q]\mapsto(j,x(Q))$, and its nonsingular-model identification is over $\mathbb F_p$ by Igusa's Theorem.

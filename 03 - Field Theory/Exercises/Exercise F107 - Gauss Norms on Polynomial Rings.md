@@ -41,6 +41,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Normalize the largest coefficients to units and detect the product norm by reduction to the residue field.
+>
+> ### Proof
 > **(a) The non-archimedean Gauss norm.** Here a valuation is expressed by a non-archimedean absolute value on $K$. Set $|0|=0$. The ultrametric inequality applied coefficientwise gives $|f+g|\le\max(|f|,|g|)$, and $|c|$ for a constant polynomial agrees with its original value in $K$. Convolution of coefficients gives $|fg|\le|f||g|$.
 >
 > For the reverse inequality, choose coefficients $a$ of $f$ and $b$ of $g$ with $|a|=|f|$ and $|b|=|g|$. Put $\mathcal O=\{x\in K:|x|\le1\}$, $\mathfrak m=\{x\in K:|x|<1\}$, and $k=\mathcal O/\mathfrak m$. The coefficientwise reductions of $a^{-1}f$ and $b^{-1}g$ are nonzero polynomials in $k[X]$. Their product is nonzero because $k[X]$ is an integral domain. Thus some coefficient of $(ab)^{-1}fg$ has absolute value $1$, while all its coefficients have absolute value at most $1$. Consequently $|fg|=|a||b|=|f||g|$.

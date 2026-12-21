@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce to the existence of a common invariant line and test rotations about distinct axes.
+>
+> ### Proof
 > The map $SU_2\to SO_3$ is onto, so invariant subspaces are exactly those invariant under every spatial rotation. If a nonzero proper real invariant subspace existed, its invariant orthogonal complement would reduce the problem to a common invariant line. But a line invariant under every rotation would have to be the rotation axis for rotations about the $x$-axis and also for rotations about the $y$-axis, which is impossible. Hence the real representation is irreducible. The same argument after complexification, using two rotations with no common eigenline, proves complex irreducibility. $\square$
 
 ## Related Concepts

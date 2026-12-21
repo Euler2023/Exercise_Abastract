@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the perturbed polynomial at each original root and bound a root distance through the product factorization.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Fix the unique extension of the henselian absolute value to an algebraic closure, supplied by (6.2), printed p. 144 / PDF p. 163. Given the required precision, choose $\delta>0$ less than that precision and less than every nonzero $|\alpha_i-\alpha_j|$. Choose $\eta>0$ with

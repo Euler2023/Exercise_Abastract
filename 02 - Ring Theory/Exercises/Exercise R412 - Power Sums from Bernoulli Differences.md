@@ -37,6 +37,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sum the Bernoulli difference identity over consecutive integers so that only the endpoint evaluations remain.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > For an integer $k\ge0$, the generating-function subtraction gives

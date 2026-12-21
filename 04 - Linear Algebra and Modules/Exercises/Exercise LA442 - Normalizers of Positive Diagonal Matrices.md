@@ -45,6 +45,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track common eigenlines of the positive diagonal group and adjust permutation representatives to meet the determinant condition.
+>
+> ### Proof
 > **Proof scope:** Independent solution with explicit ambient-group conventions
 >
 > Take $n\ge1$ and write

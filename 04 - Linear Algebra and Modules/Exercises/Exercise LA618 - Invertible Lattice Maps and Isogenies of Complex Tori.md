@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the kernel with a quotient of lattices and clear its finite exponent to construct a map in the reverse direction.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** The lattice containment makes the map well-defined, holomorphic and additive. Invertibility gives surjectivity, because $w+\Lambda_h$ is the image of $M^{-1}w+\Lambda_g$. The group $M^{-1}\Lambda_h$ is a full lattice containing $\Lambda_g$. Expressing a basis of $\Lambda_g$ in a basis of this larger lattice gives a nonsingular integer matrix, so the index is the absolute value of its nonzero determinant and is finite. This index is the order of $\ker\varphi=M^{-1}\Lambda_h/\Lambda_g$.

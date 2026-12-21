@@ -33,6 +33,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Regroup the finite divisor sums by their group-valued term and use the squarefree divisor sum to cancel all but one coefficient.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > For a positive integer $m$ with distinct prime divisors $p_1,\ldots,p_r$, only squarefree divisors contribute to the Möbius sum, and
@@ -57,9 +61,12 @@ created: 2026-09-06
 - [[02 - Ring Theory/Concepts/Dirichlet Convolution and Mobius Inversion|Dirichlet Convolution and Mobius Inversion]]
 - [[01 - Group Theory/Concepts/Group Definition|Group Definition]]
 
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R216 - Dirichlet Convolution and Mobius Inversion|R216]] — Compare ring-valued Dirichlet convolution with inversion for functions taking values in an arbitrary abelian group.
+
 ## Notes
 
 - **Routing:** Divisor convolution and the Möbius identity provide the entire calculation, so this note is in Ring Theory with the existing Möbius material. Only an additive abelian group of values is required.
-- **Related source:** [[02 - Ring Theory/Exercises/Exercise R216 - Dirichlet Convolution and Mobius Inversion|Lang II.12 / R216]] develops ring-valued arithmetic functions; the present exercise explicitly covers arbitrary abelian-group values.
 
 - **Source status:** The numbered statement, multipart structure, and notation were checked against the original PDF [S2, Ch. V, Ex. 21, printed p. 254, PDF p. 269]. The solution is an independent derivation except where a source-contained argument, external input, or conjectural boundary is explicitly identified.

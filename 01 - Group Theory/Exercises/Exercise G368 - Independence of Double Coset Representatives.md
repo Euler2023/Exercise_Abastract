@@ -40,6 +40,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Relate the two representative systems by a permutation and left multiplication by subgroup elements.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $\{\beta_j\}$ and $\{\beta_j'\}$ be two complete representative sets. The orbit set is finite by Lemmas 5.1.1–5.1.2 [S7, printed p. 164 / PDF p. 178]. The representative lists differ by a permutation $\sigma$ and elements $\gamma_j\in\Gamma_1$:

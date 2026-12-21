@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use prime correspondence to identify the surviving prime ideals and translate ideal factorizations into the local ring.
+>
+> ### Proof
 > Put $S=\mathfrak o\setminus\mathfrak p$. By II.13, $\mathfrak o$ is Noetherian, and therefore its localization $\mathfrak o_{\mathfrak p}=S^{-1}\mathfrak o$ is Noetherian.
 >
 > Let $\mathfrak A$ be a nonzero fractional ideal of $\mathfrak o_{\mathfrak p}$ in the common quotient field $K$. After multiplying by a nonzero element of $\mathfrak o_{\mathfrak p}$, it becomes an integral ideal, hence is finitely generated. Thus $\mathfrak A$ itself is generated over $\mathfrak o_{\mathfrak p}$ by finitely many elements $x_1,\ldots,x_n\in K$. Put

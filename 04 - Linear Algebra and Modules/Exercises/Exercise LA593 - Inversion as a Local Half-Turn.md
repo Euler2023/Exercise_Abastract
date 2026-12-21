@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate inversion into a coordinate centered at its fixed point and read the induced rotation from the resulting matrix.
+>
+> ### Proof
 > **Proof scope:** Independent matrix calculation and its fractional-linear interpretation.
 >
 > Write

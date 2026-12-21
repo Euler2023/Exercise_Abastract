@@ -51,6 +51,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare with the finite free case via a generating surjection and use finitely many relations to recover surjectivity of the comparison map.
+>
+> ### Proof
 > **Proof scope:** Independent derivation by comparison of kernels
 >
 > For any $A$-module $Q$, define

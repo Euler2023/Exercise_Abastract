@@ -37,6 +37,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test constancy of the specialized matrix ranks using minors and exceptional points.
+>
+> ### Proof
 > **(a)** The determinant is identically one:
 >
 > $$

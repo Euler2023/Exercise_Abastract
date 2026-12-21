@@ -41,6 +41,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Interpret each matrix as a map into a free abelian group of rank equal to the row count and separate unused target coordinates from cyclic Smith factors.
+>
+> ### Proof
 > Taking Smith forms in the displayed order gives:
 >
 > $$

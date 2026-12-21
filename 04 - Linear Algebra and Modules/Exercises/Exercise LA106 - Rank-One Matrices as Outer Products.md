@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Record the multipliers of a fixed nonzero column in a row vector.
+>
+> ### Proof
 > Choose a nonzero column $X$ of $A$. Rank one means that every column of $A$ equals $y_jX$ for a unique scalar $y_j$. With $Y=(y_1,\ldots,y_n)^t$, the $j$th column of $XY^t$ is $y_jX$, so $A=XY^t$.
 >
 > If also $A=X'Y'^t$ with all four vectors nonzero, then $X'$ spans the same one-dimensional column space as $X$. Thus $X'=cX$ for a unique $c\ne0$, and comparison gives $Y'=c^{-1}Y$. This reciprocal rescaling is the only ambiguity.

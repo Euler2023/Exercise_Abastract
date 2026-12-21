@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the valuation of the chosen scaling parameter in the ramified extension and check the transformed coefficients.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > (a) The coefficients are $(0,0,0,-9,0)$ and the invariants are $c_4=432=2^4\cdot3^3$ and $\Delta=64\cdot9^3=2^6\cdot3^6\ne0$. At either possible bad prime its discriminant valuation is less than twelve, so the integral equation is minimal there and hence globally minimal (the reduced integral model relevant here). At $3$ its discriminant and $c_4$ both vanish. The reduced cubic $y^2=x^3$ is cuspidal, so its reduction is additive.

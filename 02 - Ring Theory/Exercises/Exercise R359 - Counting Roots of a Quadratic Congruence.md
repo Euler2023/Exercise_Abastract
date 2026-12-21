@@ -34,6 +34,10 @@ Solutions are counted as residue classes modulo the odd prime $p$. We use the us
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair each nonzero square root with its negative and treat the zero class separately.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Work in the field $\mathbb F_p$. If $a=0$, the equation $x^2=0$ has only the root $x=0$, because a field has no nonzero nilpotents. The count is $1=1+0$.

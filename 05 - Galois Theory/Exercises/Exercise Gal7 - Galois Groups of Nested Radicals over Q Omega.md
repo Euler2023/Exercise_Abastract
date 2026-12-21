@@ -62,6 +62,10 @@ created: 2026-08-11
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the outer cube roots from the inner radicals and track the dependence between the chosen roots.
+>
+> ### Proof
 > **(a) Product and quotient resolvents.**
 >
 > The element in the problem is a root of

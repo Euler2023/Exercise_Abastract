@@ -32,6 +32,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use equivariance of the exponential to prove stability under conjugation, then check brackets and the inverse.
+>
+> ### Proof
 > By Definition 3.32, $\operatorname{Ad}_A(X)=AXA^{-1}$ [S10, printed p. 63, PDF p. 75]. If $X\in\mathfrak g$, Definition 3.18 gives $e^{tX}\in G$ for every real $t$ [S10, printed p. 56, PDF p. 68]. For each integer $k\geq0$, $(AXA^{-1})^k=AX^kA^{-1}$, so the matrix exponential series gives
 > $$
 > e^{tAXA^{-1}}=Ae^{tX}A^{-1}\in G\qquad(t\in\mathbb R).

@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate a neighborhood test at an arbitrary point back to the identity in both groups.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Continuity implies all the required inverse images are open. Conversely suppose these inverse images are open. Let $O\subseteq H$ be open and $g\in\rho^{-1}(O)$. Translation makes $\rho(g)^{-1}O$ an identity neighborhood; choose a basis neighborhood $V$ inside it. Then $g\rho^{-1}(V)$ is open, contains $g$, and maps into $\rho(g)V\subseteq O$. Taking its union over every $g\in\rho^{-1}(O)$ shows the latter set is open. Thus $\rho$ is continuous. No surjectivity or first-countability hypothesis is required.

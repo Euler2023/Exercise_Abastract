@@ -28,14 +28,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compose reflections in distinct parallel lines and examine the order of the resulting translation.
+>
+> ### Proof
 > In the infinite dihedral group, let $s$ and $t$ be reflections in two parallel lines. Both have order $2$, while $st$ is a nontrivial translation and has infinite order.
-> 
+>
 > If the group is abelian and $a^m=b^n=1$, then
-> 
+>
 > $$
 > (ab)^{\operatorname{lcm}(m,n)}=a^{\operatorname{lcm}(m,n)}b^{\operatorname{lcm}(m,n)}=1.
 > $$
-> 
+>
 > Thus in an abelian group a product of finite-order elements again has finite order.
 
 ## Related Concepts

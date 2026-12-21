@@ -43,13 +43,17 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose the finite cyclic quotients into prime-power factors and compare how profinite powers act on those factors.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $k$ be a perfect field, $k^{\mathrm{a}}$ its algebraic closure, and $\sigma \in G(k^{\mathrm{a}}/k)$ an automorphism of infinite order whose fixed field is $(k^{\mathrm{a}})^{\langle \sigma \rangle} = k$.
 >
 > ---
 >
-> ### 1. Preliminaries: Finite Extensions are Cyclic
+> #### 1. Preliminaries: Finite Extensions are Cyclic
 > By Exercise 25 (and Artin's theorem on automorphisms), since $k$ is the fixed field of a single automorphism $\sigma$, the closure of the cyclic subgroup $\langle \sigma \rangle$ is the whole Galois group $G(k^{\mathrm{a}}/k)$:
 > $$
 > \overline{\langle \sigma \rangle} = G(k^{\mathrm{a}}/k).
@@ -58,7 +62,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (a): $k^{\mathrm{a}}$ is the Compositum of the $K_p$
+> #### Part (a): $k^{\mathrm{a}}$ is the Compositum of the $K_p$
 > Let $E/k$ be any finite extension contained in $k^{\mathrm{a}}$.
 > Since $E/k$ is finite and normal, it is a finite cyclic Galois extension.
 > Let $n = [E : k]$, and let its prime factorization be
@@ -86,7 +90,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (b): $K_p$ Cannot be Finite Cyclic and $\ne k$
+> #### Part (b): $K_p$ Cannot be Finite Cyclic and $\ne k$
 > Suppose $K_p \ne k$. We must show that $K_p$ is infinite over $k$, which means that $[K_p : k] = \infty$.
 >
 > Suppose for contradiction that $K_p$ is a finite extension of $k$, of degree $[K_p : k] = p^m$ with $m \ge 1$.
@@ -111,7 +115,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (c): Linear Independence of $\sigma$ and $\sigma^u$
+> #### Part (c): Linear Independence of $\sigma$ and $\sigma^u$
 > Suppose $k^{\mathrm{a}} = K_p$, so that the absolute Galois group is
 > $$
 > G = \operatorname{Gal}(k^{\mathrm{a}}/k) \cong \mathbf{Z}_p.

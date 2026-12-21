@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Fix one prime ideal above each small split prime and use principal factorizations to determine the class relations.
+>
+> ### Proof
 > For $\alpha=a+b\delta$,
 >
 > $$

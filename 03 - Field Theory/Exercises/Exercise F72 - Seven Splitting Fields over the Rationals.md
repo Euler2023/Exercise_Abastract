@@ -31,6 +31,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Generate each field by adjoining the missing roots of unity and radicals and compute the resulting tower degrees.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Take the positive real roots $\rho=\sqrt[3]2$, $\eta=\sqrt[5]7$, and primitive roots of unity $\zeta_m=e^{2\pi i/m}$.
@@ -65,6 +69,10 @@ created: 2026-09-06
 - [[03 - Field Theory/Concepts/Splitting Fields|Splitting Fields]]
 - [[03 - Field Theory/Concepts/Degree of Extension|Degree of Extension]]
 - [[05 - Galois Theory/Concepts/Cyclotomic Extensions|Cyclotomic Extensions]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F69 - Degree Bound for a Compositum|F69]] — Bound the degree of each compositum before testing equality for coprime factor degrees.
 
 ## Notes
 

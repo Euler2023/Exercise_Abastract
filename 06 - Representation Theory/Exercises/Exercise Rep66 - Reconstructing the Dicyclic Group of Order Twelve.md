@@ -34,6 +34,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the missing class and character by orthogonality, then identify the group from its element orders.
+>
+> ### Proof
 > The completed table has one further class $y$ of size $3$ and one further irreducible row:
 >
 > $$

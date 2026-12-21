@@ -32,26 +32,30 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Trace each unused letter through the factors from right to left until its orbit closes.
+>
+> ### Proof
 > Following each index through the factors from right to left gives
-> 
+>
 > $$
 > (12)(13)(14)(15)=(15432),
 > $$
-> 
+>
 > $$
 > (123)(234)(345)=(12)(45),
 > $$
-> 
+>
 > $$
 > (1234)(2345)=(12453),
 > $$
-> 
+>
 > and
-> 
+>
 > $$
 > (12)(23)(34)(45)(51)=(2345),
 > $$
-> 
+>
 > with omitted indices fixed.
 
 ## Related Concepts

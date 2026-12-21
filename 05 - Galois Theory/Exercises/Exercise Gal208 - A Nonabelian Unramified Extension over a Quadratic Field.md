@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the discriminant to identify the quadratic subfield and intersect the inertia groups with its fixing subgroup.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Write $D=2869$ and $F=\mathbb Q(\sqrt D)$. The Vandermonde product $\Delta=\prod_{i<j}(\alpha_i-\alpha_j)$ satisfies $\Delta^2=D$, and permutations act on $\Delta$ by their signs. Since $G(K/\mathbb Q)=S_5$ and $F=K^{A_5}$, we obtain $G(K/F)=A_5$, which is indeed nonabelian.

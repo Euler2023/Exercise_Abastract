@@ -38,6 +38,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split the Eisenstein integer sum into prime-power contributions and use additive character orthogonality on the inner sums.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** Modulo two the norm $a^2-ab+b^2$ is zero at $(0,0)$ and one at the other three pairs. Since $b$ is odd, $\phi_{b,2}=1-3=-2=(2/3)2$. For odd $p\ne3$, the index of $\mathbb Z[\sqrt{-3}]$ in $A$ is two, invertible modulo $p$, so reduction is an isomorphism and the displayed diagonal norm expression follows.

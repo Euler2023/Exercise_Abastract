@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Cross out multiples in increasing prime order and count each composite at its least prime divisor.
+>
+> ### Proof
 > Start with the integers $2,\ldots,99$. Cross out proper multiples successively of $2,3,5$, and $7$. No larger sieving prime is needed: every composite below $100$ has a prime factor at most its square root, and $\sqrt{99}<10$.
 >
 > The remaining numbers are

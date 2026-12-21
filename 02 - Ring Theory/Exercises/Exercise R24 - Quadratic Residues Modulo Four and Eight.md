@@ -27,14 +27,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand even and odd squares, refining the even case by divisibility by four when working modulo eight.
+>
+> ### Proof
 > Modulo $4$, an even square is $0$ and an odd square is $1$, so the possibilities are
-> 
+>
 > $$
 > 0,1\pmod4.
 > $$
-> 
+>
 > Modulo $8$, an odd integer has square $1$. An even integer is congruent to $0,2,4,$ or $6$, whose squares are $0,4,0,4$. Thus the possibilities are
-> 
+>
 > $$
 > 0,1,4\pmod8.
 > $$

@@ -34,6 +34,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute each orbit size and identify the symmetries that preserve the chosen object setwise.
+>
+> ### Proof
 > Let $r$ be a quarter-turn and let $s$ be reflection in the diagonal through a chosen vertex $v$. The orbit of $v$ has four vertices, so its stabilizer has order $8/4=2$. It is
 >
 > $$

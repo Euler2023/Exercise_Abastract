@@ -39,6 +39,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply rank-nullity to the addition map and represent its kernel using the intersection.
+>
+> ### Proof
 > (a) Every vector-space axiom holds coordinatewise; the zero is $(0,0)$ and $-(u,w)=(-u,-w)$.
 >
 > (b) $T(c(u,w)+d(u',w'))=c(u+w)+d(u'+w')$, so $T$ is linear.

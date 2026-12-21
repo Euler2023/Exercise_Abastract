@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the horizontal lattice vectors and dominate the remaining series uniformly as the imaginary part increases.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The series is periodic with period $N$, so reduce $x=\operatorname{Re}\tau$ to $[0,N]$. For $y\ge1$, the positive quadratic form $(cx+d)^2+c^2y^2$ is bounded below by $C_N(c^2+d^2)$ uniformly in $x\in[0,N]$: for $y=1$ the least eigenvalue is a positive continuous function of $x$ on a compact interval, and increasing $y$ only increases the form. Thus

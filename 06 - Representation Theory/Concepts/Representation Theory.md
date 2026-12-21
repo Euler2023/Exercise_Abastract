@@ -27,6 +27,8 @@ Representation theory studies abstract algebraic structures by representing thei
 > [!info] Definition (Degree/Dimension)
 > The **degree** (or dimension) of a representation is $\dim_F V$.
 
+In finite dimension, choosing a basis gives a [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Definition|matrix for each linear map]] $\rho(g)$. A [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Change of Basis|change of basis]] conjugates all these matrices by the same invertible matrix.
+
 ## Equivalent Formulations
 
 A representation $\rho: G \to GL(V)$ makes $V$ into a **$G$-module** (or $FG$-module):

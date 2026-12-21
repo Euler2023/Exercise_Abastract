@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass to lower numbering to intersect with the subgroup, then change back using the relevant Herbrand functions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Retain §10's hypotheses: $L/K$ finite Galois with a uniquely extended discrete valuation, and residue characteristic $p>0$. Put $G=\operatorname{Gal}(L/K)$, $H=\operatorname{Gal}(L/K')$. This H need not be normal. Both lower filtrations use the same normalized valuation of L, so their defining inequalities immediately give $H_s=H\cap G_s$ for all $s\ge-1$.

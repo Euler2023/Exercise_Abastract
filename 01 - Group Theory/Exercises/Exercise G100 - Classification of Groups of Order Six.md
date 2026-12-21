@@ -40,24 +40,28 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the cyclic case and determine the action of an outside involution on the normal subgroup of order three.
+>
+> ### Proof
 > In case (i), $G\cong C_6$.
-> 
+>
 > In case (ii), $H=\langle a\rangle$ has index $2$, hence is normal. Choose $b\notin H$. Its order cannot be $3$: otherwise $\langle a\rangle$ and $\langle b\rangle$ would be distinct order-$3$ subgroups with trivial intersection, and their product set would have $9$ elements inside a group of order $6$. By hypothesis its order is not $6$, so $b$ has order $2$. The conjugate $bab^{-1}$ is a nonidentity element of $H$. It cannot equal $a$, because then commuting elements $a$ and $b$ of orders $3$ and $2$ would make $ab$ have order $6$. Thus
-> 
+>
 > $$
 > bab^{-1}=a^{-1}.
 > $$
-> 
+>
 > The six elements are $1,a,a^2,b,ab,a^2b$, with the defining relations of $S_3$. Hence $G\cong S_3$.
-> 
+>
 > Case (iii) cannot occur. If every element squares to $1$, then
-> 
+>
 > $$
 > xy=(xy)^{-1}=y^{-1}x^{-1}=yx,
 > $$
-> 
+>
 > so $G$ is abelian of exponent $2$. Such a finite group is a vector space over $\mathbb F_2$ and therefore has order a power of $2$, not $6$.
-> 
+>
 > Consequently the groups of order $6$ are, up to isomorphism, $C_6$ and $S_3$.
 
 ## Related Concepts

@@ -30,25 +30,29 @@ created: 2026-08-23
 ## Hints
 
 > [!hint]- Hint 1
-> Multiply a general element by $\begin{bmatrix}a&0\0&1\end{bmatrix}$ on each side.
+> Multiply a general element by $\begin{bmatrix}a&0\\0&1\end{bmatrix}$ on each side.
 
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare which combinations of affine coordinates remain constant under multiplication by a dilation on either side.
+>
+> ### Proof
 > For $g=(x,y)$ and $h=(a,0)$ in matrix coordinates,
-> 
+>
 > $$
 > gh=(xa,y).
 > $$
-> 
+>
 > Thus a left coset $gH$ has fixed $y$ and arbitrary positive first coordinate: the left cosets are horizontal lines in the right half-plane.
-> 
+>
 > On the other hand,
-> 
+>
 > $$
 > hg=(ax,ay).
 > $$
-> 
+>
 > Thus a right coset has fixed ratio $y/x$: the right cosets are open rays from the origin lying in the right half-plane. The two partitions differ, so $H$ is not normal.
 
 ## Related Concepts

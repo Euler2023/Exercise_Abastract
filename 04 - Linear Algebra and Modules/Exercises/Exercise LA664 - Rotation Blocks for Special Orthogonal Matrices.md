@@ -62,6 +62,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split off invariant planes and real eigenlines, then adjust the orientation of the orthonormal basis while retaining rotation blocks.
+>
+> ### Proof
 > **Proof scope:** Independent derivation. The only existence input is the Fundamental Theorem of Algebra: a positive-degree complex characteristic polynomial has a root.
 >
 > **(a) A nonreal eigenvalue gives a real invariant plane.** Write $v=x+iy$ with $x,y\in\mathbb R^n$ and $\lambda=a+ib$, where $b\ne0$. The vectors $x,y$ are linearly independent: otherwise $v=cw$ for a nonzero real vector $w$ and a nonzero complex scalar $c$, which would imply $Rw=\lambda w$, impossible because $Rw$ is real and $\lambda$ is nonreal. Comparing real and imaginary parts gives
@@ -113,10 +117,14 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem|Normal Operators and the Spectral Theorem]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA663 - The Axis of a Three Dimensional Rotation|LA663]] — In dimension three the block decomposition splits off a rotation axis and its perpendicular plane.
+
 ## Notes
 
 - **Source status:** All three parts, both block formulas, and the printed hint were checked on the original 200 dpi page image. The proof above is independently supplied.
 - **Orientation boundary:** Constructing an orthonormal basis initially gives only $S_0\in O(n)$. The final orientation adjustment is needed for the printed requirement $S\in SO(n)$; the signs of the angles may change in that adjustment.
 - **Method boundary:** This argument proves the needed real orthogonal block decomposition directly. It does not assume the full spectral theorem as a black box.
-- **Related exercise:** [[04 - Linear Algebra and Modules/Exercises/Exercise LA663 - The Axis of a Three Dimensional Rotation|Exercise LA663]] treats dimension three.
+
 - **Archive navigation:** [[00 - Home/Hall Lie Groups Exercise Archive|Hall Lie Groups Exercise Archive]].

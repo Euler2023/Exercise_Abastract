@@ -33,6 +33,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate ideal equality into divisibility of every generator and a linear combination that any common divisor must divide.
+>
+> ### Proof
 > Since $a_i\in(d)$ for every $i$, there is $b_i\in A$ with
 >
 > $$

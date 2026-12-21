@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Interpret the extra generator as the inverse of $t$ and verify the two substitutions on generators.
+>
+> ### Proof
 > Let $F[t,t^{-1}]$ denote finite sums $\sum_{k=m}^n a_k t^k$ with $m\in\mathbb Z$. The homomorphism
 >
 > $$

@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Solve the divisibility equation on representatives or components and retain finite support for direct sums.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Work over a domain $A$ with the divisibility convention of XX.19: $aM=M$ for every $a\ne0$. The same proof applies if a specified multiplicative set of scalars is used.

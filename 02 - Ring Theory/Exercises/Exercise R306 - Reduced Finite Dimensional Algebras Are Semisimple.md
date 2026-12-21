@@ -34,6 +34,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use finite dimensionality to obtain the Artinian condition and test radical nilpotence against reducedness.
+>
+> ### Proof
 > **Proof scope:** Independent deduction from the preceding radical results
 >
 > Assume $R\ne0$, as required by Lang's convention. Let $d=\dim_kR$. Every left ideal is a $k$-vector subspace of $R$, and every strict inclusion in a descending chain lowers its dimension. There can be at most $d$ strict decreases, so $R$ is left Artinian.
@@ -56,9 +60,12 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Semisimple Modules and Rings|Semisimple Modules and Rings]]
 - [[02 - Ring Theory/Concepts/Nilpotent and Idempotent Elements|Nilpotent and Idempotent Elements]]
 - [[02 - Ring Theory/Concepts/Product Rings and the Chinese Remainder Theorem|Product Rings and the Chinese Remainder Theorem]]
-- [[02 - Ring Theory/Exercises/Exercise R303 - Artinian Rings with Zero Radical Are Semisimple|Exercise R303]]
-- [[02 - Ring Theory/Exercises/Exercise R304 - Nilpotent Ideals and the Radical of an Artinian Ring|Exercise R304]]
-- [[02 - Ring Theory/Exercises/Exercise R305 - Commutative Semisimple Rings Are Products of Fields|Exercise R305]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R303 - Artinian Rings with Zero Radical Are Semisimple|R303]] — Apply the zero-radical criterion to the nonzero Artinian algebra.
+- [[02 - Ring Theory/Exercises/Exercise R304 - Nilpotent Ideals and the Radical of an Artinian Ring|R304]] — Nilpotence of the radical forces it to vanish in a reduced algebra.
+- [[02 - Ring Theory/Exercises/Exercise R305 - Commutative Semisimple Rings Are Products of Fields|R305]] — Identify the resulting commutative semisimple algebra as a product of fields.
 
 ## Notes
 

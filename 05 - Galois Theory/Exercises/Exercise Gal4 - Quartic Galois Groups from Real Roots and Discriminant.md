@@ -35,6 +35,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine the cycle type of complex conjugation with the discriminant test for even permutations.
+>
+> ### Proof
 > Let $K$ be the splitting field and let $G=\operatorname{Gal}(K/\mathbb Q)$ act on the four roots. Irreducibility makes this action transitive, so Artin's list gives
 > $$
 > G\in\{S_4,A_4,D_4,C_4,D_2\},

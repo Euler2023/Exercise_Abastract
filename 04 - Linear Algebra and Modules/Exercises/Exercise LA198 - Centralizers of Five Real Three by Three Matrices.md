@@ -42,6 +42,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Solve the linear commutation constraints for each matrix and retain only the invertible solutions.
+>
+> ### Proof
 > Solving $PA_i=A_iP$ gives the following groups.
 >
 > For $A_1$, the three eigenspaces are distinct:

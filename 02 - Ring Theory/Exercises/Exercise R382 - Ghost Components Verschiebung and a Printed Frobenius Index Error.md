@@ -36,6 +36,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the ghost components before and after shifting Witt coordinates and compare the indices explicitly.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > The first identity holds for $n\ge1$ in every commutative ring, without the characteristic restriction:

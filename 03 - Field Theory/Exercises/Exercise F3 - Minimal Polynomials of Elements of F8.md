@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the powers of a generator into squaring orbits and multiply the linear factors in each orbit.
+>
+> ### Proof
 > Artin's list is
 > $$
 > \{0,1,\beta,1+\beta,\beta^2,1+\beta^2,\beta+\beta^2,1+\beta+\beta^2\},

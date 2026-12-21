@@ -38,6 +38,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split a free presentation locally and combine denominator-cleared local sections using a finite expression for one.
+>
+> ### Proof
 > Choose generators of $M$. They give a surjection
 >
 > $$

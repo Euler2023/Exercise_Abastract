@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine transitivity with the transposition obtained by continuing the two colliding branches around the branch point.
+>
+> ### Proof
 > Irreducibility over $\mathbb C[t]$, hence over $\mathbb C(t)$ by Gauss's lemma, makes the Galois group $G\le S_3$ transitive. Near $t_0$, the simple root continues single-valuedly, while the two branches meeting at the double root are exchanged by analytic continuation around a small loop about $t_0$. Thus the local monodromy contains a transposition.
 >
 > The only transitive subgroups of $S_3$ are $A_3$ and $S_3$, and $A_3$ has no transposition. Hence $G=S_3$, so the splitting-field degree is $6$.

@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the compositions of Frobenius and Verschiebung on universal ghost coordinates before reducing to prime characteristic.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > In a universal torsion-free polynomial ring, the ghost coordinates of $V(a+b)$ and $Va+Vb$ coincide: the zeroth is zero, and the $n$-th for $n\ge1$ is $p(W_{n-1}(a)+W_{n-1}(b))$. Ghost injectivity and evaluation give additivity over all rings. Over $k$, Frobenius commutes with evaluation of every integral polynomial modulo $p$. Thus $F(S(a,b))=S(Fa,Fb)$ and $F(P(a,b))=P(Fa,Fb)$ coordinate by coordinate; it also preserves $(1,0,\ldots)$. Hence $F$ is a ring homomorphism.

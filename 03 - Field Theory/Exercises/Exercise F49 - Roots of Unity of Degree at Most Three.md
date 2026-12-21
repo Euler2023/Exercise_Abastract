@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the possible orders by solving $\varphi(n)\le 3$ using the prime factorization of $n$.
+>
+> ### Proof
 > Since $[\mathbb Q(\zeta_n):\mathbb Q]=\varphi(n)$, we need $\varphi(n)\le3$. For $n>2$, the reduced residue classes modulo $n$ pair as $a$ and $-a$, so $\varphi(n)$ is even. Hence only the values $1$ and $2$ can occur.
 >
 > We have

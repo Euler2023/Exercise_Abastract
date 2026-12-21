@@ -90,7 +90,7 @@ The ordered-set convention is explicit at [S1, Ch. 3, §3.4, printed p. 86, PDF 
 > \qquad
 > \delta_{ki}=\begin{cases}1&k=i,\\0&k\ne i.\end{cases}
 > $$
-> The symbol $\delta_{ki}$ is the **Kronecker delta**; it records equality of the indices.
+> The symbol $\delta_{ki}$ is the [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Basic Matrix Notation|Kronecker delta]]; it records equality of the indices.
 
 The coordinates of $x=(x_1,\ldots,x_n)^T$ give
 
@@ -112,6 +112,8 @@ This proves spanning. If $\sum_i a_i e_i=0$, its $k$th entry is $a_k=0$ for ever
 > Its **standard monomial basis** is $(1,t,t^2,\ldots,t^d)$. The full polynomial space $F[t]$ has the infinite algebraic basis $\{t^r:r\ge0\}$.
 
 **Independent verification.** A polynomial is, by definition, a finite sum of powers of the specified indeterminate $t$ with coefficients in $F$, so these powers span. Equality of formal polynomials means equality of every coefficient, so a zero linear combination has all coefficients zero. Thus $\dim F[t]_{\le d}=d+1$, whereas $\dim F[t]=\aleph_0$. The notation $P_d(t)$ is also used for $F[t]_{\le d}$; it includes the zero polynomial. These statements concern formal polynomials, even when $F$ is finite.
+
+See [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Examples|differentiation in the monomial basis]] for the case $d=2$.
 
 ## Standard Matrix Basis
 
@@ -168,6 +170,12 @@ This differs from a **$B$-dual basis** of vectors in $V$ associated with a nonde
 
 These names specify additional properties of a basis. They do not by themselves mean the standard coordinate basis.
 
+### Bases and Norm Convergence
+
+A **Banach space** is a complete normed vector space. A **Hilbert space** is an inner product space complete in its induced norm. A **Schauder basis** in a Banach space is an ordered sequence $(e_j)$ such that each vector has a unique expansion $x=\sum_{j=1}^\infty x_j e_j$ converging in norm. In a separable Hilbert space, an **orthonormal basis** is an orthonormal family whose finite linear combinations are dense. The Hilbert space expansion theorem gives each vector a unique norm-convergent expansion in this basis. A [[#Definition|Hamel basis]] requires every expansion to be finite.
+
+See [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Beyond Finite-Dimensional Vector Spaces|matrices of bounded operators]] for the role of convergence in computing coordinates.
+
 ## Examples
 
 > [!example] Example 1: $\mathbb{R}^3$
@@ -209,4 +217,4 @@ The Artin source is S1, *Algebra*, Second Edition. The original page images for 
 
 The entrywise standard-coordinate-basis verification, monomial and matrix basis arguments, coordinate-isomorphism verification, dual-space definition and dual-basis proof, and added examples are independent exposition or derivations in this vault. They are not described as proofs contained in that Artin slice. The dual-basis discussion is restricted to finite-dimensional $V$; coordinate functionals for an infinite Hamel basis need not span its full algebraic dual.
 
-The arbitrary-dimensional basis theorems remain named external inputs under the Axiom of Choice and are not proved here. Definitions of orthogonal/orthonormal and eigenvector bases are linked to the existing specialized notes; their existence theorems are not added to this note. The overall source status remains `partially-verified` to preserve these boundaries.
+The paragraph on norm convergence uses standard functional analysis terminology and invokes the Hilbert space expansion theorem cited in the linked operator example. The arbitrary-dimensional basis theorems remain named external inputs under the Axiom of Choice and are not proved here. Definitions of orthogonal/orthonormal and eigenvector bases are linked to the existing specialized notes; their existence theorems are not added to this note. The overall source status remains `partially-verified` to preserve these boundaries.

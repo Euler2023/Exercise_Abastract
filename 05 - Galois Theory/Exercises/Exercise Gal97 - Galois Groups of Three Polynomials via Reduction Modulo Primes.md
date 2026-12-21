@@ -40,8 +40,12 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor at suitable unramified primes and compare the resulting cycle types with possible permutation groups.
 >
-> ### (a) $f(X) = X^4 + 2X^2 + X + 3$
+> ### Proof
+>
+> #### (a) $f(X) = X^4 + 2X^2 + X + 3$
 >
 > 1. **Reduction Modulo 2:**
 >    $$
@@ -75,7 +79,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (b) $f(X) = X^4 + 3X^3 - 3X - 2$
+> #### (b) $f(X) = X^4 + 3X^3 - 3X - 2$
 >
 > 1. **Reduction Modulo 2:**
 >    $$
@@ -109,7 +113,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (c) $f(X) = X^6 + 22X^5 - 9X^4 + 12X^3 - 37X^2 - 29X - 15$
+> #### (c) $f(X) = X^6 + 22X^5 - 9X^4 + 12X^3 - 37X^2 - 29X - 15$
 >
 > 1. **Reduction Modulo 2:**
 >    $$

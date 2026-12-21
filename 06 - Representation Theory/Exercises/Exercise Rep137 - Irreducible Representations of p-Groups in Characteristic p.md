@@ -32,6 +32,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Take the fixed space of a central element of order $p$ and pass to the smaller quotient group.
+>
+> ### Proof
 > **Proof scope:** Independent derivation by induction on the group order
 >
 > We prove the assertion by induction on $|G|$. It is immediate for the trivial group. Suppose $G\ne1$. The class equation shows that $|Z(G)|$ is divisible by $p$: each noncentral conjugacy class has size a positive power of $p$, and so $|Z(G)|\equiv|G|\equiv0\pmod p$. Thus the center is nontrivial. An element of the center has order $p^a$ for some $a\ge1$, and its $p^{a-1}$-st power gives a central element $z$ of order $p$.
@@ -54,7 +58,10 @@ created: 2026-09-29
 
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory]]
 - [[06 - Representation Theory/Concepts/Group Algebra|Group Algebra]]
-- [[06 - Representation Theory/Exercises/Exercise Rep123 - A Common Fixed Vector for a Unipotent Group|Kolchin's common-fixed-vector argument]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep123 - A Common Fixed Vector for a Unipotent Group|Rep123]] — Apply the common fixed-vector argument to the unipotent action of a finite $p$-group.
 
 ## Notes
 

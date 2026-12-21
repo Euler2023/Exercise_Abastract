@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Generate all coordinate differences from one nonconstant vector using transpositions.
+>
+> ### Proof
 > Let $\mathbf1=(1,\ldots,1)$ and
 >
 > $$

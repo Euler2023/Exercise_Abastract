@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Solve the two Gram equations for the projection coefficients in the given spanning pair.
+>
+> ### Proof
 > Let
 >
 > $$

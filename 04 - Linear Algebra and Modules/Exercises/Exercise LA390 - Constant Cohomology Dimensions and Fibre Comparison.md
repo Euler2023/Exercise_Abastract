@@ -53,6 +53,10 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover successive differential ranks from the dimensions of the fibers and their cohomology, then split the complex locally.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Let $\mathfrak m$ be the maximal ideal. Extend the complex by zero outside its stated degrees. Put $N=\operatorname{rank}_AK^i$, and write
@@ -110,7 +114,10 @@ created: 2026-09-22
 - [[04 - Linear Algebra and Modules/Concepts/Localization of Modules|Localization of Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Projective Modules and Grothendieck Groups|Projective Modules]]
 - [[02 - Ring Theory/Concepts/Local Rings|Local Rings]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA389 - Constant Rank Maps over Reduced Local Rings|Exercise LA389]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA389 - Constant Rank Maps over Reduced Local Rings|LA389]] — Use constant rank for the adjacent differentials to split their images.
 
 ## Notes
 

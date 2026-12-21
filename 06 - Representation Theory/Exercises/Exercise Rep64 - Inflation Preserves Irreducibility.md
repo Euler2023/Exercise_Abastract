@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the sets of operators acting before and after pullback along the surjection.
+>
+> ### Proof
 > Directly, a subspace $W$ is invariant under every $\rho(g)$ iff it is invariant under every $\rho'(g')$, since every $g'\in G'$ has a lift in $G$. Irreducibility of $\rho'$ therefore leaves only $0$ and $V$.
 >
 > For the character proof, $\chi=\chi'\circ\pi$. Every fiber of $\pi$ has $|N|$ elements, so

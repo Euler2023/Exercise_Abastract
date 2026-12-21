@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the Kummer character of one class on the reciprocity image of the other and compute the annihilators.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The preceding exercise identifies the norm group with the power subgroup, so reciprocity gives $\operatorname{rec}:A_K/A_K^n\xrightarrow{\sim}G(L/K)$. The Kummer isomorphism sends the class of $b\in A_K$ to the character

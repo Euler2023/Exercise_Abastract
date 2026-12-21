@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate the fixed-coset condition to membership in a conjugate of the subgroup.
+>
+> ### Proof
 > Under left multiplication, $g$ stabilizes $aH$ exactly when
 >
 > $$

@@ -30,6 +30,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine finitely many tensor degrees to detect each simple constituent of the group algebra.
+>
+> ### Proof
 > **Proof scope:** Independent derivation over a field that need not split the group
 >
 > Put $A=k[G]$ and $m=|G|$. We first recall the complete-reducibility argument with its exact hypothesis. If $U$ is a submodule of a finite-dimensional $G$-space $V$, choose a $k$-linear projection $p:V\to U$. Since $m$ is invertible in $k$, the average
@@ -68,7 +72,10 @@ created: 2026-09-29
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory]]
 - [[04 - Linear Algebra and Modules/Concepts/Semisimple Modules and Rings|Semisimple Modules and Rings]]
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
-- [[06 - Representation Theory/Exercises/Exercise Rep142 - Faithful Monoid Actions and Tensor Powers|Faithful Monoid Actions and Tensor Powers]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep142 - Faithful Monoid Actions and Tensor Powers|Rep142]] — Specialize the tensor-power argument from a finite monoid to a group.
 
 ## Notes
 

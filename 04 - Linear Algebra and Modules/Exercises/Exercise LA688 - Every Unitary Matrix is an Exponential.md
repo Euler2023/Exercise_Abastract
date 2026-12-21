@@ -32,6 +32,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Diagonalize unitarily and choose imaginary logarithms of the eigenvalues to construct a skew-Hermitian generator.
+>
+> ### Proof
 > Hall's Proposition 3.24 identifies $\mathfrak u(n)$ with the skew-Hermitian matrices, those satisfying $X^*=-X$ [S10, §3.4, printed p. 58, PDF p. 70]. Here $n\ge1$.
 >
 > For $U\in U(n)$, use the unitary case of the spectral theorem, stated in Hall's Theorem A.3 [S10, Appendix A, printed p. 411, PDF p. 415]. There is a unitary matrix $Q$ with

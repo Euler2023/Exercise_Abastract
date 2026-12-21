@@ -38,7 +38,9 @@ created: 2025-01-19
 > - $a \cdot c = c \cdot a = e$
 >
 > Consider:
-> $$b = b \cdot e = b \cdot (a \cdot c) = (b \cdot a) \cdot c = e \cdot c = c$$
+> $$
+> b = b \cdot e = b \cdot (a \cdot c) = (b \cdot a) \cdot c = e \cdot c = c
+> $$
 >
 > Therefore $b = c$, and the inverse is unique. $\square$
 

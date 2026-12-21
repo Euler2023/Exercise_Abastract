@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate intersection of projected sets into the existence of two representatives in the same orbit.
+>
+> ### Proof
 > **Proof scope:** Independent orbit argument; no separation or openness assumption is needed.
 >
 > Suppose $\pi(U_1)\cap\pi(U_2)\ne\varnothing$. Choose $u_1\in U_1$ and $u_2\in U_2$ with $\pi(u_1)=\pi(u_2)$. Equality of the two orbits means $u_2=\gamma u_1$ for some $\gamma\in\Gamma$. Hence $u_2\in\Gamma(U_1)\cap U_2$, so this latter intersection is nonempty.

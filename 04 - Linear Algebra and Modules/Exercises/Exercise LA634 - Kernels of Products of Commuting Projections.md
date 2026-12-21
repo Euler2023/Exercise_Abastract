@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Telescope the complementary projection product and use commutativity to decompose the kernel into the indicated summands.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $V$ be any vector space and $P_1,\ldots,P_r$ commuting idempotents. First, $\ker(I-P_j)=\operatorname{im}P_j$: a vector fixed by $P_j$ is its own image, and an image $P_jv$ is fixed because $P_j^2=P_j$. Set $Q=\prod_{j=1}^r(I-P_j)$. Commutativity and idempotence give $Q^2=Q$, and $QP_j=0$ for every $j$. Consequently $\sum_j\operatorname{im}P_j\subset\ker Q$.

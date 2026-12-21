@@ -40,6 +40,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match one phase exactly and use integer shifts of its period to approximate the second phase by irrational rotations.
+>
+> ### Proof
 > **Proof scope:** Independent derivation, using the independently proved density result in [[04 - Linear Algebra and Modules/Exercises/Exercise LA658 - Density of Irrational Circle Rotations|Hall Chapter 1, Exercise 9]].
 >
 > Write
@@ -75,6 +79,10 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 - [[01 - Group Theory/Concepts/Discrete and Dense Subgroups|Discrete and Dense Subgroups]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA658 - Density of Irrational Circle Rotations|LA658]] — Apply density of irrational rotations on a circle to the return times of the one-parameter flow.
 
 ## Notes
 

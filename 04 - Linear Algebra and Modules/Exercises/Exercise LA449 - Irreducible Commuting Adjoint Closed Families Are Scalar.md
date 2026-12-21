@@ -41,6 +41,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the irreducibility criterion separately to the commuting Hermitian parts of an arbitrary family member.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > If $E=0$, every endomorphism is zero and the conclusion holds. Otherwise fix $B_0\in S$ and define $H,K$ as in Hint 1. The adjoint calculation in LA448 gives $H^*=H$, $K^*=K$, and $B_0=H+iK$.
@@ -61,8 +65,11 @@ created: 2026-09-29
 
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity|Matrix Centralizers and Similarity]]
 - [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem|Normal Operators and the Spectral Theorem]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA447 - Hermitian Maps Commuting with an Irreducible Family|Exercise LA447]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA448 - Real and Imaginary Hermitian Parts of an Operator|Exercise LA448]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA447 - Hermitian Maps Commuting with an Irreducible Family|LA447]] — Apply the scalar conclusion to each Hermitian part.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA448 - Real and Imaginary Hermitian Parts of an Operator|LA448]] — Decompose an operator into its Hermitian real and imaginary parts.
 
 ## Notes
 

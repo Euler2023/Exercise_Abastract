@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Change to the sum and difference of the coordinate directions to eliminate the off-diagonal entries.
+>
+> ### Proof
 > Take $P=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$. Then $P^{-1}AP=\operatorname{diag}(3,1)$ and $P^{-1}=\frac12P$. Hence
 >
 > $$

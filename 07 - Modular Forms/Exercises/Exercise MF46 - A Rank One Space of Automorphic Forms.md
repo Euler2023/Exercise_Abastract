@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a nonzero form as a generator and identify each quotient with a meromorphic modular function.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $g\in A_k(\Gamma)$. The quotient $g/f$ is meromorphic on $\mathcal H$, including at zeros of $f$, and the weight-$k$ transformation laws cancel:

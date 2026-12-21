@@ -21,6 +21,9 @@ created: 2026-08-24
 >
 > (b) Prove directly that the matrix is orthogonal.
 
+> [!info] Notation in Theorem 9.4.1
+> Artin writes $P=\cos\theta\,I+\sin\theta\,A$, where $0<\theta<\pi$ and $A$ is a unit imaginary quaternion. The action $\gamma_P(X)=PXP^{-1}$ rotates the imaginary space about $A$ through $2\theta$ [S1, §9.4, printed p. 269, PDF p. 281]. In the ordered basis $\mathbf i,\mathbf j,\mathbf k$ of (9.3.3) we have $\mathbf i\mathbf j=\mathbf k$ and its cyclic variants [S1, printed p. 266, PDF p. 278].
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -32,7 +35,17 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
-> Put $a=(a_1,a_2,a_3)^{\mathsf T}$, $c=\cos2\theta$, and $s=\sin2\theta$. Conjugating a pure imaginary quaternion by $P$ gives Rodrigues' rotation about the axis $a$ through angle $2\theta$. Therefore
+> ### Approach
+> Expand quaternion conjugation into dot and cross products, then verify orthogonality using the projection onto the rotation axis.
+>
+> ### Proof
+> **(a)** Let $A,X$ have imaginary quaternion coordinates $a,x$ with $\|a\|=1$. Quaternion multiplication gives $AX=-a\cdot x+a\times x$ in scalar and vector parts. Thus $AX-XA=2a\times x$. Also $AX+XA=-2a\cdot x$ and $A^2=-I$ give $AXA=X-2(a\cdot x)A$. Write $p=\cos\theta$ and $q=\sin\theta$. Expanding yields
+>
+> $$
+> PXP^{-1}=p^2X+pq(AX-XA)-q^2AXA.
+> $$
+>
+> Its vector part is $cx+(1-c)(a\cdot x)a+s(a\times x)$, where $c=\cos 2\theta$ and $s=\sin 2\theta$. Therefore
 >
 > $$
 > [\gamma_P]=
@@ -75,6 +88,12 @@ created: 2026-08-24
 - [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover|SU2, Quaternions, and the Spin Cover]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep13 - Extending the Spin Representation to U2|Rep13]] — Extend the same action from $SU_2$ to $U_2$.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA288 - Orbits of Skew-Symmetric Three by Three Matrices|LA288]] — The cross-product matrix intertwines rotations with conjugation.
+- [[06 - Representation Theory/Exercises/Exercise Rep33 - Cross Product su2 and so3 as Lie Algebras|Rep33]] — The factor of two also occurs in the quaternion commutator.
 
 ## Notes
 

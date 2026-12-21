@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the support of each column against arbitrary input sequences and the rows against coordinate vectors.
+>
+> ### Proof
 > On $\mathbb R^\infty$, the $j$th coordinate must be defined for every sequence $X$. This happens exactly when each column of $A$ has finite support: then each coordinate is a finite sum, while an infinite column would require assigning a value to an arbitrary infinite series.
 >
 > If $X\in Z$, every coordinate sum is automatically finite because $X$ has finite support. The output lies again in $Z$ for every such $X$ exactly when each row of $A$ has finite support: it suffices to test the standard basis rows, whose images are the rows of $A$.
@@ -37,7 +41,10 @@ created: 2026-08-23
 
 - [[04 - Linear Algebra and Modules/Concepts/Infinite Matrices|Infinite Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Vector Spaces|Vector Spaces]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA95 - Span of the Constant Sequence and Unit Vectors|Exercise LA95]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA95 - Span of the Constant Sequence and Unit Vectors|LA95]] — Use coordinate vectors to test the action on sequences with finite support.
 
 ## Notes
 

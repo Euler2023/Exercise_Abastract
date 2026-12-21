@@ -46,6 +46,10 @@ Here the square root is positive in the selected real embedding. A fundamental u
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Order the positive Pell units by size and distinguish whether the least generator has positive or negative norm.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **1. Translate units into the two Pell equations.** By the quadratic integral-basis calculation in [[02 - Ring Theory/Exercises/Exercise R333 - Integral Bases and Discriminants of Quadratic Number Fields|Exercise R333]],
@@ -87,6 +91,10 @@ Here the square root is positive in the selected real embedding. A fundamental u
 - [[02 - Ring Theory/Concepts/Units in Real Quadratic Fields|Units in Real Quadratic Fields]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Number Fields and Rings of Integers]]
 - [[04 - Linear Algebra and Modules/Concepts/Dirichlets Unit Theorem and Logarithmic Unit Lattices|Dirichlet's Unit Theorem and Logarithmic Unit Lattices]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R333 - Integral Bases and Discriminants of Quadratic Number Fields|R333]] — The two types of quadratic integral basis explain the parity conditions in the Pell equations.
 
 ## Notes
 

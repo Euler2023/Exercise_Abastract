@@ -35,6 +35,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the determinant pairing on exterior basis elements and check that the corresponding dual wedges form its dual basis.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The expression $\det(v'_j(v_i))$ is multilinear in each $v_i$ and each $v'_j$. If two $v_i$ agree, two rows agree and the determinant vanishes; if two $v'_j$ agree, two columns agree and it vanishes. Applying the universal property of the exterior power to the two groups of variables therefore gives a well-defined bilinear pairing

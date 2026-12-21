@@ -187,7 +187,7 @@ Regard $P_\sigma$ as a matrix over $\mathbb R$ when defining the sign of a permu
 > $$
 > A permutation is **even** if its sign is $1$ and **odd** if its sign is $-1$.
 
-Here we use the multiplicativity of [[04 - Linear Algebra and Modules/Concepts/Determinants|determinants]] and the fact that swapping two columns reverses the determinant's sign. A transposition matrix is obtained from $I_n$ by swapping two columns, so its determinant is $-1$. Since every permutation is a product of transpositions, say $\sigma=\tau_1\cdots\tau_r$, the matrix product formula gives
+Here we use the multiplicativity of [[04 - Linear Algebra and Modules/Concepts/Determinants|determinants]] and the fact that swapping two columns reverses the determinant's sign. A transposition matrix is an [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Elementary Matrices|elementary matrix]] obtained from $I_n$ by swapping two rows or, equivalently, the same two columns, so its determinant is $-1$. Since every permutation is a product of transpositions, say $\sigma=\tau_1\cdots\tau_r$, the matrix product formula gives
 $$
 \det(P_\sigma)=\prod_{j=1}^r\det(P_{\tau_j})=(-1)^r.
 $$
@@ -260,7 +260,7 @@ These relations provide a compact way to calculate the complete multiplication t
 - [[01 - Group Theory/Concepts/Abelian Groups|Abelian Groups]]
 - [[01 - Group Theory/Concepts/Semigroups Monoids and Units|Semigroups, Monoids, and Units]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
-- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Why Linear Transformations Have Matrices|Matrix Representation — A Cyclic Coordinate Permutation]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension#Standard Coordinate Basis|Standard Coordinate Basis]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups#Orthogonal Matrices|Orthogonal Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]

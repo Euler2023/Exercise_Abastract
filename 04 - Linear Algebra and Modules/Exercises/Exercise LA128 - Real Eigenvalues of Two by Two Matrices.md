@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine when the quadratic characteristic polynomial has nonnegative discriminant.
+>
+> ### Proof
 > For $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$, the discriminant is
 >
 > $$

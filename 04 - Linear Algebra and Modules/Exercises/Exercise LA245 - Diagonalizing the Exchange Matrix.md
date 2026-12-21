@@ -33,6 +33,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the directions fixed by the exchange from those whose signs it reverses.
+>
+> ### Proof
 > The vectors $(1,1)^{\mathsf T}$ and $(1,-1)^{\mathsf T}$ are eigenvectors with eigenvalues $1$ and $-1$. After normalization, take
 >
 > $$

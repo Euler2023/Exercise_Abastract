@@ -29,6 +29,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Partition each algebraic multiplicity into block sizes subject to its prescribed eigenspace dimension.
+>
+> ### Proof
 > (a) For $-2$, the partitions of $2$ are $2$ and $1+1$; for $5$, the partitions of $3$ are $3$, $2+1$, and $1+1+1$. Thus the six forms are
 >
 > $$

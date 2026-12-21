@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Follow a conjugate along a path from the identity and use discreteness of the finite normal subgroup to force constancy.
+>
+> ### Proof
 > Fix $h\in H$. Normality makes
 >
 > $$

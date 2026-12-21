@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Divide a positive Pell unit by powers of the least one until the quotient falls into the minimality interval.
+>
+> ### Proof
 > If $d=m^2$ is a square, then
 >
 > $$

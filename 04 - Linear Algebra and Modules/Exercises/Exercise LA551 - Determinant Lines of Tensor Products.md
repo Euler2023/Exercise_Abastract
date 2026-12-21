@@ -36,6 +36,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare basis changes and metric determinants using the determinant formula for Kronecker products.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $r=\operatorname{rk}M$ and $s=\operatorname{rk}N$. First suppose $r,s>0$. On a localization where both modules are free, choose bases $e_1,\ldots,e_r$ and $f_1,\ldots,f_s$, and order the tensor product basis lexicographically in $(a,b)$. Define the determinant-line map by sending

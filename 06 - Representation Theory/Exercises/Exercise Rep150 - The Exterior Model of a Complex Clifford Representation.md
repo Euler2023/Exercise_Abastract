@@ -54,6 +54,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair the two isotropic eigenspaces and realize their Clifford actions by exterior multiplication and contraction.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The setting inherited from Exercise 17 is a real vector space $E$ of dimension $2m$ with a nondegenerate symmetric bilinear form $g$. We prove the statement with the three corrections displayed above. Extend $g$ complex bilinearly. Since $J^2=-I$ and $T^2+1=(T-i)(T+i)$ has distinct roots,

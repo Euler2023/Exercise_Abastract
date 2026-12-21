@@ -48,6 +48,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine which matrices fix the specified torsion coordinates and identify their fixed field.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > (a) The book composes automorphisms as right exponents: $f^{\sigma\sigma'}=(f^\sigma)^{\sigma'}$. Define $f^{\theta\gamma}=f\circ\gamma$. Then

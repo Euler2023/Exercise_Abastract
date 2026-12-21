@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the complex spectrum of the planar rotation block and add the fixed axial direction.
+>
+> ### Proof
 > The pole is fixed, so $Au=u$ and $1$ is an eigenvalue. On $u^\perp$, the operator is a planar rotation through $\theta$, whose complex eigenvalues are $e^{i\theta}$ and $e^{-i\theta}$. Hence the multiset of complex eigenvalues is
 >
 > $$

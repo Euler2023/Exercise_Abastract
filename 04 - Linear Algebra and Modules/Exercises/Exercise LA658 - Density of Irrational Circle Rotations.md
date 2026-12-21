@@ -32,6 +32,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use two nearby powers to obtain an arbitrarily short positive angular step and iterate it toward any target angle.
+>
+> ### Proof
 > **Proof scope:** Independent derivation following the printed hint.
 >
 > If $e^{2\pi ina}=e^{2\pi ima}$, then $(n-m)a\in\mathbb Z$. Since $a$ is irrational, this forces $n=m$. Hence $E_a$ is infinite. It is a subgroup because multiplication adds the integers $n$ and inversion replaces $n$ by $-n$.

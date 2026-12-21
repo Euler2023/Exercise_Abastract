@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the two coset tables and use the five-point permutation representation to identify the group.
+>
+> ### Proof
 > Todd–Coxeter gives $[G:H]=5$, $|H|=12$, so $|G|=60$ and $H\cong A_4$. With one coset numbering,
 >
 > $$

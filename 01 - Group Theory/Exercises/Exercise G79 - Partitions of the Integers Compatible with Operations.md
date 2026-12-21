@@ -35,10 +35,14 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the operation tables on sign classes and analyze compatible partitions through the class of zero.
+>
+> ### Proof
 > **(a)** The partition is not compatible with addition because $\mathrm{Pos}+\mathrm{Neg}$ contains positive, negative, and zero values. It is compatible with multiplication: the usual sign table places each product of two sign blocks in a single sign block.
-> 
+>
 > **(b)** Let $N$ be the block containing $0$. Compatibility shows that $N$ is closed under addition. If $a\in N$ and $-a$ lies in a block $B$, then $N+B$ contains $a+(-a)=0$, so compatibility forces $N+B\subseteq N$ and hence $-a\in N$. Thus $N\le\mathbb Z$, so $N=n\mathbb Z$ for some $n\ge0$.
-> 
+>
 > The same compatibility argument shows every other block is a coset of $N$. Therefore the compatible partitions are exactly the congruence-class partitions modulo $n$ (including $n=0$, which gives singleton blocks, and $n=1$, which gives one block).
 
 ## Related Concepts

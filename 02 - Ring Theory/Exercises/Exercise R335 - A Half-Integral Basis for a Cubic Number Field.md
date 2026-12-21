@@ -34,6 +34,10 @@ created: 2026-10-11
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Verify the proposed half-integral element by a monic equation and use the discriminant to rule out a larger order.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $f(T)=T^3-T-4$, $K=\mathbb Q(\theta)$, and $f(\theta)=0$. Modulo $3$, $f$ becomes $T^3-T-1$, which has value $-1$ at every element of $\mathbb F_3$. A cubic without a root over a field is irreducible. The monic reduction criterion, which follows from Gauss's lemma, therefore proves that $f$ is irreducible over $\mathbb Q$. Hence $[K:\mathbb Q]=3$; also $\theta$ is integral because $f$ is monic.
@@ -120,6 +124,10 @@ created: 2026-10-11
 - [[02 - Ring Theory/Concepts/Polynomial Discriminants|Polynomial Discriminants]]
 - [[03 - Field Theory/Concepts/Primitive Elements|Primitive Elements]]
 - [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R329 - A Counterexample to Prescribed Coprime Conductors|R329]] — Compare the lattice-index test for this cubic with a cubic whose integer ring admits no power basis.
 
 ## Notes
 

@@ -33,8 +33,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce to elementary row operations and replace determinant-one combinations by products of shears.
+>
+> ### Proof
 > Row reduction shows that all three elementary types generate $GL_n$. A swap in two coordinates satisfies
-> 
+>
 > $$
 > \begin{bmatrix}0&1\\1&0\end{bmatrix}
 > =\begin{bmatrix}1&0\\0&-1\end{bmatrix}
@@ -42,11 +46,11 @@ created: 2026-08-23
 > \begin{bmatrix}1&0\\-1&1\end{bmatrix}
 > \begin{bmatrix}1&1\\0&1\end{bmatrix}.
 > $$
-> 
+>
 > Thus types one and three already generate $GL_n$.
-> 
+>
 > For $a\ne0$,
-> 
+>
 > $$
 > \begin{bmatrix}a&0\\0&a^{-1}\end{bmatrix}
 > =\begin{bmatrix}1&a-1\\0&1\end{bmatrix}
@@ -54,7 +58,7 @@ created: 2026-08-23
 > \begin{bmatrix}1&a^{-1}-1\\0&1\end{bmatrix}
 > \begin{bmatrix}1&0\\-a&1\end{bmatrix}.
 > $$
-> 
+>
 > Hence determinant-one diagonal corrections are products of first-type matrices. Gaussian elimination of an $SL_n$ matrix uses shears and ends with a diagonal matrix of determinant $1$; splitting that diagonal into embedded $2\times2$ blocks of the displayed form proves that first-type matrices generate $SL_n(\mathbb R)$.
 
 ## Related Concepts

@@ -28,12 +28,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the partition property to turn overlap into $sS=S$ and deduce closure under products and inverses.
+>
+> ### Proof
 > For $s\in S$, the element $s=s\cdot1$ belongs to both $S$ and $sS$. Since partition blocks that intersect are equal,
-> 
+>
 > $$
 > sS=S.
 > $$
-> 
+>
 > Therefore $st\in S$ for all $s,t\in S$, proving closure. Also $1\in sS=S$, so for each $s$ there is $t\in S$ with $st=1$; hence $t=s^{-1}$. Thus $S$ contains identities, products, and inverses, and is a subgroup.
 
 ## Related Concepts

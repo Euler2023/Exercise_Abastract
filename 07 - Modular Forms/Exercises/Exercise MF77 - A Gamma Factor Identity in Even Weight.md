@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the half-integer gamma factors by recurrence and pair the resulting odd factors with the even factorial terms.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $k=2m$, $m\ge1$. The recurrence and $\Gamma(1/2)=\sqrt\pi$ give

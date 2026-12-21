@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the ray class of an ideal by its residue and compare this with its action on roots of unity.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > By VI.(1.10) of the book (printed p.366/PDF385), we have $C_\mathbb Q/C_\mathbb Q^{(m)}\cong(\mathbb Z/m\mathbb Z)^\times$. In the ideal formulation, the positive generator $a$ of a principal ideal coprime to $m$ is sent to $a\bmod m$.

@@ -59,13 +59,17 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the matrix of embeddings to track the discriminant under a basis change and relate the power basis to root differences.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $E/k$ be a separable extension of degree $n$, and let $\sigma_1, \dots, \sigma_n$ be the distinct $k$-embeddings of $E$ into an algebraic closure $k^{\mathrm{a}}$.
 >
 > ---
 >
-> ### Part (a): Change of Basis Formula
+> #### Part (a): Change of Basis Formula
 > Let $V = (v_1, \dots, v_n)$ and $W = (w_1, \dots, w_n)$ with $w_j = \sum_{m=1}^n c_{jm} v_m$ for $c_{jm} \in k$.
 >
 > Applying the $k$-embedding $\sigma_i$ to $w_j$, since each $c_{jm} \in k$ and $\sigma_i$ fixes $k$ pointwise, we obtain:
@@ -92,7 +96,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (b): Invariance under Galois Actions
+> #### Part (b): Invariance under Galois Actions
 > Let $N$ be the normal closure of $E$ over $k$. Any $k$-automorphism $\tau \in \operatorname{Gal}(N/k)$ acts on the set of embeddings $\{\sigma_1, \dots, \sigma_n\}$ by composition:
 > $$
 > \tau \circ \sigma_i = \sigma_{\pi(i)},
@@ -115,7 +119,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (c): Discriminant of a Power Basis
+> #### Part (c): Discriminant of a Power Basis
 > Let $E = k(\alpha)$ where $f(X) = \operatorname{Irr}(\alpha, k, X) = \prod_{i=1}^n (X - \alpha_i)$ has distinct roots $\alpha_1, \dots, \alpha_n$ with $\alpha = \alpha_1$.
 > The distinct embeddings of $E$ over $k$ map $\alpha$ to each root $\alpha_i$:
 > $$
@@ -161,7 +165,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (d): Relation with the Trace Matrix
+> #### Part (d): Relation with the Trace Matrix
 > Let $A = (\sigma_i w_j)_{1 \le i, j \le n}$, so $A_{ij} = \sigma_i(w_j)$.
 > The transpose matrix ${}^t\!A$ has entries $({}^t\!A)_{ij} = A_{ji} = \sigma_j(w_i)$.
 >

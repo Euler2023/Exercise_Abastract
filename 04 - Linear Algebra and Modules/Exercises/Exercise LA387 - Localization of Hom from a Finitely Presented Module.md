@@ -33,6 +33,10 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Clear denominators first for the images of the generators and then for the relations of a finite presentation.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The canonical map is

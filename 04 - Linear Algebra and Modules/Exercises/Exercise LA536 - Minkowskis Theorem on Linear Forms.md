@@ -48,6 +48,10 @@ created: 2026-10-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply Minkowski's theorem to a box in the image lattice and pull its nonzero point back through the coefficient matrix.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of the stronger nonzero conclusion
 >
 > Let $n\ge1$ be finite, let $A=(a_{ij})\in M_n(\mathbb R)$ be the coefficient matrix, and assume the source hypotheses
@@ -63,7 +67,7 @@ created: 2026-10-17
 > $$
 > then $X$ contains a nonzero point of $\Gamma$. Here $\operatorname{vol}(\Gamma)$ denotes the volume of a fundamental mesh, also called the lattice's covolume. We apply the source theorem in the standard Euclidean space $\mathbb R^n$.
 >
-> ### 1. Construct the complete lattice and compute its covolume
+> #### 1. Construct the complete lattice and compute its covolume
 > Let $e_1,\ldots,e_n$ be the standard basis and set
 > $$
 > v_j=Ae_j,\qquad
@@ -81,7 +85,7 @@ created: 2026-10-17
 > =\operatorname{vol}(\Phi)=|\det A|.
 > $$
 >
-> ### 2. Choose a convex symmetric set with the required volume
+> #### 2. Choose a convex symmetric set with the required volume
 > Define the open box
 > $$
 > X=\prod_{i=1}^n(-c_i,c_i)
@@ -102,7 +106,7 @@ created: 2026-10-17
 > $$
 > All hypotheses of Minkowski's theorem are now satisfied. In particular, that theorem does not require $X$ to be closed, so this open box is admissible.
 >
-> ### 3. Translate the lattice point into the desired integers
+> #### 3. Translate the lattice point into the desired integers
 > Minkowski's theorem supplies
 > $$
 > 0\ne y\in X\cap\Gamma.

@@ -31,6 +31,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express each lattice basis in the other and use integrality of both transition matrices to determine the determinant.
+>
+> ### Proof
 > Since $a',b'\in L=\mathbb Za+\mathbb Zb$, there is a matrix $P\in M_2(\mathbb Z)$ such that
 >
 > $$

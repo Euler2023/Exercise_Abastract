@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count multiplicities in every fiber of the degree-one map and apply Riemann-Hurwitz to the sphere.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Suppose $f$ had degree one. It is a nonconstant holomorphic map $X\to\mathbb P^1(\mathbb C)$. The local mapping theorem gives positive local degrees $e_x$ with $\sum_{x\in f^{-1}(y)}e_x=\deg f=1$ for every $y$. Hence every fiber has one point with $e_x=1$, and the ramification sum is zero.

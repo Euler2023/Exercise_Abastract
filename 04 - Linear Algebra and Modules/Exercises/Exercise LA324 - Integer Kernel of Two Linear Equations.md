@@ -33,6 +33,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate the shared coefficient and parametrize the remaining integral solutions.
+>
+> ### Proof
 > Subtraction gives
 >
 > $$

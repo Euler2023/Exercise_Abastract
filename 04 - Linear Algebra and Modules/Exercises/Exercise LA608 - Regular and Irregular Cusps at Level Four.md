@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the smallest signed translation in each conjugated cusp stabilizer against the level-four congruences.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Regularity is a property of the stabilizer, independent of the odd integer chosen; its effect on odd-weight Fourier expansions is the possible sign. Let $T=\begin{pmatrix}1&1\\0&1\end{pmatrix}$. At infinity the stabilizer of $\Gamma(4)$ is $\langle T^4\rangle$: a negative translation has both diagonal entries $-1$, hence cannot be congruent to $I$ modulo four. Normality of $\Gamma(4)$ in $\operatorname{SL}_2(\mathbb Z)$ conjugates every rational cusp stabilizer to this one, so all six cusps are regular.

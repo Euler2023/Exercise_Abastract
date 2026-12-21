@@ -44,6 +44,10 @@ The quotient-field hypothesis makes $A$ an integral domain, so here “principal
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use matrix units to isolate and transfer rows, then choose a basis of the resulting row lattice over the principal ideal domain.
+>
+> ### Proof
 > **Proof scope:** Independent proof using matrix units and a row basis
 >
 > Assume $n,r\ge1$; if either is zero, $T=L=0$ and the assertion is immediate. All matrix units below have size $n\times n$. Write $g=E_{11}$, and identify the submodule $gT$ with $A^r$ by taking the first row. Let $W\subseteq A^r$ correspond to $gL$.

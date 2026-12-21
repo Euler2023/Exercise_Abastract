@@ -31,14 +31,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare powers on the tail where terms have magnitude below one and test strictness with a borderline power series.
+>
+> ### Proof
 > If $(a_i)\in\ell^p$, then $a_i\to0$. Hence $|a_i|\le1$ for all sufficiently large $i$, and there
-> 
+>
 > $$
 > |a_i|^{p+1}\le|a_i|^p.
 > $$
-> 
+>
 > The finitely many remaining terms do not affect convergence, so $(a_i)\in\ell^{p+1}$. The inclusion is linear. It is strict because for $a_i=i^{-1/p}$,
-> 
+>
 > $$
 > \sum_i|a_i|^p=\sum_i\frac1i=\infty,
 > \qquad

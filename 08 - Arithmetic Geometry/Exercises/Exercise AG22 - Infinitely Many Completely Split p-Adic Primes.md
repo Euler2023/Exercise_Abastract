@@ -36,6 +36,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Convert prime divisors of polynomial values into simple roots modulo primes outside the exceptional set.
+>
+> ### Proof
 > **(a)** Write $f(X)=aX+b$ with $a\in\mathbb Z\setminus\{0\}$. For every prime $p\nmid a$, the residue class $a$ is invertible modulo $p$, so the congruence $at+b\equiv0\pmod p$ has an integer solution $t$. Thus $p$ divides a value of $f$. Only finitely many primes divide $a$, while there are infinitely many primes, proving (a).
 >
 > **A stronger lemma needed for (b).** Let $h\in\mathbb Z[X]$ be any nonconstant polynomial. We claim that the nonzero numbers $h(t)$, $t\in\mathbb Z$, are divisible by infinitely many distinct primes. Suppose instead that all their prime divisors belong to a finite set $S$. Choose $t_0$ with $A=h(t_0)\ne0$, and put $M=\prod_{p\in S}p$ (with $M=1$ if $S$ is empty). The polynomial

@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the invariant differential of the multiplicative group and choose the primitive with zero constant term.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Work over any commutative $\mathbb Q$-algebra, or over the fraction field of a characteristic-zero coefficient ring. For $F(X,Y)=X+Y+XY$,

@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the parameter through the first coordinate and lift one generator of each ideal in the polynomial quotient.
+>
+> ### Proof
 > Since $t=x-1$, the relation between the images is
 >
 > $$

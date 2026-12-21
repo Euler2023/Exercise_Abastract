@@ -35,10 +35,14 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare finite subextensions of equal degree and choose compatible generators of their cyclic Galois groups.
+>
+> ### Proof
 >
 > Let $k$ be a field with the property that every finite extension of $k$ in an algebraic closure $k^a$ is cyclic.
 >
-> ### 1. Uniqueness of Finite Extensions of a Given Degree
+> #### 1. Uniqueness of Finite Extensions of a Given Degree
 >
 > Let $n \ge 1$ be an integer. Suppose $E_1, E_2 \subset k^a$ are two finite extensions of $k$ of degree $n$:
 > $$
@@ -63,7 +67,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. Construction of the Automorphism $\sigma \in \operatorname{Gal}(k^a/k)$
+> #### 2. Construction of the Automorphism $\sigma \in \operatorname{Gal}(k^a/k)$
 >
 > Let $\mathcal I = \{n \in \mathbb Z^+ \mid [k_n : k] = n\}$ be the set of degrees of finite extensions of $k$.
 > Under divisibility, $\mathcal I$ is a directed partially ordered set (if $m, n \in \mathcal I$, their compositum $k_m k_n$ has degree $\operatorname{lcm}(m, n) \in \mathcal I$).
@@ -98,7 +102,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. Fixed Field of $\sigma$
+> #### 3. Fixed Field of $\sigma$
 >
 > Let $(k^a)^{\langle \sigma \rangle} = \{x \in k^a \mid \sigma(x) = x\}$.
 > Clearly $k \subseteq (k^a)^{\langle \sigma \rangle}$ because $\sigma$ fixes $k$ pointwise.

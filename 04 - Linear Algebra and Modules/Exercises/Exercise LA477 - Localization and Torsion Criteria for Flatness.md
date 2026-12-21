@@ -44,6 +44,10 @@ The proposition is in [S2, Ch. XVI, §3, printed p. 613, PDF p. 628]. The rings 
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test injections after localization and express a torsion-free module over a principal ideal domain as a directed union of finite free modules.
+>
+> ### Proof
 > **Proof scope:** Independent proofs of (i), (ii), and the corrected (iii)
 >
 > We use the flatness criterion that $F$ is flat if and only if $F\otimes_R-$ preserves injections. All tensor products below are over the displayed commutative base ring.
@@ -108,6 +112,10 @@ The proposition is in [S2, Ch. XVI, §3, printed p. 613, PDF p. 628]. The rings 
 - [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Torsion Modules|Torsion Modules]]
 - [[02 - Ring Theory/Concepts/Principal Ideal Domains|Principal Ideal Domains]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA476 - Nonzero Divisors Act Injectively on Flat Modules|LA476]] — Tensor injectivity of multiplication by a nonzero divisor gives the torsion-free implication for flat modules.
 
 ## Notes
 

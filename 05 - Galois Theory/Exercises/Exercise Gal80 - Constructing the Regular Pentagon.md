@@ -29,6 +29,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the coordinates of a vertex using the real part of a fifth root of unity and one further square root.
+>
+> ### Proof
 > **(a) Field-theoretic proof.** If $\zeta=e^{2\pi i/5}$ and $u=\zeta+\zeta^{-1}=2\cos72^\circ$, then dividing
 >
 > $$

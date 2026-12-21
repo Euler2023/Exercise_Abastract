@@ -30,6 +30,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split each vector into its projected part and its residual part to exhibit a diagonal basis.
+>
+> ### Proof
 > (a) If $T^2=T$, then $T(Tv)=Tv$ for every $Tv\in W$. Conversely, if $T$ fixes $W$, then $Tv\in W$ implies $T^2v=Tv$.
 >
 > (b) For every $v$, $v=Tv+(v-Tv)$ with $Tv\in W$ and $v-Tv\in K$. If $x\in W\cap K$, then $Tx=x$ and $Tx=0$, so $x=0$.
@@ -40,7 +44,10 @@ created: 2026-08-23
 
 - [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct Sum]]
 - [[04 - Linear Algebra and Modules/Concepts/Rank and Nullity|Rank and Nullity]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA151 - Idempotent Matrices Are Diagonalizable|Exercise LA151]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA151 - Idempotent Matrices Are Diagonalizable|LA151]] — Read the trace from the multiplicity of eigenvalue one in a diagonal basis.
 
 ## Notes
 

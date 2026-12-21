@@ -35,6 +35,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Diagonalize the relations over the Gaussian integers and read off the cyclic summands.
+>
+> ### Proof
 > A presentation matrix is
 >
 > $$

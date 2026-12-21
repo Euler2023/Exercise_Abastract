@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the local Fourier parameters arising from two cusp representatives and track the first nonzero term.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > If $f=0$, every order under discussion is $\infty$, so suppose $f\ne0$. Let $\alpha,\alpha'$ both take $\infty$ to $s$. Then $\alpha^{-1}\alpha'$ fixes infinity and has the form $\epsilon T^n$, where $\epsilon=\pm1$ and $n\in\mathbb Z$.

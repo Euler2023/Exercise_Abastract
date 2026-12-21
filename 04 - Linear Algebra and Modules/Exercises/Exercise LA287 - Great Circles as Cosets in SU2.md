@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Parametrize great circles through the identity by unit imaginary quaternions and transport them by left multiplication.
+>
+> ### Proof
 > Identify $SU_2$ with the unit sphere $S^3$ in the quaternion algebra. Let $C=S^3\cap W$ be a great circle, where $W$ is a two-dimensional real subspace of $\mathbb R^4$, and choose $P\in C$.
 >
 > Quaternion norm is multiplicative, so left multiplication

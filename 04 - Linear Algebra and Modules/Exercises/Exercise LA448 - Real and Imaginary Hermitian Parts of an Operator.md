@@ -38,6 +38,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine the operator with its adjoint to isolate the two Hermitian components and prove uniqueness.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > The defining adjoint identity and nondegeneracy give $(X+Y)^*=X^*+Y^*$, $(cX)^*=\overline c\,X^*$, and $(X^*)^*=X$: in each case substitute the proposed adjoint into the identity and use uniqueness. Therefore

@@ -30,6 +30,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate a fixed subgroup element continuously and use discreteness to force its orbit to be a single point.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Fix $n\in N$. Normality makes the map

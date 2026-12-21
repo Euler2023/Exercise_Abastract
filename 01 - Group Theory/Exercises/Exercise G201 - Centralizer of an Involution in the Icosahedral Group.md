@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the centralizer order from the half-turn orbit and identify its subgroup structure in $A_5$.
+>
+> ### Proof
 > The group $I\cong A_5$ has $15$ elements of order $2$, all conjugate (the double transpositions). Hence an involution $x$ has centralizer of order $60/15=4$. The identity, $x$, and the other two half-turns about axes perpendicular to the same inscribed rectangular configuration form a Klein four group. Thus
 >
 > $$

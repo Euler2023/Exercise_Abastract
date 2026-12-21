@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare degrees under inverse substitutions and use invertibility of the leading coefficients in $\mathbb Z$.
+>
+> ### Proof
 > A unital automorphism $\Phi$ fixes every integer and is determined by $f(x)=\Phi(x)$. If $\Psi$ is its inverse and $g(x)=\Psi(x)$, then
 >
 > $$

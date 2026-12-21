@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Require the image of a generator to be a nonzero multiple of the target direction.
+>
+> ### Proof
 > For $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$, one has $A(1,1)^t=(a+b,c+d)^t$. Its span equals the line $y=3x$ exactly when
 >
 > $$

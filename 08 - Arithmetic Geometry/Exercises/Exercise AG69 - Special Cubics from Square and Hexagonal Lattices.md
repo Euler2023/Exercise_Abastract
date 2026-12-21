@@ -36,6 +36,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Force a lattice invariant to vanish by symmetry and rescale the remaining invariant to the desired coefficient.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > For $k=4,6$, the lattice Eisenstein sum is absolutely convergent. Replacing its index $\omega$ by $m\omega$ gives
@@ -85,6 +89,10 @@ created: 2026-10-24
 - [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 - [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG68 - Square and Hexagonal Weierstrass Lattices|AG68]] — The special Weierstrass invariants determine the rescalings to the square and hexagonal cubic models.
 
 ## Notes
 

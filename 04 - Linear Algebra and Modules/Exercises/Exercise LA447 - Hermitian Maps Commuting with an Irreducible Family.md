@@ -31,6 +31,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use commutation to make a nonzero Hermitian eigenspace invariant under the entire irreducible family.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > If $E=0$, take $\lambda=0$. Suppose $E\ne0$. The characteristic polynomial of $A$ has a complex root, so choose $v\ne0$ with $Av=\lambda v$. The Hermitian condition, with the inner product linear in its first variable, gives
@@ -54,7 +58,10 @@ created: 2026-09-29
 
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity|Matrix Centralizers and Similarity]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA446 - Simultaneous Spectral Theorem for Hermitian Maps|Exercise LA446]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA446 - Simultaneous Spectral Theorem for Hermitian Maps|LA446]] — Decompose a Hermitian operator into orthogonal eigenspaces and test their invariance.
 
 ## Notes
 

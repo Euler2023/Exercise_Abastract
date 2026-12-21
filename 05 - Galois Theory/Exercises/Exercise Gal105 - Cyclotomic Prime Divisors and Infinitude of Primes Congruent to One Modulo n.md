@@ -36,8 +36,12 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the order of a root of the reduced cyclotomic polynomial to constrain its prime divisors.
 >
-> ### (a) $p \mid \Phi_n(a) \iff \operatorname{ord}_p(a) = n$ (under $p \nmid n$)
+> ### Proof
+>
+> #### (a) $p \mid \Phi_n(a) \iff \operatorname{ord}_p(a) = n$ (under $p \nmid n$)
 >
 > Let $a \in \mathbb Z \setminus \{0\}$, $n \in \mathbb Z^+$, and let $p$ be a prime not dividing $n$.
 >
@@ -75,7 +79,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (b) Criterion $p \equiv 1 \pmod n$ and Infinitude of Primes
+> #### (b) Criterion $p \equiv 1 \pmod n$ and Infinitude of Primes
 >
 > 1. **Equivalence:**
 >    - If $p \mid \Phi_n(a)$ for some $a \in \mathbb Z$ with $p \nmid n$, then by part (a), $a$ has multiplicative order $n$ in $(\mathbb Z/p\mathbb Z)^\times$.
@@ -108,9 +112,12 @@ created: 2026-09-12
 ## Related Concepts
 
 - [[05 - Galois Theory/Concepts/Cyclotomic Extensions|Cyclotomic Extensions]]
-- [[05 - Galois Theory/Exercises/Exercise Gal104 - Infinitude of Prime Divisors of Integer Polynomial Values|Exercise Gal104]]
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]
 - [[01 - Group Theory/Concepts/Cyclic Groups|Cyclic Groups]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal104 - Infinitude of Prime Divisors of Integer Polynomial Values|Gal104]] — Apply the prime-divisor argument to the values of the cyclotomic polynomial.
 
 ## Notes
 

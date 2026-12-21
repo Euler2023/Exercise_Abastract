@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the two divisor variables separately before reorganizing the Eisenstein coefficients as a product of Dirichlet series.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $\sigma=\operatorname{Re}s$. If $\sigma>\max(1,k)$, then

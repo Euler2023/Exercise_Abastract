@@ -47,6 +47,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate one algebraic variable by taking a resultant after expressing the other in terms of the desired value and clearing denominators.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $m=\deg p$ and $n=\deg q$, and denote their complex roots, with multiplicity, by $\alpha_1,\ldots,\alpha_m$ and $\beta_1,\ldots,\beta_n$. We use the resultant product formula for a monic first polynomial, $\operatorname{Res}(p,F)=\prod_iF(\alpha_i)$, together with the common-root criterion recalled in the problem.

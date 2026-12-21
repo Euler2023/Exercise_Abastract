@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the stabilizer order from the orbit of cubes and identify its rotations using alternate vertices of the chosen cube.
+>
+> ### Proof
 > The rotational icosahedral group $I$ has order $60$ and acts transitively on the five inscribed cubes. Therefore the stabilizer of one cube has order $60/5=12$. Its elements permute the four body diagonals of that cube by even permutations; geometrically they are precisely the rotations preserving one of the two tetrahedra selected by alternate cube vertices. Hence the stabilizer is the tetrahedral rotation group
 >
 > $$

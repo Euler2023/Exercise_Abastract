@@ -27,6 +27,14 @@ created: 2026-09-29
 >
 > (d) Suppose $G$ is given with an action on the algebra $D$ of Exercise 14, and that the linear map $\mathcal D:E\to D$ is $G$-linear. Show that the Casimir element is $G$-invariant (for the conjugation action on $S(E)$, and the given action on $D$).
 
+> [!info] The construction in Exercise 14
+> For a finite-dimensional space $E$ with a nondegenerate symmetric form $B$, choose a basis $v_i$ and its $B$-dual basis $v_i'$ in $E$, so $B(v_i,v_j')=\delta_{ij}$. Lang asks for the basis independence of $C_B=\sum_i v_i\otimes v_i'$ and of its images
+> $$
+> Q_B=\sum_i v_iv_i'\in S(E),\qquad
+> \omega_{B,\mathcal D}=\sum_i\mathcal D(v_i)\mathcal D(v_i')\in D.
+> $$
+> Here $D$ is an associative $k$-algebra and $\mathcal D:E\to D$ is an injective linear map. Part (d) asks how these elements transform under the group action [S2, Ch. XVI, Ex. 14, printed pp. 639–640, PDF pp. 654–655].
+
 > [!warning] Source issue: nondegeneracy in part (d)
 > The printed question does not restrict the characteristic of $k$. For $n\ge1$, the radical of its trace form is
 > $$
@@ -45,6 +53,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine when the trace pairing admits a dual basis, then transfer invariance of its Casimir tensor through the two equivariant product maps.
+>
+> ### Proof
 > **Proof scope:** Independent derivation, with the necessary hypothesis in (d)
 >
 > Write $g\cdot X=gXg^{-1}$ and take $n\ge1$. The trace identity
@@ -96,7 +108,7 @@ created: 2026-09-29
 > $$
 > C_B=\sum_{i=1}^m v_i\otimes v_i'.
 > $$
-> Its basis independence is proved in [[04 - Linear Algebra and Modules/Exercises/Exercise LA483 - Basis Independence of Casimir Tensors|Exercise LA483]]: the isomorphism $E\otimes E\to\operatorname{End}_k(E)$, $x\otimes y\mapsto(z\mapsto xB(y,z))$, sends $C_B$ to $\operatorname{id}_E$.
+> To see basis independence, send $x\otimes y$ to the endomorphism $z\mapsto xB(y,z)$. This map is an isomorphism because it sends $v_i\otimes v_j'$ to the matrix unit taking $v_j$ to $v_i$ and killing the other basis vectors. The tensor $C_B$ is the unique preimage of $\operatorname{id}_E$.
 >
 > For each $g\in G$, (a) gives
 > $$
@@ -131,6 +143,12 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Casimir Tensors and Invariant Elements|Casimir Tensors and Invariant Elements]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA483 - Basis Independence of Casimir Tensors|LA483]] — Constructs the Casimir tensor and its two images used in part (d).
+- [[06 - Representation Theory/Exercises/Exercise Rep45 - Adjoint Representation and the Invariant Trace Form|Rep45]] — Proves conjugation invariance for other matrix Lie algebras.
+- [[06 - Representation Theory/Exercises/Exercise Rep46 - Signatures of Trace Forms on Classical Lie Algebras|Rep46]] — Uses the definite subspaces in (c) to compute the real signature.
 
 ## Notes
 

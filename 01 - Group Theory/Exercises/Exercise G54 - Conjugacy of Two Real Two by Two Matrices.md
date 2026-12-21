@@ -35,18 +35,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Order an eigenbasis of $B$ to match the diagonal of $A$ and use those vectors as columns of the conjugating matrix.
+>
+> ### Proof
 > The vectors $(1,2)^{\mathsf T}$ and $(1,1)^{\mathsf T}$ are eigenvectors of $B$ with eigenvalues $3$ and $2$, respectively. Therefore, with
-> 
+>
 > $$
 > P=\begin{bmatrix}1&1\\2&1\end{bmatrix},
 > $$
-> 
+>
 > we have $BP=PA$. Since $\det P=-1\ne0$,
-> 
+>
 > $$
 > B=PAP^{-1}.
 > $$
-> 
+>
 > Thus the two matrices are conjugate in $GL_2(\mathbb R)$.
 
 ## Related Concepts

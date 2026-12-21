@@ -70,7 +70,10 @@ created: 2026-09-06
 - [[02 - Ring Theory/Concepts/abc and Generalized Szpiro Conjectures|abc and Generalized Szpiro Conjectures]]
 - [[02 - Ring Theory/Concepts/Polynomial Discriminants|Polynomial Discriminants]]
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]
-- [[02 - Ring Theory/Exercises/Exercise R237 - Quadratic Cubic and Root-Product Discriminants|R237 — Quadratic Cubic and Root-Product Discriminants]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R237 - Quadratic Cubic and Root-Product Discriminants|R237]] — Compute the cubic discriminant from the squared differences of its three roots.
 
 ## Notes
 

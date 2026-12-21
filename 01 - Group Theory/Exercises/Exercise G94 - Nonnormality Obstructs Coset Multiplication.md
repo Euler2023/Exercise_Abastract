@@ -28,18 +28,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Force each double coset $HgH$ to coincide with the left coset containing $g$ and derive normality.
+>
+> ### Proof
 > Assume every product of two left cosets is a left coset. For any $g\in G$, the set
-> 
+>
 > $$
 > H(gH)=HgH
 > $$
-> 
+>
 > is then a left coset. It contains $g$, so it must be $gH$. Hence $HgH=gH$, and multiplying by $g^{-1}$ on the left gives
-> 
+>
 > $$
 > g^{-1}Hg\subseteq H.
 > $$
-> 
+>
 > Replacing $g$ by $g^{-1}$ gives the reverse inclusion, so $g^{-1}Hg=H$ for all $g$. Thus $H$ is normal. The contrapositive proves the claim.
 
 ## Related Concepts

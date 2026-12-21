@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Realize every rational cusp as the image of infinity and reduce the transporting matrix to a finite coset list.
+>
+> ### Proof
 > **Proof scope:** Independent solution. The integer input is Bézout's identity.
 >
 > Put $G=SL_2(\mathbb Z)$. For any $s=a/c\in\mathbb Q$ in lowest terms, Bézout's identity gives integers $b,d$ such that $ad-bc=1$. Consequently

@@ -26,6 +26,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the polynomial by iterating the characteristic-$p$ identity for a difference of powers.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Over $\mathbb F_p$, repeated application of $(a+b)^p=a^p+b^p$ gives

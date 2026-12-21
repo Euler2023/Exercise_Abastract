@@ -39,6 +39,10 @@ created: 2026-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the dimension formula weight by weight. For the general argument, replace powers of $E_6^2$ by powers of $\Delta$ to separate leading Fourier terms.
+>
+> ### Proof
 > **(a)** Dimension table:
 >
 > | $k$ | $\dim M_k$ | $\dim S_k$ |
@@ -51,7 +55,7 @@ created: 2026-01-19
 > | 14 | 1 | 0 |
 > | 16 | 2 | 1 |
 >
-> Note: $\dim S_k = \dim M_k - 1$ when $k \geq 12$ (subtracting the Eisenstein series), and $S_k = 0$ for $k < 12$.
+> Note: $\dim S_k = \dim M_k - 1$ for even $k \geq 12$ (subtracting the Eisenstein series), and $S_k = 0$ for $k < 12$.
 >
 > **(b)**
 > - $E_4^2$ has weight $8$ and is non-zero. Since $\dim M_8 = 1$, we have $M_8 = \mathbb{C} \cdot E_4^2$.
@@ -73,7 +77,9 @@ created: 2026-01-19
 > For $k = 10$: $(a,b) = (1,1)$. Count: 1 = $\dim M_{10}$ ✓
 > For $k = 12$: $(a,b) \in \{(3,0), (0,2)\}$. Count: 2 = $\dim M_{12}$ ✓
 >
-> The dimension of the polynomial ring matches $\dim M_k$ for all $k$, so there are no relations.
+> To cover every even weight write $k=12m+r$ with $r\in\{0,4,6,8,10,14\}$. The exceptional choice $r=14$ handles residue $2$, leaving $k=2$ with no monomials and zero dimension. Set $B_r$ respectively equal to $1,E_4,E_6,E_4^2,E_4E_6,E_4^2E_6$. Every weight-$k$ monomial is $B_r(E_4^3)^{m-j}(E_6^2)^j$ for $0\le j\le m$, since $4a+6b=k$ fixes $a$ modulo $3$ and $b$ modulo $2$.
+>
+> Replacing $E_6^2$ by $\Delta=(E_4^3-E_6^2)/1728$ in this list is an invertible triangular change of basis in the formal polynomial space. The resulting modular forms start with $q^j$ and are therefore independent. Their number $m+1$ equals the given dimension, so they span. Odd weights give zero on both sides. The grading now rules out every polynomial relation.
 
 ## Related Concepts
 
@@ -81,3 +87,7 @@ created: 2026-01-19
 - [[07 - Modular Forms/Concepts/Cusp Forms|Cusp Forms]]
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 - [[07 - Modular Forms/Concepts/Discriminant Function|Discriminant Function]]
+
+## Notes
+
+- Dimension counts alone leave independence open. Distinct vanishing orders at the cusp supply the missing step.

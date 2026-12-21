@@ -31,6 +31,10 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Place the Sylvester determinant in the universal elimination ideal and compare its degree and normalization with the resultant.
+>
+> ### Proof
 > Fix positive degrees $d,e$ and work over the universal coefficient ring
 > $$
 > A=\mathbf Z[a_0,\ldots,a_d,b_0,\ldots,b_e].

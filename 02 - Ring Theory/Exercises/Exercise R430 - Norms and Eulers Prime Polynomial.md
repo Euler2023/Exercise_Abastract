@@ -42,6 +42,10 @@ created: 2026-10-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Interpret the prime polynomial as a quadratic norm and compare a possible small prime divisor with represented norms.
+>
+> ### Proof
 > **Proof scope:** Independent special-case proof using the explicitly allowed UFD input, followed by a verified counterexample to the source's displayed hypotheses.
 >
 > **(a)** Conjugation gives
@@ -91,6 +95,11 @@ created: 2026-10-26
 - [[02 - Ring Theory/Concepts/Euclidean Domains]]
 - [[02 - Ring Theory/Concepts/Ideal Classes and Class Groups]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R177 - Unique Factorization in the Nine Heegner Rings|R177]] — Use unique factorization in the quadratic integer ring of discriminant $-163$.
+- [[02 - Ring Theory/Exercises/Exercise R429 - Reduction Bounds and Two Imaginary Quadratic Class Numbers|R429]] — The reduced-form count gives the alternative class-number-one argument for discriminant $-163$.
 
 ## Notes
 

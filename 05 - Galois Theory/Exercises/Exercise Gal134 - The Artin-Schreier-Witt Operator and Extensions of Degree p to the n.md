@@ -41,6 +41,10 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the first component to the ordinary Artin-Schreier equation and treat the remaining components via Verschiebung.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $k$ be a field of characteristic $p > 0$, $\bar{k}$ an algebraic closure, and $W_n(k)$ the ring of truncated Witt vectors of length $n$ with components $(x_0, x_1, \dots, x_{n-1})$.
@@ -51,7 +55,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 1. Solvability of $\wp(\xi) = x$ in $W_n(\bar{k})$
+> #### 1. Solvability of $\wp(\xi) = x$ in $W_n(\bar{k})$
 > We prove by induction on $n \ge 1$ that for every $x \in W_n(k)$, there exists $\xi \in W_n(\bar{k})$ such that $\wp(\xi) = x$.
 >
 > - **Base Case $n = 1$:**
@@ -94,7 +98,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. The Kernel of $\wp$ and Number of Solutions
+> #### 2. The Kernel of $\wp$ and Number of Solutions
 > Let $\xi, \xi' \in W_n(k')$ be two solutions to $\wp(\xi) = x$.
 > Let $\delta = \xi - \xi'$. Then $\wp(\delta) = F\delta - \delta = 0$, which means:
 > $$
@@ -123,7 +127,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. $k(\xi)$ is a Galois Extension
+> #### 3. $k(\xi)$ is a Galois Extension
 > Let $\xi = (\xi_0, \dots, \xi_{n-1})$ be a solution to $\wp(\xi) = x \in W_n(k)$.
 > Let $K = k(\xi) = k(\xi_0, \dots, \xi_{n-1})$.
 >
@@ -162,7 +166,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 4. Characterization of Cyclic Extensions of Degree $p^n$
+> #### 4. Characterization of Cyclic Extensions of Degree $p^n$
 > The extension $K/k$ has degree $p^n$ if and only if $\operatorname{im}(\Phi) = W_n(\mathbf{F}_p) \cong \mathbf{Z}/p^n\mathbf{Z}$, which happens if and only if there exists $\sigma \in \operatorname{Gal}(K/k)$ such that $c_\sigma$ has order $p^n$.
 >
 > In the cyclic group $W_n(\mathbf{F}_p)$, an element $c = (c_0, \dots, c_{n-1})$ has order $p^n$ if and only if its 0-th component $c_0 \ne 0 \in \mathbf{F}_p$.

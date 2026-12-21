@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the eigenlines supplied by distinct Jordan blocks to rule out more than one block.
+>
+> ### Proof
 > There can be only one eigenvalue $\lambda$, since eigenvectors for distinct eigenvalues are independent. The dimension of its eigenspace equals the number of Jordan blocks, and by hypothesis that dimension is one. Thus the Jordan form consists of the single block
 >
 > $$

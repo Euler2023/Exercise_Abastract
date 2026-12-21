@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate orthogonality to an image into an adjoint kernel condition and compare the two kernels under normality.
+>
+> ### Proof
 > A vector $x$ lies in $(\operatorname{im}A^*)^\perp$ exactly when
 >
 > $$

@@ -43,6 +43,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count lattice vectors in unit-width shells and compare their growth with uniform Gaussian decay.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** If $|n|=m$, every integer coordinate lies in $[-m,m]$, a set of $2m+1$ possibilities. The asserted bound follows by placing the shell in that cube.

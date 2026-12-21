@@ -45,6 +45,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify where a complex eigenvector may have zero bilinear square and repeat the norm argument with the Hermitian product.
+>
+> ### Proof
 > **(a)** The two displayed equations are valid. The error is cancelling $X^{\mathsf T}X$. For a complex vector this scalar can vanish even when $X\ne0$; for example, $(1,i)^{\mathsf T}(1,i)=0$. Thus the transpose pairing is not a positive-definite Hermitian inner product on $\mathbb C^n$.
 >
 > **(b)** The correct theorem is: every complex eigenvalue $\lambda$ of a real orthogonal matrix satisfies $|\lambda|=1$.

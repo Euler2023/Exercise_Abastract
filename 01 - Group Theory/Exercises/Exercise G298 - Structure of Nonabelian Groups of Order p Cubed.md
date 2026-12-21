@@ -33,6 +33,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the central quotient, then lift a cyclic subgroup of it to obtain a normal subgroup of order $p^2$.
+>
+> ### Proof
 > **(a)** The class equation gives $|Z|>1$. If $|Z|\ge p^2$, then $G/Z$ is cyclic (or trivial), which would make $G$ abelian. Hence $|Z|=p$, so $Z\cong C$. The quotient has order $p^2$ and is abelian by Exercise 24. It cannot be cyclic, again because a cyclic $G/Z(G)$ forces $G$ abelian. Therefore $G/Z\cong C\times C$.
 >
 > **(b)** Let $K\le G$ have order $p^2$. If $K\cap Z=1$, then $|KZ|=p^3$ and $G=KZ$. But $K$ is abelian by Exercise 24 and $Z$ is central, so $G$ would be abelian. Thus $Z\le K$. Also $[G:K]=p$, and every index-$p$ subgroup of a finite $p$-group is normal. Hence $K\trianglelefteq G$.

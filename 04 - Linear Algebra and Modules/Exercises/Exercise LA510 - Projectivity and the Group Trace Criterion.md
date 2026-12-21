@@ -40,6 +40,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Convert a lift over the coefficient ring into an equivariant lift by averaging after composition with a trace witness.
+>
+> ### Proof
 > **Proof scope:** Independent proof of the trace criterion
 >
 > We prove (b); taking $R=\mathbb Z$ then proves (a).

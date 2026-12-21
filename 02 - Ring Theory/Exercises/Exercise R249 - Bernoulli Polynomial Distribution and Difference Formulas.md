@@ -81,7 +81,10 @@ created: 2026-09-06
 - [[02 - Ring Theory/Concepts/Bernoulli Numbers and Polynomials|Bernoulli Numbers and Polynomials]]
 - [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]
 - [[02 - Ring Theory/Concepts/Integer-Valued Polynomials|Integer-Valued Polynomials]]
-- [[02 - Ring Theory/Exercises/Exercise R248 - Bernoulli Numbers and Odd-Index Vanishing|R248 — Bernoulli Numbers and Odd-Index Vanishing]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R248 - Bernoulli Numbers and Odd-Index Vanishing|R248]] — Evaluate the polynomial generating series at zero to recover the Bernoulli numbers.
 
 ## Notes
 

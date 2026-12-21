@@ -34,6 +34,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Isolate one unit pivot at a time and repeat on the remaining submatrix.
+>
+> ### Proof
 > If $A$ has rank $r$, invertible row and column operations reduce it to
 >
 > $$

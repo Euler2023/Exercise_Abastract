@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the alternating-group models to test the possible subgroup orders and construct representatives.
+>
+> ### Proof
 > **(a)** In $T\cong A_4$, the subgroup types are
 >
 > $$

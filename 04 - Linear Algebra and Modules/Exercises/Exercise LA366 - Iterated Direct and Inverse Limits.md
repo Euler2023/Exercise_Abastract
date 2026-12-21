@@ -46,6 +46,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the compatible families represented by both limit constructions and use uniqueness of the universal maps.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > The product poset is directed: given $(i,j)$ and $(i',j')$, choose $i''\ge i,i'$ in $I$ and $j''\ge j,j'$ in $J$. Then $(i'',j'')$ is an upper bound in $I\times J$.

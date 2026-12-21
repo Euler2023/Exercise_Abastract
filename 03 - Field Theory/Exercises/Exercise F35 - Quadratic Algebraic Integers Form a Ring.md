@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose the integral basis prescribed by the squarefree radicand and check closure using its quadratic relation.
+>
+> ### Proof
 > Replacing $d$ by its square-free part does not change the field, so assume $d$ is square-free. If $d\equiv2$ or $3\pmod4$, the algebraic integers are
 >
 > $$

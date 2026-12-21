@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Round the two lattice coordinates of the quotient and estimate the norm of the resulting error.
+>
+> ### Proof
 > In both rings the norm is a nonnegative integer on nonzero ring elements and is multiplicative.
 >
 > **(a)** Since $\omega^2+\omega+1=0$ and $\overline\omega=\omega^2$,

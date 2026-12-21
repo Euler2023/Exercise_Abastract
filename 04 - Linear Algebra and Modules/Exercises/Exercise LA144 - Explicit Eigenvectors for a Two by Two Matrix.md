@@ -29,6 +29,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the characteristic equation to check the second row once the first eigenvector equation is solved.
+>
+> ### Proof
 > Multiplication gives
 >
 > $$

@@ -42,6 +42,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate coefficient content from the primitive part before comparing factorizations over the fraction field.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Write $R=k[x_1,\ldots,x_n]$ and $K=\operatorname{Frac}(R)$. Interpret $P$ as the monic minimal polynomial and write each coefficient in reduced fractional form. Let $\varphi$ be an lcm of their denominators.

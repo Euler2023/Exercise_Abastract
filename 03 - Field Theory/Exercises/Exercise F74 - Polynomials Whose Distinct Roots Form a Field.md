@@ -26,6 +26,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the monic polynomial from its simple roots by comparing it with $X^q-X$ for the root field of size $q$.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Let $S$ be the root set, assumed to be a field with the inherited operations. It is finite and contains its prime field, so its characteristic is a prime $p$, and $S$ has $p^n$ elements for some $n\ge1$. The ambient splitting field, its subfield $k$, and $S$ have the same characteristic.

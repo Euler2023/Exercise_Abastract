@@ -28,8 +28,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Search for multiples of five that exceed a multiple of the given prime by one.
+>
+> ### Proof
 > Direct multiplication gives
-> 
+>
 > $$
 > 5^{-1}\equiv
 > \begin{cases}
@@ -39,7 +43,7 @@ created: 2026-08-23
 > 7&\pmod{17}.
 > \end{cases}
 > $$
-> 
+>
 > Indeed, the products are respectively $15,45,40,35$, each congruent to $1$ modulo the stated prime.
 
 ## Related Concepts

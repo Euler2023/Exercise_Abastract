@@ -48,6 +48,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sum the local expansions over the inverse branches and cancel terms by root-of-unity orthogonality.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $d=\deg h$, let $\mathcal E$ be the ramification points, and let $Y'=Y\setminus h(\mathcal E)$ and $X'=h^{-1}(Y')$. Off the branch values the trace is the sum of pullbacks by the $d$ local inverse branches. The sum is single valued because continuation permutes the branches. We give both requested extension arguments.

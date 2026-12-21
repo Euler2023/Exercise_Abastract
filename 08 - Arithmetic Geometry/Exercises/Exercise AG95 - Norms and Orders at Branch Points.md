@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply the local expansions over all sheets of a power map and isolate the unit factor.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $h:X\to Y$ be the nonconstant map of compact Riemann surfaces in the section and first take $f\ne0$. Outside the branch values define

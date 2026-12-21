@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the polynomial action by evaluating each polynomial on a commuting pair of operators.
+>
+> ### Proof
 > A $\mathbb C[x,y]$-module $V$ is equivalently a complex vector space equipped with two commuting complex-linear endomorphisms $X,Y:V\to V$.
 >
 > Given a module, define

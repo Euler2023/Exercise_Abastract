@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the cycle types in $S_4$ and test which unions of classes can be normal subgroups.
+>
+> ### Proof
 > Via $O\cong S_4$, conjugacy classes correspond to cycle types. Their sizes are
 >
 > $$

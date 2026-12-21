@@ -31,6 +31,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find candidate branch values algebraically and continue one fixed labeling of the roots along the prescribed loops.
+>
+> ### Proof
 > The program below handles squarefree generic polynomials in $\mathbb C[t,x]$. It first finds candidate branch values exactly with a resultant, then numerically continues all roots from a common base point around each candidate. A candidate whose returned permutation is the identity is reported as a false branch point.
 >
 > ```python

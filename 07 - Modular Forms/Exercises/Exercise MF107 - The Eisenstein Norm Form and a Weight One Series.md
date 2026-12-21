@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Establish the character-space dimension at level three and compare constant terms to normalize the norm-form theta series.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a), with the needed justification.** Since $-I\in\Gamma_0(3)$, all trivial-character odd-weight forms on it are zero; this proves the literal $S_1(\Gamma_0(3))=0$. To deduce the character-space assertion, use $\Gamma_1(3)$ instead: its genus is zero and its two cusps are regular, so the weight-one criterion gives $\dim M_1(\Gamma_1(3))=1$ and $S_1(\Gamma_1(3))=0$. The quotient $\Gamma_0(3)/\Gamma_1(3)$ is the order-two unit group modulo three; odd weight forces its nontrivial character $\psi$. Therefore this one-dimensional modular space is exactly $M_1(3,\psi)$. The nonzero weight-one Eisenstein series spans it.

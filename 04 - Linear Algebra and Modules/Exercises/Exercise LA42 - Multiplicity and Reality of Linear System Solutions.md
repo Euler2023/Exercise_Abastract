@@ -34,20 +34,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Interpolate between distinct solutions and separate the real and imaginary parts of a complex solution.
+>
+> ### Proof
 > **(a)** If $X_0\ne X_1$ both solve the system, then for every real $t$,
-> 
+>
 > $$
 > A\bigl(X_0+t(X_1-X_0)\bigr)=B+t(B-B)=B.
 > $$
-> 
+>
 > Distinct values of $t$ give infinitely many solutions.
-> 
+>
 > **(b)** Write a complex solution as $Z=X+iY$ with $X,Y$ real. Since $A,B$ are real,
-> 
+>
 > $$
 > AX+iAY=AZ=B.
 > $$
-> 
+>
 > Equating real and imaginary parts gives $AX=B$ and $AY=0$. Thus $X$ is a real solution.
 
 ## Related Concepts

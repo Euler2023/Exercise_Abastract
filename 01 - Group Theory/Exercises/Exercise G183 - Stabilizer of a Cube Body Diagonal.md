@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the stabilizer of a diagonal line and distinguish rotations fixing its endpoints from those interchanging them.
+>
+> ### Proof
 > The orbit of a body-diagonal line has size $4$, so its stabilizer has order
 >
 > $$

@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine centralizers by rotations and exchanges of equal-length cycles, then compute their indices.
+>
+> ### Proof
 > For $S_4$, types $1,2,2^2,3,4$ have centralizer orders $24,4,8,3,4$, so
 >
 > $$

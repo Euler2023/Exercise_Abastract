@@ -31,28 +31,32 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
-> ### (a) Quaternion group
+> ### Approach
+> Identify central elements first and calculate the other class sizes from centralizer indices.
+>
+> ### Proof
+> #### (a) Quaternion group
 > Its center is $\{1,-1\}$, and the remaining classes are $\{\pm i\}$, $\{\pm j\}$, $\{\pm k\}$. Thus
 >
 > $$
 > 8=1+1+2+2+2.
 > $$
 >
-> ### (b) $D_4$
+> #### (b) $D_4$
 > If $x$ is the quarter-turn and $y$ a reflection, the classes are $\{1\}$, $\{x^2\}$, $\{x,x^3\}$, $\{y,x^2y\}$, $\{xy,x^3y\}$. Hence
 >
 > $$
 > 8=1+1+2+2+2.
 > $$
 >
-> ### (c) $D_5$
+> #### (c) $D_5$
 > The nonidentity rotations form the two inverse pairs $\{x,x^4\}$ and $\{x^2,x^3\}$, while all five reflections are conjugate. Therefore
 >
 > $$
 > 10=1+2+2+5.
 > $$
 >
-> ### (d) Invertible upper triangular matrices over $\mathbb F_3$
+> #### (d) Invertible upper triangular matrices over $\mathbb F_3$
 > Let
 >
 > $$

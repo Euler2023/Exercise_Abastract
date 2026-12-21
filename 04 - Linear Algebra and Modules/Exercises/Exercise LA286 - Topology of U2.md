@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the second unitary column from the first column and prescribed determinant to construct continuous inverse coordinates.
+>
+> ### Proof
 > For $(a,b)\in S^3\subset\mathbb C^2$ and $\delta\in S^1$, define
 >
 > $$

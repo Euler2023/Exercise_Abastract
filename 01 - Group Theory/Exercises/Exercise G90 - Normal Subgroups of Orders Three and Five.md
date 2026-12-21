@@ -28,10 +28,14 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Place each mixed commutator in the intersection of the normal subgroups and use coprimality to make that intersection trivial.
+>
+> ### Proof
 > Let $H,K$ have orders $3,5$. Their intersection has order dividing both, so $H\cap K=1$. For $h\in H,k\in K$, the commutator $hkh^{-1}k^{-1}$ lies in both normal subgroups and is therefore $1$. Thus $h$ and $k$ commute.
-> 
+>
 > Choose nonidentity $h,k$. They have orders $3,5$, and because they commute,
-> 
+>
 > $$
 > |hk|=\operatorname{lcm}(3,5)=15.
 > $$

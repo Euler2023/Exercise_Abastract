@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track each inseparable factor through the Frobenius twist and compare the quotient with its dual.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Restore the section hypothesis $p\nmid N$. Put $E'=E/C$, $\varphi:E\to E'$ the quotient, and $\psi:E'\to E$ its dual. After a finite algebraic extension these maps and the good models may be defined at the chosen prime. The good-reduction theorem for isogenous elliptic curves (Proposition 8.4.4 and Theorem 8.5.10) gives good reduction of $E'$, reduced isogenies of degree $p$, and

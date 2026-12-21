@@ -36,6 +36,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine the real and imaginary parts of a nonreal eigenvector into an invariant plane and proceed on its orthogonal complement.
+>
+> ### Proof
 > **(a)** Assume $\lambda\notin\mathbb R$. By M.6, $|\lambda|=1$, and
 >
 > $$

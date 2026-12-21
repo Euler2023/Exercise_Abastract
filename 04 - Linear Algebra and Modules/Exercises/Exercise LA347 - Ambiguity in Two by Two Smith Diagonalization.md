@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express a second pair of changes of basis relative to the first and derive the condition for preserving the diagonal.
+>
+> ### Proof
 > Fix one diagonalization
 >
 > $$

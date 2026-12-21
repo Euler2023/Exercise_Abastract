@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check the initial sums and verify that each proposed closed form increases by the next summand.
+>
+> ### Proof
 > **(a)** The closed form is
 >
 > $$

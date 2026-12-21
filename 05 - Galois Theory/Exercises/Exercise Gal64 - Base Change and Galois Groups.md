@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Restrict automorphisms of the compositum to the original splitting field and identify the intersection they fix.
+>
+> ### Proof
 > Inside a common algebraic closure, $K_2=K_1F_2$. Restriction gives an injection
 > $$
 > \operatorname{Gal}(K_2/F_2)\hookrightarrow\operatorname{Gal}(K_1/F_1),

@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split the modular-form space by averaging and verify how the desired assertion passes through direct sums.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The space $V=S_k(\Gamma(N))$ is finite dimensional, and $G=\mathrm{SL}_2(\mathbb Z/N\mathbb Z)$ is finite. Maschke's theorem applies because the characteristic of $\mathbb C$ does not divide $|G|$. For completeness, if $U\subset V$ is invariant, choose a linear projection $P:V\to U$ which is identity on $U$. Averaging its conjugates,

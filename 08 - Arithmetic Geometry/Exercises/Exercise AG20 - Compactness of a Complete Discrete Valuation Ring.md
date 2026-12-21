@@ -33,6 +33,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the finite residue quotients to cover the valuation ring by small balls, then identify its units.
+>
+> ### Proof
 > Let $\pi$ be a uniformizer, write $\operatorname{ord}(\pi)=1$, and let $k=\mathfrak o/\pi\mathfrak o$ have $q<\infty$ elements. For every $r\geq1$, the successive quotients
 >
 > $$

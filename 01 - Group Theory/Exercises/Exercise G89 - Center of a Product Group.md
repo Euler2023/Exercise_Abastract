@@ -27,12 +27,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test centrality against arbitrary elements of each factor separately and combine the two conditions.
+>
+> ### Proof
 > The pair $(x_1,x_2)$ commutes with every $(g_1,g_2)$ exactly when
-> 
+>
 > $$
 > x_1g_1=g_1x_1\quad\text{and}\quad x_2g_2=g_2x_2
 > $$
-> 
+>
 > for every choice of $g_1,g_2$. This is equivalent to $x_i\in Z(G_i)$ for both coordinates. Hence the center is $Z_1\times Z_2$.
 
 ## Related Concepts

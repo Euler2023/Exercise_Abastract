@@ -34,6 +34,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test radical membership on simple cyclic quotients and compare their annihilators with maximal left ideals.
+>
+> ### Proof
 > **Proof scope:** Independent derivation from cyclic simple modules
 >
 > The intersection $N$ is a left ideal because intersections preserve addition, additive inverses, and multiplication on the left. If $R=0$, there are no simple unital $R$-modules, and the empty intersection of maximal left ideals is $R=0$; all assertions follow. We may therefore take $R\ne0$.

@@ -36,22 +36,26 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match the determinant expansion to the size and zero pattern of each matrix.
+>
+> ### Proof
 > The values are
-> 
+>
 > $$
 > \text{(a) }3-i(2-i)=2-2i,
 > $$
-> 
+>
 > $$
 > \text{(b) }-1-1=-2,
 > $$
-> 
+>
 > $$
 > \text{(c) }1\cdot\det\begin{bmatrix}2&1\\1&2\end{bmatrix}=3,
 > $$
-> 
+>
 > and, since the last matrix is lower triangular,
-> 
+>
 > $$
 > \text{(d) }1\cdot2\cdot3\cdot4=24.
 > $$

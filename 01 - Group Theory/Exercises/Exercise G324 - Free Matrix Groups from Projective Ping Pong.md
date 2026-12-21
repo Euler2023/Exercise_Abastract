@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use eigenvalue ratios to control large powers on the projective line and apply the ping-pong criterion to disjoint neighborhoods.
+>
+> ### Proof
 > Let $w_i,w_i'$ be the fixed points belonging to $\lambda_i,\lambda_i'$, with $w_i'$ attracting for positive iteration because $|\lambda_i/\lambda_i'|<1$. Choose pairwise disjoint small discs $U_i$ about $w_i$ and $U_i'$ about $w_i'$, and put $S_i=U_i\cup U_i'$. Choose $s$ outside every $S_i$.
 >
 > Exercise 55, after conjugating each $M_i$ to multiplication by $\lambda_i/\lambda_i'$, gives an integer $K_i$ such that for every $m\ge K_i$,
@@ -64,9 +68,12 @@ created: 2026-08-28
 
 ## Related Concepts
 
-- [[01 - Group Theory/Exercises/Exercise G323 - Tits Ping Pong Criterion for Free Products|Exercise G323]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA351 - Fixed Points and Dynamics of Mobius Transformations|Exercise LA351]]
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G323 - Tits Ping Pong Criterion for Free Products|G323]] — Apply the ping-pong criterion to the action on projective space.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA351 - Fixed Points and Dynamics of Mobius Transformations|LA351]] — Use attracting and repelling fixed points to choose disjoint domains.
 
 ## Notes
 

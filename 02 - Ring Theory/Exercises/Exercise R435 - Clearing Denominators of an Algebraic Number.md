@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Scale the algebraic number by a common denominator and track the resulting powers in its monic equation.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $\alpha$ satisfy

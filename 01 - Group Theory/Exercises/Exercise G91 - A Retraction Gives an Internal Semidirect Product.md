@@ -28,14 +28,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split each element into its image under the retraction and a kernel element, then use the restriction to $H$ to prove uniqueness.
+>
+> ### Proof
 > For every $g\in G$,
-> 
+>
 > $$
 > g=\varphi(g)\bigl(\varphi(g)^{-1}g\bigr),
 > $$
-> 
+>
 > and the second factor lies in $N$. Thus $HN=G$. Also $H\cap N=1$ because $\varphi$ is the identity on $H$. Proposition 2.11.4 therefore makes the product map $H\times N\to G$ bijective.
-> 
+>
 > Since $N$ is normal, this describes $G$ as an internal semidirect product $N\rtimes H$. The product map from the ordinary direct product is a homomorphism only in the additional case that $H$ centralizes $N$.
 
 ## Related Concepts

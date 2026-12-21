@@ -32,16 +32,20 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match the area scaling of each elementary transformation with its absolute determinant.
+>
+> ### Proof
 > A row shear preserves area, because it slides horizontal (or vertical) cross-sections without changing their lengths. Interchanging two rows is reflection in the line $x=y$ and also preserves area. Multiplying one row by $c\ne0$ scales one coordinate direction and multiplies area by $|c|$.
-> 
+>
 > These are exactly the absolute determinant factors of the three elementary matrices: $1$, $1$, and $|c|$.
-> 
+>
 > If $A$ is invertible, row-reduce it to $I$. At every step the area multiplier agrees with the multiplier of $|\det|$. Since the unit square has area $1=|\det I|$, reversing the operations yields
-> 
+>
 > $$
 > \operatorname{area}(P)=|\det A|.
 > $$
-> 
+>
 > If $A$ is singular, its columns are collinear, so the parallelogram has area $0$, agreeing with $\det A=0$.
 
 ## Related Concepts

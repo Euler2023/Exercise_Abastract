@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count unit vectors first and then count the possible orthogonal completions of a chosen first column.
+>
+> ### Proof
 > Every element of $SO_2(\mathbb F_q)$ has the form
 >
 > $$

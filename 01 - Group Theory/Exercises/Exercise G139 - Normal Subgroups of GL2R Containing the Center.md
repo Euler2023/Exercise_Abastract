@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify the images of the proposed normal subgroups modulo scalar matrices using determinant sign.
+>
+> ### Proof
 > Let
 >
 > $$

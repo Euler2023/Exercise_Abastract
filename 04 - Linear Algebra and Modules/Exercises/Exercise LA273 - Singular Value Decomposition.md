@@ -29,6 +29,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Diagonalize the Gram matrix and complete the normalized nonzero image columns to an orthonormal basis.
+>
+> ### Proof
 > By the real spectral theorem, choose $Q\in O_n$ such that
 >
 > $$

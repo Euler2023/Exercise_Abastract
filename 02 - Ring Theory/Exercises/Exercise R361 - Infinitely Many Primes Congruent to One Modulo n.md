@@ -34,6 +34,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the cyclotomic polynomial away from a proposed finite prime list and analyze the order at a new prime divisor.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > We take natural $n$ to mean $n\ge1$. If $n=1$, every prime has the required residue. If the primes were $p_1,\ldots,p_k$, a prime divisor of $p_1\cdots p_k+1$ would be absent from the list, a contradiction.

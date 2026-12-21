@@ -31,6 +31,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Substitute the proposed coordinate constraints into the curve equation and test whether each resulting quotient is a field.
+>
+> ### Proof
 > For $(x-1,y-4)$, the point $(1,4)$ lies on the curve because $16+1-17=0$. The quotient by the lifted ideal is $\mathbb C$, so the generated ideal in $R$ is maximal.
 >
 > For $(x+1,y+4)$, substitution gives $16-1-17=-2$. Thus the lifted ideal together with $I$ contains a nonzero constant and is the whole ring; its image is not a proper ideal.

@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Isolate the negative factor from each conjugate pair and group the remaining differences into positive products.
+>
+> ### Proof
 > For a real polynomial with simple roots, the discriminant has sign $(-1)^r$, where $r$ is the number of nonreal conjugate pairs: each pair $z,\bar z$ contributes $(z-\bar z)^2<0$, while all remaining conjugate products are positive. Multiple roots give discriminant $0$.
 >
 > A cubic has either three real roots ($r=0$) or one real root and one nonreal pair ($r=1$); this proves (a), including repeated real roots. A quartic with positive discriminant has $r=0$ or $2$, so it has either four real roots or no real roots.

@@ -30,6 +30,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use a nonzero period of the scalar exponential to distinguish membership at one parameter from membership along the entire curve.
+>
+> ### Proof
 > **Proof scope:** Independent example from the defining membership condition for the Lie algebra of a matrix group [S10, §3.3, Definition 3.18, printed p. 56, PDF p. 68].
 >
 > The group $G=\{1\}$ is a closed subgroup of $\operatorname{GL}(1;\mathbb C)$, so it is a matrix Lie group. Take the $1\times1$ complex matrix $X=2\pi i$. The scalar exponential gives

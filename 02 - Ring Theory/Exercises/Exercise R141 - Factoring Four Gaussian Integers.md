@@ -38,6 +38,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor each norm over the integers and test which Gaussian prime above each factor divides the original number.
+>
+> ### Proof
 > The factorizations, up to units and order, are
 >
 > $$

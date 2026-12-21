@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the area of the parallelogram spanned by the two generators with that of the unit cell.
+>
+> ### Proof
 > Relative to the standard basis of $M=\mathbb Z^2$, the basis matrix of $L$ is
 >
 > $$

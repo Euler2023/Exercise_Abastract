@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare uniformizers and residue fields in the completion and construct the digit expansion in the degree-one case.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** Factor a nonzero integer as $a=\ell^r b$ with $(b,\ell)=1$. The factorization of $\ell\mathcal O_K$ gives $v_\lambda(\ell)=e_\lambda$, and $b\notin\lambda$ because $\lambda\cap\mathbb Z=(\ell)$. Thus $v_\lambda(a)=e_\lambda r$. Membership in $\lambda^{ne_\lambda}$ is exactly $r\ge n$, proving the equality (also true for $a=0$). Consequently $\mathbb Z/\ell^n\mathbb Z\hookrightarrow\mathcal O_K/\lambda^{ne_\lambda}$. Taking inverse limits, using that the exponents $ne_\lambda$ are cofinal, yields an injection $\mathbb Z_\ell\hookrightarrow\mathcal O_{K,\lambda}$; extending fractions embeds $\mathbb Q_\ell$ into $K_\lambda$.

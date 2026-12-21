@@ -34,6 +34,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the kernel by divisibility and use a correction divisible by $xy$ to match the diagonal restriction while fixing both axes.
+>
+> ### Proof
 > The three kernel conditions are divisibility by $y$, $x$, and $x-y$. These irreducibles are pairwise nonassociate, so
 >
 > $$

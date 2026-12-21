@@ -29,6 +29,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the row to the first coordinate vector by invertible column operations, then adjust the determinant of the completion.
+>
+> ### Proof
 > Put $a=(a_{11},\ldots,a_{1n})$. By the elementary-divisor (Smith reduction) theorem for a commutative principal ideal ring, there are a unit $u\in R^\times$ and a matrix $Q\in GL_n(R)$ such that
 >
 > $$

@@ -37,6 +37,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Interchange the nested ideal-divisor sums and evaluate the inner alternating sum over squarefree divisors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > All ideals here are nonzero integral ideals. Unique prime-ideal factorization makes their divisor sets finite. For the ideal Möbius function,

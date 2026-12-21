@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the kernel of substitution at $a$ and use surjectivity on constants to recover the original ring.
+>
+> ### Proof
 > The ring obtained by adjoining $\alpha$ with $\alpha=a$ is $R[x]/(x-a)$. Evaluation
 >
 > $$

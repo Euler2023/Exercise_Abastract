@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split off central inversion in the full symmetry group and distinguish the three groups using central elements and involutions.
+>
+> ### Proof
 > The orientation-preserving icosahedral group is $A_5$ of order $60$, so every $G_i$ has order $120$.
 >
 > Central inversion commutes with all dodecahedral symmetries and splits the orientation character, giving

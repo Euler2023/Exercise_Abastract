@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the kernel and image of the cube map to count each nonzero fiber and check zero separately.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The group is abelian, so $(xy)^3=x^3y^3$ proves the homomorphism law. By cyclicity of the multiplicative group of a finite field, write its elements as powers of a generator $g$; the kernel consists of $g^j$ with $3j\equiv0\pmod{p-1}$ and has size $\gcd(3,p-1)$. Each nonempty fiber is a coset of this kernel. Thus the map has three elements in each fiber over its image if $p\equiv1\pmod3$, and is bijective if $p\equiv2\pmod3$. At $p=3$ it is also bijective, since $x^3=x$ in $\mathbb F_3$.

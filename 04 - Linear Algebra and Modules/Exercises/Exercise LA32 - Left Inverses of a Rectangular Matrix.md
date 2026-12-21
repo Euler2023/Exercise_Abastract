@@ -36,17 +36,21 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Solve for the rows of a left inverse independently and compare ranks to test the opposite inverse equation.
+>
+> ### Proof
 > Solving the two row equations gives the two-parameter family
-> 
+>
 > $$
 > B=\begin{bmatrix}
 > s&-1-s&2-s\\
 > t&1-t&-1-t
 > \end{bmatrix},\qquad s,t\in F.
 > $$
-> 
+>
 > Multiplication verifies $BA=I_2$ for every $s,t$.
-> 
+>
 > For any $2\times3$ matrix $C$, the image of $AC$ is contained in the column space of the $3\times2$ matrix $A$, which has dimension at most $2$. Hence $\operatorname{rank}(AC)\le2$, whereas $\operatorname{rank}(I_3)=3$. Thus $AC=I_3$ is impossible.
 
 ## Related Concepts

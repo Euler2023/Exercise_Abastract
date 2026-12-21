@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Inspect the discriminant valuations and test minimality before classifying singular reductions.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Here $(a_1,a_2,a_3,a_4,a_6)=(1,1,0,44,55)$. The defining formulas give

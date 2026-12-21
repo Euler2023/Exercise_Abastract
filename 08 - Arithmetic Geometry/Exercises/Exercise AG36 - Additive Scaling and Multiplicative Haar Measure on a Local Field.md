@@ -37,6 +37,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the scaling factor on powers of the maximal ideal and compensate for it in the multiplicative measure.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Write $q=\#(\mathfrak o/\mathfrak p)$ and normalize $|a|_{\mathfrak p}=q^{-v_{\mathfrak p}(a)}$. The correct first identity for $a\ne0$ is

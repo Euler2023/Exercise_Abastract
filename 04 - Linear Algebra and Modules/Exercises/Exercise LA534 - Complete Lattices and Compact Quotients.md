@@ -32,6 +32,10 @@ created: 2026-10-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Cover the quotient by a compact fundamental region in full rank and use a surviving real direction to exclude lower rank.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > By the source definition, a lattice has the form

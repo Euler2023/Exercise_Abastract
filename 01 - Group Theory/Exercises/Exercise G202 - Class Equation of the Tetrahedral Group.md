@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sort tetrahedral rotations by order and conjugacy in $A_4$, distinguishing the two classes of rotations of order three.
+>
+> ### Proof
 > Under $T\cong A_4$, the identity is alone; the three half-turns form one class; and the eight rotations of order $3$ split into two classes of four (a rotation and its inverse lie in different $A_4$-classes). Thus
 >
 > $$

@@ -31,12 +31,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transport the matrix-unit basis by the invertible maps determined by the two given vector bases.
+>
+> ### Proof
 > Yes. Let $P$ and $Q$ be the invertible matrices whose columns are the $X_i$ and $Y_j$. Then
-> 
+>
 > $$
 > X_iY_j^t=P(e_ie_j^t)Q^t.
 > $$
-> 
+>
 > The map $T(A)=PAQ^t$ is an invertible linear transformation of $\mathbb R^{m\times n}$. Since the $mn$ matrix units $e_ie_j^t$ form a basis, their images $X_iY_j^t$ also form a basis.
 
 ## Related Concepts

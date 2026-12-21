@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the quotient with the additive residue group via the upper-right entry.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $U_b=\left(\begin{smallmatrix}1&bN/d\\0&1\end{smallmatrix}\right)$. It has determinant $1$, diagonal entries $1$, lower-left entry $0$, and upper-right entry divisible by $N/d$, so $U_b\in\Gamma_d$.

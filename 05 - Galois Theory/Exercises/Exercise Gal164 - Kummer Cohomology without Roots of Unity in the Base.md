@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the cohomology sequence of the power map while retaining the Galois action on the roots of unity.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Set $K^s=\overline K$. Since $n\ne0$ in $K$, for any $a\in(K^s)^\times$ every root of $X^n-a$ is nonzero and its derivative $nX^{n-1}$ does not vanish at a root. The field $K^s$ is separably closed, so an $n$-th root exists. Thus there is a short exact sequence of continuous discrete $G_K$-modules

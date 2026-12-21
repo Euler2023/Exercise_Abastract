@@ -54,6 +54,10 @@ created: 2026-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare orbit representatives in the fundamental region and express maps between upper-half-plane points using the stabilizer of $i$.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > We prove all of (a) and (b), distinguishing the input proved in the text from the independent deductions below. Write

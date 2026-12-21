@@ -40,11 +40,15 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the substitutions on the transcendental generator and identify the group through the relations they satisfy.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $K = \mathbf{C}(x)$ where $x$ is transcendental over $\mathbf{C}$, and let $\zeta = e^{2\pi i/3} \in \mathbf{C}$.
 >
-> ### 1. Verification of the Group Relations
+> #### 1. Verification of the Group Relations
 > An automorphism $\varphi \in \operatorname{Aut}_{\mathbf{C}}(K)$ fixing the base field $\mathbf{C}$ is uniquely determined by its value on the indeterminate $x$.
 >
 > 1. **Order of $\sigma$:**
@@ -74,7 +78,7 @@ created: 2026-09-12
 >    \tau \sigma = \sigma^{-1} \tau.
 >    $$
 >
-> ### 2. Order of the Group $G$
+> #### 2. Order of the Group $G$
 > The group $G = \langle \sigma, \tau \rangle$ satisfies the relations $\sigma^3 = 1$, $\tau^2 = 1$, and $\tau \sigma = \sigma^2 \tau$.
 > Every word in $\sigma$ and $\tau$ can be rewritten in the form $\sigma^i \tau^j$ with $0 \le i < 3$ and $0 \le j < 2$. Thus $G$ has at most 6 elements:
 > $$
@@ -90,7 +94,7 @@ created: 2026-09-12
 > $$
 > and $G \cong D_3 \cong S_3$ is the symmetric group on 3 letters.
 >
-> ### 3. Fixed Field of $G$
+> #### 3. Fixed Field of $G$
 > Let $F = K^G$ be the subfield of $K$ fixed by $G$.
 > By Artin's theorem on finite groups of field automorphisms, the extension $K/F$ is a Galois extension of degree
 > $$

@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check injectivity by rational rank and surjectivity by the integral invariant factors of the matrix.
+>
+> ### Proof
 > **(a)** If the real rank is $n$, the real kernel is zero, so the integer kernel is zero. Conversely, if the real rank is smaller than $n$, row reduction over $\mathbb Q$ gives a nonzero vector in $\ker A\cap\mathbb Q^n$. Clearing denominators produces a nonzero integer vector in the kernel. Thus injectivity is equivalent to real column rank $n$.
 >
 > **(b)** Choose unimodular matrices putting $A$ into Smith normal form

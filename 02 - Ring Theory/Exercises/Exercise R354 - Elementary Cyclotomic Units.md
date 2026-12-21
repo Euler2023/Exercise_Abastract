@@ -36,6 +36,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair the geometric sum defining the unit with one whose exponent inverts the original exponent modulo the order.
+>
+> ### Proof
 > **Proof scope:** Independent derivation with an explicit inverse
 >
 > Put $K=\mathbb Q(\zeta)$ and let $k\in\mathbb Z$ satisfy $(k,m)=1$. Choose its representative $r\in\{1,\ldots,m-1\}$. The value of the displayed quotient is unchanged because $\zeta^k=\zeta^r$.

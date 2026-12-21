@@ -40,6 +40,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Convert the width to the least positive translation exponent in a conjugated cusp stabilizer.
+>
+> ### Proof
 > **Proof scope:** Independent solution using subgroup indices and conjugation.
 >
 > **(a).** Choose $N\geq1$ with $\Gamma(N)\subseteq\Gamma$. Reduction modulo $N$ shows that $\Gamma(N)$ is normal in $G$. Since $T^N\in\Gamma(N)$, we obtain

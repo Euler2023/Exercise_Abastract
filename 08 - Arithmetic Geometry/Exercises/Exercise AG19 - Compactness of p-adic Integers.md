@@ -33,6 +33,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose successively finer residue classes and use completeness to realize their compatible digits.
+>
+> ### Proof
 > A basic open ball of $\mathbb Z_p$ has the form $B_n(a)=a+p^n\mathbb Z_p$. Every such ball is also closed, and it is the disjoint union of the $p$ balls $B_{n+1}(a+bp^n)$ for $b=0,\ldots,p-1$.
 >
 > Suppose an open cover $\mathcal U$ of $\mathbb Z_p$ has no finite subcover. Begin with $B_0(0)=\mathbb Z_p$. If a ball $B_n(a_n)$ has no finite subcover from $\mathcal U$, then at least one of its $p$ children also has no finite subcover; otherwise the finite covers of all the children would combine into a finite cover of the parent. Inductively choose a nested sequence

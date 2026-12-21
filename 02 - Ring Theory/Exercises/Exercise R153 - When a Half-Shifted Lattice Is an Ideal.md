@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test membership of the shifted generator first, then express its product with the ring generator in lattice coordinates.
+>
+> ### Proof
 > Write $\alpha=a+b\delta$ with $a,b\in\mathbb Z$. Then
 >
 > $$

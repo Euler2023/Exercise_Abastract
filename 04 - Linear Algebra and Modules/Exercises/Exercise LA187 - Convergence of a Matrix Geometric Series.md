@@ -34,6 +34,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Show that all Jordan block powers decay before passing to the limit in the partial-sum identity.
+>
+> ### Proof
 > Put $A=PJP^{-1}$. On a Jordan block $J_r(\lambda)=\lambda I+N$,
 >
 > $$

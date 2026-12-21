@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift the possible factor pattern modulo two and test the resulting coefficient congruences modulo four.
+>
+> ### Proof
 > Let
 >
 > $$

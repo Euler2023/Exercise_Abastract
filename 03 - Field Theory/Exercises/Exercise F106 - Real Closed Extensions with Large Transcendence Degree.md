@@ -33,6 +33,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Adjoin independent infinitesimals in a way that controls the residue field, then pass to a real closure.
+>
+> ### Proof
 > Fix any cardinal $\kappa$ and a well-ordered index set $I$ of size $\kappa$. Let $L_0=K(t_i:i\in I)$ be a purely transcendental extension. Order the free abelian group $\Gamma=\bigoplus_{i\in I}\mathbb Z e_i$ lexicographically: a nonzero vector is positive if its first nonzero coordinate is positive. Give a polynomial in the $t_i$ the sign of the coefficient of its least exponent vector in this order. This is an ordering of the polynomial ring—leading coefficients of positive polynomials remain positive under sums and products—and it extends to the fraction field $L_0$. Since $e_i>0$, each $t_i$ is positive and smaller than every positive element of $K$.
 >
 > For a nonzero rational function $x=P/Q\in L_0$, let $\gamma(x)\in\Gamma$ be the difference between the least exponent vectors of $P$ and $Q$. If $\gamma(x)<0$, then $|x|$ is larger than every element of $K_{>0}$; if $\gamma(x)>0$, then $x$ is infinitesimal over $K$. If $\gamma(x)=0$, the leading coefficients give $c\in K^\times$ with $x-c$ infinitesimal. Thus the canonical valuation ring of $L_0$ over $K$ has residue field exactly $K$.

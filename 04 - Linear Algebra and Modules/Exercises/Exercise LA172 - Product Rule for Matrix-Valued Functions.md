@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Differentiate each finite sum of entrywise products without interchanging the matrix factors.
+>
+> ### Proof
 > Let $A(t)$ be $m\times n$ and $B(t)$ be $n\times p$, with every entry differentiable. The $(i,j)$ entry of their product is
 >
 > $$

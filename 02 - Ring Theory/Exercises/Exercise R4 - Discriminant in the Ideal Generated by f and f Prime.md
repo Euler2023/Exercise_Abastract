@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Complete the square using the formal derivative and identify the remaining constant.
+>
+> ### Proof
 > In $R[x]$,
 > $$
 > f'=2ax+b.

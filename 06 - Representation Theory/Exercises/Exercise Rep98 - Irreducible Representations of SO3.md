@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the action of the central involution on each irreducible module of the double cover.
+>
+> ### Proof
 > Theorem 10.9.14 gives the irreducible $SU_2$-modules
 >
 > $$

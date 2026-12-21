@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the images and kernels of the quotient map on $H$ and $HN$ using the first isomorphism theorem.
+>
+> ### Proof
 > The kernel of $\pi|_H$ is $H\cap N$. The kernel of $\pi|_{HN}$ is $HN\cap N=N$, and both restrictions have image $HN/N$ (for $H$, every $hnN=hN$). The First Isomorphism Theorem applied to $\pi|_H$ gives
 >
 > $$

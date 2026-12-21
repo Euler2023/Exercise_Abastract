@@ -34,6 +34,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test class-size divisibility and the possible center orders before comparing the candidate equations with actual groups.
+>
+> ### Proof
 > The first equation has three singleton classes, so it would give $|Z(G)|=3$, impossible because the center's order must divide $10$.
 >
 > The third contains class sizes $3$ and $4$, neither of which divides $10$, so it is impossible.

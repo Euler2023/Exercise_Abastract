@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use even and odd powers of $i/2$ to construct square grids of arbitrarily small mesh in the complex plane.
+>
+> ### Proof
 > Since $\alpha=i/2$, the elements $\alpha^{2m}=(-1)^m/4^m$ and $2\alpha^{2m+1}=(-1)^m i/4^m$ show that $\mathbb{Z}[\alpha]$ contains all numbers
 >
 > $$

@@ -34,6 +34,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Permute opposite facet pairs and record the independent choices of coordinate signs.
+>
+> ### Proof
 > Every signed permutation matrix preserves $C_n$. Conversely, an orthogonal symmetry permutes its pairs of opposite facets and hence their unit normal vectors $\{\pm e_i\}$. Therefore it is a signed permutation matrix. Thus
 >
 > $$

@@ -30,6 +30,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a nonidentity root of unity within the convergence disk and compare its logarithm with the Lie algebra of a finite group.
+>
+> ### Proof
 > **Proof scope:** Independent counterexample using Hall's local inverse identity for the ambient matrix logarithm [S10, §2.3, Theorem 2.8, printed p. 38, PDF p. 50].
 >
 > Let $G=\mu_{12}=\{z\in\mathbb C:z^{12}=1\}$ in $\operatorname{GL}(1;\mathbb C)$. It is a finite closed subgroup. If $X\in\mathfrak g$, the continuous map $t\mapsto e^{tX}$ sends the connected space $\mathbb R$ into the finite set $G$, so it is constant. Its value at $t=0$ is $1$, and its derivative there is $X$. Thus $X=0$ and $\mathfrak g=\{0\}$.

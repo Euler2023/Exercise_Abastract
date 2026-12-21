@@ -36,6 +36,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose the identity into elements of the two ideals and use those elements both to factor intersection terms and to lift prescribed residues.
+>
+> ### Proof
 > Choose $u\in I$, $v\in J$ with $u+v=1$.
 >
 > **(a)** For $z\in I\cap J$,
@@ -56,7 +60,10 @@ created: 2026-08-27
 
 - [[02 - Ring Theory/Concepts/Product Rings and the Chinese Remainder Theorem|Product Rings and the Chinese Remainder Theorem]]
 - [[02 - Ring Theory/Concepts/Nilpotent and Idempotent Elements|Nilpotent and Idempotent Elements]]
-- [[02 - Ring Theory/Exercises/Exercise R28 - Chinese Remainder Theorem for Two Coprime Moduli|Exercise R28]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R28 - Chinese Remainder Theorem for Two Coprime Moduli|R28]] — Replace coprime integer moduli by comaximal ideals in the same lifting argument.
 
 ## Notes
 

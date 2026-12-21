@@ -41,21 +41,25 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Place the basis vectors in columns and solve the coordinate and transition equations with the prescribed change-of-basis convention.
+>
+> ### Proof
 > The column matrix of $\mathcal B$ is
-> 
+>
 > $$
 > M_{\mathcal B}=\begin{pmatrix}1&2&3\\2&1&1\\0&2&1\end{pmatrix},
 > \qquad \det M_{\mathcal B}=7\ne0,
 > $$
-> 
+>
 > so $\mathcal B$ is a basis. Solving $M_{\mathcal B}c=v$ gives
-> 
+>
 > $$
 > [v]_{\mathcal B}=\begin{pmatrix}4/7\\15/7\\-9/7\end{pmatrix}.
 > $$
-> 
+>
 > With Artin's second-edition convention $\mathcal B'=\mathcal BP$,
-> 
+>
 > $$
 > P=M_{\mathcal B}^{-1}M_{\mathcal B'}
 > =\frac17\begin{pmatrix}4&-2&2\\1&3&-3\\-2&1&6\end{pmatrix}.

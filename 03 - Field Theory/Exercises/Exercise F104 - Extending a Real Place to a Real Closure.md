@@ -33,6 +33,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose an ordering compatible with the place and compare the resulting residues after real closure.
+>
+> ### Proof
 > Let $V$ be the valuation ring of $\varphi$, $\mathfrak n$ its maximal ideal, and $k=V/\mathfrak n\subseteq R$ its ordered residue field. We first choose an ordering of $K$ compatible with this real place.
 >
 > Put $U=\{u\in V^\times:\overline u>0\text{ in }k\}$ and let $T$ consist of finite sums $\sum_j u_jx_j^2$ with $u_j\in U$ and $x_j\in K$. This is a preordering: it contains squares and is closed under sums and products. It is proper. Indeed, if $-1=\sum_j u_jx_j^2$ and all $x_j\in V$, reducing modulo $\mathfrak n$ gives $-1$ as a sum of nonnegative elements of the ordered field $k$. If some $x_j\notin V$, select one $x_j$ of smallest valuation, divide the equality by $x_j^2$, and reduce. The left side has residue zero, while the right side is a sum of nonnegative residues with at least the selected term strictly positive. Both cases are impossible.

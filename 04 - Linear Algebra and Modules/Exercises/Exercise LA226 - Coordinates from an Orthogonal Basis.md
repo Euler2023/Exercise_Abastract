@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract each coordinate by pairing with the corresponding basis vector and dividing by its squared norm.
+>
+> ### Proof
 > Example 8.4.14 uses the orthogonal basis
 >
 > $$

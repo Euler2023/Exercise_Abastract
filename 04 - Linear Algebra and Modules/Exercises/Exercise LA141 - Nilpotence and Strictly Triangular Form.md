@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Build a basis in successive kernel layers so that the operator lowers the layer of each vector.
+>
+> ### Proof
 > If $T^N=0$, extend a basis of $\ker T$ successively to bases of $\ker T^2,\ker T^3,\ldots,V$. Because $T(\ker T^j)\subseteq\ker T^{j-1}$, each basis vector is sent into the span of earlier basis vectors. The matrix is therefore upper triangular with zero diagonal.
 >
 > Conversely, a strictly upper triangular $n\times n$ matrix has zero $n$th power: each multiplication moves every possible nonzero entry at least one diagonal farther upward. Hence $T^n=0$.
@@ -35,7 +39,10 @@ created: 2026-08-23
 
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA31 - Inverse of Identity Plus a Nilpotent Matrix|Exercise LA31]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA31 - Inverse of Identity Plus a Nilpotent Matrix|LA31]] — Strict triangularity makes the finite geometric series for the inverse terminate.
 
 ## Notes
 

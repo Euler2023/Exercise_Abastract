@@ -33,6 +33,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the finite Fourier transform of the residue indicator and insert it into the symmetrized identity.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The definition immediately gives $\widehat a_v(w)=N^{-1}\mu_N^{-\langle v,wS\rangle}$ and $\widehat a_v(-w)=N^{-1}\mu_N^{\langle v,wS\rangle}$. Thus the symmetrized series is
@@ -50,6 +54,10 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 - [[07 - Modular Forms/Concepts/L-functions|L-functions]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF104 - Analytic Continuation in Zero and Negative Weight|MF104]] — Check the sign at negative odd weights before specializing the functional equation to one residue class.
 
 ## Notes
 

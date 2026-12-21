@@ -346,7 +346,7 @@ const audits = [
     "pdf": "409–411"
   }
 ];
-const reconciledChapters = new Set([1, 2, 3]);
+const reconciledChapters = new Set([1, 2, 3, 4]);
 const bookName = /(?:Brian\s+C\.\s+Hall|Lie Groups,\s*Lie Algebras,\s*and Representations)/i;
 function list(value) {
   if (value == null) return [];
@@ -803,6 +803,7 @@ These entries record issues clarified in archived notes and candidates to check 
 ## Counting and Proof Boundaries
 
 - One original exercise number corresponds to one complete note; subparts and printed hints stay with it.
+- When a problem or printed hint refers to another passage, the note restates the relevant hypotheses, definitions, formulas, or conclusions below the original question, with printed and PDF page numbers.
 - Coverage is reconciled against the ordered source keys, reporting missing labels, duplicate mappings, unexpected labels, and unparsed Hall locators. File counts alone do not establish completeness.
 - Chapter mapping tables use the canonical readable source beginning with `Brian C. Hall,` and the explicit second-edition chapter, section, exercise, and printed/PDF locator. The overview also detects structured S10 candidates and reports absent, ambiguous, conflicting, or non-second-edition readable provenance for reconciliation.
 - A chapter remains source-audited but unarchived until its numbered notes exist. Even complete live mappings require the final source/proof checks before the permanent completion record is set.
@@ -833,11 +834,17 @@ All 11 new learning statuses remain `not-started`. Whole-book coverage at that c
 
 All notes preserve the printed problems and hints, supply progressive hints and complete independent derivations, and received a non-author mathematical review. The notes name Hall's local subgroup logarithm, exponential generation, and Lie-group differential results where used. The unitary spectral theorem is a named input, and Exercise 22 uses the real Jordan form under the permission in its printed hint. The two existing concept notes [[06 - Representation Theory/Concepts/Lie Algebras|Lie Algebras]] and [[04 - Linear Algebra and Modules/Concepts/Matrix Logarithms|Matrix Logarithms]] now cover the lower central series, real forms, and the group-dependent logarithm neighborhood.
 
-All 22 learning statuses are `not-started`. Whole-book coverage is **51/170**, with **119** source keys remaining and no duplicate, unexpected, or unparsed Hall mappings. Validation covered English prose, exercise metadata, path-qualified links, section anchors, Obsidian formula delimiters, and Study Progress tag discovery. The live ledger was executed against the actual exercise metadata. Exact symbolic checks verified strict upper triangular support, the finite-subgroup logarithm example, Lorentz blocks, Lie brackets, iterated commutators, and representative exponential formulas.
+All 22 learning statuses are `not-started`. Whole-book coverage at that checkpoint was **51/170**, with **119** source keys remaining and no duplicate, unexpected, or unparsed Hall mappings. Validation covered English prose, exercise metadata, path-qualified links, section anchors, Obsidian formula delimiters, and Study Progress tag discovery. The live ledger was executed against the actual exercise metadata. Exact symbolic checks verified strict upper triangular support, the finite-subgroup logarithm example, Lorentz blocks, Lie brackets, iterated commutators, and representative exponential formulas.
+
+**Chapter 4 complete — 14/14 — 2026-12-21.** The ordered keys 4.1–4.14 map to **Rep176–Rep181**, **LA692**, and **Rep182–Rep188** in that order. Exercise 7 uses only the universal property and bases of vector-space tensor products. The other thirteen exercises use representation theory. The chapter has **0 missing labels, 0 duplicate mappings, 0 unexpected labels, and 0 unparsed locators**. All readable citations agree with the structured S10 keys. The chapter brings coverage to **65/170**, leaving **105** numbered exercises.
+
+The original §4.9 pages (printed pp. 105–107, PDF pp. 116–118) and the Chapter 5 boundary were checked at 200 dpi. The notes include the printed hints, including the continuation of Exercise 7, and state the relevant results where a question only cites a number. Each solution was independently derived and reviewed. Exercise 12 distinguishes Hall's degree index from the dimension index in [[06 - Representation Theory/Concepts/sl2 Representations|sl₂ Representations]]. Exercise 14 transfers conjugation through the Lie algebra action because the individual exponential factors lie outside $\mathrm{SU}(2)$.
+
+All 14 learning statuses remain `not-started`. The live archive and the shared overview were checked against exercise metadata. Exact calculations verified the cross-product intertwiner, Heisenberg and rotation actions, and the two tensor actions. For highest weights $0$ through $11$ they also checked the brackets, the Casimir scalar, periodicity, and weight reversal. These finite checks supplement the proofs.
 
 ## Next Archive Target
 
-**Chapter 4 — Basic Representation Theory**, §4.9, Exercises 1–14, printed pp. 105–107 / PDF pp. 116–118. Its ordered source set is audited above.
+**[[00 - Home/Hall Lie Groups Exercise Archive#Chapter 5|Chapter 5 — The Baker–Campbell–Hausdorff Formula and Its Consequences]]**, §5.11, Exercises 1–14, printed pp. 135–137 / PDF pp. 145–147. Its ordered source set is audited above.
 
 ## Related Navigation
 

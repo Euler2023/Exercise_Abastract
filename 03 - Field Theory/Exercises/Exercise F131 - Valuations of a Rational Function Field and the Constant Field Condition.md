@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the restriction to the constant field from the classification by irreducible polynomials and the place at infinity.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > **The literal unrestricted assertion is false.** Take $k=\mathbb Q$ and the $p$-adic Gauss absolute value on $\mathbb Q(t)$: for a polynomial $f=\sum a_it^i$ put $|f|=\max_i|a_i|_p$, and extend by quotients. Multiplicativity follows by scaling to integral coefficients with nonzero reductions and using that the product of two nonzero polynomials over $\mathbb F_p$ is nonzero. It restricts nontrivially to $\mathbb Q$, so it is not equivalent to any listed valuation. The corrected classification concerns nontrivial valuations **trivial on $k$**.

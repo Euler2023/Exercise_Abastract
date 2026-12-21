@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the signed average into a cyclic sum and a difference involving a transposition.
+>
+> ### Proof
 > With $x$ a $3$-cycle and $y$ a transposition, the averaged map sends $1$ to
 >
 > $$

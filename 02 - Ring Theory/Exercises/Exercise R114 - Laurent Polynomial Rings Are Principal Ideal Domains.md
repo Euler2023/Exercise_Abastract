@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Clear negative exponents by a unit and study the contraction of each ideal to the polynomial ring.
+>
+> ### Proof
 > Let $L=F[x,x^{-1}]$ and let $I\neq(0)$ be an ideal of $L$. Choose $0\neq h\in I$. For some $n\ge0$, the Laurent polynomial $x^nh$ lies in $F[x]$. Since $x^n\in L$, it also lies in $I$. Hence
 >
 > $$

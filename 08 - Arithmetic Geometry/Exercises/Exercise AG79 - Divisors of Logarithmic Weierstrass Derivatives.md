@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Locate the zeros and poles of the Weierstrass functions before computing the orders of their logarithmic derivatives.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $[z]$ for the class of $z$ on the relevant torus. We use the established Weierstrass identities: $\wp$ has a unique pole, of order two at $[0]$; $\wp'$ has a pole of order three there and simple zeros at the three nonzero two-torsion points; and

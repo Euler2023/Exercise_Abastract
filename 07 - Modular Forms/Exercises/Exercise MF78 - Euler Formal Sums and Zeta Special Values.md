@@ -63,6 +63,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Convert the formal generating identity into a rational one and compare its expansion after exponential substitution.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a), exact formal identity.** In the ring of formal power series, the operator $D=t\,d/dt$ sends $t^r$ to $rt^r$, so $D^nt^r=r^nt^r$. Applying it coefficientwise to the given parity decomposition proves the asserted identity, since $\sum_{r\ge1}(-1)^{r-1}t^r=t/(1+t)$ and the even-index sum gains $2^n$. This is also an analytic identity for $|t|<1$. Substitution $t=1$ into $\sum r^nt^r$ is not legitimate as an ordinary sum: its terms do not even tend to zero. The two displayed “values” of divergent sums refer only to zeta continuation.

@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the conjugation orbits of the alternating-group characters and apply the index-two induction rules.
+>
+> ### Proof
 > Inducing conjugate pairs of $A_n$-characters and extending the invariant ones gives the usual tables. For $S_3$, on cycle types $1,2,3$, the rows are
 >
 > $$

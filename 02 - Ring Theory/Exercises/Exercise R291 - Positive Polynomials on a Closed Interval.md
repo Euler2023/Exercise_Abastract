@@ -47,9 +47,13 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the polynomial over the reals and prove the weighted sums of squares are closed under products.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
-> ### Nondegenerate interval
+> #### Nondegenerate interval
 > Assume first that $\alpha<\beta$. Put $a=t-\alpha$, $b=\beta-t$, and $s=\beta-\alpha>0$, so $a+b=s$. Let
 > $$
 > M=\left\{\sum_i p_i(t)^2+a\sum_j q_j(t)^2+b\sum_k r_k(t)^2:
@@ -73,7 +77,7 @@ created: 2026-09-25
 > $$
 > Each irreducible real quadratic can be signed to have positive leading coefficient and then completed to a positive constant times $(t-u)^2+v^2$, with $v\ne0$; hence it belongs to $M$. The product of the signed factors has a positive scalar coefficient because $f$ is positive somewhere on the interval. Multiplicative closure gives $f\in M$, which is the required representation (take $c=1$, or extract any common positive coefficient as $c$).
 >
-> ### Degenerate interval
+> #### Degenerate interval
 > If $\alpha=\beta$, the printed hint's denominator vanishes, but the assertion remains true. Positivity on the one-point interval means $f(\alpha)>0$. Write $f(t)=f(\alpha)+(t-\alpha)h(t)$ for $h\in\mathbb R[t]$. The difference-of-squares identity
 > $$
 > h=\left(\frac{h+1}{2}\right)^2-\left(\frac{h-1}{2}\right)^2

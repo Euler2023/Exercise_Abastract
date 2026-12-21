@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify each automorphism by the invertible exponent it assigns to a primitive root.
+>
+> ### Proof
 > The field $K$ is the splitting field of $x^n-1$ in characteristic $0$, so it is Galois. Every automorphism has
 > $$
 > \sigma(\zeta_n)=\zeta_n^a,\qquad \gcd(a,n)=1.

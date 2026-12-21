@@ -46,6 +46,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Restrict the Jacobian map to differences of curve points and use their generation of degree-zero classes.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Let $X=X_0(N)$ and let $s:\operatorname{Pic}^0(E)\xrightarrow{\sim}E$ be the elliptic Abel–Jacobi group isomorphism.

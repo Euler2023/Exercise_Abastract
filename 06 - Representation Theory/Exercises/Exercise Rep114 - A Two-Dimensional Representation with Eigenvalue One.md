@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the trace as the sum of the trivial and determinant characters, then use complete reducibility.
+>
+> ### Proof
 > Let $\delta(g)=\det\rho(g)$, a one-dimensional character. Since the eigenvalues of $\rho(g)$ are $1$ and $\delta(g)$, its character satisfies
 >
 > $$

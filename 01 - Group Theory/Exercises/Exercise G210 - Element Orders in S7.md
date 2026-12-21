@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Enumerate disjoint-cycle types using their total length and retain the distinct orders of the resulting permutations.
+>
+> ### Proof
 > The order is the least common multiple of the disjoint-cycle lengths. The partitions of $7$ yield exactly
 >
 > $$

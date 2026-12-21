@@ -28,6 +28,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the number of rational functions by pairs of finite coefficient lists and obtain lower bounds from constants and powers.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Put $\kappa=|K|$. Polynomials of degree at most $d$ correspond to coefficient lists in $K^{d+1}$, of cardinality $\kappa$. Since every polynomial has some finite degree, the countable-union bound gives $|K[t]|\le\kappa\aleph_0=\kappa$. Constant polynomials yield equality.

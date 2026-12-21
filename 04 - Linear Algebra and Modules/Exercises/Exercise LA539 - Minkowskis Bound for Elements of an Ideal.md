@@ -50,6 +50,10 @@ Here $n=[K:\mathbb Q]\ge1$, and the signature of $K$ is $(r,s)$: there are $r$ r
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the volume estimate to the ideal lattice and convert the archimedean sum into a norm bound by the arithmetic-geometric mean inequality.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $K$ have degree $n=r+2s\ge1$ and signature $(r,s)$, and let $d_K$ be its field discriminant. Fix a nonzero integral ideal $\mathfrak a$ and write
@@ -164,10 +168,13 @@ Here $n=[K:\mathbb Q]\ge1$, and the signature of $K$ is $(r,s)$: there are $r$ r
 
 ## Related Concepts
 
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA538 - Volume of a Minkowski Body|Exercise LA538: Volume of a Minkowski Body]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[02 - Ring Theory/Concepts/Orders and Conductors|Orders and Conductors]]
 - [[02 - Ring Theory/Concepts/Integral Ring Extensions and Integrally Closed Domains|Integral Ring Extensions and Integrally Closed Domains]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA538 - Volume of a Minkowski Body|LA538]] — Insert the volume of the symmetric body into the lattice point bound.
 
 ## Notes
 

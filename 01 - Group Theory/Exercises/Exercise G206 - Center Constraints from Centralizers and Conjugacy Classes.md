@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the order and index of the center with those of the relevant centralizers by subgroup divisibility and index multiplication.
+>
+> ### Proof
 > **(a)** Since $Z(G)\subseteq Z(x)$, Lagrange's theorem gives $|Z(G)|\mid4$ (when $G$ is finite), so $|Z(G)|\in\{1,2,4\}$. If $|Z(G)|=4$, then $Z(G)=Z(x)$; in particular $x$ is central only when $G=Z(x)$, in which case $G$ is abelian of order $4$.
 >
 > **(b)** The class-size formula gives $[G:Z(y)]=4$. Because $Z(G)\subseteq Z(y)$,

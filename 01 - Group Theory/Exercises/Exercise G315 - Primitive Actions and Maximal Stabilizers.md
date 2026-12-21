@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover intermediate subgroups from the blocks through a base point and reconstruct the block systems by translation.
+>
+> ### Proof
 > Identify $S$ with $G/H$ by $gH\mapsto gs$. If $H\le K\le G$, the subsets
 >
 > $$

@@ -33,6 +33,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Write the inclusion in invariant-factor bases and compute restriction on the corresponding dual bases.
+>
+> ### Proof
 > The restriction map $\rho:E^\vee\to F^\vee$ is $R$-linear and has kernel $F^\perp$. Thus it induces a canonical injection
 >
 > $$

@@ -35,6 +35,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine exponential solutions along eigenvectors to obtain a fundamental family for each system.
+>
+> ### Proof
 > Arbitrary constants below are complex; impose conjugacy conditions to obtain real solutions when $A$ is real.
 >
 > (a) Eigenpairs are $3,(1,1)^t$ and $1,(1,-1)^t$, so

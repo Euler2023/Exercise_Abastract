@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Show that every element of the defining ideal restricts to zero so that evaluation descends to the quotient ring.
+>
+> ### Proof
 > Define
 >
 > $$

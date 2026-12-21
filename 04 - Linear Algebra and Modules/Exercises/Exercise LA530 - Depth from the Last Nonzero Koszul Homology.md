@@ -53,6 +53,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the last nonzero Koszul homology group under successive quotients by regular elements of the ideal.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Put $H_p(M)=H_pK(x;M)$, zero outside $0\le p\le r$. Since $H_0(M)=M/IM\ne0$, there is a greatest nonzero degree $s$. We prove $q+s=r$ by induction on $q$.
@@ -84,8 +88,11 @@ created: 2026-09-29
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Koszul Complexes and Regular Sequences]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA527 - Exact Sequences in Koszul Homology]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA529 - Maximal Regular Sequences in a Noetherian Module]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA527 - Exact Sequences in Koszul Homology|LA527]] — Track the last nonzero homology group after quotienting by a regular element.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA529 - Maximal Regular Sequences in a Noetherian Module|LA529]] — Relate the number of regular elements removed to the length of a maximal regular sequence.
 
 ## Notes
 

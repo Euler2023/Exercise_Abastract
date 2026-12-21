@@ -28,21 +28,25 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the transpose rules to each expression and to both inverse identities.
+>
+> ### Proof
 > We have
-> 
+>
 > $$
 > (BB^{\mathsf T})^{\mathsf T}=BB^{\mathsf T},\qquad
 > (B+B^{\mathsf T})^{\mathsf T}=B^{\mathsf T}+B=B+B^{\mathsf T}.
 > $$
-> 
+>
 > Thus both matrices are symmetric. Transposing $AA^{-1}=I$ and $A^{-1}A=I$ gives
-> 
+>
 > $$
 > (A^{-1})^{\mathsf T}A^{\mathsf T}=I,
 > \qquad
 > A^{\mathsf T}(A^{-1})^{\mathsf T}=I.
 > $$
-> 
+>
 > Hence $(A^{-1})^{\mathsf T}$ is the inverse of $A^{\mathsf T}$.
 
 ## Related Concepts

@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Square the Fricke matrix and evaluate the scalar slash action to check the normalization of the operator.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $J_N=\left(\begin{smallmatrix}0&-1\\N&0\end{smallmatrix}\right)$. It conjugates $\Gamma_1(N)$ to itself and permutes rational cusps, so its slash operator preserves the indicated cusp space. Direct multiplication gives $J_N^2=-NI$.

@@ -43,6 +43,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the half-integer integral by Gaussian squaring and compare the limiting gamma products with the sine product.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** Direct integration gives $\Gamma(1)=\int_0^\infty e^{-t}dt=1$.

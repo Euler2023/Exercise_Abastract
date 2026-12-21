@@ -27,12 +27,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the decimal expansion term by term so every place value contributes the same residue.
+>
+> ### Proof
 > If $a=\sum_{k=0}^m d_k10^k$ is its decimal expansion, then $10^k\equiv1\pmod9$ for every $k$. Therefore
-> 
+>
 > $$
 > a\equiv\sum_{k=0}^m d_k\pmod9,
 > $$
-> 
+>
 > which is the digit-sum rule.
 
 ## Related Concepts

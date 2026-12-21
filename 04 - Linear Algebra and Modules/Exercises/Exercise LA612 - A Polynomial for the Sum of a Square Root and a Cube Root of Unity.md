@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Square after isolating the radical and use the quadratic equation of the cube root of unity to eliminate it without division.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $\omega=\mu_3=e^{2\pi i/3}$, so $\omega^2+\omega+1=0$, and let $\alpha=\sqrt2+\omega$. Since $(\alpha-\omega)^2=2$,

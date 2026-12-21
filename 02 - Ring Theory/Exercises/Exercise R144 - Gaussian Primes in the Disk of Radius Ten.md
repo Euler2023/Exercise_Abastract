@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify axis points separately and enumerate off-axis points using their prime norms inside the disk.
+>
+> ### Proof
 > Choose the closed disk $|z|\le10$ as the size range. For $a,b\neq0$, the point $a+bi$ is marked prime exactly when
 >
 > $$

@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the weighted sum by conjugacy classes and use the invariance of each class sum.
+>
+> ### Proof
 > For $h\in G$,
 >
 > $$

@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Intersect the chosen ideal representatives with the subgroup that becomes trivial in the idele quotient.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use the source's exact definitions

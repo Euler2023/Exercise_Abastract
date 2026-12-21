@@ -40,6 +40,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the Frobenius characteristic polynomial and identify rational torsion with the fixed vectors of the residual action.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** The action on $E[\ell]$ is the reduction of the action on the integral Tate module. Its trace and determinant are the reductions of $a_p(E)$ and $p$ by Theorem 9.4.1. Reducing the characteristic polynomial gives exactly the assertion; reduction preserves the characteristic polynomial because its coefficients are polynomials in the matrix entries.

@@ -54,6 +54,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Filter the group by rational spans and choose successive generators with reduced coefficients to control their seminorms.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > **(a)** Since $|0|=|0v|=0$, the kernel contains $0$. If $u,v\in M_0$, then

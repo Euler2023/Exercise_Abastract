@@ -28,10 +28,14 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify both nonidentity cosets with the same complement at index two and test index three using a nonnormal subgroup.
+>
+> ### Proof
 > If $[G:H]=2$, then for $g\notin H$, both $gH$ and $Hg$ are the complement $G\setminus H$, while for $g\in H$ both equal $H$. Thus $gH=Hg$ for all $g$, so $H\triangleleft G$.
-> 
+>
 > In $S_3$, the subgroup $\langle(12)\rangle$ has order $2$ and hence index $3$, but it is not normal because
-> 
+>
 > $$
 > (123)(12)(123)^{-1}=(23)\notin\langle(12)\rangle.
 > $$

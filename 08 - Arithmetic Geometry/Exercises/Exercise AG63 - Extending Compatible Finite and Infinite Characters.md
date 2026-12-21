@@ -34,6 +34,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Glue the finite and infinite character data on their overlap and extend using divisibility of the circle.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Write $K^{(\mathfrak m)}=\{a\in K^*:v_{\mathfrak p}(a)=0\text{ for }\mathfrak p\mid\mathfrak m\}$, and let $P^{(\mathfrak m)}$ be its principal-ideal image in $J^{\mathfrak m}$. Reduction modulo $\mathfrak m$ defines $\chi_f(a)$ for every such fraction. Define

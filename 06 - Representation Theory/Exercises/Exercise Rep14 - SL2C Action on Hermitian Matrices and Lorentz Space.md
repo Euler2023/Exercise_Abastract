@@ -23,8 +23,8 @@ created: 2026-08-24
 >
 > (b) Prove that the function $(A,A')=\det(A+A')-\det A-\det A'$ is a bilinear form on $W$, and that its signature is $(3,1)$.
 >
-> (c) Use (a) and (b) to define a homomorphism $\psi:SL_2(\mathbb C)\to O_{3,1}$, whose kernel is $\{\pm I\}$.
->
+> (c) Use (a) and (b) to define a homomorphism $\varphi:SL_2(\mathbb C)\to O_{3,1}$, whose kernel is $\{\pm I\}$.
+
 > [!warning] Source issue
 > With Artin's convention that the signature $(p,q)$ counts positive and negative squares, the displayed bilinear form has signature $(1,3)$, not $(3,1)$. Its negative has signature $(3,1)$ and the same preserving group. The printed statement is retained above; the solution makes this sign correction explicit.
 
@@ -39,6 +39,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Polarize the determinant in real coordinates to obtain the Lorentz form up to sign, then use the matrices fixed by the action to recover the kernel.
+>
+> ### Proof
 > **(a)** If $A=A^*$ and $P\in SL_2(\mathbb C)$, then
 >
 > $$
@@ -83,16 +87,16 @@ created: 2026-08-24
 > \det(PAP^*)=\det P\det A\,\overline{\det P}=\det A.
 > $$
 >
-> Therefore the action preserves the polarized form and its negative, giving
+> Thus the negative of the polarized form is invariant. In the coordinates $(v,x,y,u)$ its matrix is $2\operatorname{diag}(1,1,1,-1)$. Dividing by $2$ does not change its isometry group. Taking the real matrix of the action in these coordinates gives the homomorphism
 >
 > $$
-> \psi:SL_2(\mathbb C)\longrightarrow O_{3,1}.
+> \varphi:SL_2(\mathbb C)\longrightarrow O_{3,1}.
 > $$
 >
-> If $P$ is in the kernel, then $PAP^*=A$ for every Hermitian $A$. Taking $A=I$ gives $PP^*=I$, so $PAP^{-1}=A$ for all Hermitian $A$. Hermitian matrices span $M_2(\mathbb C)$ over $\mathbb C$, hence $P$ is scalar. Since $\det P=1$, $P=\pm I$. Both scalars act trivially, so
+> If $P$ is in the kernel, then $PAP^*=A$ for every Hermitian $A$. Taking $A=I$ gives $PP^*=I$, so $PAP^{-1}=A$ for all Hermitian $A$. Every complex matrix $X$ is the sum of the Hermitian matrix $(X+X^*)/2$ and $i$ times the Hermitian matrix $(X-X^*)/(2i)$. Thus $P$ commutes with every matrix, in particular with $E_{11}$ and $E_{12}$, forcing it to be scalar. Since $\det P=1$, $P=\pm I$. Both scalars act trivially, so
 >
 > $$
-> \ker\psi=\{\pm I\}.
+> \ker\varphi=\{\pm I\}.
 > $$
 >
 > $\square$
@@ -102,6 +106,11 @@ created: 2026-08-24
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Indefinite Bilinear Forms and Lorentz Groups|Indefinite Bilinear Forms and Lorentz Groups]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep44 - Adjoint Map from SL2R to the Lorentz Group|Rep44]] — Compare the three-dimensional Lorentz action by ordinary conjugation.
+- [[06 - Representation Theory/Exercises/Exercise Rep13 - Extending the Spin Representation to U2|Rep13]] — Unitary matrices satisfy $P^*=P^{-1}$, so the two action formulas agree there.
 
 ## Notes
 

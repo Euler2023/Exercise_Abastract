@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the candidate power basis modulo a common index prime and test generation of the resulting finite algebra.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Here $\mathfrak d$ is the discriminant ideal in the base ring, whereas $\mathfrak D$ is the different in the extension ring. These must be distinguished. Put $n=[L:K]$.

@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use commutativity for the abelian cases and compute conjugation on rotations and the remaining cosets in the nonabelian presentations.
+>
+> ### Proof
 > For the two abelian groups $C_{12}$ and $C_6\times C_2$, every class is a singleton: $12=1+\cdots+1$. For $A_4$,
 >
 > $$

@@ -42,6 +42,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the integer matrices by unimodular operations and read off the successive divisibility factors.
+>
+> ### Proof
 > **(a)** Integer row and column operations give the Smith forms
 >
 > $$

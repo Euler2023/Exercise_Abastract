@@ -42,6 +42,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the Casimir tensor intrinsically with the identity endomorphism and apply fixed linear maps to obtain both basis-independent products.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > All tensor products are over $k$. Nondegeneracy says that
@@ -94,9 +98,14 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 - [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|Adjoint Representation and Invariant Trace Forms]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep122 - Invariant Trace Forms and Casimir Elements|Rep122]] — Applies this construction to the trace form on $\mathfrak{sl}_n(k)$ and tests when a dual basis exists.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA692 - Existence and Uniqueness of Tensor Products|LA692]] — Proves existence and uniqueness over $\mathbb R$ and $\mathbb C$ using the universal property applied in (a) and (c).
+
 ## Notes
 
 - Source: [S2, Ch. XVI, Exercise 14, printed pp. 639-640, PDF pp. 654-655], visually verified. All three parts and the printed Lie-theoretic remark are retained. The solution is an independent finite-dimensional tensor argument; it does not use the book referenced as [JoL 01] in the remark.
 - No restriction on the characteristic is needed. If $E=0$, the empty sum gives $C_B=Q_B=\omega_{B,\mathcal D}=0$, consistently with the same proof.
-- Basis independence is not centrality in $D$. Central Casimir elements in universal enveloping algebras require additional Lie-algebra hypotheses and a separate argument.
+- **Centrality requires more hypotheses.** Take $E=kv$ with $B(v,v)=1$ and send $v$ to $E_{11}$ in $D=M_2(k)$. Then $\omega_{B,\mathcal D}=E_{11}^2=E_{11}$ is basis independent, yet $E_{11}E_{12}=E_{12}$ and $E_{12}E_{11}=0$.
 - The term “Casimir polynomial” here means an element of $S(E)$. It is distinct in type from the original bilinear form on $E$; no identification with a quadratic function on $E$ is being assumed.

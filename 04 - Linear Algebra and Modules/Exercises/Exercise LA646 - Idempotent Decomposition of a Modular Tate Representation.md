@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split the coefficient algebra by its primitive idempotents and check that each projected summand retains the continuous Galois action.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $A=K_f\otimes\mathbb Q_\ell$ and $V=V_\ell(A_f)\cong A^2$, using Lemma 9.5.3. The idempotents satisfy $e_\lambda^2=e_\lambda$, $e_\lambda e_\mu=0$ for $\lambda\ne\mu$, and $\sum e_\lambda=1$. Thus $v=\sum e_\lambda v$ for every $v$, and applying any $e_\mu$ to a zero sum proves the sum is direct. Since $e_\lambda A\cong K_{f,\lambda}$, applying $e_\lambda$ to a basis $B=(b_1,b_2)$ gives a basis $(e_\lambda b_1,e_\lambda b_2)$ of the two-dimensional $K_{f,\lambda}$-space $e_\lambda V$. Galois commutes with $A$, so $(e_\lambda v)^\sigma=e_\lambda v^\sigma$. This proves invariance, and applying $e_\lambda$ to the two-by-two coefficient matrix in $B$ gives its $\lambda$th projection, exactly $\rho_{f,\lambda}$.

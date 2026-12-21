@@ -28,12 +28,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Raise a nonidentity element to its order divided by $p$ and check that the result is nontrivial but killed by $p$.
+>
+> ### Proof
 > Yes. Choose $x\ne1$. By Lagrange, $|x|=p^r$ for some $r\ge1$. Then
-> 
+>
 > $$
 > y=x^{p^{r-1}}
 > $$
-> 
+>
 > satisfies $y^p=1$, while $y\ne1$ by the definition of the order of $x$. Thus $y$ has order $p$.
 
 ## Related Concepts

@@ -32,6 +32,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the product of the exponentiated diagonal entries in triangular form with the exponential of their sum.
+>
+> ### Proof
 > Choose $P$ so that $T=P^{-1}AP$ is upper triangular. The power series commutes with similarity, so
 >
 > $$

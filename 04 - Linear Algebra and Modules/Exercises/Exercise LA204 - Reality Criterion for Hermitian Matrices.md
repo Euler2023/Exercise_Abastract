@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Isolate the Hermitian matrix representing the imaginary part of the quadratic expression and recover its entries by testing coordinate combinations.
+>
+> ### Proof
 > Yes. Write
 >
 > $$

@@ -44,6 +44,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find the dihedral subgroup as a character kernel and restrict the table to its rotations and reflections.
+>
+> ### Proof
 > The table describes $G=C_7\rtimes C_6\cong AGL_1(\mathbb F_7)$. The kernel of either linear character of order $3$ has order $14$ and is $N=C_7\rtimes C_2\cong D_7$, proving (a).
 >
 > On $N$, the first three linear characters restrict trivially and the next three restrict to the sign character. The six-dimensional character restricts as the sum of the three pairwise nonisomorphic two-dimensional irreducible characters of $D_7$; its values are $6,-1,0$ on the identity, nontrivial rotations, and reflections.

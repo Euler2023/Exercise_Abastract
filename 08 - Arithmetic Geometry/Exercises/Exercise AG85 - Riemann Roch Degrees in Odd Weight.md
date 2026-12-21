@@ -42,6 +42,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the odd-weight divisor degree using the positive orbifold contribution and the cusp corrections.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Set $D=\lfloor\operatorname{div}(f)\rfloor$ and $R=\sum_i x_i$. There are no period-two elliptic points because $-I\notin\Gamma$. At a period-three point the local congruence gives an even $\nu_x(\omega)$ and

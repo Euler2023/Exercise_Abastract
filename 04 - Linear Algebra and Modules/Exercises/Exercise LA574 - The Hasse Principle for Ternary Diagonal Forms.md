@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Normalize local zeros using a nonzero coordinate and convert the ternary equation into a quadratic norm problem.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $K$ be a number field. A nontrivial global zero gives a nontrivial zero in every completion. Conversely, suppose there is a nontrivial zero in every $K_v$. The field $K_v$ has characteristic $0$ and more than five elements, and $a,b,c$ are nonzero. The corrected version of the preceding exercise gives a local zero with $z\ne0$. Set $u=x/z$ and $w=y/z$. Then

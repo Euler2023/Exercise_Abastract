@@ -26,6 +26,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the intersection of the two cyclotomic fields from their quadratic subfields.
+>
+> ### Proof
 > The fields have degrees $6$ and $2$ over $\mathbb Q$. The unique quadratic subfield of $\mathbb Q(\zeta_7)$ is $\mathbb Q(\sqrt{-7})$, whereas $\mathbb Q(\zeta_3)=\mathbb Q(\sqrt{-3})$. Hence their intersection is $\mathbb Q$, and
 > $$
 > [\mathbb Q(\zeta_3,\zeta_7):\mathbb Q(\zeta_3)]=[\mathbb Q(\zeta_7):\mathbb Q]=6.

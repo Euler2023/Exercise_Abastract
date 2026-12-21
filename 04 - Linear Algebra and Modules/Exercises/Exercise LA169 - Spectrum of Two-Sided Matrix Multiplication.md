@@ -34,6 +34,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair an eigenvector of the left factor with a left eigenvector of the right factor to obtain an eigenmatrix.
+>
+> ### Proof
 > (a) If $AX=\alpha X$ and $B^tY=\beta Y$, then
 >
 > $$
@@ -60,7 +64,10 @@ created: 2026-08-24
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA133 - Trace and Determinant of Two-Sided Multiplication|Exercise LA133]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA133 - Trace and Determinant of Two-Sided Multiplication|LA133]] — Compare the sum and product of the eigenvalues with the trace and determinant formulas.
 
 ## Notes
 

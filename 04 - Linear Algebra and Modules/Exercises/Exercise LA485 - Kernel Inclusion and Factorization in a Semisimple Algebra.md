@@ -38,6 +38,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split the relevant ideals in the regular module to construct an inner inverse and convert kernel containment into a factorization.
+>
+> ### Proof
 > **Proof scope:** Independent proof inside the semisimple algebra
 >
 > Regard $R$ as a left module over itself. Since $R$ is semisimple, every left ideal has a complementary left ideal. The map

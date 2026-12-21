@@ -34,6 +34,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the exponent at each base prime through residue-degree weighted valuations of the local components.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > For every finite prime $\mathfrak p$, the valuation formula for the local norm is

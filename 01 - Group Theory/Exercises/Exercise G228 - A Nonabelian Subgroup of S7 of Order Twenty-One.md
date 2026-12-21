@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine translations of $\mathbb F_7$ with a multiplier of order three and compute its conjugation action.
+>
+> ### Proof
 > On $\mathbb F_7$, let $a:t\mapsto t+1$ and $b:t\mapsto2t$. Then $a$ has order $7$, $b$ has order $3$, and $bab^{-1}=a^2$. Thus $\langle a,b\rangle\cong C_7\rtimes C_3$ has order $21$ and is nonabelian. Relabeling the seven field elements gives the requested subgroup of $S_7$. $\square$
 
 ## Related Concepts

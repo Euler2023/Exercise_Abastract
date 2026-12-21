@@ -34,6 +34,10 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the normal basis vectors into subgroup orbits and characterize fixed vectors by their coefficients.
+>
+> ### Proof
 >
 > Let $K/k$ be a finite Galois extension with Galois group $G = \operatorname{Gal}(K/k)$, and let $\alpha \in K$ generate a normal basis, meaning that $\{\sigma\alpha : \sigma \in G\}$ is a vector space basis of $K$ over $k$.
 > Let $H \le G$ be a subgroup, and let $F = K^H$ be the fixed field of $H$. By the Fundamental Theorem of Galois Theory,
@@ -41,7 +45,7 @@ created: 2026-09-12
 > [F:k] = [G:H] = m.
 > $$
 >
-> ### 1. Construction of Invariant Subsets
+> #### 1. Construction of Invariant Subsets
 >
 > For any subset $S \subseteq G$ and any $\tau \in H$, applying $\tau$ to $S(\alpha) = \sum_{\sigma \in S} \sigma(\alpha)$ yields:
 > $$
@@ -67,7 +71,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. Linear Independence over $k$
+> #### 2. Linear Independence over $k$
 >
 > Suppose there is a linear dependence relation over $k$:
 > $$
@@ -99,7 +103,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. Spanning and Conclusion
+> #### 3. Spanning and Conclusion
 >
 > The set $\{S_1(\alpha), \dots, S_m(\alpha)\}$ consists of $m$ linearly independent vectors in $F$ over $k$.
 > Since

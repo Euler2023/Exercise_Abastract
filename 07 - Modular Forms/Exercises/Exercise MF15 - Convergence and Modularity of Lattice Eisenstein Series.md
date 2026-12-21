@@ -45,6 +45,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Estimate lattice tails on compact subsets before reindexing by an integral change of basis.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The series is $G_k(\tau)=\sum_{(c,d)\in L'}(c\tau+d)^{-k}$ [S7, printed p. 4, PDF p. 19].

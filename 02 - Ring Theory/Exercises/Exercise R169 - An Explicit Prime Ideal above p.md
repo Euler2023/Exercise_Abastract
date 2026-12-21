@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Realize the proposed ideal as the kernel of a residue-field evaluation at a root of the defining quadratic.
+>
+> ### Proof
 > Let
 >
 > $$

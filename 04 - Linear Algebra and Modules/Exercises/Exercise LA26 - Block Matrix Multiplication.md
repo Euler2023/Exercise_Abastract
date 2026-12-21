@@ -42,8 +42,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Align the inner block sizes and form each output block by summing the corresponding block products.
+>
+> ### Proof
 > Applying the ordinary $2\times2$ block-product rule gives
-> 
+>
 > $$
 > \begin{bmatrix}
 > 2&8&6&17\\
@@ -52,9 +56,9 @@ created: 2026-08-23
 > 1&1&0&2
 > \end{bmatrix}.
 > $$
-> 
+>
 > For the second pair the result is
-> 
+>
 > $$
 > \begin{bmatrix}
 > 14&2&11\\
@@ -62,7 +66,7 @@ created: 2026-08-23
 > 8&6&13
 > \end{bmatrix}.
 > $$
-> 
+>
 > Each block entry is a sum of products of compatible blocks, exactly as in scalar $2\times2$ multiplication.
 
 ## Related Concepts

@@ -61,7 +61,10 @@ created: 2026-09-06
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
 - [[02 - Ring Theory/Concepts/Nilpotent and Idempotent Elements|Nilpotent and Idempotent Elements]]
 - [[02 - Ring Theory/Concepts/Symmetric Polynomials and Newton Identities|Symmetric Polynomials and Newton Identities]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA375 - A Free Basis over the Symmetric Polynomial Ring|LA375 — A Free Basis over the Symmetric Polynomial Ring]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA375 - A Free Basis over the Symmetric Polynomial Ring|LA375]] — The degree bound modulo elementary symmetric functions controls high-weight monomials.
 
 ## Notes
 

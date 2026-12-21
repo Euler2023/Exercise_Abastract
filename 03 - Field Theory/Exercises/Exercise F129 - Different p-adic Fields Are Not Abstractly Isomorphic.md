@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the two completions by the solvability of a square-root equation with rational coefficients.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Suppose $p\ne q$. Choose an integer $c$ by the Chinese remainder theorem as follows: require $p\mid c$ if $p$ is odd, or $8\mid c$ if $p=2$. At an odd $q$, require $c\bmod q$ to be a nonzero nonsquare. If $q=2$ (so $p$ is odd), require $c\equiv3\pmod8$. These conditions involve coprime moduli and hence have a common solution.

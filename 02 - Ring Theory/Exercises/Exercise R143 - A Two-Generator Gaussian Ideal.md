@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract a common Gaussian prime and use an integral combination of the remaining generators to test coprimality.
+>
+> ### Proof
 > We have
 >
 > $$

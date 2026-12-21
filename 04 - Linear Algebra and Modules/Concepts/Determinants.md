@@ -40,7 +40,7 @@ $$\det(A) = \sum_{j=1}^n (-1)^{i+j} a_{ij} M_{ij}$$
 where $M_{ij}$ is the $(i,j)$-minor.
 
 ### Row Reduction
-Reduce to triangular form; determinant is product of diagonal entries (with sign adjustments for row swaps).
+Use [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Elementary Matrices|elementary row operations]] to reach [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Special Matrices|triangular form]]. Multiply the diagonal entries, reverse the sign for each row swap, and divide by each nonzero row scaling factor. Row additions leave the determinant unchanged.
 
 ### Special Matrices
 | Type | Determinant |

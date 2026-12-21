@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift an invariant element, measure its failure to remain invariant by a cocycle and test exactness by changing lifts.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Regard $A$ as a submodule of $B$ and write $\pi$ for the quotient map. Exactness at the first two terms of the invariant sequence follows directly from the definition of the kernel. For $c\in C^G$, choose $b\in B$ with $\pi(b)=c$. Then

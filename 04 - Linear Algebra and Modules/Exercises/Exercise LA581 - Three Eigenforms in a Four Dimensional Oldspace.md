@@ -43,6 +43,10 @@ created: 2026-10-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use leading Fourier terms to establish independence and compute the exceptional Hecke operator to count its independent eigenvectors.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > This is an independent derivation. The modular-form inputs are the following identity from Exercise 3.5.4:
@@ -147,8 +151,11 @@ created: 2026-10-23
 - [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
 - [[07 - Modular Forms/Concepts/Eta Function|Eta Function]]
 - [[07 - Modular Forms/Concepts/Cusp Forms|Cusp Forms]]
-- [[07 - Modular Forms/Exercises/Exercise MF9 - Modularity and Elliptic Curves|Exercise MF9 - Modularity and Elliptic Curves]]
-- [[07 - Modular Forms/Exercises/Exercise MF5 - Hecke Operators|Exercise MF5 - Hecke Operators]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF9 - Modularity and Elliptic Curves|MF9]] — Use the level-eleven eta product to compute the first coefficients of the oldforms.
+- [[07 - Modular Forms/Exercises/Exercise MF5 - Hecke Operators|MF5]] — Compare the Hecke matrices with the coefficient relations for a normalized eigenform.
 
 ## Notes
 

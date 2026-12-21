@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify the actions of a generator of order five on the normal subgroup of order eleven up to changing that generator.
+>
+> ### Proof
 > Sylow III gives a unique $P=\langle x\rangle$ of order $11$ and a subgroup $\langle y\rangle$ of order $5$; their product is all of $G$. Conjugation has the form $yxy^{-1}=x^r$, and $y^5=1$ forces $r^5\equiv1\pmod{11}$. Thus
 >
 > $$

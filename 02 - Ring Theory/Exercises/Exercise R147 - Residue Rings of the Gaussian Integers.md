@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the Gaussian defining polynomial over the residue field and read the ring structure from the factor multiplicities.
+>
+> ### Proof
 > The presentation $\mathbb Z[i]\cong\mathbb Z[x]/(x^2+1)$ gives
 >
 > $$

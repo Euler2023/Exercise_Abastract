@@ -32,6 +32,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count conjugates of representative Sylow subgroups by their normalizers and compare the resulting permutation actions.
+>
+> ### Proof
 > **(a)** Since $|PSL_2(\mathbb F_5)|=60$, its Sylow subgroups have orders $4$, $3$, and $5$. For a standard unipotent subgroup of order $5$, the normalizer has order $10$, so $n_5=60/10=6$. A subgroup of order $3$ has normalizer of order $6$, so $n_3=10$. A Sylow $2$-subgroup is a Klein four group and has normalizer of order $12$, so $n_2=5$.
 >
 > These values also satisfy the Sylow congruences and account for

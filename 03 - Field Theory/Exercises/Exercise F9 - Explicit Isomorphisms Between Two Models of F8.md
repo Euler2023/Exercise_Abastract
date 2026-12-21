@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match a generator with a root of its defining polynomial in the other model and take Frobenius conjugates.
+>
+> ### Proof
 > Write
 > $$
 > K=\mathbb F_2(\alpha),\quad \alpha^3+\alpha+1=0,

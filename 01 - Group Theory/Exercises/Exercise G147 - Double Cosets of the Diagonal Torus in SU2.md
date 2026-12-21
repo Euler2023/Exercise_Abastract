@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the two phases under left and right torus multiplication and remove them to find double-coset representatives.
+>
+> ### Proof
 > Write
 >
 > $$

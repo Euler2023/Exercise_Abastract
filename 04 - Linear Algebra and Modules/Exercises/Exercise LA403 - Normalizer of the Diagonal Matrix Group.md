@@ -32,6 +32,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the coordinate lines from the simultaneous eigenspaces of diagonal matrices and examine the exceptional small field separately.
+>
+> ### Proof
 > **Proof scope:** Independently derived corrected solution
 >
 > Assume $|F|>2$. The group $D$ fixes each coordinate line $Fe_i$ as a common eigenspace. These are its **only** common eigenlines. Indeed, choose $\lambda\in F^\times$ with $\lambda\ne1$ and set $d_i=\operatorname{diag}(1,\ldots,\lambda,\ldots,1)$. A vector with nonzero components in two different coordinates cannot be an eigenvector for every $d_i$: choosing $i$ to be one of those coordinates gives different eigenvalues on its two nonzero components.

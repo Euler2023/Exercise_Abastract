@@ -2,6 +2,45 @@
 
 Complete change history for the Abstract Algebra Exercises vault, newest first. The [README](README.md#changelog) displays only the latest three entries.
 
+### 2026-12-21 (Exercise retrieval, solution templates and corrections)
+
+- Documented vault-root Exercise Manager keyword, local BGE-M3 and related-file searches in AGENTS.md and CLAUDE.md. Updated the exercise template and the Artin/Lang skill with source checks, restatements of cited passages, independent proof review and annotated cross-links. The project rules also cover concept backlinks and shared DataviewJS progress.
+- Checked all 2,355 exercise notes and updated 2,337. Every collapsed solution now has an Approach and a Proof. Filled 28 missing Notes sections and organized 556 verified exercise links in 364 notes. Preserved all source fields and study statuses, including the two legacy `done` values in LA250 and LA252.
+- Completed MF11 from Sorensen and corrected specific errors found during the template pass. These include the identity convention in G102, the Sylow count in G225, the missing square in G238, the two proofs in G253, the prime over two in R175, the quartic arguments in Gal17, Gal37 and Gal42, and the roots-of-unity proof in Gal126. Repaired notation and calculations in early representation, modular-form and arithmetic-geometry exercises. Only selected solutions received a fresh mathematical and source review.
+- Tested all three search modes, validated the skill and its 15 source hashes, and checked exercise structure, links, math delimiters and selected computations. README and Index both returned 2,304/2,409. Removed the temporary strategy files and verified cleanup. Source page inspections ran in memory.
+
+### 2026-12-21 (Artin and Lang — Lie Algebras and Related Exercises)
+
+- Reviewed 73 existing exercises (48 Artin, 25 Lang) against the original pages. Used Exercise Manager keyword searches and BGE-M3 similarity results to find connections. Grouped 206 annotated links under Related Exercises and added that optional section to the exercise template.
+- Restored the target group in Rep30(c) and the conjugation bar in LA222(b). The corrected form is Hermitian with one negative direction for each unordered pair of distinct indices. The November 9–15, 2026 review deck retains the earlier transcription. Expanded the proofs of orbit classification, surjectivity of adjoint maps, Casimir invariance and irreducibility of spherical harmonics. Clarified characteristic restrictions and low-dimensional cases.
+- Verified links, formulas, selected matrix identities and archive coverage (Artin 1,063/1,063 and Lang 529/529). All exercise metadata and study statuses are unchanged. Page renders and validation ran in memory and left no temporary files.
+
+### 2026-12-21 (Rep34 — Complex Lie Algebras in Low Dimensions)
+
+- Reworked Artin Exercise 6.10 around the derived ideal. Proved the existence of an abelian plane in the nonperfect cases, justified the isomorphism criterion at every rank, and constructed the sl₂ basis in the perfect case. Kept the original problem and learning status.
+- Checked the Artin and Lang pages on brackets, intertwiners and Jordan form. Explained the extra scalar from the quotient action and flagged the repeated-eigenvalue error in Lang XIV §2, Remark 1. Verified Jacobi, the changes of basis and the Heisenberg automorphism symbolically. PDF checks used in-memory renders and left no temporary files.
+
+### 2026-12-21 (Hall Chapter 4 — Basic Representation Theory)
+
+- Archived all 14 exercises from Hall §4.9 (printed pp. 105–107, PDF pp. 116–118) as Rep176–Rep188 and LA692. Each note preserves the exercise and printed hints, restates the referenced material with page numbers, gives progressive hints and an independent solution, and retains `not-started`. The Hall ledger reconciled 14/14 with zero missing, duplicate, unexpected, or unparsed keys. Coverage reached 65/170, with Chapter 5 next.
+- Distinguished Hall's degree indexing from dimension indexing, corrected the two signs in the sl₂ Casimir formula, and clarified irreducibility and the two tensor actions. Checked metadata, links, formulas, tracker discovery, and representative identities. The shared DataviewJS overview returned 2,304/2,409 using current metadata. Removed the temporary page renders and detail crops and verified that none remain.
+
+### 2026-12-21 (Live Textbook Archive Coverage)
+
+- Replaced the dated tables in README and Index with a shared DataviewJS view. It counts distinct source numbers, shows chapter and appendix coverage, and links to the first gap in each book. Direct archive links remain available in plain Markdown.
+- Checked the totals against all five archive pages and tested added, duplicate, missing, and out-of-range exercises in memory. No exercise notes, learning statuses, or plugin settings changed. No temporary files were created.
+
+### 2026-12-21 (Textbook Archive Coverage)
+
+- Added dated coverage tables and links to all five textbook archives in the README and the vault index. Four books are complete. Hall has 51 of 170 exercises archived, with Chapter 4 next.
+- Checked the five archive queries against current exercise metadata and verified the links. The totals count 2,290 of 2,409 numbered source exercises. Learning statuses are unchanged. No temporary files were created.
+
+### 2026-12-21 (Matrix Representation Links and Canonical Forms)
+
+- Linked Matrix Representation in both directions with 33 concept notes and three exercises. Added section targets for rational canonical form, symmetric matrices, and bases with norm convergence. Updated the linear algebra hub and escaped link separators in the tables. The exercise query now matches the target file path for both page and section links.
+- Clarified the field conditions for canonical forms, the finite-dimensional torsion part over a polynomial ring, and the centrality needed for a ring product decomposition. Flagged the repeated-eigenvalue issue in Lang XIV §2, Remark 1, and the missing transpose in Artin Exercise 1.15 (LA33). Study statuses are unchanged.
+- Checked the original Artin and Lang pages, verified the links and headings, and removed the temporary page renders and detail crops. No scratch files remain.
+
 ### 2026-12-21 (Similarity Invariants)
 
 - Linked trace, characteristic polynomial, and minimal polynomial in `Matrix Representation`. All six invariants now lead to concept pages with direct links back to the list. Added the three section links to the linear algebra hub.

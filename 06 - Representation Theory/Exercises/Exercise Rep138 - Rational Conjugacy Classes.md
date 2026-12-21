@@ -36,6 +36,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match coprime powers of a group element with Galois conjugates of its character values.
+>
+> ### Proof
 > **Proof scope:** Independent derivation using cyclotomic Galois action
 >
 > Fix $\sigma\in C$ and let $m$ be its order. For any complex representation $\rho$, its matrix $\rho(\sigma)$ satisfies $X^m-1$, a polynomial with distinct roots over $\mathbb C$. It is therefore diagonalizable, with eigenvalues $\zeta_m^{a_1},\ldots,\zeta_m^{a_d}$, where $\zeta_m$ is a primitive $m$-th root of unity. Hence
@@ -60,7 +64,10 @@ created: 2026-09-29
 
 - [[06 - Representation Theory/Concepts/Characters|Characters]]
 - [[06 - Representation Theory/Concepts/Character Rings and Adams Operations|Character Rings and Adams Operations]]
-- [[06 - Representation Theory/Exercises/Exercise Rep11 - Galois Action and the Regular Character|Galois Action and the Regular Character]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep11 - Galois Action and the Regular Character|Rep11]] — Compare Galois conjugation of character values with the character of a Galois group acting on its field.
 
 ## Notes
 

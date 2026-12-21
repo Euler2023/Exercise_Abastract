@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check the field-size assumptions of the simplicity argument separately for each of the two small fields.
+>
+> ### Proof
 > **The field $\mathbb F_4$.** Write $\mathbb F_4=\{0,1,\omega,\omega^2\}$ with $\omega^2+\omega+1=0$. Since the characteristic is $2$, $-1=1$, and $r=\omega$ has
 >
 > $$

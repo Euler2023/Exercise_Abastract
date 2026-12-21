@@ -41,6 +41,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Solve the intertwining equation and test when the determinant of a solution can attain one over the given field.
+>
+> ### Proof
 > The equation $PA_d=B_dP$ gives
 >
 > $$
@@ -55,10 +59,10 @@ created: 2026-08-24
 > \det P=-\bigl(a^2+dab+b^2\bigr).
 > $$
 >
-> ### (a) Conjugacy in $GL_2(\mathbb R)$
+> #### (a) Conjugacy in $GL_2(\mathbb R)$
 > Taking $(a,b)=(1,0)$ gives $P=\operatorname{diag}(1,-1)$ with determinant $-1$. Hence $A_d$ and $B_d$ are conjugate in $GL_2(\mathbb R)$ for every real $d$.
 >
-> ### (b) Conjugacy in $SL_2(\mathbb R)$
+> #### (b) Conjugacy in $SL_2(\mathbb R)$
 > We need $\det P=1$, equivalently
 >
 > $$

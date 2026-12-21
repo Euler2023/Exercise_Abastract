@@ -34,20 +34,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Parametrize the homogeneous system and take the solution corresponding to each free coordinate vector.
+>
+> ### Proof
 > The equations give
-> 
+>
 > $$
 > x_2=-4x_3+3x_4,
 > \qquad x_1=x_3-3x_4.
 > $$
-> 
+>
 > Therefore
-> 
+>
 > $$
 > X=x_3\begin{pmatrix}1\\-4\\1\\0\end{pmatrix}
 > +x_4\begin{pmatrix}-3\\3\\0\\1\end{pmatrix}.
 > $$
-> 
+>
 > The two displayed vectors are independent and span the nullspace, so they form a basis of $W$.
 
 ## Related Concepts

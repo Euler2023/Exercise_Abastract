@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair opposite lattice directions at level one and group nonconstant terms by the product of their indices.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Theorem 4.2.3 gives a constant $\sum_{d\in\mathbb Z\setminus\{0\}}d^{-k}$ and a positive-index coefficient $C_k\sum_{m\mid n}\operatorname{sgn}(m)m^{k-1}$, since $N=1$ makes all root-of-unity factors and congruence restrictions trivial. The pair $d,-d$ contributes $(1+(-1)^k)d^{-k}$ to the constant. For each positive divisor $m$ of $n$, the pair $m,-m$ contributes

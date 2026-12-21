@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use finite fibers of algebraic maps to descend the torsion points identified on the complex torus.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > (a) A surjective morphism of integral curves is nonconstant and has finite fibers: a proper closed subset of a curve consists of finitely many points, and a fiber cannot be the entire curve. If $h(x)=y$, coefficientwise conjugation gives $h(x^\sigma)=h(x)^\sigma=y$. Thus the orbit of $x$ under $\operatorname{Aut}(\mathbb C/\overline{\mathbb Q})$ is finite.

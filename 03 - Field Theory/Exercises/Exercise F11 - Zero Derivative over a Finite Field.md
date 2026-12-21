@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the derivative to constrain the exponents and invert Frobenius on each coefficient.
+>
+> ### Proof
 > Let $\operatorname{char}F=p$. From $f'=0$, every nonzero term of $f$ has exponent divisible by $p$, so
 > $$
 > f(x)=\sum_i a_i x^{pi}.

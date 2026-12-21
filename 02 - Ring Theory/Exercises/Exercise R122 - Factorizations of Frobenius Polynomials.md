@@ -32,6 +32,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use Frobenius to separate repeated powers from the distinct factors over the given field.
+>
+> ### Proof
 > **(a)** Since $9=3^2$, the factors of $x^9-x$ are precisely the monic irreducibles over $\mathbb F_3$ of degrees $1$ and $2$. The three linear factors are $x,x-1,x+1$, and the three monic irreducible quadratics are
 >
 > $$

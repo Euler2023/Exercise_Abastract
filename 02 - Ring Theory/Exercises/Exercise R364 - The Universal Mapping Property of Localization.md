@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the forced image of each fraction and use the localization equivalence relation to prove well-definedness.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > All ring homomorphisms here preserve identity, and all rings are commutative. We take $1\in S$. Define

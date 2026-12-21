@@ -69,8 +69,10 @@ These two definitions are equivalent.
 ## Irreducibility and Complete Reducibility
 
 > [!info] Definition
-> - A representation is **irreducible** (or simple) if it has no proper subrepresentations.
+> - A nonzero representation $V$ is **irreducible** (or simple) if its only invariant subspaces are $0$ and $V$.
 > - A representation is **completely reducible** (or semisimple) if it is a direct sum of irreducibles.
+
+In Hall's terminology a *nontrivial* invariant subspace is both nonzero and proper. For a complex representation all subspaces here are complex, even when the Lie algebra is real [S10, Definition 4.2, printed p. 78, PDF p. 89].
 
 > [!abstract] Weyl's Theorem
 > For semisimple Lie algebras over $\mathbb{C}$:
@@ -90,12 +92,16 @@ X \cdot (v, w) = (X \cdot v, X \cdot w)
 $$
 
 ### Tensor Product
+For a single Lie algebra $\mathfrak g$ acting on both factors, the **diagonal action** on the [[04 - Linear Algebra and Modules/Concepts/Tensor Product|tensor product]] is
 $$
 X \cdot (v \otimes w) = (X \cdot v) \otimes w + v \otimes (X \cdot w)
 $$
 
-> [!warning] Note
-> This is the Leibniz rule! It comes from differentiating the group action.
+For a $\mathfrak g$-module $V$ and an $\mathfrak h$-module $W$, the **external tensor product** is a representation of $\mathfrak g\oplus\mathfrak h$ with independent actions
+$$
+(X,Y)\cdot(v\otimes w)=(X\cdot v)\otimes w+v\otimes(Y\cdot w).
+$$
+When $\mathfrak h=\mathfrak g$, restriction along $X\mapsto(X,X)$ gives the diagonal action. This restriction can introduce invariant subspaces, as in Hall's Exercise 12 [S10, Definitions 4.19–4.20, printed p. 89, PDF p. 100, and Exercise 12, printed p. 106, PDF p. 117].
 
 ### Dual Representation
 For $V^* = \text{Hom}(V, \mathbb{C})$:
@@ -103,7 +109,7 @@ $$
 (X \cdot f)(v) = -f(X \cdot v)
 $$
 
-The negative sign ensures this is a representation.
+The minus sign arises from differentiating $(g\cdot f)(v)=f(g^{-1}v)$. If $U$ is invariant, then $f|_U=0$ implies $(X\cdot f)|_U=0$. Thus the annihilator of $U$ is invariant in $V^*$. In finite dimension the evaluation map $V\to V^{**}$ is an intertwining isomorphism [S10, Definition 4.21 and Proposition 4.22, printed p. 90, PDF p. 101, proof assigned as Exercise 6].
 
 ### Symmetric and Exterior Powers
 - $\text{Sym}^k(V)$: symmetrized tensor products
@@ -142,7 +148,7 @@ See [[06 - Representation Theory/Concepts/Weights and Weight Spaces|Weights and 
 ## Highest Weight Theory
 
 > [!info] Definition
-> A **highest weight vector** is $v \in V$ such that:
+> A **highest weight vector** is a nonzero $v\in V$ satisfying
 > 1. $H \cdot v = \lambda(H)v$ for all $H \in \mathfrak{h}$
 > 2. $X_\alpha \cdot v = 0$ for all positive roots $\alpha$
 

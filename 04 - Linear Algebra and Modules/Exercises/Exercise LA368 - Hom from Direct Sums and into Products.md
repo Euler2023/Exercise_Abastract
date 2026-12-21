@@ -43,6 +43,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Restrict to the summands or project onto the factors and reconstruct the original map from its component maps.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Let $\iota_i:M_i\to\bigoplus_iM_i$ be the canonical inclusions. Define

@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Show that vanishing extends to every ideal combination and recover the converse by testing the generators.
+>
+> ### Proof
 > Let $I=(f_1,\ldots,f_r)$. If $p$ is a common zero of the $f_i$ and $g\in I$, write $g=\sum h_i f_i$. Then
 >
 > $$

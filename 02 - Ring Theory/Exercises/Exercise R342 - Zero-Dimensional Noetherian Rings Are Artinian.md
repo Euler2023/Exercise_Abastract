@@ -41,11 +41,15 @@ created: 2026-10-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Filter by powers of the nilradical and analyze the successive modules over the reduced quotient.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > All rings here are commutative with identity. The zero ring satisfies the assertion immediately, so suppose $R\ne0$.
 >
-> ### 1. Find a zero product of prime ideals
+> #### 1. Find a zero product of prime ideals
 > We first prove that every ideal of a Noetherian ring contains a finite product of prime ideals, allowing the empty product $R$. Suppose otherwise. The ascending chain condition gives an ideal $I$ maximal among those not containing such a product. It is proper, since $R$ contains the empty product, and it is not prime, since a prime ideal contains itself.
 >
 > Therefore there are $x,y\notin I$ with $xy\in I$. Both $I+(x)$ and $I+(y)$ strictly contain $I$, so each contains a finite product of prime ideals. The product of these two products is contained in
@@ -59,7 +63,7 @@ created: 2026-10-17
 > $$
 > for some prime ideals $\mathfrak p_j$. Repeated factors are permitted.
 >
-> ### 2. Build a finite filtration with finite-dimensional factors
+> #### 2. Build a finite filtration with finite-dimensional factors
 > Set
 > $$
 > I_0=R,\qquad I_j=\mathfrak p_1\cdots\mathfrak p_j
@@ -71,7 +75,7 @@ created: 2026-10-17
 >
 > Choose a basis of each nonzero quotient and take its successive linear spans. Lifting these spans to submodules between $I_j$ and $I_{j-1}$ refines the filtration into a finite composition series: every nonzero successive quotient has dimension one over one of the fields $R/\mathfrak p_j$, and hence is a simple $R$-module. Zero filtration factors are omitted.
 >
-> ### 3. Prove the descending chain condition
+> #### 3. Prove the descending chain condition
 > A finite-dimensional vector space satisfies the descending chain condition because its dimension decreases at every strict inclusion. We also verify that this property is preserved by extensions.
 >
 > Suppose $N\subseteq M$ and both $N$ and $M/N$ satisfy the descending chain condition. For a descending chain $M_1\supseteq M_2\supseteq\cdots$ of submodules of $M$, the chains $M_i\cap N$ and $(M_i+N)/N$ eventually stabilize. Beyond a common stabilization index, if $x\in M_i$, equality of the images supplies $y\in M_{i+1}$ with $x-y\in N$. Then

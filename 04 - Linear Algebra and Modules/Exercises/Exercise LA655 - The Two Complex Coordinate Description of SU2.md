@@ -34,6 +34,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match the adjugate and adjoint formulas for the inverse and verify that the remaining column parameters give a unitary matrix.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The columns of the displayed matrix have squared norm $|\alpha|^2+|\beta|^2=1$, and their Hermitian inner product is

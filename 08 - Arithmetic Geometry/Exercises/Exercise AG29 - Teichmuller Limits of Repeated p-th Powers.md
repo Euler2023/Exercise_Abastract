@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Estimate the distance between successive iterates through the principal unit obtained by raising to $p-1$.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Let $b_n=a^{p^n}$. Fermat's theorem gives $a^{p-1}\in1+p\mathbb Z_p$ (for $p=2$ this says that $a$ is odd). The binomial estimate $(1+p^ku)^p\in1+p^{k+1}\mathbb Z_p$ yields

@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Write the quadratic form as a sum of squared eigenbasis coordinates weighted by eigenvalues.
+>
+> ### Proof
 > By the real spectral theorem, $A=PDP^{\mathsf T}$ with $P$ orthogonal and $D=\operatorname{diag}(\lambda_1,\ldots,\lambda_n)$. For $X=PY$,
 >
 > $$

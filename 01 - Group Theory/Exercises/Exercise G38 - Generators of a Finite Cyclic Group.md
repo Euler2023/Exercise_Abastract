@@ -29,8 +29,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the exponents modulo $n$ that are relatively prime to $n$.
+>
+> ### Proof
 > The element $x^k$ generates a cyclic group of order $n$ exactly when $\gcd(k,n)=1$. Hence the number of generators is Euler's totient $\varphi(n)$. In particular,
-> 
+>
 > $$
 > \varphi(6)=2,\qquad \varphi(5)=4,\qquad \varphi(8)=4.
 > $$

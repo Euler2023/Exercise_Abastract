@@ -35,6 +35,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Establish the successor identities by induction and use them to derive the arithmetic laws from the recursive definitions.
+>
+> ### Proof
 > We use the associative law for addition proved immediately before the exercises in the source.
 >
 > **(a)** Induction on $n$ gives $1+n=n'$, and the same recursion gives $m'+n=(m+n)'$. A second induction gives

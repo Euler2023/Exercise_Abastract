@@ -45,6 +45,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the coset permutation characters from irreducible multiplicities and evaluate them on central elements.
+>
+> ### Proof
 > For a subgroup $H\leq G$, let
 >
 > $$

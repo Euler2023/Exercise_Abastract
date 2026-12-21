@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the quotient formula twice and identify the rescaling that relates the composite to doubling.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > (a) The first cubic factors as $x(x^2+ax+b)$, so it has distinct roots exactly when $b(a^2-4b)\ne0$. Its discriminant is $16b^2(a^2-4b)$. For the second replace $(a,b)$ by $(A,B)=(-2a,a^2-4b)$; its discriminant is $256b(a^2-4b)^2$. Thus both are nonsingular under the same condition.

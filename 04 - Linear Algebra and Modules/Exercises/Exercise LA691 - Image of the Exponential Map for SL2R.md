@@ -35,6 +35,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify possible exponential traces and recover traceless real logarithms by the eigenvalue type, including the repeated-root cases.
+>
+> ### Proof
 > Write $G=SL(2;\mathbb R)$ and $\mathfrak g=\mathfrak{sl}(2;\mathbb R)$. Hall's Proposition 3.23 identifies $\mathfrak g$ with the real trace-zero matrices [S10, §3.4, printed p. 58, PDF p. 70]. We use the real Jordan form for real eigenvalues as permitted in the printed hint. We also use $e^{CXC^{-1}}=Ce^XC^{-1}$, which follows by applying $C(\cdot)C^{-1}$ to each power in the exponential series.
 >
 > **Possible eigenvalues.** For $X\in\mathfrak g$, the characteristic polynomial is $t^2+\det X$. Its two roots are $\lambda,-\lambda$ if $\det X\le0$ or $i\lambda,-i\lambda$ if $\det X>0$, with $\lambda\in\mathbb R$. They coincide only at zero. For $A\in G$, the characteristic polynomial is $t^2-\operatorname{tr}(A)t+1$. The real roots, if any, have product one and the same sign. They are $(a,1/a)$ or $(-a,-1/a)$ with $a>0$, including the repeated pairs $(1,1)$ and $(-1,-1)$. A nonreal pair has the form $(e^{i\theta},e^{-i\theta})$ by complex conjugacy and product one.
@@ -63,8 +67,11 @@ created: 2026-11-25
 - [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form|Jordan Canonical Form]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Logarithms|Matrix Logarithms]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA689 - Real Normal Form for a Trace Zero Matrix|Real Normal Form for a Trace Zero Matrix]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA690 - Real Rotation Blocks in SL2R|Real Rotation Blocks in SL2R]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA689 - Real Normal Form for a Trace Zero Matrix|LA689]] — Exponentiate the real normal forms of trace-zero matrices to constrain the image.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA690 - Real Rotation Blocks in SL2R|LA690]] — Use the real rotation block to construct a logarithm in the nonreal eigenvalue case.
 
 ## Notes
 

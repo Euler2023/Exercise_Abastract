@@ -41,6 +41,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Order the degeneracy basis by powers of $p$ and use the prime Hecke recurrence to compute each repeated block.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a), notation and corrected scope.** The intended degeneracy calculation assumes $pm\mid N/M$ and $p\nmid m$; the printed $p\nmid N/M$ refers to the earlier level-$M$ coefficient identity, which itself holds for every prime. Define $a_n(f_{mp^{-1}})=a_{np}(f_m)=a_{np/m}(f)$. Since $p\nmid m$, the newform coefficient relation $a_{pr}(f)=a_p(f)a_r(f)-\chi_M(p)p^{k-1}a_{r/p}(f)$, including the zero-index convention, gives

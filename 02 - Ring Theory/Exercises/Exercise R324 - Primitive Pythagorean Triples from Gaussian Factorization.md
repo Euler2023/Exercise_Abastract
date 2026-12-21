@@ -42,6 +42,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the hypotenuse square into conjugate Gaussian factors and use the parity of the legs to handle the unit.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **1. Integer coprimality and parity.** If a rational prime divides two of $x,y,z$, the equation implies that it divides the third. Thus $\gcd(x,y,z)=1$ implies pairwise coprimality. The legs cannot both be even. They cannot both be odd either, because squares modulo $4$ are $0$ or $1$, whereas $x^2+y^2$ would be $2$ modulo $4$. After interchanging $x,y$, take $x$ odd and $y$ even. Then $z$ is odd.
@@ -81,9 +85,12 @@ created: 2026-09-29
 
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains]]
 - [[02 - Ring Theory/Concepts/Euclidean Domains]]
-- [[02 - Ring Theory/Exercises/Exercise R322 - The Norm Criterion for Gaussian Units]]
-- [[02 - Ring Theory/Exercises/Exercise R323 - Coprime Factors of a Gaussian Power]]
-- [[02 - Ring Theory/Exercises/Exercise R150 - Gaussian Squares and Primitive Pythagorean Triples]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R322 - The Norm Criterion for Gaussian Units|R322]] — Keep track of the four possible units when extracting a Gaussian square.
+- [[02 - Ring Theory/Exercises/Exercise R323 - Coprime Factors of a Gaussian Power|R323]] — Apply the coprime-factor argument to conjugate factors of a square.
+- [[02 - Ring Theory/Exercises/Exercise R150 - Gaussian Squares and Primitive Pythagorean Triples|R150]] — Compare the Gaussian factorization with the resulting parametrization of primitive triples.
 
 ## Notes
 

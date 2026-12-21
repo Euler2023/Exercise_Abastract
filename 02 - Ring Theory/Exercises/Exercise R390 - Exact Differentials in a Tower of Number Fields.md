@@ -36,6 +36,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Localize the differential sequence and compare its module lengths with the different exponents in the tower.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put $A=\mathcal O_K$, $B=\mathcal O_L$, and $C=\mathcal O_M$. In the notation of this chapter, $\Omega^1_{L|K}$ means $\Omega^1_{B|A}$, and likewise for the other two terms. Interpreting these as Kähler differentials of the fields would make all three modules zero and miss the arithmetic content.

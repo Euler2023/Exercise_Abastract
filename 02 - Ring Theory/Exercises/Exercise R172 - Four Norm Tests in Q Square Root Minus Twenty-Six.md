@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the second coordinate by the norm and test whether the remaining integer is a square.
+>
+> ### Proof
 > Since $-26\equiv2\pmod4$,
 >
 > $$

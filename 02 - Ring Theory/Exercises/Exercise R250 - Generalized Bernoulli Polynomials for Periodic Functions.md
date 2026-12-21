@@ -81,7 +81,10 @@ created: 2026-09-06
 
 - [[02 - Ring Theory/Concepts/Bernoulli Numbers and Polynomials|Bernoulli Numbers and Polynomials]]
 - [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]
-- [[02 - Ring Theory/Exercises/Exercise R249 - Bernoulli Polynomial Distribution and Difference Formulas|R249 — Bernoulli Polynomial Distribution and Difference Formulas]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R249 - Bernoulli Polynomial Distribution and Difference Formulas|R249]] — Weight the ordinary distribution identity by the values of a periodic function.
 
 ## Notes
 

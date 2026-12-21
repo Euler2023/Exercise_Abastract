@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Periodize the summand and identify its Fourier coefficients before applying the summation formula.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For $\sigma=\operatorname{Re}s>1$, $f$ is continuous at zero, integrable, and exponentially decreasing at positive infinity. Its periodization $P(x)=\sum_{m\in\mathbb Z}f(x+m)$ converges uniformly on a unit interval, hence is continuous. Its Fourier coefficients, by dominated interchange, are $\widehat f(n)$.

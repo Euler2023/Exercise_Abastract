@@ -46,6 +46,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test vanishing after localization by finding a common annihilating denominator for a finite generating set.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $B=\mathbb T_{\mathbb C}$, $\mathfrak p=J_f=\ker\lambda_f$ and $S=B\setminus\mathfrak p$. The character fixes complex scalars, so $B/\mathfrak p=\mathbb C$. Thus $\mathfrak p$ is maximal and prime, $0\notin S$, $1\in S$, and $S$ is multiplicatively closed.

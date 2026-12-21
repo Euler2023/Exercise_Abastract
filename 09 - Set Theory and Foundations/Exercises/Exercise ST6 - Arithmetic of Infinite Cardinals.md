@@ -34,6 +34,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate cardinal identities into bijections of products, tagged unions and function sets.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Use disjoint tagged copies for $B\sqcup C$. Bijections between representatives induce bijections on products and function sets, as in Exercise 7.
@@ -60,7 +64,10 @@ created: 2026-09-29
 ## Related Concepts
 
 - [[Cardinality and Cardinal Arithmetic]]
-- [[Exercise ST5 - Cardinality of Function Sets under Bijections]]
+
+## Related Exercises
+
+- [[09 - Set Theory and Foundations/Exercises/Exercise ST5 - Cardinality of Function Sets under Bijections|ST5]] — Transport function sets along bijections when comparing cardinal powers.
 
 ## Notes
 

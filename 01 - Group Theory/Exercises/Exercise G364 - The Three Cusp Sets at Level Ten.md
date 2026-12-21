@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Start from primitive level-ten columns up to sign and identify the additional orbits imposed by the larger subgroups.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For $\Gamma(10)$, the following is a complete list of primitive columns modulo ten up to simultaneous sign:

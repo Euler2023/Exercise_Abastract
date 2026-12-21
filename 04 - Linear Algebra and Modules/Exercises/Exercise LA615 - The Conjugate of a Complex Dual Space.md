@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate the values of a functional and track the resulting scalar action in both directions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $\varphi\in V^\wedge=\operatorname{Hom}_{\mathbb C}(V,\mathbb C)$ and define $\psi(v)=\overline{\varphi(v)}$. Then

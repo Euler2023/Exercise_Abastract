@@ -27,12 +27,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transport the equation $(ab)^m=1$ by conjugation to compare the exponents that annihilate the two products.
+>
+> ### Proof
 > Conjugating $ab$ by $b$ gives
-> 
+>
 > $$
 > b(ab)b^{-1}=ba.
 > $$
-> 
+>
 > Conjugation preserves all powers and hence preserves order. Therefore $ab$ and $ba$ have the same order, finite or infinite.
 
 ## Related Concepts

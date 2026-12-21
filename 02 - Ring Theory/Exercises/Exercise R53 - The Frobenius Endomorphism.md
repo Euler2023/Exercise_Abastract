@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the binomial expansion in characteristic $p$ to verify additivity and use commutativity to check multiplicativity.
+>
+> ### Proof
 > For $0<k<p$, the prime $p$ divides $\binom pk$, so these coefficients vanish in $R$. Since Artin's rings here are commutative,
 >
 > $$

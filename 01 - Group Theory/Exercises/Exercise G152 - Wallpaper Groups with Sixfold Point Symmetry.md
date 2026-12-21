@@ -32,6 +32,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the orbit of a shortest translation under a sixth-turn to control the lattice and its possible reflections.
+>
+> ### Proof
 > Let $\rho$ be rotation through $60^\circ$ in the point group, and choose a shortest nonzero vector $a\in L$. Then $b=\rho(a)$ also lies in $L$, has the same length, and meets $a$ at angle $60^\circ$.
 >
 > We claim $L=\mathbb Za+\mathbb Zb$. Otherwise a fundamental parallelogram for this sublattice would contain a lattice point not at a vertex. Subtracting a suitable vertex places a nonzero lattice vector in the regular hexagonal Voronoi cell of $0$, with length strictly smaller than $|a|$, a contradiction. Thus $L$ is equilateral triangular.

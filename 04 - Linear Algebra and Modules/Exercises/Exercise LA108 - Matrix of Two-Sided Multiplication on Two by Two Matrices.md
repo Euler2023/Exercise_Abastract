@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the images of the four matrix units and arrange their coordinates as columns.
+>
+> ### Proof
 > Write $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ and $B=\begin{pmatrix}e&f\\g&h\end{pmatrix}$. Direct multiplication of the four matrix units gives
 >
 > $$
@@ -43,7 +47,10 @@ created: 2026-08-23
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA103 - Linearity of Two-Sided Matrix Multiplication|Exercise LA103]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA103 - Linearity of Two-Sided Matrix Multiplication|LA103]] — Verify linearity before computing the images of the four matrix units.
 
 ## Notes
 

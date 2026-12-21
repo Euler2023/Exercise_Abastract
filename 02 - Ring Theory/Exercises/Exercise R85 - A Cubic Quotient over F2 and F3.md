@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test every residue for a root in each field and use the degree-three factorization criterion to decide maximality.
+>
+> ### Proof
 > Over $\mathbb F_2$, the values at $0$ and $1$ are both $1$, so the cubic has no root and is irreducible. Its ideal is maximal, and the quotient is a field with $2^3=8$ elements.
 >
 > Over $\mathbb F_3$, $1^3+1+1=0$, so $x-1$ divides the polynomial. The defining ideal is not maximal, and the quotient has zero divisors; hence it is not a field.

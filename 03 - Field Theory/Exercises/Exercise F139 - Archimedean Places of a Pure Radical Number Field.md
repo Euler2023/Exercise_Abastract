@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use Eisenstein to establish the degree and count real roots and conjugate pairs separately.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Assume $n\ge1$. Eisenstein at $2$ makes $X^n-2$ irreducible, so the field has degree $n$, with embeddings sending the positive real generator $\alpha=2^{1/n}$ to $\alpha\zeta_n^j$, $0\le j<n$. When $n$ is odd there is exactly one real root; when $n$ is even there are exactly two. Put $r_1=1$ in the odd case and $r_1=2$ in the even case, and $r_2=(n-r_1)/2$.

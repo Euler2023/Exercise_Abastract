@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Descend suitable open normal subgroups to find a separating family of finite quotients.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $q:G\to G/H$ be the quotient map. A continuous image of a compact space is compact, so the quotient is compact. The quotient by a closed normal subgroup is Hausdorff: if $g\notin H$, closedness and continuity of multiplication provide small neighborhoods separating $gH$ from $H$, and translation then separates any two distinct cosets.

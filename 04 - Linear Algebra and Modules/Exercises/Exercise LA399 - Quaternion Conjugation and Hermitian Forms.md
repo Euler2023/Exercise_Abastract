@@ -46,6 +46,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand products of quaternion units and retain the order of scalars when checking the Hermitian identities.
+>
+> ### Proof
 > **Proof scope:** Independent derivation, with the source correction
 >
 > Put $u=a_1i+a_2j+a_3k$. Each cross term in $u^2$ cancels with its reverse because distinct quaternion units anticommute. Hence

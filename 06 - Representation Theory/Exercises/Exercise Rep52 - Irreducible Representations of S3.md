@@ -32,6 +32,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use orbit spans of the partially averaged vectors to bound the dimension of an irreducible module.
+>
+> ### Proof
 > **(a)** Since $xv=v$, the orbit of $v$ is contained in $\{v,yv\}$. If $v\ne0$, its span is a nonzero invariant subspace of dimension at most $2$. Suppose $v=0$. The vector $w$ is fixed by $y$, and
 >
 > $$

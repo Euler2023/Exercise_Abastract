@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Shift by the conductor in the generating series and compare the remaining finite character sum coefficientwise.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > By the defining series,

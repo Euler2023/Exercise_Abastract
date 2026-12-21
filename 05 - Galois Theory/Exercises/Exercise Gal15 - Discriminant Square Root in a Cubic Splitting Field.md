@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Locate the Vandermonde product in the splitting field and exclude its quadratic field from the cubic subfield.
+>
+> ### Proof
 > The cubic has discriminant $-4-27=-31$, and it is irreducible by the rational-root test. Since the discriminant is not a rational square, its Galois group is $S_3$ and $[K:\mathbb Q]=6$. The Vandermonde element
 > $$
 > \delta=\prod_{i<j}(\alpha_i-\alpha_j)

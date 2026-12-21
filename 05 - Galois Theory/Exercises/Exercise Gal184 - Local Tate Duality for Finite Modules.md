@@ -35,6 +35,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compose the cup product with evaluation and the local invariant map, keeping track of the complementary cohomological degrees.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > All cohomology is continuous and $K/\mathbb Q_p$ is finite. The pairing takes values in $\mathbb Q/\mathbb Z$ (or its subgroup killed by the exponent of $A$):

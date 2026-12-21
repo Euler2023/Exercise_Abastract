@@ -32,6 +32,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Build one polynomial for each interpolation node by normalizing the product over the other nodes.
+>
+> ### Proof
 > **(a)** The required normalized product is
 >
 > $$

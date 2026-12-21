@@ -32,6 +32,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Normalize a real matrix basis so that its cyclic commutators reproduce the oriented cross-product table.
+>
+> ### Proof
 > By Proposition 3.24 [S10, printed p. 58, PDF p. 70], $\operatorname{su}(2)$ consists of the trace-zero skew-Hermitian matrices. Thus its general element has the form
 > $$
 > X=\begin{pmatrix}ia&-c+ib\\c+ib&-ia\end{pmatrix},\qquad a,b,c\in\mathbb R.

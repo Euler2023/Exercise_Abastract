@@ -38,20 +38,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Solve the intertwining equation for the conjugating matrix before imposing the determinant-one condition.
+>
+> ### Proof
 > The swap matrix $S=\begin{bmatrix}0&1\\1&0\end{bmatrix}$ satisfies $SUS^{-1}=L$, so the matrices are conjugate in $GL_2(\mathbb R)$.
-> 
+>
 > If $P=\begin{bmatrix}a&b\\c&d\end{bmatrix}$ satisfies $PU=LP$, comparison of entries gives
-> 
+>
 > $$
 > a=0,\qquad c=b.
 > $$
-> 
+>
 > Thus $P=\begin{bmatrix}0&b\\b&d\end{bmatrix}$ and
-> 
+>
 > $$
 > \det P=-b^2<0
 > $$
-> 
+>
 > for every invertible solution. No such $P$ has determinant $1$. Hence $U$ and $L$ are not conjugate in $SL_2(\mathbb R)$.
 
 ## Related Concepts

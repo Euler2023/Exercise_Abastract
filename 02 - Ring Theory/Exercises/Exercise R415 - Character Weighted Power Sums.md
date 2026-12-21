@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the weighted powers into complete periods and telescope the generalized Bernoulli differences.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $k,\nu\ge0$ be integers. Use the positive index $k+1$ in the generalized difference formula:

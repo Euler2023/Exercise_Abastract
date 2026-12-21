@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Examine the subfields forced by the proposed membership and compare their generators and degrees.
+>
+> ### Proof
 > **(a) No.** Let $\alpha^4=-2$ and $K=\mathbb Q(\alpha)$. Eisenstein at $2$ gives $[K:\mathbb Q]=4$. If $i\in K$, then $\alpha^2=\pm i\sqrt2$ implies $\sqrt2\in K$, so the degree-four field $L=\mathbb Q(i,\sqrt2)$ would equal $K$.
 >
 > But if $\alpha\in L$, then $\alpha^2=\pm i\sqrt2$. Taking the norm from $L$ to $\mathbb Q(i)$ gives

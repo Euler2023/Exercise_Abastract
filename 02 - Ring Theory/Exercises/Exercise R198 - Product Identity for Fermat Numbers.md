@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine consecutive factors by a difference of squares to obtain the next Fermat number minus two.
+>
+> ### Proof
 > For $n=1$, the identity is $5=3+2$. Suppose
 >
 > $$

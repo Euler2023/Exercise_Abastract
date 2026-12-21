@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use unique ideal factorization to write $(t)$ as a prime power and the exclusion of $t$ from the square to determine the exponent.
+>
+> ### Proof
 > Since $t\notin\mathfrak p^2$, in particular $t\ne0$. By unique factorization of nonzero ideals and the assumption that $\mathfrak p$ is the only nonzero prime ideal, there is an integer $n\ge0$ such that
 >
 > $$

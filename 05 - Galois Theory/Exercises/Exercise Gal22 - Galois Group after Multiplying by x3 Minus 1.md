@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check whether the original splitting field already contains a primitive cube root of unity.
+>
+> ### Proof
 > Let $K$ split $f$. Its unique quadratic subfield is $\mathbb Q(\sqrt{\Delta_f})$, fixed by $A_3$. The splitting field of $x^3-1$ is $E=\mathbb Q(\omega)=\mathbb Q(\sqrt{-3})$.
 >
 > If $E\subset K$, equivalently $\mathbb Q(\sqrt{\Delta_f})=\mathbb Q(\sqrt{-3})$, the compositum is $K$ and the group is $S_3$. Otherwise $K\cap E=\mathbb Q$, and restriction gives

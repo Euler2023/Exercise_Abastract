@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Establish additivity under subdivision, reduce to primitive triangles and count cosets in a half-open lattice parallelogram.
+>
+> ### Proof
 > **(a)** Define
 >
 > $$
@@ -82,7 +86,10 @@ created: 2026-08-28
 
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA310 - Determinant Formula for Lattice Index|Determinant Formula for Lattice Index]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA310 - Determinant Formula for Lattice Index|LA310]] — Interpret the determinant of two independent lattice vectors as a sublattice index.
 
 ## Notes
 

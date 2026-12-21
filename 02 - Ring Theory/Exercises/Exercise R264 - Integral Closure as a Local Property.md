@@ -37,11 +37,15 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test membership of an integral fraction in local rings and recover global membership by their intersection.
+>
+> ### Proof
 > Let $R$ be an entire ring (integral domain) with fraction field $K = \operatorname{Frac}(R)$.
 > For any prime ideal $\mathfrak{p} \in \operatorname{Spec}(R)$, the localization $S^{-1} R$ with $S = R \setminus \mathfrak{p}$ is denoted $R_\mathfrak{p}$.
 > Since $R$ is a domain and $\mathfrak{p}$ is a proper prime ideal, $0 \notin S$, and the fraction field of $R_\mathfrak{p}$ is canonically identified with $K$.
 >
-> ### Forward Direction: $R$ integrally closed $\implies R_\mathfrak{p}$ integrally closed for all $\mathfrak{p}$
+> #### Forward Direction: $R$ integrally closed $\implies R_\mathfrak{p}$ integrally closed for all $\mathfrak{p}$
 >
 > Assume $R$ is integrally closed in $K$.
 > Let $\mathfrak{p}$ be an arbitrary prime ideal of $R$. We must show that the integral closure of $R_\mathfrak{p}$ in $K$ is $R_\mathfrak{p}$.
@@ -72,7 +76,7 @@ created: 2026-09-15
 > $$
 > Hence $R_\mathfrak{p}$ is integrally closed in $K$.
 >
-> ### Reverse Direction: $R_\mathfrak{p}$ integrally closed for all $\mathfrak{p} \implies R$ integrally closed
+> #### Reverse Direction: $R_\mathfrak{p}$ integrally closed for all $\mathfrak{p} \implies R$ integrally closed
 >
 > Assume that $R_\mathfrak{p}$ is integrally closed in $K$ for every prime ideal $\mathfrak{p}$ of $R$ (in fact, it suffices that this holds for every maximal ideal $\mathfrak{m} \in \operatorname{Max}(R)$).
 >

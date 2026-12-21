@@ -36,6 +36,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the kernel of the map to small ray classes by comparing each principal representative with its ideal number.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The source constructs a multiplicative group $\widehat K^*$ with a surjective ideal map $a\mapsto(a)$ and exact sequence

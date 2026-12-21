@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor continuous cocycles through finite quotients and detect coboundaries at a sufficiently refined finite stage.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The transition maps are inflation as $N$ shrinks. They are compatible with inflation to $H^1(G,A)$ and give a natural map from the direct limit to $H^1(G,A)$.

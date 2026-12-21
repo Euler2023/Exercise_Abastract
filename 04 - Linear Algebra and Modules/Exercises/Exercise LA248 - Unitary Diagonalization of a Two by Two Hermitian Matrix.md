@@ -31,6 +31,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Normalize a basis of the kernel and a vector in the other eigenspace to form a unitary matrix.
+>
+> ### Proof
 > Eigenvectors for $2$ and $0$ are respectively $(i,1)^{\mathsf T}$ and $(-i,1)^{\mathsf T}$. They are orthogonal and both have norm $\sqrt2$. Hence
 >
 > $$

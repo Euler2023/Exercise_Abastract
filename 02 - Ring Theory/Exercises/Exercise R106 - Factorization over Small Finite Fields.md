@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test small-field roots first and compare coefficients of the remaining possible factors.
+>
+> ### Proof
 > **(a)** In $\mathbb F_2[x]$,
 >
 > $$

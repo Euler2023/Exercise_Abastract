@@ -35,6 +35,10 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the norm on a multiplicative generator and establish that the linear trace map is nonzero.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $F = \mathbb{F}_q$ where $q = p^m$ is a prime power, and let $[K : F] = n$, so that $K = \mathbb{F}_{q^n}$.
@@ -42,7 +46,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 1. Surjectivity of the Trace $\operatorname{Tr}_F^K$
+> #### 1. Surjectivity of the Trace $\operatorname{Tr}_F^K$
 > The trace of an element $x \in K$ is given by
 > $$
 > \operatorname{Tr}_F^K(x) = \sum_{j=0}^{n-1} \sigma^j(x) = \sum_{j=0}^{n-1} x^{q^j} = x + x^q + x^{q^2} + \dots + x^{q^{n-1}}.
@@ -75,7 +79,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. Surjectivity of the Norm $N_F^K$
+> #### 2. Surjectivity of the Norm $N_F^K$
 > The norm of an element $x \in K$ is given by
 > $$
 > N_F^K(x) = \prod_{j=0}^{n-1} \sigma^j(x) = \prod_{j=0}^{n-1} x^{q^j} = x^{1 + q + q^2 + \dots + q^{n-1}} = x^{\frac{q^n - 1}{q - 1}}.

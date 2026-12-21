@@ -34,20 +34,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the power around the identity and discard terms once the strictly triangular part vanishes.
+>
+> ### Proof
 > Let
-> 
+>
 > $$
 > N=\begin{bmatrix}0&1&1\\0&0&1\\0&0&0\end{bmatrix}.
 > $$
-> 
+>
 > Then $N^2=e_{13}$ and $N^3=0$. The binomial formula is valid because $I$ commutes with $N$, so
-> 
+>
 > $$
 > (I+N)^n=I+nN+\binom n2N^2.
 > $$
-> 
+>
 > Consequently
-> 
+>
 > $$
 > \begin{bmatrix}1&1&1\\0&1&1\\0&0&1\end{bmatrix}^{n}
 > =\begin{bmatrix}
@@ -56,7 +60,7 @@ created: 2026-08-23
 > 0&0&1
 > \end{bmatrix}.
 > $$
-> 
+>
 > Multiplying the displayed formula for $n$ by the original matrix produces the formula for $n+1$, since $\frac{n(n+1)}2+n+1=\frac{(n+1)(n+2)}2$; this also supplies the requested induction proof.
 
 ## Related Concepts

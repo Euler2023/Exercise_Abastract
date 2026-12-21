@@ -32,6 +32,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use normality to obtain an eigenvector shared with the adjoint and diagonalize the restriction to its orthogonal complement.
+>
+> ### Proof
 > **Proof scope:** Independent statement and proof
 >
 > **Spectral theorem.** An operator on a finite-dimensional positive definite complex Hermitian space is normal if and only if there is an orthonormal basis consisting of its eigenvectors. Equivalently, its matrix in an orthonormal basis is unitarily similar to a diagonal matrix.

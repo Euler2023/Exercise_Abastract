@@ -28,12 +28,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Send each coset representative through the surjection and use the preimage condition to show that equality of cosets is preserved and reflected.
+>
+> ### Proof
 > Let $\varphi:G\to G'$ be the surjection and $H=\varphi^{-1}(H')$. Define
-> 
+>
 > $$
 > G/H\longrightarrow G'/H',\qquad gH\longmapsto\varphi(g)H'.
 > $$
-> 
+>
 > It is well-defined and surjective. If the images of $g_1H$ and $g_2H$ agree, then $\varphi(g_2^{-1}g_1)\in H'$, so $g_2^{-1}g_1\in H$ and the original cosets agree. Thus the map is bijective and the indices are equal.
 
 ## Related Concepts

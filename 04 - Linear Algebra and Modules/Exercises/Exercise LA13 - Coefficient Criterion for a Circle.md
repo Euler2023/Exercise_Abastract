@@ -30,6 +30,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Require a scalar quadratic part and translate the equation to test whether the radius is real and nonzero.
+>
+> ### Proof
 > Consider
 >
 > $$

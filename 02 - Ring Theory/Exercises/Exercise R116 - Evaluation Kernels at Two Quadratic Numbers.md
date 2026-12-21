@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find the primitive quadratic relation at each evaluation point and descend divisibility from rational to integral coefficients.
+>
+> ### Proof
 > **(a)** Put $\alpha=1+\sqrt2$. Then
 >
 > $$

@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the kernel of the coset action with the intersection of the conjugate stabilizers and test when it equals the original subgroup.
+>
+> ### Proof
 > The table is the permutation representation $\rho:G\to S_{G/H}$. The stabilizer of the distinguished coset $H$ is $H$, while the kernel is $\bigcap_{g\in G}g^{-1}Hg$, the core of $H$. Therefore $H$ is normal exactly when its stabilizer equals the kernel: every $h\in H$ fixes every row of the table. Equivalently, the coset set inherits a group multiplication and the table is the regular action of $G/H$. $\square$
 
 ## Related Concepts

@@ -41,9 +41,13 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the minimum coefficient valuation to a monic integral equation and rule out a negative minimum.
+>
+> ### Proof
 > Let $R$ be an entire ring (integral domain) with quotient field $K$, and let $t$ be an indeterminate transcendental over $K$.
 >
-> ### Part (a): $f(t)$ integral over $R[t] \implies$ all $a_i$ integral over $R$
+> #### Part (a): $f(t)$ integral over $R[t] \implies$ all $a_i$ integral over $R$
 >
 > Let $f(t) = \sum_{i=0}^d a_i t^i \in K[t]$ be integral over $R[t]$.
 > Let $\bar{R}$ denote the integral closure of $R$ in $K$. We must show that each coefficient $a_i \in \bar{R}$.
@@ -89,7 +93,7 @@ created: 2026-09-15
 > $$
 > That is, each coefficient $a_i$ is integral over $R$.
 >
-> ### Part (b): $R$ integrally closed $\implies R[t]$ integrally closed
+> #### Part (b): $R$ integrally closed $\implies R[t]$ integrally closed
 >
 > Assume $R$ is integrally closed in $K$.
 > The quotient field of $R[t]$ is $K(t) = \operatorname{Frac}(R[t])$.

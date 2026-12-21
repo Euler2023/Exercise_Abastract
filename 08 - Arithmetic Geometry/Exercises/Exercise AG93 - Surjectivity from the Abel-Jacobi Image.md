@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test for a proper image by pulling an annihilating functional back to a differential on the curve.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $X=X_0(N)$ and $W=H^0(X,\Omega^1)$. In the analytic construction $J_0(N)=W^\vee/\Lambda$, where $\Lambda$ is the period lattice. A holomorphic homomorphism to $E=\mathbb C/\Lambda_E$ is induced by a complex-linear map $L:W^\vee\to\mathbb C$ with $L\Lambda\subseteq\Lambda_E$; this is Proposition 6.1.4 on printed p. 220 / PDF p. 234. Surjectivity implies $L\ne0$.

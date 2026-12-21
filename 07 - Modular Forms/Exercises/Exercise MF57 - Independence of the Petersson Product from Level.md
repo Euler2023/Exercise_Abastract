@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose the smaller subgroup's domain into translates and compare the changes in integral and area.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $f,g\in S_k(\Gamma)$ and put $\Phi(z)=f(z)\overline{g(z)}y^k$. For $\eta\in\Gamma$, modularity and $\operatorname{Im}(\eta z)=y/|j(\eta,z)|^2$ give $\Phi(\eta z)=\Phi(z)$. Scalar $-I$ acts identically on the argument, so $\Phi$ is also invariant under $\widehat\Gamma$.

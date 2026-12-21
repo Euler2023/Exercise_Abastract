@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read the matrix coefficients of the operator from its action on the matrix-unit basis.
+>
+> ### Proof
 > For $F:M_{m\times n}\to M_{m\times n}$ defined by $F(M)=AMB$, vectorization gives
 >
 > $$

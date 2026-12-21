@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Assemble eigenbases of the blocks and use the restriction criterion to prove the converse.
+>
+> ### Proof
 > If $A$ and $D$ have eigenbases, their union in the direct-sum space is an eigenbasis for $M$.
 >
 > Conversely, the two coordinate summands are $M$-invariant and the restrictions are $A$ and $D$. A diagonalizable operator has square-free minimal polynomial. The minimal polynomial of a restriction divides the whole minimal polynomial, hence is also square-free; therefore each restriction is diagonalizable.

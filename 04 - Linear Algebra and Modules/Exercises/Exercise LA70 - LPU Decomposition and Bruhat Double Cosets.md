@@ -42,18 +42,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use triangular elimination to isolate a permutation and recover its positions from the ranks of leading rectangles.
+>
+> ### Proof
 > **(a)** Perform Gaussian elimination on $A$ without row exchanges. The elimination multipliers and pivots form an invertible lower-triangular matrix $L$, while the resulting upper-triangular factor is normalized by moving its diagonal entries into $L$; the remaining upper factor $U$ has diagonal $1$. This succeeds precisely when the required pivots are nonzero, equivalently when all leading principal minors are nonzero.
-> 
+>
 > **(b)** If $LU=L'U'$, then
-> 
+>
 > $$
 > L^{-1}L'=UU'^{-1}.
 > $$
-> 
+>
 > The left side is lower triangular and the right side is upper unitriangular. Their intersection is $\{I\}$, so $L=L'$ and $U=U'$.
-> 
+>
 > **(c)** Gaussian elimination with pivot exchanges gives the same factorization with a permutation matrix recording the exchanges. After arranging conventions, this yields $A=LPU$.
-> 
+>
 > **(d)** Let $\mathcal L$ be the invertible lower-triangular group and $\mathcal U$ the upper-unitriangular group. Part (c) shows that every double coset $\mathcal Lg\mathcal U$ contains a permutation matrix. The ranks of the northwest submatrices are unchanged by left multiplication by $\mathcal L$ and right multiplication by $\mathcal U$; for a permutation matrix these ranks determine its permutation. Hence each double coset contains exactly one permutation matrix. Thus the double cosets are indexed by the permutations in $S_n$.
 
 ## Related Concepts

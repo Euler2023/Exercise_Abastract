@@ -58,13 +58,17 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Prove irreducibility of the relation with an indeterminate value and apply the degree formula to a field generator.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $k$ be a field and $k(X)$ the rational function field in one variable over $k$.
 >
 > ---
 >
-> ### Part (a): Degree of $k(X)$ over $k(Y)$
+> #### Part (a): Degree of $k(X)$ over $k(Y)$
 > Let $\varphi(X) = \frac{f(X)}{g(X)}$ with $f, g \in k[X]$, $\gcd(f, g) = 1$, and $Y = \varphi(X) \notin k$.
 > Let $d = \deg \varphi = \max(\deg f, \deg g) \ge 1$.
 >
@@ -104,7 +108,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (b): Classification of Automorphisms
+> #### Part (b): Classification of Automorphisms
 > Let $\Phi \in \operatorname{Aut}_k(k(X))$ be a $k$-automorphism of $k(X)$.
 > Since $\Phi$ fixes $k$ pointwise, it is completely determined by the image of $X$:
 > $$
@@ -131,7 +135,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (c): Generators of the Automorphism Group
+> #### Part (c): Generators of the Automorphism Group
 > Let $G = \operatorname{Aut}_k(k(X)) \cong \operatorname{PGL}_2(k)$. Every element of $G$ is given by a Möbius transformation
 > $$
 > \varphi(X) = \frac{aX + b}{cX + d}, \quad ad - bc \ne 0.

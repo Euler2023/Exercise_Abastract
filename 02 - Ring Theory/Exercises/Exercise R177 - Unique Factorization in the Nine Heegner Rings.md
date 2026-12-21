@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the prime ideal norms needed to generate each class group and test the small rational primes for splitting.
+>
+> ### Proof
 > Theorem 13.2.5 lists
 >
 > $$

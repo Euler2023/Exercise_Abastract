@@ -42,6 +42,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Relate the factorization of the third cyclotomic polynomial modulo a prime to the existence of nontrivial cube roots.
+>
+> ### Proof
 > **(a)** Since $p\neq3$, a root $\lambda$ of $x^2+x+1$ satisfies
 >
 > $$

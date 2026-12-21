@@ -41,6 +41,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rescale the Bernoulli variable and argument together to match each residue class in the character generating series.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** The coefficient of $t^k$ in

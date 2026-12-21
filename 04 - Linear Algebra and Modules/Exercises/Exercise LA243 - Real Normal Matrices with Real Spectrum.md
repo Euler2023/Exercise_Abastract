@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transfer the reality of the diagonal entries in a unitary diagonalization to a symmetry condition on the original matrix.
+>
+> ### Proof
 > Since $P$ is normal, there is a unitary matrix $U$ and a diagonal matrix $D$ such that
 >
 > $$

@@ -42,6 +42,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the slash factor to the two discriminant factors together and then simplify their transformed products.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The weight-$12$ modular transformation of $\Delta$ gives

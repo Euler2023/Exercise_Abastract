@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the dimension formulas at the two weights and match explicit generators of the one-dimensional spaces for $p=11$.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The weight-two cusp-form/differential correspondence gives $\dim S_2(\Gamma_0(p))=g(X_0(p))$. For $p>3$, the prime-level genus calculation gives

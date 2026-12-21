@@ -45,6 +45,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read the three quadratic subfields from the nonzero vectors of a plane of square classes.
+>
+> ### Proof
 > The quotient $F^\times/F^{\times2}$ has exponent $2$, hence is an $\mathbb F_2$-vector space. Therefore it has more than two elements exactly when it contains two linearly independent nonzero classes $[d_1]$ and $[d_2]$. Equivalently,
 > $$
 > d_1,d_2,d_1d_2\notin F^{\times2}.

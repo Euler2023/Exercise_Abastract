@@ -36,6 +36,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose compatible Sylow subgroups in the finite quotients and recover the profinite assertions by compactness.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > First record two finite-group facts, both consequences of the finite Sylow theorem. If $F\twoheadrightarrow E$, the image of a Sylow $p$-subgroup of $F$ is a Sylow $p$-subgroup of $E$. Given a Sylow subgroup $S$ of $E$, taking a Sylow subgroup in its inverse image lifts it to a Sylow subgroup whose image is $S$. If a $p$-subgroup $Q$ of that inverse image is prescribed, choose a Sylow subgroup containing $Q$.

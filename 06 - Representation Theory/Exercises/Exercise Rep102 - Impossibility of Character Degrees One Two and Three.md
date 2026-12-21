@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the proposed group order and use the normal Sylow subgroup to construct a forbidden linear character.
+>
+> ### Proof
 > The degree-square formula would give
 >
 > $$

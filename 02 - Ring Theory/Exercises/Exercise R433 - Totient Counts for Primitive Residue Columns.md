@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count primitive columns directly at each prime power and independently by grouping their coordinates by common divisor.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** Reduction $\mathbb Z/N\mathbb Z\to\mathbb Z/d\mathbb Z$ has fibers of size $N/d$. Exactly $\varphi(d)$ target classes are units; their fibers are precisely the required classes.

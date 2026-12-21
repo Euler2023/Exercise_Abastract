@@ -31,6 +31,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Truncate the geometric expansion at a vanishing power and multiply on both sides to check the inverse.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Choose $m\ge1$ with $N^m=0$ and define

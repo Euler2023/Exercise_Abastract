@@ -34,6 +34,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Relabel the transitive factors and classify tuples by the equality patterns of their coordinates.
+>
+> ### Proof
 > **(a)** Relabel $U=\{u_1,u_2,u_3\}$ and $V=\{v_1,v_2,v_3\}$ so that $g(u_i)=u_{g(i)}$ and $g(v_i)=v_{g(i)}$. Equality of indices is invariant under the diagonal action. Thus
 >
 > $$

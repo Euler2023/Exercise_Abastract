@@ -38,6 +38,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the residue units from the principal units and compute the orders of explicit lifts, treating powers of two separately.
+>
+> ### Proof
 > First suppose that $p$ is odd. Reduction modulo $p$ gives an exact sequence
 >
 > $$
@@ -100,7 +104,10 @@ created: 2026-08-28
 - [[01 - Group Theory/Concepts/Cyclic Groups|Cyclic Groups]]
 - [[01 - Group Theory/Concepts/Abelian Groups|Abelian Groups]]
 - [[01 - Group Theory/Concepts/Direct Products|Direct Products]]
-- [[02 - Ring Theory/Exercises/Exercise R42 - Units Modulo n|Exercise R42]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R42 - Units Modulo n|R42]] — Start with the coprimality criterion for a residue class to be a unit.
 
 ## Notes
 

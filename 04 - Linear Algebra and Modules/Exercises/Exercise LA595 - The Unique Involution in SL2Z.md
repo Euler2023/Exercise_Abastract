@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine Cayley-Hamilton with the involution equation to force a scalar matrix and test the two scalar possibilities.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $t=\operatorname{tr}\gamma$. The two-by-two Cayley–Hamilton identity, also obtained directly by multiplying out the four entries, is

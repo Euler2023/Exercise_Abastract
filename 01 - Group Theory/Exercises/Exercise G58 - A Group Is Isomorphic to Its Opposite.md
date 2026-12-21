@@ -27,12 +27,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match the reversal in the inverse of a product with the multiplication law in the opposite group.
+>
+> ### Proof
 > Define $\iota:G\to G^{\mathrm{op}}$ by $\iota(a)=a^{-1}$. If $*$ denotes the reversed product in the opposite group, then
-> 
+>
 > $$
 > \iota(ab)=(ab)^{-1}=b^{-1}a^{-1}=a^{-1}*b^{-1}=\iota(a)*\iota(b).
 > $$
-> 
+>
 > Inversion is bijective and is its own inverse. Thus $\iota$ is an isomorphism.
 
 ## Related Concepts

@@ -46,6 +46,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract a pair with minimal positive pairing, reduce the remaining basis vectors integrally and iterate on the orthogonal complement.
+>
+> ### Proof
 > **Proof scope:** Independent construction, uniqueness proof, and generalization
 >
 > Write $x\cdot y=f(x,y)$. Alternation gives $x\cdot x=0$ and, by expanding $(x+y)\cdot(x+y)=0$, $x\cdot y=-y\cdot x$. In any basis the matrix $M$ therefore has zero diagonal and satisfies $M^{\mathsf T}=-M$. A basis change by $P\in GL_n(\mathbb Z)$ replaces it by $P^{\mathsf T}MP$.

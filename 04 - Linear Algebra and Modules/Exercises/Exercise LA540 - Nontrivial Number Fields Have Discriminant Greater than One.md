@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine the norm lower bound for a nonzero algebraic integer with Minkowski's estimate and bound the factorial term uniformly.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 >
@@ -58,8 +62,11 @@ created: 2026-10-20
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Minkowski Lattices and Covolumes]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA539 - Minkowskis Bound for Elements of an Ideal|Minkowski's Norm Bound]]
 - [[02 - Ring Theory/Concepts/Orders and Conductors|Field Discriminants]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA539 - Minkowskis Bound for Elements of an Ideal|LA539]] — Apply the ideal bound to the unit ideal and use the integral norm of a nonzero element.
 
 ## Notes
 

@@ -28,18 +28,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate by a particular solution to identify the nonempty solution set with the kernel of left multiplication by $A$.
+>
+> ### Proof
 > If no solution exists, the set is empty. Otherwise fix one solution $X_0$. Then
-> 
+>
 > $$
 > A(X_0+W)=B+0=B,
 > $$
-> 
+>
 > so $X_0+W$ consists of solutions. Conversely, if $AX=B$, then
-> 
+>
 > $$
 > A(X-X_0)=0,
 > $$
-> 
+>
 > so $X-X_0\in W$ and $X\in X_0+W$. Hence the solution set is exactly the coset $X_0+W$.
 
 ## Related Concepts

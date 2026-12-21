@@ -32,6 +32,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the dominant eigenspace component with the smaller exponential terms in the iterates.
+>
+> ### Proof
 > (a) Write $X=\sum c_iv_i$. Then
 >
 > $$

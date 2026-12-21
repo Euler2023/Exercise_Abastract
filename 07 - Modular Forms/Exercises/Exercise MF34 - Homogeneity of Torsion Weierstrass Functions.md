@@ -51,6 +51,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine the scaling weights of the Weierstrass coordinate and the lattice invariants in its normalization.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > From the normally convergent defining lattice series, replacing every nonzero $\omega\in\Lambda$ by $m\omega$ gives

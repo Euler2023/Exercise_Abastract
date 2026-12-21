@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Let the operator act as multiplication by $i$ and turn each complex basis direction into an invariant real plane.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > For $a,b\in\mathbb R$, define $(a+bi)v=av+bAv$. The identity $A^2=-I$ gives

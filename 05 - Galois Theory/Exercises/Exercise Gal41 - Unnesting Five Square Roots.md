@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the simpler radicands as the two roots of a quadratic determined by the nested radical.
+>
+> ### Proof
 > Rational $a,b$ exist exactly when $r^2-t$ is a rational square. Applying this:
 > $$
 > \begin{array}{c|c|c}

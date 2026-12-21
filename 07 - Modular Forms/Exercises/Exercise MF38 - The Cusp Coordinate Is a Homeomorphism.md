@@ -45,6 +45,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the translation orbits in a cusp strip with the fibers of the exponential coordinate.
+>
+> ### Proof
 > **Proof scope:** Independent solution. For ordinary interior points, we use the open mapping theorem for a nonconstant holomorphic function.
 >
 > Put $T=\begin{pmatrix}1&1\\0&1\end{pmatrix}$. The width definition gives

@@ -35,6 +35,10 @@ created: 2026-10-11
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Parametrize the cusp and compare its coordinate subring with the integral parameter in its fraction field.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put $B=\mathbb Q[t^2,t^3]\subseteq\mathbb Q[t]$ and define the ring homomorphism
@@ -44,7 +48,7 @@ created: 2026-10-11
 > $$
 > Its image is $B$, and $\varphi(X^2-Y^3)=t^6-t^6=0$. Thus $\mathfrak p\subseteq\ker\varphi$.
 >
-> ### 1. Compute the kernel and prove primality
+> #### 1. Compute the kernel and prove primality
 > Since $X^2-Y^3$ is monic in $X$, polynomial division over $\mathbb Q[Y]$ writes every $F\in\mathbb Q[X,Y]$ as
 > $$
 > F=H(X,Y)(X^2-Y^3)+a(Y)X+b(Y),
@@ -62,7 +66,7 @@ created: 2026-10-11
 > $$
 > The ring $B$ is a subring of the integral domain $\mathbb Q[t]$, so it is an integral domain. Equivalently, $\mathfrak p$ is a prime ideal of $A$.
 >
-> ### 2. Exhibit a missing integral element in the fraction field
+> #### 2. Exhibit a missing integral element in the fraction field
 > Since $t^2,t^3\in B$ and $t^2\ne0$,
 > $$
 > t=\frac{t^3}{t^2}\in\operatorname{Frac}(B).
@@ -85,6 +89,10 @@ created: 2026-10-11
 - [[02 - Ring Theory/Concepts/Ring Homomorphisms|Ring Homomorphisms]]
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
 - [[08 - Arithmetic Geometry/Concepts/Affine and Projective Varieties|Affine and Projective Varieties]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R331 - Polynomial Rings over Integrally Closed Domains|R331]] — Normality of the polynomial ring identifies the integral closure of the cusp ring in its fraction field.
 
 ## Notes
 

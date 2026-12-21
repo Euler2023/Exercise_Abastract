@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute class sizes for the partitions of eight, then keep the even types and split those with distinct odd parts.
+>
+> ### Proof
 > In the partition order $1^8,2,1^6,2^2 1^4,2^3 1^2,2^4,3,1^5,3,2,1^3,3,2^2 1,3^2 1^2,3^2 2,4,1^4,4,2,1^2,4,2^2,4,3,1,4^2,5,1^3,5,2,1,5,3,6,1^2,6,2,7,1,8$, the $S_8$ class sizes are
 >
 > $$

@@ -34,18 +34,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the single off-diagonal parameter as each new factor is multiplied in.
+>
+> ### Proof
 > Writing $U(a)=\begin{bmatrix}1&a\\0&1\end{bmatrix}$, multiplication gives
-> 
+>
 > $$
 > U(a)U(b)=U(a+b)=\begin{bmatrix}1&a+b\\0&1\end{bmatrix}.
 > $$
-> 
+>
 > Induction then gives
-> 
+>
 > $$
 > U(a)^n=U(na)=\begin{bmatrix}1&na\\0&1\end{bmatrix}
 > $$
-> 
+>
 > for every nonnegative integer $n$.
 
 ## Related Concepts

@@ -39,6 +39,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Distinguish formal identities with integral coefficients from arguments requiring invertible denominators or absence of zero divisors.
+>
+> ### Proof
 > **(a) Yes.** Every entry of $(AB)C=A(BC)$ is the same integer polynomial in the formal matrix entries.
 >
 > **(b) Yes.** For a formal matrix $X$, every entry of $\chi_X(X)$ is an integer polynomial in the entries of $X$. Its vanishing over $\mathbb C$ is therefore permanent.
@@ -67,7 +71,10 @@ created: 2026-08-28
 
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
-- [[02 - Ring Theory/Exercises/Exercise R189 - Testing Polynomial Identities over the Reals|Testing Polynomial Identities over the Reals]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R189 - Testing Polynomial Identities over the Reals|R189]] — Compare evaluation over an infinite field with evaluation in rings where distinct polynomials can agree.
 
 ## Notes
 

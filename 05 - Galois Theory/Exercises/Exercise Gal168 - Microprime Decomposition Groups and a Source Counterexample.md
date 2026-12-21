@@ -40,6 +40,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute stabilizers under conjugation and test the proposed decomposition formula against the relevant normal subgroup.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **The valid finite-level conclusion.** Retain $G_0=G_K$ and the open normal subgroup $H=G_L$ from the preceding exercise. Fix a primitive base Frobenius $s$ and $C=\overline{\langle s\rangle}$. The action of $G_0/H$ on the fiber $H\backslash G_0/C$ is transitive. A stabilizer is conjugate to $CH/H$, a finite image of the procyclic group $C$, so it is finite cyclic. At an infinite Galois level, inverse limits of the finite levels give transitivity on each fiber and a procyclic stabilizer, which need not be a finite cyclic group.

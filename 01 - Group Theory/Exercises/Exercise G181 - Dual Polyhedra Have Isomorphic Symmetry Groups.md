@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transfer symmetries between a polyhedron and its dual by exchanging face centers and vertices.
+>
+> ### Proof
 > Center a regular dodecahedron at the origin and place a vertex at the center direction of each face. Their convex hull is a regular icosahedron. Every orthogonal symmetry of the dodecahedron permutes its faces and therefore their centers, so it induces a symmetry of the dual icosahedron.
 >
 > This construction is reversible: dualizing the icosahedron recovers the dodecahedron. The two induced homomorphisms are inverse. Hence the full symmetry groups are isomorphic; the same argument also identifies their rotational subgroups:
@@ -44,7 +48,10 @@ created: 2026-08-27
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
-- [[01 - Group Theory/Exercises/Exercise G166 - Full Symmetry Group of the Dodecahedron|Exercise G166]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G166 - Full Symmetry Group of the Dodecahedron|G166]] — Duality transfers the symmetry calculation from the dodecahedron to the icosahedron.
 
 ## Notes
 

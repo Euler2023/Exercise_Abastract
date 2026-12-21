@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read a seven-cycle and a power yielding a transposition from two modular factorizations.
+>
+> ### Proof
 > Take
 > $$
 > f(x)=x^7-x-1.
@@ -35,8 +39,11 @@ created: 2026-08-12
 
 ## Related Concepts
 
-- [[01 - Group Theory/Exercises/Exercise G27 - A p Cycle and a Transposition Generate Sp|A p-Cycle and a Transposition Generate Sp]]
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G27 - A p Cycle and a Transposition Generate Sp|G27]] — Apply the generation criterion to a seven-cycle and a transposition.
 
 ## Notes
 

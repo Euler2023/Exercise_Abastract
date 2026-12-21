@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate reduced words on prescribed generator images and use kernel containment to decide when the map descends to a quotient.
+>
+> ### Proof
 > For a free group $F(S)$ and a map $f:S\to G$, define $\widehat f(s_1^{\epsilon_1}\cdots s_k^{\epsilon_k})=f(s_1)^{\epsilon_1}\cdots f(s_k)^{\epsilon_k}$. Free reduction does not change this value, so $\widehat f$ is a homomorphism; uniqueness follows because $S$ generates $F(S)$. For $N\trianglelefteq G$, a homomorphism $\varphi:G\to H$ factors uniquely through $G/N$ exactly when $N\subseteq\ker\varphi$: set $\bar\varphi(gN)=\varphi(g)$, whose well-definedness is precisely that condition. $\square$
 
 ## Related Concepts

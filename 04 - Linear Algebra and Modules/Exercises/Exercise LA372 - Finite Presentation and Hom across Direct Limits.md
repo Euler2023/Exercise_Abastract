@@ -54,6 +54,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift finitely many generator images to a common stage and enforce the finitely many relations after advancing the index.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Put $M=\varinjlim_iM_i$, with canonical maps $\iota_i:M_i\to M$. The natural comparison map is
@@ -123,8 +127,11 @@ created: 2026-08-29
 - [[04 - Linear Algebra and Modules/Concepts/Direct and Inverse Limits|Direct and Inverse Limits]]
 - [[04 - Linear Algebra and Modules/Concepts/Exact Sequences|Exact Sequences]]
 - [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA365 - Vanishing in a Direct Limit|Exercise LA365]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA367 - Exactness of Directed Colimits|Exercise LA367]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA365 - Vanishing in a Direct Limit|LA365]] — Kill the images of finitely many generators at one common later stage.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA367 - Exactness of Directed Colimits|LA367]] — Apply exactness to the kernel description of Hom from a finitely presented module.
 
 ## Notes
 

@@ -39,6 +39,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the local logarithm on a finite-index subgroup and distinguish the resulting local rank calculation from the global independence question.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > For each $v\mid p$, the $p$-adic logarithm identifies a sufficiently deep principal unit group with the additive group of $\mathfrak p_v^n$, a free $\mathbb Z_p$-module of rank $[K_v:\mathbb Q_p]$. Passing to a subgroup of finite index and removing finite torsion do not change rank, so

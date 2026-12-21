@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the splitting-field degree forced by the discriminant with the maximum degree of a single radical adjunction.
+>
+> ### Proof
 > Assume the cubic is separable and $\operatorname{char}F\ne2$. A nonsquare discriminant makes its splitting field $K/F$ have group $S_3$ and degree $6$. If all roots were obtained by adjoining one cube root, they would lie in a field $E=F(\beta)$ with $\beta^3\in F$. But $[E:F]\le3$, while $K\subseteq E$ would force $6=[K:F]\mid[E:F]$, impossible. Thus one cube-root adjunction cannot contain all the roots.
 
 ## Related Concepts

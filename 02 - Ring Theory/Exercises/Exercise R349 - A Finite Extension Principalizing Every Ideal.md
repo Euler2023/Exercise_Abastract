@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Principalize one ideal from each class and take the compositum of the resulting finite extensions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 >

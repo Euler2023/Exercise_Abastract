@@ -53,6 +53,10 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the criterion of constant fiber dimension to the cokernel and split the resulting surjections onto free modules.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Put $I=\operatorname{Im}f$ and $C=F/I$. Let $b=\operatorname{rank}_A F$ and let $r$ be the common fibre rank of $f$.
@@ -97,7 +101,10 @@ created: 2026-09-22
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
 - [[04 - Linear Algebra and Modules/Concepts/Localization of Modules|Localization of Modules]]
 - [[02 - Ring Theory/Concepts/Local Rings|Local Rings]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA388 - Constant Fibre Dimension over a Reduced Local Ring|Exercise LA388]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA388 - Constant Fibre Dimension over a Reduced Local Ring|LA388]] — Apply the constant fiber dimension criterion to the cokernel of the map.
 
 ## Notes
 

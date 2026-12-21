@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reindex the class sum under conjugation to show that it commutes with the action.
+>
+> ### Proof
 > For $h\in G$,
 >
 > $$

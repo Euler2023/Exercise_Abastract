@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the slash action of the negative identity with its prescribed character value.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** For the trivial character, the defining condition is $f[\gamma]_k=f$ for every $\gamma\in\Gamma_0(N)$. Along with holomorphy on $\mathcal H$ and at cusps inherited from $M_k(\Gamma_1(N))$, this is the definition of $M_k(\Gamma_0(N))$. Conversely any form for $\Gamma_0(N)$ is a form for the subgroup $\Gamma_1(N)$, and satisfies that same invariance, so both inclusions hold. Holomorphy when passing between these finite-index groups is preserved by the positive-power relation between their cusp parameters.

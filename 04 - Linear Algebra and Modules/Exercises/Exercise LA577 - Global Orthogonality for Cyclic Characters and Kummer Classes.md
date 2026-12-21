@@ -55,6 +55,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine the local character pairings into a global pairing and use reciprocity to identify its annihilators.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > (i) The local input is the perfect pairing of finite groups

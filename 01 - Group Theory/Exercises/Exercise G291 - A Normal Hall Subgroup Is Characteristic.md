@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the subgroup with each of its automorphic images using the coprimality of its order and index.
+>
+> ### Proof
 > Put $m=|N|$ and $n=|G/N|$, so $|G|=mn$ and $\gcd(m,n)=1$.
 >
 > **(a)** The order of $H\cap N$ divides both $|H|=n$ and $|N|=m$, hence $H\cap N=\{e\}$. Since $N$ is normal, $HN$ is a subgroup and

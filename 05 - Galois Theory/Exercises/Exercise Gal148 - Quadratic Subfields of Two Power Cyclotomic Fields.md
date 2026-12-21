@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Exhibit the quadratic generators at the eighth roots of unity and bound the number of fields using the unit group.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $E=\mathbb Q(\zeta_{2^q})$, where $q\ge3$, and put $\zeta_8=\zeta_{2^q}^{2^{q-3}}$. The elements

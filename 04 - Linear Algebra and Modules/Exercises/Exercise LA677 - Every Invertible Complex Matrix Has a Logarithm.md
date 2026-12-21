@@ -37,6 +37,10 @@ The ambient field is $\mathbb C$, as in the chapter and Theorem A.5. The logarit
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a scalar logarithm on each generalized eigenspace and add the finite logarithm of its unipotent factor.
+>
+> ### Proof
 > **Proof scope:** Independent construction using the generalized-eigenspace decomposition stated in Hall's Theorem A.5 and the nilpotent–unipotent inverse identities proved in [[04 - Linear Algebra and Modules/Exercises/Exercise LA676 - Exponential and Logarithm on Nilpotent and Unipotent Matrices|Chapter 2, Exercise 9]].
 >
 > **1. Decompose into generalized eigenspaces.** Theorem A.5 states that a complex finite-dimensional vector space is the direct sum of the generalized eigenspaces of $A$, each invariant under $A$. On the generalized eigenspace for $\lambda$, the restriction of $A$ has the form $\lambda I+N_\lambda$, where $N_\lambda$ is nilpotent. Consequently, for an invertible change-of-basis matrix $S$,
@@ -85,6 +89,10 @@ The ambient field is $\mathbb C$, as in the chapter and Theorem A.5. The logarit
 - [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form|Jordan Canonical Form]]
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA676 - Exponential and Logarithm on Nilpotent and Unipotent Matrices|LA676]] — Use the finite logarithm series on each unipotent part of the generalized eigenspace decomposition.
 
 ## Notes
 

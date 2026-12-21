@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split the module into its two idempotent summands and classify the resulting vector spaces.
+>
+> ### Proof
 > Put $R=\mathbb Z/6\mathbb Z$. The Chinese remainder theorem gives
 >
 > $$

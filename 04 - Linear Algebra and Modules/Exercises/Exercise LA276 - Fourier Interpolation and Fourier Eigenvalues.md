@@ -35,6 +35,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express interpolation as a Fourier system and square the Fourier matrix to relate its eigenvalues to index reversal.
+>
+> ### Proof
 > **(a)** For $f(t)=\sum_{j=0}^{n-1}c_jt^j$, the equations $f(\zeta^\nu)=b_\nu$ say $b=Ac$. Since $AA^*=nI$,
 >
 > $$

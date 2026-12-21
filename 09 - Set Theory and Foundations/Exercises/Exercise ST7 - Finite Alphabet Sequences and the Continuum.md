@@ -39,6 +39,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Encode letters by binary blocks of equal length and use injections in both directions.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Assume the corrected hypothesis $n\ge2$. Relabel $J_2$ as $\{0,1\}$ and write $B=\{0,1\}^{\mathbb Z^+}$.

@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sum the phase differences of two Fourier columns and distinguish the diagonal from the nontrivial roots of unity.
+>
+> ### Proof
 > With indices $0\le j,k\le n-1$, the $(k,\ell)$ entry of $A^*A$ is
 >
 > $$

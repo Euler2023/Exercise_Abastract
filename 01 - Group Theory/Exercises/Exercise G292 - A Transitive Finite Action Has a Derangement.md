@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the total number of fixed points over the group with the contribution of the identity to force a derangement.
+>
+> ### Proof
 > Let
 >
 > $$
@@ -53,7 +57,10 @@ created: 2026-08-28
 
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 - [[01 - Group Theory/Concepts/Cosets and Lagrange Theorem|Orbit-Stabilizer]]
-- [[01 - Group Theory/Exercises/Exercise G193 - Burnside Formula by Double Counting|Exercise G193]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G193 - Burnside Formula by Double Counting|G193]] — The average fixed-point count is one for a transitive action.
 
 ## Notes
 

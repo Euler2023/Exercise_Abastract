@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the parity of the local order before rounding half the coefficient at each cusp.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $m=\nu_x(f)$. At either cusp type the local differential calculation gives $\nu_x(\omega)=2m-k$.

@@ -40,6 +40,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express multipliers as integral endomorphisms of the lattice and test equality with the maximal order on a proper order.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 >

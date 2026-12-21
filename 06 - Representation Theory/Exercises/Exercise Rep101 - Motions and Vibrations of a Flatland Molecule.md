@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine permutations of the atoms with planar rotations and reflections, then separate the invariant modes.
+>
+> ### Proof
 > Let $R$ be rotation through $2\pi/3$ and $F=\operatorname{diag}(1,-1)$. With atoms ordered cyclically, one consistent convention is
 >
 > $$

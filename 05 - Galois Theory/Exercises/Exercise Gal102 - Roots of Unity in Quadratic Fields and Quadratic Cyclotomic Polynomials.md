@@ -39,8 +39,12 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> List the orders of cyclotomic degree at most two and distinguish the real and imaginary cases.
 >
-> ### (b) Integers $m$ with $[\mathbb Q(\zeta_m) : \mathbb Q] = 2$
+> ### Proof
+>
+> #### (b) Integers $m$ with $[\mathbb Q(\zeta_m) : \mathbb Q] = 2$
 >
 > For any positive integer $m$, the degree of the $m$-th cyclotomic field over $\mathbb Q$ is $[\mathbb Q(\zeta_m) : \mathbb Q] = \varphi(m)$.
 > We solve the equation
@@ -72,7 +76,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (a) Roots of Unity in the Six Quadratic Fields
+> #### (a) Roots of Unity in the Six Quadratic Fields
 >
 > Let $K$ be a quadratic field over $\mathbb Q$. If $\zeta_m \in K$, then $\mathbb Q(\zeta_m) \subseteq K$.
 > By the tower law, $\varphi(m) = [\mathbb Q(\zeta_m) : \mathbb Q]$ must divide $[K : \mathbb Q] = 2$.
@@ -125,8 +129,11 @@ created: 2026-09-12
 ## Related Concepts
 
 - [[05 - Galois Theory/Concepts/Cyclotomic Extensions|Cyclotomic Extensions]]
-- [[05 - Galois Theory/Exercises/Exercise Gal101 - Roots of Unity in Characteristic Prime to 2n and Finite Number of Roots of Unity|Exercise Gal101]]
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal101 - Roots of Unity in Characteristic Prime to 2n and Finite Number of Roots of Unity|Gal101]] — Restrict the possible orders of roots of unity by the degree of the cyclotomic field.
 
 ## Notes
 

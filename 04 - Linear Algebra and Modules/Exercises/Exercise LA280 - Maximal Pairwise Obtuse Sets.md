@@ -29,6 +29,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split an affine dependence by coefficient sign to contradict positivity of a squared norm, then center a simplex for sharpness.
+>
+> ### Proof
 > The maximum is $\boxed{n+1}$.
 >
 > For the upper bound, suppose $v_1,\ldots,v_k$ have pairwise negative inner products and $k>n+1$. The vectors $(v_i,1)$ in $V\oplus\mathbb R$ are linearly dependent, so there are scalars $c_i$, not all zero, such that

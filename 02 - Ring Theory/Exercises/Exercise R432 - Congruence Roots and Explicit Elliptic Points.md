@@ -38,6 +38,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Describe cosets by bottom rows and test which are fixed by the stabilizer of the chosen elliptic point.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** For $p\ne2,3$, a root $x$ gives $-x$ a nontrivial cube root of unity, since $x^3+1=(x+1)(x^2-x+1)$ and $x=-1$ is excluded unless $p=3$. Thus there are two roots for $p\equiv1\pmod3$ and none for $p\equiv2\pmod3$, by cyclicity of $\mathbb F_p^\times$. Modulo two the polynomial has no root. At every root for $p\ne3$, the derivative $2x-1$ is nonzero, so the lifting calculation $F(x+tp^e)/p^e\equiv F(x)/p^e+tF'(x)\pmod p$ gives a unique lift at every stage. Modulo three the single root is two; substituting $x=2+3t$ gives $F(x)\equiv3\pmod9$, so there is no lift to nine. The Chinese remainder theorem gives the required product and obstruction.

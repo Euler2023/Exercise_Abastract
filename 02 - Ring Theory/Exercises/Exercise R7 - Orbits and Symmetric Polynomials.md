@@ -28,6 +28,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the effect of even and odd permutations and rewrite invariant expressions using the elementary symmetric polynomials.
+>
+> ### Proof
 > Put $A=u_1^2u_2+u_2^2u_3+u_3^2u_1$ and $A'=u_1^2u_3+u_3^2u_2+u_2^2u_1$. Even permutations fix $A$, while odd permutations exchange $A,A'$; thus (a) has orbit $\{A,A'\}$.
 >
 > Expansion gives (b) $s_1s_2-s_3$, so its orbit is a singleton. Polynomial (c) is alternating and has orbit $\{C,-C\}$. Polynomial (d) factors as

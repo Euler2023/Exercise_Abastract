@@ -66,6 +66,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the product of the chosen cube roots to compare the splitting fields and determine their common part.
+>
+> ### Proof
 > Write
 > $$
 > c=\sqrt[3]2,

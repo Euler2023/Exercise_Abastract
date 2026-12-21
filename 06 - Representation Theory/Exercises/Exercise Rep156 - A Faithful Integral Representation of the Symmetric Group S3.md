@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check the presentation relations on the two matrices and distinguish the six resulting normal forms.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let

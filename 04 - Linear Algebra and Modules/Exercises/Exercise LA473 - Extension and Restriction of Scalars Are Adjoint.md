@@ -40,6 +40,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate a map at tensors with first factor one and reconstruct it by linearity over the larger ring.
+>
+> ### Proof
 > **Proof scope:** Independent proof of the natural isomorphism
 >
 > Define

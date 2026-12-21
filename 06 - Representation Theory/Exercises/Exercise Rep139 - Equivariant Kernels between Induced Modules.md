@@ -52,6 +52,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express an intertwiner as a sum over cosets and recover the two equivariance laws of its kernel.
+>
+> ### Proof
 > **Proof scope:** Independent counterexamples and explicit corrected isomorphism
 >
 > **1. Both printed defects matter.** Take a nontrivial finite group $G$, $R=\mathbb C$, $H_1=H_2=1$, and $F_1=F_2=\mathbb C$. The induced spaces are regular representations of dimension $|G|$. The printed left side has dimension $|G|^2$, whereas the printed kernel module is the space of all functions $G\to\mathbb C$, of dimension $|G|$. They cannot be isomorphic.

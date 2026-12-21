@@ -27,6 +27,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Encode the elementary symmetric functions in a generating polynomial and compare coefficients after clearing its logarithmic derivative.
+>
+> ### Proof
 > With $E(t)=\prod_i(1-u_it)=\sum_{j=0}^n(-1)^js_jt^j$,
 > $$
 > -t\frac{E'(t)}{E(t)}=\sum_{k\ge1}w_kt^k.

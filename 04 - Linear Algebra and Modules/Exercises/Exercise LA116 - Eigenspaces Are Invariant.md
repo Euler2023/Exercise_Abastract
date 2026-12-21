@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Show that applying the operator preserves the equation defining the eigenspace.
+>
+> ### Proof
 > One has $V^{(\lambda)}=\ker(T-\lambda I)$, so it is a subspace. If $v\in V^{(\lambda)}$, then $Tv=\lambda v$ also lies in that subspace. Hence $T(V^{(\lambda)})\subseteq V^{(\lambda)}$.
 
 ## Related Concepts

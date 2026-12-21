@@ -53,6 +53,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the actions on four letters and three pairings to construct the characters and examine their restrictions.
+>
+> ### Proof
 > **Proof scope:** Independent classification and root-space construction
 >
 > **(a).** Conjugacy in $S_4$ is determined by cycle type. The types, with their class sizes, are
@@ -120,8 +124,11 @@ created: 2026-09-29
 - [[06 - Representation Theory/Concepts/Characters|Characters]]
 - [[06 - Representation Theory/Concepts/Isotypic Components and Clifford Theory|Isotypic Components and Clifford Theory]]
 - [[06 - Representation Theory/Concepts/Group Algebra|Group Algebra]]
-- [[06 - Representation Theory/Exercises/Exercise Rep125 - Representations of S3 from Cubic Roots|Exercise Rep125]]
 - [[04 - Linear Algebra and Modules/Concepts/Semisimple Modules and Rings|Semisimple Modules and Rings]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep125 - Representations of S3 from Cubic Roots|Rep125]] — Pull back the two-dimensional representation of $S_3$ along the quotient map from $S_4$.
 
 ## Notes
 

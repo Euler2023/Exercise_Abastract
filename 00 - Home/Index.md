@@ -15,6 +15,16 @@ created: 2025-01-19
 
 Welcome to the **Abstract Algebra Exercises** vault. This collection covers fundamental topics in abstract algebra with exercises, proofs, and interconnected concepts.
 
+## Textbook Archive Coverage
+
+```dataviewjs
+await dv.view("00 - Home/Textbook Archive Coverage")
+```
+
+Each source exercise counts once per book. The chapter count includes appendices with numbered exercises. [[#Study Progress|Study Progress]] tracks learning separately.
+
+**Archive details** · [[00 - Home/Artin Exercise Archive|Artin]] · [[00 - Home/Lang Algebra Exercise Archive|Lang]] · [[00 - Home/Neukirch Algebraic Number Theory Exercise Archive|Neukirch]] · [[00 - Home/Diamond-Shurman Modular Forms Exercise Archive|Diamond & Shurman]] · [[00 - Home/Hall Lie Groups Exercise Archive|Hall]]
+
 ## Quick Navigation
 
 ```dataview
@@ -65,14 +75,6 @@ GROUP BY true
 ## Exercise Tracker
 
 ![[Exercise Tracker.base]]
-
-### Textbook Archive Coverage
-
-- [[00 - Home/Artin Exercise Archive|Artin Exercise Archive]]
-- [[00 - Home/Lang Algebra Exercise Archive|Lang Algebra Exercise Archive]]
-- [[00 - Home/Neukirch Algebraic Number Theory Exercise Archive|Neukirch Algebraic Number Theory Exercise Archive]]
-- [[00 - Home/Diamond-Shurman Modular Forms Exercise Archive|Diamond–Shurman Modular Forms Exercise Archive]]
-- [[00 - Home/Hall Lie Groups Exercise Archive|Hall Lie Groups Exercise Archive]]
 
 ### Research Paper Adaptations
 

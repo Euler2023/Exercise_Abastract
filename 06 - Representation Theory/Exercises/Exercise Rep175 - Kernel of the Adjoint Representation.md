@@ -30,6 +30,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Differentiate commutation with one-parameter subgroups and use generation by exponentials for the connected converse.
+>
+> ### Proof
 > The adjoint operator is $\mathrm{Ad}_A(X)=AXA^{-1}$ by Hall's Definition 3.32 [S10, §3.5, printed p. 63, PDF p. 75]. By Definition 3.18 each $X\in\mathfrak g$ generates a path $e^{tX}\in G$ for all $t\in\mathbb R$ [S10, §3.3, printed p. 56, PDF p. 68].
 >
 > Suppose first that $A\in Z(G)$, the group center. Then $Ae^{tX}A^{-1}=e^{tX}$ for every real $t$. Since the exponential series has first-order term $tX$, taking the derivative at $t=0$ gives $AXA^{-1}=X$.

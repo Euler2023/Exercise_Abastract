@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pull both local expressions back along the exponential map and compare them before descending to the overlap.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** Since $dq=(2\pi i/h)q\,dz$,

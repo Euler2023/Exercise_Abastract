@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find linear factors by evaluation and use the modular factor degrees to certify the rational cofactor.
+>
+> ### Proof
 > Let
 >
 > $$

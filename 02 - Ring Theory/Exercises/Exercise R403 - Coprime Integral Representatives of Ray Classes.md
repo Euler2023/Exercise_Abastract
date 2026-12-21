@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose an element of the inverse ideal with prescribed nonzero residues and impose the ray conditions on its signs.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Represent the given ray class by a fractional ideal $\mathfrak b$ coprime to $\mathfrak m$. Let $\mathfrak a$ be the fixed nonzero integral ideal. We seek $x\in K^\times$ with $x\equiv1\pmod{\mathfrak m}$, with $x>0$ under every real embedding, and such that $(x)\mathfrak b$ is integral and coprime to $\mathfrak a$.

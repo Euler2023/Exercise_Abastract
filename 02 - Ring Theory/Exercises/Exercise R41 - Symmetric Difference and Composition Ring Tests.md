@@ -33,6 +33,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate symmetric difference into membership arithmetic and test composition against addition in each order.
+>
+> ### Proof
 > **(a)** Under $A\mapsto1_A$, symmetric difference becomes addition in $\mathbb{F}_2$ and intersection becomes multiplication. Hence all ring axioms hold; the additive zero is $\varnothing$, the multiplicative identity is $U$, and every element satisfies $A+A=\varnothing$ and $A^2=A$.
 >
 > **(b)** Pointwise addition makes the functions an abelian group. Composition is associative and has identity $\operatorname{id}_{\mathbb R}$. Right distributivity holds:

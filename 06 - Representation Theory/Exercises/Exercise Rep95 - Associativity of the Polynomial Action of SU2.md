@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the order of the two substitutions by multiplying the row of variables on the right.
+>
+> ### Proof
 > The operation is substitution by the row-vector action:
 >
 > $$

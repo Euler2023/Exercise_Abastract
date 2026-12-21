@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the induced map in ordinary, elliptic and cusp coordinates after conjugating the distinguished points to local normal forms.
+>
+> ### Proof
 > **Proof scope:** Independent solution using the local charts constructed in Chapter 2. We import the finite cyclic stabilizer result of Corollary 2.3.5 [S7, printed p. 56 / PDF p. 71] and the quotient-coordinate construction summarized on printed p. 62 / PDF p. 77.
 >
 > **The map on classes.** A real matrix of positive determinant maps $\mathcal H$ to itself: for $\gamma=\begin{pmatrix}a&b\\c&d\end{pmatrix}$,

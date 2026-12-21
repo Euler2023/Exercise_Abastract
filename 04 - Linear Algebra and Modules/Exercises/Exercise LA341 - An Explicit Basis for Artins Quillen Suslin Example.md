@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Complete the relation columns to a unimodular basis and project the remaining columns to the quotient.
+>
+> ### Proof
 > Let $R=\mathbb C[x,y]$. The two relation columns in (14.9.2) are
 >
 > $$

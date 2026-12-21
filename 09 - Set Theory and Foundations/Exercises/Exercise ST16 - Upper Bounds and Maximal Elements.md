@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the requirement that bounds belong to the set to compare them directly and use totality to compare a maximal element with every member.
+>
+> ### Proof
 > **(a)** Here an upper bound for $S$ is an element $b\in S$ such that $s\le b$ for every $s\in S$. If $b$ and $c$ are both upper bounds, then $b\le c$ because $b\in S$, and $c\le b$ because $c\in S$. Antisymmetry gives $b=c$, so the upper bound is unique.
 >
 > If $b\le s$ for some $s\in S$, the upper-bound property also gives $s\le b$. Antisymmetry yields $s=b$. Thus no strictly larger element exists, and $b$ is maximal.

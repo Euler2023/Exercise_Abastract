@@ -48,6 +48,10 @@ created: 2026-11-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sum the off-diagonal geometric progression in each power and treat the repeated diagonal value separately.
+>
+> ### Proof
 > **Proof scope:** Independent calculation from the matrix exponential series, with the printed hint corrected explicitly.
 >
 > Put $T=\begin{pmatrix}a&b\\0&d\end{pmatrix}$. For $m\ge1$, define

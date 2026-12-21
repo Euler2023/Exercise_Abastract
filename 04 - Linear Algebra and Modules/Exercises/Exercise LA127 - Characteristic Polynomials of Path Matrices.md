@@ -28,6 +28,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the tridiagonal structure to obtain a recurrence involving the two preceding path sizes.
+>
+> ### Proof
 > With $p_0=1$ and $p_1=t$, cofactor expansion gives
 >
 > $$

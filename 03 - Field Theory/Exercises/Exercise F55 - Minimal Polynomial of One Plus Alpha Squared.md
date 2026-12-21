@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover $\alpha$ from $\gamma$, eliminate it using $\alpha^2=\gamma-1$, and test the resulting cubic.
+>
+> ### Proof
 > Since $\gamma-1=\alpha^2$ and $\alpha^3=\alpha+1$,
 >
 > $$

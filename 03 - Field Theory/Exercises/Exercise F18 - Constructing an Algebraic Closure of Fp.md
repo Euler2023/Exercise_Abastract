@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Nest finite fields of factorial extension degrees so that every finite extension occurs inside the union.
+>
+> ### Proof
 > Use the existence and subfield theorems for finite fields to choose recursively a compatible tower
 > $$
 > \mathbb F_{p^{1!}}\subseteq\mathbb F_{p^{2!}}\subseteq\mathbb F_{p^{3!}}\subseteq\cdots

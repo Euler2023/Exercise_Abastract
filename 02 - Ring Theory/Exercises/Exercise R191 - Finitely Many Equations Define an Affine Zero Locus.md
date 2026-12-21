@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express finitely many ideal generators using the original equations and retain only the finitely many equations that occur.
+>
+> ### Proof
 > Let
 >
 > $$

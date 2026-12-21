@@ -49,7 +49,10 @@ created: 2026-09-06
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
 - [[02 - Ring Theory/Concepts/Integral Domains|Integral Domains]]
 - [[02 - Ring Theory/Concepts/Ring Homomorphisms|Ring Homomorphisms]]
-- [[02 - Ring Theory/Exercises/Exercise R234 - Affine Substitutions over an Integral Domain|R234 — Affine Substitutions over an Integral Domain]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R234 - Affine Substitutions over an Integral Domain|R234]] — Determine when an affine substitution admits a polynomial inverse.
 
 ## Notes
 

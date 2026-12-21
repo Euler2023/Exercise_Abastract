@@ -26,6 +26,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Inflate the quotient characters and obtain the remaining row from the nontrivial rotation characters.
+>
+> ### Proof
 > The classes have representatives $1,x,y,y^2,y^3$ and sizes $1,4,5,5,5$. The quotient $G/\langle x\rangle\cong C_4$ gives four linear characters. Let $i=e^{\pi i/2}$ and let $\lambda_j(y)=i^j$, $\lambda_j(x)=1$. The nontrivial characters of $C_5$ form one orbit under conjugation, so their induction is a single irreducible character $\psi$ of degree $4$, with $\psi(x)=-1$ and $\psi(y^k)=0$ for $k\ne0$. Thus
 >
 > $$

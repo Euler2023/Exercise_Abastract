@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pick a variable absent from the proposed finite generating set and specialize away the variables appearing in those generators.
+>
+> ### Proof
 > Let
 >
 > $$

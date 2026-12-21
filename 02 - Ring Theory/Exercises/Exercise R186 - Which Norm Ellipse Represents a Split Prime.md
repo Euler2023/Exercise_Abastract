@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Distinguish the two ideal classes above a split prime and test the resulting norm equations by congruences.
+>
+> ### Proof
 > Let $Q=(2,1+\delta)$. The class group is $\{1,[Q]\}\cong C_2$.
 >
 > **(a)** If $P$ is principal, say $P=(x+y\delta)$, then

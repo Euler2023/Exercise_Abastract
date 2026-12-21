@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Look for linear factors in each field and divide out every root with its multiplicity.
+>
+> ### Proof
 > Over $\mathbb F_2$, the values at $0$ and $1$ are both $1$, so the cubic has no root and is irreducible:
 >
 > $$

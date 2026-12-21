@@ -37,6 +37,10 @@ created: 2026-11-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Estimate the scaled local logarithm of $I+X/m$ and use continuity of exponentiation to pass to the limit.
+>
+> ### Proof
 > **Proof scope:** Independent derivation following the printed logarithm hint, with an explicit remainder estimate.
 >
 > Let $\|\cdot\|$ be the Hilbert–Schmidt norm, which is submultiplicative: $\|YZ\|\le\|Y\|\|Z\|$. For a fixed $X\in M_n(\mathbb C)$ and a positive integer $m>\|X\|$, put $q_m=\|X\|/m<1$. Then

@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the squared norm of the image to determine the sign of the Gram form and its zero set.
+>
+> ### Proof
 > For every $X\in\mathbb R^n$,
 >
 > $$

@@ -38,6 +38,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor out both scaling parameters before squaring the common fractional lattice.
+>
+> ### Proof
 > Set
 >
 > $$

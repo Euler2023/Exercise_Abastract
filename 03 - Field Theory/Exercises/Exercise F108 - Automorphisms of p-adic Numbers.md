@@ -33,6 +33,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Show that the valuation topology is preserved and extend pointwise fixation of the rationals by continuity.
+>
+> ### Proof
 > Let $v_p$ be normalized by $v_p(p)=1$, and let $\mathbb Z_p=\{x:v_p(x)\ge0\}$. We show that $\mathbb Z_p$ can be described using only the field operations and the rational constant $p$.
 >
 > Suppose first that $p$ is odd. If $x\in\mathbb Z_p$, the polynomial $F(T)=T^2-(1+px^2)$ satisfies $|F(1)|_p\le p^{-1}<|F'(1)|_p^2=1$. Lang's Proposition 7.6 therefore gives a root in $\mathbb Q_p$. If $v_p(x)<0$, then $v_p(1+px^2)=1+2v_p(x)$ is odd, so $1+px^2$ cannot be a square. Hence

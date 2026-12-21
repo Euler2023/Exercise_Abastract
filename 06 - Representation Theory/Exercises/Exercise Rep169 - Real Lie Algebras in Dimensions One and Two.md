@@ -30,6 +30,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Normalize the single possible nonzero bracket in dimension two by choosing one basis vector in the derived line.
+>
+> ### Proof
 > **Proof scope:** Independent classification by a choice of basis and a matrix realization of the nonabelian case.
 >
 > In dimension one, if $x$ is a basis vector, then $[ax,bx]=ab[x,x]=0$ for all real $a,b$. Thus the only class is $\mathbb R$ with zero bracket.

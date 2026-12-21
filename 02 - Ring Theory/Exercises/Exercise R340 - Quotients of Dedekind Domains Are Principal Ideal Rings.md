@@ -40,6 +40,10 @@ created: 2026-10-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose the quotient into prime-power factors and choose a generator in each local component.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of the corrected statement
 >
 > The counterexample in the source warning refutes the printed domain assertion. We prove that every ideal of the quotient is principal.

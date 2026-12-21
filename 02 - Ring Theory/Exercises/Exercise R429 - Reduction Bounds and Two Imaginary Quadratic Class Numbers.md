@@ -46,6 +46,10 @@ created: 2026-10-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the first coefficient of a reduced form and enumerate middle coefficients satisfying the discriminant congruence.
+>
+> ### Proof
 > **Proof scope:** Independent reduction algorithm, bound, and exact enumeration, with the two explicitly named class-identification inputs.
 >
 > **(a)** Expanding $Q(x+my,y)$ gives the first transformation. Expanding $Q(-y,x)$ gives the second. Both changes have determinant $1$ and integral inverses, so preserve positive definiteness, discriminant, and primitivity.

@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split the complexification of the underlying real module into the standard module and its conjugate.
+>
+> ### Proof
 > Identifying $\mathbb H\cong\mathbb C^2$, left multiplication is the underlying real representation of the standard complex module $V$. For any complex representation viewed as real,
 >
 > $$

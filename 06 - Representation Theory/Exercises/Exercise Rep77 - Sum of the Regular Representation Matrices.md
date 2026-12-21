@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the contributions to each matrix entry under the regular action.
+>
+> ### Proof
 > In the basis $\{e_h:h\in G\}$, left multiplication gives $R_g e_h=e_{gh}$. For each ordered pair $(k,h)$ there is exactly one element $g=kh^{-1}$ with $gh=k$. Hence every matrix entry of the sum is $1$:
 >
 > $$

@@ -35,6 +35,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the imaginary part after transformation and compare fractional linear composition with multiplication of the coefficient matrices.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Throughout, $\mathcal H=\{\tau\in\mathbb C:\operatorname{Im}\tau>0\}$ and $\gamma(\tau)=(a\tau+b)/(c\tau+d)$. The denominator cannot vanish: if $c\ne0$, its only zero is the real number $-d/c$; if $c=0$, the determinant condition gives $d=\pm1$.

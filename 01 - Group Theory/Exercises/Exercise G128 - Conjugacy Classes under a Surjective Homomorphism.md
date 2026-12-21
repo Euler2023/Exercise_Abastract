@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift conjugating elements through the surjection and compare the stabilizers of an element and its image.
+>
+> ### Proof
 > For $g\in G$,
 >
 > $$

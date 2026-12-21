@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Isolate the constant term in the defining relation and factor out the generator from the remaining terms.
+>
+> ### Proof
 > To make the signs unambiguous, write
 >
 > $$

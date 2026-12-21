@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the proposed field inclusion by the divisibility of cyclotomic degrees.
+>
+> ### Proof
 > The fifth and seventh cyclotomic polynomials are irreducible over $\mathbb Q$, so
 >
 > $$

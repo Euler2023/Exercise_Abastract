@@ -3,6 +3,8 @@ title: Bilinear and Hermitian Forms
 aliases:
   - Real Bilinear Forms
   - Hermitian Forms
+  - Symmetric Matrix
+  - Symmetric Matrices
   - Hermitian Matrix
   - Hermitian Matrices
   - Self-Adjoint Matrix
@@ -56,6 +58,13 @@ $$
 $$
 
 Omitting conjugation gives the transpose identity; exchanging indices and conjugating twice gives $(A^*)^*=A$. The conjugate-transpose definition and adjoint identities are given at [S1, Ch. 8, §8.3, (8.3.5), printed p. 233, PDF p. 245].
+
+## Symmetric Matrices
+
+> [!info] Symmetric matrix
+> Over any field $F$, a square matrix $A=(a_{ij})$ is **symmetric** if $A^{\mathsf T}=A$, equivalently $a_{ij}=a_{ji}$ for all $i,j$.
+
+The form $B(x,y)=x^{\mathsf T}Ay$ is symmetric exactly when $A$ is symmetric. Transposing the scalar $B(y,x)$ gives $x^{\mathsf T}A^{\mathsf T}y$. Conversely, testing $B(e_i,e_j)=B(e_j,e_i)$ recovers equality of the two entries. This argument works in characteristic two as well. Artin gives the real case [S1, §8.1, Lemma 8.1.6, printed p. 230, PDF p. 242]. The extension to any field follows from the same entry calculation.
 
 ## Hermitian Matrices
 
@@ -206,7 +215,7 @@ For a Hermitian form $H=R+iI$, restriction of scalars from $\mathbb C$ to $\math
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces#Orthogonal Complement|Orthogonal Complement]]
 - [[04 - Linear Algebra and Modules/Concepts/Quadratic Forms|Quadratic Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Skew-Symmetric Bilinear Forms|Skew-Symmetric Bilinear Forms]]
-- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Special Matrices|Matrix Representation — Special Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups#Unitary Matrices|Unitary Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem|Normal Operators and the Spectral Theorem]]

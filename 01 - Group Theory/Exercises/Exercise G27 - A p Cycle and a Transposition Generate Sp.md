@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> View the translated transpositions as edges of a connected graph whose step size is nonzero modulo $p$.
+>
+> ### Proof
 > Relabel so the $p$-cycle is $c:x\mapsto x+1$ on $\mathbb F_p$, and let the transposition be $\tau=(a\,b)$, $a\ne b$. Its conjugates are
 > $$
 > c^k\tau c^{-k}=(a+k\,\,b+k).

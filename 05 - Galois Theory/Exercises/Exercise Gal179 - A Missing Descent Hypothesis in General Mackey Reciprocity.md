@@ -38,6 +38,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test descent by adding a summand on selected finite group sets and examining the resulting reciprocity claim.
+>
+> ### Proof
 > **Proof scope:** Independent counterexample and derivation
 >
 > **Source issue.** Under the printed definition of a general $G$-modulation, the statement is false. The following counterexample checks all open subgroups, all Mackey squares, the unit sequence of Exercise 18, the cyclic norm axioms, and the prime-degree assumption. Its base is an actual global class formation, not the generally invalid guess $H\mapsto H^{ab}$ with transfer descent.

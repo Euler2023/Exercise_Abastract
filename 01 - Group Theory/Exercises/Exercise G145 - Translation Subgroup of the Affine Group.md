@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Project each affine transformation onto its linear part and identify the kernel through the composition law.
+>
+> ### Proof
 > Every element of $A_n$ has a unique pair $(A,b)$ with
 >
 > $$

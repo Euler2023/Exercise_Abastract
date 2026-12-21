@@ -31,18 +31,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read the transformed coordinate directions from the columns and reconstruct the image parallelogram.
+>
+> ### Proof
 > The standard basis vectors go to the columns of $A$:
-> 
+>
 > $$
 > e_1\longmapsto(2,2),\qquad e_2\longmapsto(-1,3).
 > $$
-> 
+>
 > Hence the unit square becomes the parallelogram with vertices
-> 
+>
 > $$
 > (0,0),\ (2,2),\ (-1,3),\ (1,5).
 > $$
-> 
+>
 > Since $\det A=2\cdot3-(-1)\cdot2=8>0$, the map preserves orientation and multiplies area by $8$. A sketch is obtained by drawing these two image vectors and completing their parallelogram.
 
 ## Related Concepts

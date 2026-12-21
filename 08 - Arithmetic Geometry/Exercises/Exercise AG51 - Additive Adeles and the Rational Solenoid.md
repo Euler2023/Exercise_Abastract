@@ -32,6 +32,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Clear finite denominators by a rational translation, then identify the remaining diagonal integer ambiguity.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Source issue.** The denominator in (ii)–(iii) is printed as $\mathbb Z$, making those assertions false as written. The diagonal class $1/n+\mathbb Z$ is a nonzero element of order $n$, and projection to $\mathbb Q_p/\mathbb Z_p$ gives an infinite discrete quotient, so the quotient is neither compact nor connected. We prove the intended correction, $\mathbb A_{\mathbb Q}/\mathbb Q$, below.

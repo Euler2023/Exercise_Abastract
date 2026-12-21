@@ -31,12 +31,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose an affine line meeting each candidate subspace in at most one point and use infinitude of the field.
+>
+> ### Proof
 > Induct on the number $r$ of proper subspaces. After deleting any subspace contained in another, suppose
-> 
+>
 > $$
 > V=W_1\cup\cdots\cup W_r.
 > $$
-> 
+>
 > By induction applied inside $W_r$ to the proper subspaces $W_r\cap W_i$, choose $a\in W_r$ with $a\notin W_i$ for $i<r$. Choose $b\notin W_r$. Consider the affine line $b+ta$, $t\in F$. It never meets $W_r$, for such a meeting would put $b$ in $W_r$. Each $W_i$ with $i<r$ meets it in at most one point: two intersection points would have difference $(t-s)a\in W_i$, forcing $a\in W_i$. Thus the finite union meets the line in at most $r-1$ points. Since $F$ is infinite, the line has infinitely many points, a contradiction.
 
 ## Related Concepts

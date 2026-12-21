@@ -322,7 +322,7 @@ Kac's Kac–Moody algebra $\mathfrak g(A)$ can be infinite-dimensional, but the 
 
 ## Related Concepts
 
-- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Beyond Finite-Dimensional Vector Spaces|Matrix Representation — Column and Row Conventions]]
 - [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|Linear Transformations]]
 - [[04 - Linear Algebra and Modules/Concepts/Vector Spaces|Vector Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]

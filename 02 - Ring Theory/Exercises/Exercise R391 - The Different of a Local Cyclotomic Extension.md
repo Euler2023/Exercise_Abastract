@@ -36,6 +36,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the derivative of the cyclotomic polynomial at a primitive root and separate the denominator valuation.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $p$ be prime, $n\ge1$, $L=\mathbb Q_p(\zeta)$, and let $\mathfrak P$ be the maximal ideal of its ring of integers. Normalize the valuation by $v_L(\mathfrak P)=1$. Write

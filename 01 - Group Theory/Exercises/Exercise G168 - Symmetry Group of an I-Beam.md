@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate symmetries of the cross section from interchange of the two ends.
+>
+> ### Proof
 > The planar I-shaped cross-section has reflection symmetry in its horizontal and vertical midlines. These commuting involutions generate $D_2\cong C_2\times C_2$. Reversal of the interval factor is a third commuting involution, independent of the cross-section symmetries. Hence
 >
 > $$

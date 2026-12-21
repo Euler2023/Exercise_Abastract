@@ -49,6 +49,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Logarithmically differentiate the determinant product over the eigenvalues and recover the formal series from its constant term.
+>
+> ### Proof
 > **Proof scope:** Independent solution with the source issues corrected explicitly
 >
 > Let $n=\dim_kV$, and extend scalars to an algebraic closure $\overline k$. Trace and determinant are given by polynomials in the matrix entries, so this does not change their values. An endomorphism over $\overline k$ has an upper triangular matrix: choose an eigenvector, pass to the induced map on the quotient by its invariant line, and induct on dimension, lifting a triangularizing basis of the quotient. The eigenvector exists because a positive-degree characteristic polynomial has a root.

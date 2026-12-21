@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Organize the orders by prime factorization and use the prime-power and twice-prime classifications to distinguish the possible groups.
+>
+> ### Proof
 > The complete list is
 >
 > | Order | Isomorphism types |
@@ -48,8 +52,11 @@ created: 2026-08-28
 
 - [[01 - Group Theory/Concepts/Sylow Theorems|Sylow Theorems]]
 - [[01 - Group Theory/Concepts/Dihedral Groups|Dihedral Groups]]
-- [[01 - Group Theory/Exercises/Exercise G198 - Classification of Groups of Order Eight|Exercise G198]]
-- [[01 - Group Theory/Exercises/Exercise G297 - Classification of Groups of Order p Squared|Exercise G297]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G198 - Classification of Groups of Order Eight|G198]] — Use the order-eight classification for the two nonabelian possibilities at that order.
+- [[01 - Group Theory/Exercises/Exercise G297 - Classification of Groups of Order p Squared|G297]] — The prime-square case settles orders four and nine.
 
 ## Notes
 

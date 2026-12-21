@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the Jacobian with the change in height and estimate the integral over the cusp by the resulting density.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** Let $\alpha=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in GL_2^+(\mathbb R)$, put $\Delta=ad-bc>0$, and write $F(z)=\alpha z=u+iv$. Subtraction of complex conjugates and differentiation give

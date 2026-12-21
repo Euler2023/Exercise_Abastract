@@ -55,6 +55,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test splitting in the relevant module categories separately and use the identity coordinate to obtain the underlying additive splitting.
+>
+> ### Proof
 > **Proof scope:** Independent counterexamples and proof of the corrected assertions
 >
 > Put $N_G=\sum_{g\in G}g$ and $n=|G|$.

@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor out each pairwise difference using alternation and determine the remaining constant by a leading coefficient.
+>
+> ### Proof
 > Interchanging $u_i,u_j$ interchanges two rows, so the determinant is alternating and vanishes when $u_i=u_j$. Hence every $u_i-u_j$ divides it. The determinant and $\delta$ both have degree $0+1+\cdots+(n-1)$, so their quotient is a constant.
 >
 > In the determinant expansion, the monomial $u_1^0u_2^1\cdots u_n^{n-1}$ occurs from the identity permutation with coefficient $1$. In Artin's convention $\delta=\prod_{i<j}(u_i-u_j)$, the coefficient of the same monomial is $(-1)^{n(n-1)/2}$. Therefore

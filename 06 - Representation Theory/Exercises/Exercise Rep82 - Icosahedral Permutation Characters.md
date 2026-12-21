@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count fixed objects on each rotation axis and compare the three permutation characters with the irreducible rows.
+>
+> ### Proof
 > Write the irreducible $A_5$ characters by their degrees as $1,3,3',4,5$. In class order $1,2,3,5,5'$, the fixed-point characters for vertices, faces, and edges are
 >
 > $$

@@ -29,6 +29,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the degree drop on adjoining $\zeta_3$ and match the resulting degrees with explicit factors.
+>
+> ### Proof
 > Put $K=\mathbb Q(\zeta_3)$. The answers are:
 >
 > | element | irreducible polynomial over $\mathbb Q$ | irreducible polynomial over $K$ |

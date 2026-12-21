@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the defining quadratic modulo the rational prime and test the quotient for zero divisors.
+>
+> ### Proof
 > Evaluation at $\sqrt{-3}$ gives
 >
 > $$

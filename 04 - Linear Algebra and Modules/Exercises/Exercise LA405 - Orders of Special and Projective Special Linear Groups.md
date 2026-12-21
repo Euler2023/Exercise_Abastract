@@ -45,6 +45,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Divide the general linear group order first by the determinant image and then by the scalar center.
+>
+> ### Proof
 > **Proof scope:** Independently derived corrected solution
 >
 > The determinant is a surjective homomorphism $GL_n(F)\to F^\times$: $\operatorname{diag}(a,1,\ldots,1)$ has determinant $a$ for every $a\in F^\times$. Its kernel is $SL_n(F)$. Because $|F^\times|=q-1$, Exercise 15 gives
@@ -66,8 +70,11 @@ created: 2026-09-26
 
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA404 - Counting General Linear Groups over Finite Fields|Exercise LA404]]
 - [[01 - Group Theory/Concepts/Quotient Groups|Quotient Groups]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA404 - Counting General Linear Groups over Finite Fields|LA404]] — Divide the general linear group order first by the determinant image and then by the scalar center.
 
 ## Notes
 

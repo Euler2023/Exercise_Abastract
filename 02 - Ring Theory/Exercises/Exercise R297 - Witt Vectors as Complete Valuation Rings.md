@@ -44,6 +44,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read the Witt coordinates through successive Teichmuller terms and identify the first nonzero term in the valuation filtration.
+>
+> ### Proof
 > **Proof scope:** Complete derivation from the Chapter VI Witt identities
 >
 > **(a) Valuation and completeness.** We use the Witt identities established in Chapter VI: the first-component map $W(k)\to k$ is a ring homomorphism; $V(x_0,x_1,\ldots)=(0,x_0,x_1,\ldots)$; $p=VF$; and a vector is a unit exactly when its first component is nonzero. Because $k$ is perfect, $F$ is an automorphism. It follows that
@@ -106,10 +110,13 @@ created: 2026-09-25
 ## Related Concepts
 
 - [[05 - Galois Theory/Concepts/Witt Vectors and Artin-Schreier-Witt Theory|Witt Vectors and Artin-Schreier-Witt Theory]]
-- [[05 - Galois Theory/Exercises/Exercise Gal130 - The Functor of Witt Vectors|Exercise Gal130]]
-- [[05 - Galois Theory/Exercises/Exercise Gal132 - Structure of the Ring of Witt Vectors over Fields of Characteristic p|Exercise Gal132]]
-- [[02 - Ring Theory/Exercises/Exercise R296 - Teichmuller Representatives in Complete DVRs|Exercise R296]]
 - [[08 - Arithmetic Geometry/Concepts/Local Fields|Local Fields]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal130 - The Functor of Witt Vectors|Gal130]] — Use the Witt polynomial construction to interpret the ring operations.
+- [[05 - Galois Theory/Exercises/Exercise Gal132 - Structure of the Ring of Witt Vectors over Fields of Characteristic p|Gal132]] — The first nonzero coordinate detects divisibility by powers of $p$ over a perfect field.
+- [[02 - Ring Theory/Exercises/Exercise R296 - Teichmuller Representatives in Complete DVRs|R296]] — Compare the multiplicative lifts with the Teichmüller representatives in a complete discrete valuation ring.
 
 ## Notes
 

@@ -51,6 +51,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Modify degree zero by the norm image and use coinduced summands to obtain vanishing on regular modules.
+>
+> ### Proof
 > **Proof scope:** Independent construction of the corrected special cohomology
 >
 > Let $N=T_G$ denote the norm and define $\widehat H^q$ as in the warning, for $q\ge0$.

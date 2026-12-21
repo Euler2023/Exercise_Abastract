@@ -42,6 +42,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the phases on opposite sides of the Hankel cut and estimate the small circular arc.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The function $\widetilde f_r$ is holomorphic at zero with value $1$, because $e^z-1=z+O(z^2)$. Its other possible poles occur at nonzero $2\pi i\mathbb Z$, outside the disk of radius one. The branch power is holomorphic in the slit plane.

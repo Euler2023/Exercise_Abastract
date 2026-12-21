@@ -40,6 +40,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Propagate the eigenvector coordinates around the cycle and impose consistency when the first coordinate returns.
+>
+> ### Proof
 > Suppose $Av=\lambda v$ with $v\ne0$. The first three rows imply
 >
 > $$

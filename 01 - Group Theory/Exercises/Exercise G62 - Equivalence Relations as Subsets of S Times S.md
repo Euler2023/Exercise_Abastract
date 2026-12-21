@@ -27,12 +27,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the three axioms using diagonal pairs, reversed pairs and pairs with a shared middle entry.
+>
+> ### Proof
 > The axioms become:
-> 
+>
 > - **Reflexive:** the diagonal $\Delta_S=\{(a,a):a\in S\}$ is contained in $R$.
 > - **Symmetric:** $(a,b)\in R$ implies $(b,a)\in R$; equivalently $R^{-1}=R$.
 > - **Transitive:** if $(a,b),(b,c)\in R$, then $(a,c)\in R$; equivalently $R\circ R\subseteq R$.
-> 
+>
 > These conditions are exactly the usual three axioms.
 
 ## Related Concepts

@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check compatibility of reduction with composition before applying it to a map and its inverse.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > All curves below are nonsingular projective curves over $\overline{\mathbb Q}$ with good reduction at the chosen prime. The imported Theorem 8.5.7 says that, when the target has positive genus, a morphism commutes with reduction on every geometric point and preserves degree. The geometric reduction map on points is surjective.

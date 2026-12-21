@@ -46,28 +46,32 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the averaging equations as a square system and use uniqueness with zero boundary values to prove existence.
+>
+> ### Proof
 > Let the five unknowns be $c,u,d,r,\ell$ at the center, top, bottom, right, and left. The equations are
-> 
+>
 > $$
 > 4c=u+d+r+\ell,
 > $$
-> 
+>
 > $$
 > 4u=c+3,\qquad 4d=c,
 > \qquad 4r=c+1,\qquad4\ell=c+1.
 > $$
-> 
+>
 > Substitution gives
-> 
+>
 > $$
 > c=\frac5{12},\quad u=\frac{41}{48},\quad d=\frac5{48},
 > \quad r=\ell=\frac{17}{48}.
 > $$
-> 
+>
 > For the maximum principle, suppose a harmonic function has an interior value strictly larger than every boundary value. At an interior maximum, the value is the average of its four neighbors. Since no neighbor can be larger, all four must equal the same maximum. Repeating along adjacent interior points propagates the maximum until the boundary is reached, contradicting the strict inequality. Applying the result to $-f$ gives the corresponding minimum principle.
-> 
+>
 > For uniqueness, the difference of two solutions is harmonic with zero boundary values. The maximum and minimum principles force that difference to be identically zero.
-> 
+>
 > Finally, the interior equations form a square linear system $LX=B$. The uniqueness result says that the homogeneous system $LX=0$ has only the zero solution. Hence $L$ is invertible, so $LX=B$ has a solution for every boundary vector $B$. This proves existence and uniqueness.
 
 ## Related Concepts

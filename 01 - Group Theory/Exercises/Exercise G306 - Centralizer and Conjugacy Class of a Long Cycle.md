@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Propagate the image of one letter around the full cycle and use the resulting centralizer size to count conjugates.
+>
+> ### Proof
 > If $\gamma\sigma=\sigma\gamma$ and $\gamma(1)=\sigma^k(1)$, then for every $j$,
 >
 > $$

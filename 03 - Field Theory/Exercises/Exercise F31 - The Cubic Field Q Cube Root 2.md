@@ -35,14 +35,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce higher powers by the irreducible cubic and use multiplication on the resulting three-dimensional space to obtain inverses.
+>
+> ### Proof
 > The polynomial $x^3-2$ is irreducible over $\mathbb Q$ by Eisenstein's criterion at $2$. Therefore the minimal polynomial of $\alpha$ has degree $3$, so no nonzero polynomial of degree at most $2$ can vanish at $\alpha$. This proves the independence of $1,\alpha,\alpha^2$.
-> 
+>
 > Let
-> 
+>
 > $$
 > K=\{a+b\alpha+c\alpha^2:a,b,c\in\mathbb Q\}.
 > $$
-> 
+>
 > It is closed under addition, negation, and multiplication, because every power $\alpha^j$ reduces using $\alpha^3=2$. For nonzero $u\in K$, multiplication $m_u:K\to K$ is an injective $\mathbb Q$-linear map: $uv=0$ in $\mathbb R$ implies $v=0$. Since $K$ has dimension $3$, $m_u$ is surjective, so some $v\in K$ satisfies $uv=1$. Hence every nonzero element has an inverse and $K$ is a field.
 
 ## Related Concepts

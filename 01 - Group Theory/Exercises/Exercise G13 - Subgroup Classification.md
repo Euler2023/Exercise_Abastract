@@ -50,24 +50,34 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
-> ### (a) $GL_n(\mathbb R)\le GL_n(\mathbb C)$: Yes
-> Every invertible real matrix is also an invertible complex matrix. The identity matrix is real, products of real matrices are real, and the inverse of an invertible real matrix again has real entries. Therefore
-> $$GL_n(\mathbb R)\le GL_n(\mathbb C).$$
+> ### Approach
+> Check membership in the proposed ambient group before testing closure under products and inverses.
 >
-> ### (b) $\{1,-1\}\le\mathbb R^{\times}$: Yes
+> ### Proof
+> #### (a) $GL_n(\mathbb R)\le GL_n(\mathbb C)$: Yes
+> Every invertible real matrix is also an invertible complex matrix. The identity matrix is real, products of real matrices are real, and the inverse of an invertible real matrix again has real entries. Therefore
+> $$
+> GL_n(\mathbb R)\le GL_n(\mathbb C).
+> $$
+>
+> #### (b) $\{1,-1\}\le\mathbb R^{\times}$: Yes
 > The identity $1$ belongs to $H$, and
-> $$1\cdot1=1,\quad1\cdot(-1)=-1,\quad(-1)^2=1.$$
+> $$
+> 1\cdot1=1,\quad1\cdot(-1)=-1,\quad(-1)^2=1.
+> $$
 > Moreover, $1^{-1}=1$ and $(-1)^{-1}=-1$. Hence $H$ is a subgroup.
 >
-> ### (c) Positive integers in $\mathbb Z^{+}$: No
+> #### (c) Positive integers in $\mathbb Z^{+}$: No
 > The operation is addition, whose identity is $0$. The set of positive integers does not contain $0$, and it does not contain the additive inverse $-n$ of a positive integer $n$. Thus it is not a subgroup.
 >
-> ### (d) Positive reals in $\mathbb R^{\times}$: Yes
+> #### (d) Positive reals in $\mathbb R^{\times}$: Yes
 > The identity $1$ is positive. A product of positive real numbers is positive, and if $a>0$, then $a^{-1}>0$. Therefore the positive reals form a subgroup of $\mathbb R^{\times}$.
 >
-> ### (e) The displayed matrices in $GL_2(\mathbb R)$: No
+> #### (e) The displayed matrices in $GL_2(\mathbb R)$: No
 > Every displayed matrix has determinant
-> $$a\cdot0-0\cdot0=0.$$
+> $$
+> a\cdot0-0\cdot0=0.
+> $$
 > Hence none of these matrices is invertible. In particular, $H$ is not even a subset of $GL_2(\mathbb R)$, so it cannot be a subgroup.
 >
 > Therefore $H$ is a subgroup precisely in cases **(a)**, **(b)**, and **(d)**. $\square$

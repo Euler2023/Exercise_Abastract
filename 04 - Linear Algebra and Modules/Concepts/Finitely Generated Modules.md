@@ -57,7 +57,9 @@ status: not-started
 |------|---------------------------|
 | Field $F$ | Finite-dimensional vector spaces |
 | $\mathbb{Z}$ | Finitely generated abelian groups |
-| $k[x]$ | Finite-dimensional $k$-vector spaces with linear operator |
+| $k[x]$ for a field $k$ | A free part and a torsion part. The torsion part is finite-dimensional over $k$, with $x$ acting by a linear operator. |
+
+A nonzero free summand contains a copy of $k[x]$, whose powers of $x$ are linearly independent over $k$. Each torsion summand $k[x]/(q)$ with $q\ne 0$ has dimension $\deg q$ by polynomial division. This explains the absence of a free part in the [[04 - Linear Algebra and Modules/Concepts/Cyclic Vectors and Companion Matrices#Rational Canonical Form|rational canonical form]] of a finite matrix.
 
 ## Examples
 
@@ -105,6 +107,7 @@ is an isomorphism when $M$ is finitely presented. Finite generation alone guaran
 
 ## Related Concepts
 
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Beyond Finite-Dimensional Vector Spaces|Matrices of Maps Between Presented Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Module Definition|Module Definition]]
 - [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Noetherian Modules|Noetherian Modules]]
@@ -121,5 +124,7 @@ WHERE contains(file.outlinks, this.file.link)
 ```
 
 ## Source and Proof Status
+
+The finite-dimensionality check for the torsion part over $k[x]$ is an independent consequence of the structure theorem. Artin's construction of the $k[x]$-module associated to an operator appears at [S1, §14.8, (14.8.5)–(14.8.7), printed p. 433, PDF p. 445].
 
 This note has a named source with printed-page and physical-PDF-page provenance, and the cited bounded slice was checked for the core definitions or results used here. The finite-presentation and Hom/direct-limit criteria were additionally checked against Lang, Chapter III, Exercises 24-26, printed p. 171 / PDF p. 186; their proofs are supplied independently in the linked exercise notes. Because the note also contains independent exposition beyond those slices, its overall status remains partially verified.

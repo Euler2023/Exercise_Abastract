@@ -37,6 +37,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Resolve the iterated cross product into a scalar multiple of the identity and an outer product.
+>
+> ### Proof
 > **(a)** The vector triple-product identity gives
 >
 > $$

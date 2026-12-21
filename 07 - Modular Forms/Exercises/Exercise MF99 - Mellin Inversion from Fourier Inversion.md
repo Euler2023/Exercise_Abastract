@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Convert multiplicative integration to additive integration by logarithmic coordinates and apply Fourier inversion on a vertical line.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** Under absolute convergence, $t=e^x$ transforms the forward integral into

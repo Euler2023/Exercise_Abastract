@@ -28,6 +28,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the trivial subgroup and use the sign map to handle a normal subgroup whose intersection with $A_5$ is trivial.
+>
+> ### Proof
 > Literally, no: the trivial subgroup is also proper and normal. The intended nontrivial answer is yes.
 >
 > Let $N\trianglelefteq S_5$ be nontrivial. Then $N\cap A_5\trianglelefteq A_5$. Since $A_5$ is simple, this intersection is either $1$ or $A_5$. If it is $A_5$, then $A_5\subseteq N$, so $N=A_5$ or $S_5$.

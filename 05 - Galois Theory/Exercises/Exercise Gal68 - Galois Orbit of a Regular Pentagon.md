@@ -27,6 +27,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the chord lengths as multiplication of exponents changes the step between consecutive vertices.
+>
+> ### Proof
 > The automorphisms $a=1,4$ preserve the ordinary pentagon (opposite orientations), while $a=2,3$ send its edges to the diagonals, producing the pentagram. Thus the orbit has two polygons: the pentagon and pentagram.
 >
 > The side length satisfies

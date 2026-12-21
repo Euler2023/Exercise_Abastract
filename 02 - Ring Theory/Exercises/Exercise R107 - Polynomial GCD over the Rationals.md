@@ -40,6 +40,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract the visible quadratic factor and apply Euclidean division to the two cofactors.
+>
+> ### Proof
 > Let
 >
 > $$

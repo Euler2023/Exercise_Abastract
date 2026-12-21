@@ -34,6 +34,10 @@ created: 2026-10-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Fix one nonzero element of the ideal and lift a generator of its image modulo that element.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $R$ be a Dedekind domain and $I\subseteq R$ an integral ideal. If $I=(0)$, choose $a=b=0$, so $I=(a,b)$. Assume now that $I\ne(0)$.
@@ -61,6 +65,10 @@ created: 2026-10-17
 - [[02 - Ring Theory/Concepts/Quotient Rings|Quotient Rings]]
 - [[02 - Ring Theory/Concepts/Isomorphism Theorems for Rings|Isomorphism Theorems for Rings]]
 - [[04 - Linear Algebra and Modules/Concepts/Finitely Generated Modules|Finitely Generated Modules]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R340 - Quotients of Dedekind Domains Are Principal Ideal Rings|R340]] — Lift one generator of the quotient ideal using the principal ideal ring property of the quotient.
 
 ## Notes
 

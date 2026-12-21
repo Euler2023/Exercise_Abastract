@@ -43,38 +43,42 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate the lower-left block and use commutation to combine the resulting diagonal determinants.
+>
+> ### Proof
 > Left block elimination gives
-> 
+>
 > $$
 > \begin{bmatrix}I&0\\-CA^{-1}&I\end{bmatrix}
 > \begin{bmatrix}A&B\\C&D\end{bmatrix}
 > =\begin{bmatrix}A&B\\0&D-CA^{-1}B\end{bmatrix}.
 > $$
-> 
+>
 > The eliminating matrix has determinant $1$, so
-> 
+>
 > $$
 > \det M=\det A\det(D-CA^{-1}B).
 > $$
-> 
+>
 > Because $AC=CA$, also $ACA^{-1}=C$, and hence
-> 
+>
 > $$
 > A(D-CA^{-1}B)=AD-CB.
 > $$
-> 
+>
 > Taking determinants proves the formula.
-> 
+>
 > For failure without commutation, take
-> 
+>
 > $$
 > A=\begin{bmatrix}1&0\\0&2\end{bmatrix},\quad B=I_2,\quad
 > C=\begin{bmatrix}0&1\\0&0\end{bmatrix},\quad
 > D=\begin{bmatrix}0&0\\1&0\end{bmatrix}.
 > $$
-> 
+>
 > Here $AC\ne CA$. Direct calculation gives $\det M=1$, whereas
-> 
+>
 > $$
 > \det(AD-CB)=2.
 > $$

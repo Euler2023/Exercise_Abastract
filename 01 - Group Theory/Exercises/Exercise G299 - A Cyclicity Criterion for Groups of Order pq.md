@@ -29,6 +29,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Force uniqueness of both Sylow subgroups from the restrictions on the primes and combine their cyclic factors.
+>
+> ### Proof
 > **(a)** The number $n_q$ of Sylow $q$-subgroups divides $p$ and is congruent to $1$ modulo $q$. Since $p<q$, this forces $n_q=1$. Likewise $n_p$ divides $q$ and is congruent to $1$ modulo $p$. Its only possibilities are $1$ and $q$, and the hypothesis excludes $n_p=q$. Thus both Sylow subgroups $P,Q$ are normal. Their intersection is trivial, and normal subgroups of coprime orders commute elementwise, so
 >
 > $$

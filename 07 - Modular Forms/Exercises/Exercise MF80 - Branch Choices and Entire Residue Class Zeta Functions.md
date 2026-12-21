@@ -51,6 +51,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Fix the phase of each negative summand and pair the residue classes to cancel their possible singular parts.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** Positive $r$ has argument $0$ and $-r$ has argument $\pi$. Therefore $\log(-r)=\log r+i\pi=\log r+\log(-1)$; exponentiating after multiplication by $s$ gives the stated equality. This calculation uses these particular arguments, not a general multiplicative power law.

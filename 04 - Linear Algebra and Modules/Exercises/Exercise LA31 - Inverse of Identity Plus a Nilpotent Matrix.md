@@ -27,18 +27,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply by the alternating sum of powers and use nilpotence to remove the last term.
+>
+> ### Proof
 > If $A^k=0$, set
-> 
+>
 > $$
 > S=I-A+A^2-\cdots+(-1)^{k-1}A^{k-1}.
 > $$
-> 
+>
 > The finite geometric-series calculation gives
-> 
+>
 > $$
 > (I+A)S=S(I+A)=I+(-1)^{k-1}A^k=I.
 > $$
-> 
+>
 > Therefore $(I+A)^{-1}=S$.
 
 ## Related Concepts

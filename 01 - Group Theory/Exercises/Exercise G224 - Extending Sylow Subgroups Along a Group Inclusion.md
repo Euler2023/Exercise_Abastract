@@ -28,6 +28,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend the smaller Sylow subgroup in the ambient group and use maximality after intersecting back with the smaller group.
+>
+> ### Proof
 > By Sylow I–II, the $p$-subgroup $H_1$ is contained in some Sylow $p$-subgroup $H_2$ of $G_2$. Then $H_2\cap G_1$ is a $p$-subgroup of $G_1$ containing $H_1$. Maximality of the Sylow subgroup $H_1$ forces equality. $\square$
 
 ## Related Concepts

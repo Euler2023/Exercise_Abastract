@@ -37,11 +37,15 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the root condition to a primitive element of a finite normal extension to obtain all its conjugates.
+>
+> ### Proof
 >
 > Let $E/k$ be an algebraic extension such that every non-constant polynomial $f(X) \in k[X]$ has at least one root in $E$.
 > We must show that $E$ is algebraically closed; that is, every non-constant polynomial $P(X) \in E[X]$ has a root in $E$.
 >
-> ### 1. Every Finite Separable Extension of $k$ Embeds in $E$
+> #### 1. Every Finite Separable Extension of $k$ Embeds in $E$
 >
 > Let $L/k$ be any finite separable field extension.
 > By the **Primitive Element Theorem**, there exists an element $\theta \in L$ such that
@@ -70,7 +74,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. Closure under $p$-th Roots (Characteristic $p > 0$)
+> #### 2. Closure under $p$-th Roots (Characteristic $p > 0$)
 >
 > Assume $\operatorname{char}(k) = p > 0$.
 > Let $\gamma \in E$. We show that there exists $\delta \in E$ such that $\delta^p = \gamma$.
@@ -102,7 +106,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. Arbitrary Polynomials over $E$ Split
+> #### 3. Arbitrary Polynomials over $E$ Split
 >
 > Let $P(X) \in E[X]$ be a non-constant polynomial, and let $\alpha \in k^a$ be a root of $P(X)$ in an algebraic closure.
 > The coefficients of $P(X)$ generate a finite extension $k_0 \subset E$ of $k$.

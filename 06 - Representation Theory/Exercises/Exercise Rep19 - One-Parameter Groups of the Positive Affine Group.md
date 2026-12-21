@@ -38,12 +38,16 @@ created: 2026-08-24
 > Differentiate a path in $G$ at the identity.
 
 > [!hint]- Hint 2
-> For $a\ne0$, solve the upper-right entry using a geometric series or the differential equation $v'=av+b$.
+> For $a\ne0$, use $A^2=aA$ or solve for the upper-right entry using the differential equation $v'=av+b$.
 
 ## Solution
 
 > [!success]- Solution
-> **(a)** The tangent space at the identity consists of
+> ### Approach
+> Sum the exponential separately for nonzero and zero dilation rates, then eliminate time to identify the image of each affine flow.
+>
+> ### Proof
+> **(a)** The bottom row of $e^{tA}$ must be $(0,1)$ for all $t$. Differentiating at zero gives a zero bottom row in $A$, so the only candidates are
 >
 > $$
 > A=
@@ -51,9 +55,9 @@ created: 2026-08-24
 > \qquad a,b\in\mathbb R.
 > $$
 >
-> Every such matrix exponentiates into $G$, and no other generator can do so.
+> The formula in (b) will also show sufficiency, since the top left entry is positive for all $t$ and the bottom row stays fixed.
 >
-> **(b)** Direct exponentiation gives
+> **(b)** Multiplication gives $A^2=aA$. For $a\ne0$, induction yields $A^k=a^{k-1}A$ for $k\ge1$, so summing the series gives $I+(e^{at}-1)A/a$. For $a=0$ it stops at $I+tA$. In coordinates,
 >
 > $$
 > e^{tA}=
@@ -88,6 +92,12 @@ created: 2026-08-24
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep20 - Conjugacy and Flows in a Positive Borel Group|Rep20]] — Projective coordinates identify the positive triangular subgroup of $SL_2(\mathbb R)$ with this affine group.
+- [[06 - Representation Theory/Exercises/Exercise Rep38 - A Path-Connected Nonabelian Two-Dimensional Matrix Group|Rep38]] — The same matrices give a connected nonabelian group of dimension two.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA672 - The Exponential of a Two by Two Triangular Matrix|LA672]] — The triangular exponential formula specializes to this case with lower diagonal entry zero.
 
 ## Notes
 

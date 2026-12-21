@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the sign image of the unit group from the fundamental unit and compare the narrow and ordinary class numbers.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Source issue.** The original problem calls $\epsilon$ totally positive but distinguishes the cases of norm $\pm1$. A totally positive unit necessarily has norm $+1$. The corrected version takes a fundamental unit $\eta$, which may be chosen with $\eta>1$ at the first real embedding, without imposing positivity at the second real embedding.

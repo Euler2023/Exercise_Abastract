@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Clear the finite set of denominators and express the requested valuation bounds as simultaneous ideal congruences.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > For distinct nonzero primes $\mathfrak p_i$ of a Dedekind domain $A$ with fraction field $K$, the valuation inequality $v_i(x-a_i)\ge N_i$ is a congruence modulo $\mathfrak p_i^{N_i}$ when $x,a_i\in A$. The prime powers are pairwise comaximal, and CRT produces an integral $x$ satisfying all the inequalities.

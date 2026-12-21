@@ -36,6 +36,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Cancel a common generator of the numerator and denominator ideal before examining whether the center must be maximal.
+>
+> ### Proof
 > Let $v:K^\times\to\mathbb Z$ be the normalized valuation of $\mathcal O$, and put $P=A\cap\mathfrak m_{\mathcal O}$. First we prove the precise localization statement $\mathcal O=A_P$. Inclusion $A_P\subseteq\mathcal O$ holds because every $s\in A\setminus P$ is a unit of $\mathcal O$. Conversely, take $x=a/b\in\mathcal O$ with $a,b\in A$ and $b\ne0$. Let $(a,b)=dA$ and write $a=da'$, $b=db'$. Since $d$ is an $A$-linear combination of $a,b$, one has $(a',b')=A$. If $b'\in P$, then $a'=xb'\in\mathfrak m_{\mathcal O}$ as well. An $A$-linear combination of $a'$ and $b'$ could not then equal $1$, a contradiction. Hence $b'\notin P$, and $x=a'/b'\in A_P$. This proves $\mathcal O=A_P$.
 >
 > A uniformizer can indeed be chosen in $A$. Let $\pi\in\mathcal O$ have $v(\pi)=1$ and write $\pi=a/b$ with nonzero $a,b\in A$. Let $d$ generate $(a,b)$. Because $d$ divides both $a$ and $b$ in $A\subseteq\mathcal O$, while $d$ is an $A$-linear combination of them, the ultrametric inequality gives $v(d)=\min(v(a),v(b))=v(b)$. Consequently $p=a/d\in A$ has $v(p)=v(a)-v(d)=1$, and $\mathfrak m_{\mathcal O}=p\mathcal O$.
@@ -59,7 +63,10 @@ created: 2026-09-25
 - [[02 - Ring Theory/Concepts/Local Rings|Local Rings]]
 - [[02 - Ring Theory/Concepts/Prime and Maximal Ideals|Prime and Maximal Ideals]]
 - [[08 - Arithmetic Geometry/Concepts/Valuations and Places|Valuations and Places]]
-- [[02 - Ring Theory/Exercises/Exercise R293 - Valuation Rings over Principal Ideal Domains|Exercise R293]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R293 - Valuation Rings over Principal Ideal Domains|R293]] — Compare the principal ideal domain case with the weaker assumption on finitely generated ideals.
 
 ## Notes
 

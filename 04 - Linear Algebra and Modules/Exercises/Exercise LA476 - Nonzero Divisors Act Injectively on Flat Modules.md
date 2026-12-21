@@ -32,6 +32,10 @@ Here $R$ is commutative, and the hypothesis on $a$ says that multiplication by $
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Tensor the injective multiplication map with the flat module and identify the resulting map with scalar multiplication.
+>
+> ### Proof
 > **Proof scope:** Independent proof by tensoring a multiplication map
 >
 > Since $a$ is not a zero-divisor, the sequence

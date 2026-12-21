@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check that the defining membership conditions for a sum and an intersection survive the operator.
+>
+> ### Proof
 > If $w_i\in W_i$, then $T(w_1+w_2)=Tw_1+Tw_2\in W_1+W_2$. If $w\in W_1\cap W_2$, invariance gives $Tw\in W_1$ and $Tw\in W_2$, so $Tw\in W_1\cap W_2$.
 
 ## Related Concepts

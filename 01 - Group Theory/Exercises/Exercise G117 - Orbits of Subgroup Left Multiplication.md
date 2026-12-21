@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Vary the left multiplier in $H$ while keeping the representative on the right to identify the side of each coset.
+>
+> ### Proof
 > The orbit of $x\in G$ is
 >
 > $$

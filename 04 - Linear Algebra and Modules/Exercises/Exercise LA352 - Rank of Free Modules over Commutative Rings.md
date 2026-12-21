@@ -32,6 +32,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the module modulo a maximal ideal and compare the resulting vector-space basis cardinalities.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > The generalized statement is: **any two bases of a free module over a nonzero commutative ring with identity have the same cardinality.** This common cardinality is the rank of the free module.

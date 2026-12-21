@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose radical generators realizing the value classes in a subgroup and compare indices with field degrees.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Retain the henselian base hypothesis of §7, and let the residue characteristic be $p$. Total tameness means equal residue fields and prime-to-$p$ ramification, with no defect. The radical construction in (7.7), printed pp. 155–156 / PDF pp. 174–175, gives for every $\delta\in\Delta/\Gamma$ an element $a_\delta\in L^*$ in that value coset such that $a_\delta^{m_\delta}\in K$ for some $m_\delta$ prime to $p$. Choose $a_0=1$.

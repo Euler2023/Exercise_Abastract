@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the prime ideal exponents by rational prime and count the weighted sums prescribed by the norm.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 >

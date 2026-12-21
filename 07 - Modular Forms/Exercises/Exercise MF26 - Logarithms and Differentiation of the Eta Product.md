@@ -34,6 +34,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Establish local uniform convergence of logarithmic tails and differentiate the resulting sum on the nonvanishing region.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > **(a)** On a compact subset $K\subset\mathcal H$, choose $\delta>0$ with $\operatorname{Im}\tau\ge\delta$ and put $\rho=e^{-2\pi\delta}<1$. The branch in the statement is holomorphic because $|q^n|<1$. Its absolute values satisfy

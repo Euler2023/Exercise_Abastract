@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Move one copy of the symmetric operator across the inner product and use positive definiteness.
+>
+> ### Proof
 > **Proof scope:** Independent application of Artin's Proposition 8.6.9(a), the symmetric-operator characterization on a Euclidean space. It gives $(Tx,y)=(x,Ty)$ for all $x,y$. Taking $x=v$ and $y=Tv$,
 >
 > $$

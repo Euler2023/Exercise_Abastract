@@ -54,13 +54,17 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test when a radical can already lie in a cyclotomic extension by examining its conjugates.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $K$ be a field of characteristic 0, $\Gamma \le K^*$ a finitely generated subgroup, and $N$ an odd positive integer.
 >
 > ---
 >
-> ### Part (a): The Isomorphism $\Gamma/\Gamma^N \cong \Gamma K^{*N}/K^{*N}$
+> #### Part (a): The Isomorphism $\Gamma/\Gamma^N \cong \Gamma K^{*N}/K^{*N}$
 > By the second isomorphism theorem for groups,
 > $$
 > \Gamma / (\Gamma \cap K^{*N}) \approx \Gamma K^{*N} / K^{*N}.
@@ -87,7 +91,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (b): Preservation of Powers in $K_N = K(\boldsymbol{\mu}_N)$
+> #### Part (b): Preservation of Powers in $K_N = K(\boldsymbol{\mu}_N)$
 > Clearly $\Gamma^N \subseteq \Gamma \cap K_N^{*N}$.
 > Suppose for contradiction that $\Gamma \cap K_N^{*N} \ne \Gamma^N$.
 > Then there exists an element $x \in \Gamma$ such that $x \in K_N^{*N}$ but $x \notin \Gamma^N$.
@@ -150,7 +154,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (c): Kummer Isomorphism
+> #### Part (c): Kummer Isomorphism
 > Over the field $K_N = K(\boldsymbol{\mu}_N)$, all $N$-th roots of unity are present.
 > Let $E = K_N(\Gamma^{1/N}) = K(\Gamma^{1/N}, \boldsymbol{\mu}_N)$.
 > By standard Kummer theory for exponent $N$, the extension $E/K_N$ is an abelian extension with Galois group
@@ -172,7 +176,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (d): Commutator Subgroup of $G_\Gamma(N)$
+> #### Part (d): Commutator Subgroup of $G_\Gamma(N)$
 > Let $G_\Gamma(N) = \operatorname{Gal}(E/K)$.
 > In the tower of fields $K \subseteq K_N \subseteq E$:
 > - $K_N/K$ is Galois and abelian with Galois group $\operatorname{Gal}(K_N/K) \cong (\mathbf{Z}/N\mathbf{Z})^*$.

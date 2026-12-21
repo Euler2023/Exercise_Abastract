@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the order of the rotation given by the two reflections and use it to reduce all words.
+>
+> ### Proof
 > Choose the orientation so that $x=r_1r_2$ is rotation through $2\pi/n$. Hence $x$ has order exactly $n$. Put $y=r_1$. Since a reflection is an involution, $y^2=1$, and
 >
 > $$

@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend the independent eigenvectors to a basis and factor the resulting block triangular determinant.
+>
+> ### Proof
 > Extend the two eigenvectors to a basis. In this basis the first two columns of $T$ are $\lambda e_1$ and $\lambda e_2$, so the matrix has block form
 >
 > $$

@@ -37,6 +37,10 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Discard components whose radicals meet the denominators and carry witnesses of irredundancy through the localization.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Put $B=S^{-1}A$ and $\mathfrak p_j=\sqrt{\mathfrak q_j}$. Reducedness means both that these primes are pairwise distinct and that no component can be omitted.
@@ -73,8 +77,11 @@ created: 2026-09-22
 
 - [[02 - Ring Theory/Concepts/Primary Ideals and Primary Decomposition|Primary Ideals and Primary Decomposition]]
 - [[02 - Ring Theory/Concepts/Localization and Laurent Polynomials|Localization and Laurent Polynomials]]
-- [[02 - Ring Theory/Exercises/Exercise R284 - Localization Preserves Primary Ideals Away from Their Radical|Exercise R284]]
-- [[02 - Ring Theory/Exercises/Exercise R285 - Prime and Primary Ideal Correspondence under Localization|Exercise R285]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R284 - Localization Preserves Primary Ideals Away from Their Radical|R284]] — Determine which primary components survive localization.
+- [[02 - Ring Theory/Exercises/Exercise R285 - Prime and Primary Ideal Correspondence under Localization|R285]] — Recover surviving components by contraction to test redundancy.
 
 ## Notes
 

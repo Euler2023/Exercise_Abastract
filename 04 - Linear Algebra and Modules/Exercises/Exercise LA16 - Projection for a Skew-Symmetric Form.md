@@ -30,6 +30,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Solve the Gram system for the projected coordinates using nondegeneracy of the restricted form.
+>
+> ### Proof
 > Let $\omega$ denote the form, choose a basis $w_1,\ldots,w_r$ of $W$, and put
 >
 > $$

@@ -28,6 +28,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Interpret the column matrix as a linear map and test whether it takes a basis to a basis.
+>
+> ### Proof
 > Let $M=(v_1\ \cdots\ v_n)$. The linear map $T:F^n\to F^n$ defined by $T(c)=Mc$ sends $e_i$ to $v_i$. The vectors $v_i$ form a basis exactly when every vector has a unique expression $\sum_i c_iv_i$, which is exactly the assertion that $T$ is bijective. A square matrix represents a bijective map exactly when it is invertible.
 
 ## Related Concepts

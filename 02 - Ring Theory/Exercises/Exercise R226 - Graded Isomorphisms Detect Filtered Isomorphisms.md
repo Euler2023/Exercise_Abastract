@@ -60,6 +60,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Detect a kernel by its first nonzero graded term and lift target elements one filtration degree at a time.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Put $A_{-1}=B_{-1}=0$.

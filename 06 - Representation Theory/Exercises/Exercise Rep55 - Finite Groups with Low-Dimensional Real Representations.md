@@ -32,6 +32,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the classification to finite orthogonal images by choosing an invariant Euclidean structure.
+>
+> ### Proof
 > **(a)** By Exercise Rep54, the finite image is conjugate into $O_2$. Determinant $1$ places it in $SO_2$, which is the circle group. Every finite subgroup of the circle group consists of the $n$th roots of unity for some $n$ and is cyclic. Faithfulness identifies $G$ with that image.
 >
 > **(b)** A finite subgroup of $O_2$ is either cyclic (rotations) or dihedral (rotations together with reflections), and both types have faithful planar actions. Hence the answer is $C_n$ and $D_n$.

@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reverse the row and column order simultaneously to interchange the two triangular regions.
+>
+> ### Proof
 > Let $J e_i=e_{n+1-i}$. Then $J^{-1}=J$, and reversing both row and column indices sends entries above the diagonal to entries below it. Thus $JAJ^{-1}$ is lower triangular exactly when $A$ is upper triangular. Therefore $JBJ^{-1}=L$. $\square$
 
 ## Related Concepts

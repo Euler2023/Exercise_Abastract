@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Realize the cosine as half the sum of two elements of a cyclotomic field.
+>
+> ### Proof
 > The number $\zeta=e^{2\pi i/n}$ satisfies $\zeta^{|n|}=1$, so it is algebraic over $\mathbb{Q}$. Its inverse is also algebraic, and algebraic numbers form a field. Since
 >
 > $$

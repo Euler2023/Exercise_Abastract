@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Restrict the general linear decomposition by computing the determinants of its orthogonal, diagonal and unipotent factors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Here $U$ consists of real upper triangular matrices with all diagonal entries $1$, $A$ consists of positive diagonal matrices of determinant $1$, and $K=SO(n)$. By [[04 - Linear Algebra and Modules/Exercises/Exercise LA466 - Iwasawa Decomposition of General Linear Groups|Exercise LA466]], every $g\in SL_n(\mathbb R)$ has a unique factorization $g=uak$ with $u\in U$, $a$ positive diagonal, and $k$ orthogonal, initially without imposing determinant $1$ on the last two factors.
@@ -44,6 +48,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA466 - Iwasawa Decomposition of General Linear Groups|LA466]] — Start with the general linear factorization and use determinant one to restrict the diagonal and orthogonal factors.
 
 ## Notes
 

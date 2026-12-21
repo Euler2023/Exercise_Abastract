@@ -34,6 +34,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift the simple nonzero roots of the reduced polynomial and use reduction to distinguish the lifts.
+>
+> ### Proof
 > If $p=2$, the polynomial is $X-1$ and the assertions are immediate. Suppose $p>2$. Fermat's theorem gives $a^{p-1}=1$ for every $a\in\mathbb F_p^\times$. The derivative of $f(X)=X^{p-1}-1$ is
 >
 > $$

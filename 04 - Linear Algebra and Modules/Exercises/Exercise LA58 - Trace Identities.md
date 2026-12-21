@@ -41,21 +41,25 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Exchange the two summation indices in the trace of a product.
+>
+> ### Proof
 > Linearity follows entrywise:
-> 
+>
 > $$
 > \operatorname{tr}(A+B)=\sum_i(a_{ii}+b_{ii})=\operatorname{tr}A+\operatorname{tr}B.
 > $$
-> 
+>
 > For products,
-> 
+>
 > $$
 > \operatorname{tr}(AB)=\sum_{i,j}a_{ij}b_{ji}
 > =\sum_{j,i}b_{ji}a_{ij}=\operatorname{tr}(BA).
 > $$
-> 
+>
 > Applying this cyclic identity once gives
-> 
+>
 > $$
 > \operatorname{tr}(BAB^{-1})=\operatorname{tr}(AB^{-1}B)=\operatorname{tr}A.
 > $$

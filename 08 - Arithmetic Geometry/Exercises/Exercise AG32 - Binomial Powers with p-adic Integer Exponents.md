@@ -34,6 +34,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Approximate the exponent by nonnegative integers and bound the binomial tails independently of that exponent.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > For fixed $n$, $\binom Zn=Z(Z-1)\cdots(Z-n+1)/n!$ is a polynomial over $\mathbb Q_p$ and hence continuous. Nonnegative integers are dense in $\mathbb Z_p$, and their binomial coefficients are ordinary integers. Since $\mathbb Z_p$ is closed, $\binom zn\in\mathbb Z_p$. If $v_{\mathfrak p}(x)>0$, the series terms have valuation at least $n v_{\mathfrak p}(x)$; hence the series converges in complete $K$, uniformly for $z\in\mathbb Z_p$. Its sum is continuous in $z$ because the finite partial sums are continuous and the tails have a uniform bound.

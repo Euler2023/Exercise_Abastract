@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read off the cycle type from the irreducible factor degrees and convert the order of Frobenius into residue degrees.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The hypotheses say $[F:\mathbb Q]=6$ and $\operatorname{Gal}(F/\mathbb Q)\cong S_3$. For $p\nmid3d$ the polynomial has three distinct roots in its splitting field over $\mathbb F_p$ and $p$ is unramified. If $p\equiv2\pmod3$, cubing is bijective on $\mathbb F_p^*$, so there is exactly one root and the other two form an irreducible quadratic factor. Frobenius is a transposition, of order two. If $p\equiv1\pmod3$, the cube roots of unity lie in $\mathbb F_p$. When $d$ is a cube all three roots lie there, giving identity Frobenius; otherwise a cubic with no root is irreducible, giving a three-cycle.

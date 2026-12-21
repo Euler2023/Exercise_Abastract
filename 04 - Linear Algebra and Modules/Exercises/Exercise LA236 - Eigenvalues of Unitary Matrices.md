@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the norm of an eigenvector with its image and realize each admissible eigenvalue by a scalar unitary matrix.
+>
+> ### Proof
 > If $PX=\lambda X$ with $X\ne0$ and $P$ unitary, then
 >
 > $$

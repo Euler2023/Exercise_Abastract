@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reindex the coset trace to verify invariance and check the cusp expansion term by term.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Set $F=E_k^{\overline v}\in M_k(\Gamma(N))$, as established in Corollary 4.2.2 [printed p.112/PDF p.126]. The quotient has finite size. If $\gamma_j'=\eta_j\gamma_j$ with $\eta_j\in\Gamma(N)$, then $F[\gamma_j']_k=(F[\eta_j]_k)[\gamma_j]_k=F[\gamma_j]_k$. Reordering the finite sum changes nothing, so the definition is independent of representatives.

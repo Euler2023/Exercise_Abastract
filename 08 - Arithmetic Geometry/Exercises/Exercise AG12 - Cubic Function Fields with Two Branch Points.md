@@ -41,6 +41,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify transitive pairs of gluing permutations up to simultaneous relabeling of the three sheets.
+>
+> ### Proof
 > Throughout, the ordered gluing pair is
 > $$
 > (\sigma_1,\sigma_{-1}),

@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare conjugation by two representatives of the other coset using an inner automorphism of the subgroup.
+>
+> ### Proof
 > Since $H\triangleleft G$, conjugation by $a$ maps $H$ to itself, and
 >
 > $$

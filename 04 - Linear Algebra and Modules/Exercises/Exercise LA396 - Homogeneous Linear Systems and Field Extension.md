@@ -39,6 +39,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Row-reduce over the base field and use the same pivots and free variables after extending scalars.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $A$ be the $r\times n$ matrix whose rows are $A_1,\ldots,A_r$. The solutions of the homogeneous system are precisely $\ker(A:k^n\to k^r)$.

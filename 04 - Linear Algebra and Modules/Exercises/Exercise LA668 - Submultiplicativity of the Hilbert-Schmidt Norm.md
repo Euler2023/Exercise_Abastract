@@ -36,6 +36,10 @@ created: 2026-11-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply Cauchy-Schwarz to each row-column product and sum the resulting squared bounds over the two indices.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Hall's Definition 2.2 is

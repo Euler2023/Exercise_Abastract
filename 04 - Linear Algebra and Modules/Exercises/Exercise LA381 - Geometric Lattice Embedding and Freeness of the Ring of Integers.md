@@ -43,11 +43,15 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the archimedean embeddings to realize the integers as a discrete subgroup and recover their rank from the real span.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $L/\mathbb Q$ be a number field of degree $n=[L:\mathbb Q]$, and let $\mathfrak o_L$ be its ring of algebraic integers. There are exactly $n$ distinct embeddings of $L$ into $\mathbb C$, denoted $\sigma_1,\ldots,\sigma_n$.
-> 
-> ### Step 1: The geometric embedding
+>
+> #### Step 1: The geometric embedding
 > Consider the map:
 > $$
 > \iota: L \longrightarrow \mathbb C^n \cong \mathbb R^{2n},\qquad \iota(\alpha) = (\sigma_1(\alpha),\ldots,\sigma_n(\alpha)).
@@ -56,54 +60,54 @@ created: 2026-09-15
 > $$
 > |z_i| \le M\qquad\text{for all }i=1,\ldots,n.
 > $$
-> 
-> ### Step 2: Finiteness of $\mathfrak o_L$ in bounded regions
+>
+> #### Step 2: Finiteness of $\mathfrak o_L$ in bounded regions
 > Let $B\subset\mathbb C^n$ be a bounded region with bound $M$. Suppose $\alpha\in\mathfrak o_L$ satisfies $\iota(\alpha)\in B$. Then:
 > $$
 > |\sigma_i(\alpha)| \le M\qquad\text{for each }i=1,\ldots,n.
 > $$
-> 
+>
 > Consider the characteristic polynomial of $\alpha$ relative to $L/\mathbb Q$:
 > $$
 > P_\alpha(X) = \prod_{i=1}^n (X - \sigma_i(\alpha)) = X^n + a_{n-1} X^{n-1} + \cdots + a_1 X + a_0.
 > $$
-> 
+>
 > By elementary symmetric polynomials, each coefficient $a_{n-k}$ is given by:
 > $$
 > a_{n-k} = (-1)^k s_k(\sigma_1(\alpha),\ldots,\sigma_n(\alpha)) = (-1)^k \sum_{1\le i_1 < \cdots < i_k \le n} \sigma_{i_1}(\alpha)\cdots\sigma_{i_k}(\alpha).
 > $$
-> 
+>
 > Applying the triangle inequality and the bound $|\sigma_i(\alpha)|\le M$:
 > $$
 > |a_{n-k}| \le \sum_{1\le i_1 < \cdots < i_k \le n} |\sigma_{i_1}(\alpha)|\cdots|\sigma_{i_k}(\alpha)| \le \binom{n}{k} M^k.
 > $$
-> 
+>
 > Because $\alpha\in\mathfrak o_L$, $\alpha$ is integral over $\mathbb Z$. Since $\mathbb Z$ is integrally closed in $\mathbb Q$, the minimal polynomial of $\alpha$ over $\mathbb Q$ has integer coefficients. Because $P_\alpha(X)$ is a power of the minimal polynomial, all coefficients of $P_\alpha(X)$ are integers:
 > $$
 > a_{n-k} \in \mathbb Z\qquad\text{for each }k=1,\ldots,n.
 > $$
-> 
+>
 > The set of integers satisfying $|a_{n-k}| \le \binom{n}{k} M^k$ is a bounded subset of $\mathbb Z$, hence is **finite**.
-> 
+>
 > Therefore, there are only finitely many monic polynomials $P(X)\in\mathbb Z[X]$ of degree $n$ that can arise as the characteristic polynomial of an element $\alpha\in\mathfrak o_L$ with $\iota(\alpha)\in B$.
-> 
+>
 > Each such polynomial has at most $n$ complex roots. Since any $\alpha\in\mathfrak o_L$ is a root of its characteristic polynomial $P_\alpha(X)$, the number of elements $\alpha\in\mathfrak o_L$ satisfying $\iota(\alpha)\in B$ is **finite**.
-> 
-> ### Step 3: Freeness and rank of $\mathfrak o_L$ as a $\mathbb Z$-module
+>
+> #### Step 3: Freeness and rank of $\mathfrak o_L$ as a $\mathbb Z$-module
 > Since every bounded region in $\mathbb R^{2n}$ contains only finitely many points of $\iota(\mathfrak o_L)$, the image $\iota(\mathfrak o_L)$ contains no accumulation points. Thus $\iota(\mathfrak o_L)$ is a **discrete subgroup** of the Euclidean space $\mathbb R^{2n}$.
-> 
+>
 > By Exercise 5 of Chapter III (every discrete additive subgroup of a finite-dimensional real Euclidean space is a lattice, i.e., a free abelian group of finite rank), $\iota(\mathfrak o_L)$ is a free $\mathbb Z$-module of finite rank $r$.
-> 
+>
 > Since $\iota$ is an injective group homomorphism ($\sigma_1(\alpha)=0 \implies \alpha=0$), $\mathfrak o_L \cong \iota(\mathfrak o_L)$ is a **free $\mathbb Z$-module** of rank $r$.
-> 
-> ### Step 4: Showing the rank is exactly $n$
+>
+> #### Step 4: Showing the rank is exactly $n$
 > 1. **Upper bound ($r\le n$):**
 >    Any elements $\beta_1,\ldots,\beta_m\in\mathfrak o_L$ that are linearly independent over $\mathbb Z$ are also linearly independent over $\mathbb Q$: if $\sum_{j=1}^m \frac{p_j}{q_j} \beta_j = 0$ with $p_j, q_j\in\mathbb Z$, multiplying by $Q = \prod q_j$ gives a non-trivial $\mathbb Z$-linear relation $\sum_{j=1}^m (Q p_j/q_j)\beta_j = 0$, a contradiction.
 >    Since $\dim_{\mathbb Q} L = n$, $L$ cannot contain more than $n$ elements linearly independent over $\mathbb Q$. Thus:
 >    $$
 >    r = \operatorname{rank}_{\mathbb Z}(\mathfrak o_L) \le n.
 >    $$
-> 
+>
 > 2. **Lower bound ($r\ge n$):**
 >    Let $\{v_1,\ldots,v_n\}$ be an arbitrary basis of $L$ over $\mathbb Q$. For each $v_i$, there exists an integer $d_i\in\mathbb Z\setminus\{0\}$ such that $d_i v_i\in\mathfrak o_L$.
 >    Setting $d = \prod_{i=1}^n d_i \in \mathbb Z\setminus\{0\}$, the elements:
@@ -115,12 +119,12 @@ created: 2026-09-15
 >    $$
 >    r = \operatorname{rank}_{\mathbb Z}(\mathfrak o_L) \ge n.
 >    $$
-> 
+>
 > Combining both bounds:
 > $$
 > \operatorname{rank}_{\mathbb Z}(\mathfrak o_L) = n = [L:\mathbb Q].
 > $$
-> 
+>
 > Let $\{u_1,\ldots,u_n\}$ be a basis of $\mathfrak o_L$ over $\mathbb Z$. Since $\mathfrak o_L$ spans $L$ over $\mathbb Q$ (every $x\in L$ has $dx\in\mathfrak o_L$), $\{u_1,\ldots,u_n\}$ spans $L$ over $\mathbb Q$. Because $|u_i|=n=\dim_{\mathbb Q} L$, $\{u_1,\ldots,u_n\}$ is also a basis of $L$ over $\mathbb Q$.
 
 ## Related Concepts

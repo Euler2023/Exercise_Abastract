@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check eventual agreement of exponents modulo each finite quotient's exponent before passing to the limit.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Fix an open normal subgroup $N$ and put $m=\exp(G/N)$. The convergence $a_i\to a$ means that eventually $a_i\equiv a\pmod m$ in the finite discrete quotient $\mathbb Z/m\mathbb Z$. Consequently, eventually

@@ -40,6 +40,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Differentiate the lattice series to establish periodicity up to a constant and use evenness to remove it.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Convergence needed for the rearrangements.** A lattice has a positive minimum separation between distinct points. Disjoint discs of a fixed small radius about its points show that the annulus $n\le |\omega|<n+1$ contains at most $C(n+1)$ lattice points. Therefore $\sum_{\omega\ne0}|\omega|^{-3}<\infty$.

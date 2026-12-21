@@ -34,20 +34,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify nonzero determinant fibers as translates of the special linear group and count the remaining matrices by subtraction.
+>
+> ### Proof
 > The matrix $\operatorname{diag}(a,1)$ has determinant $a$, so the map is surjective. For $a,b\ne0$, scaling the first row by $b/a$ is a bijection from the fiber over $a$ to the fiber over $b$. Thus every nonzero fiber has the same size.
-> 
+>
 > The fiber over $1$ is $SL_2(\mathbb F_p)$ and has
-> 
+>
 > $$
 > N=p(p^2-1)=p^3-p
 > $$
-> 
+>
 > elements. Since there are $p^4$ total matrices, the zero fiber has
-> 
+>
 > $$
 > p^4-(p-1)N=p^3+p^2-p=N+p^2
 > $$
-> 
+>
 > elements, strictly more than the fiber over $1$.
 
 ## Related Concepts

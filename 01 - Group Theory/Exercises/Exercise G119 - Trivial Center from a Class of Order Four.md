@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the prime order of the centralizer to show that a nontrivial center would contain the representative of a nonsingleton class.
+>
+> ### Proof
 > For an element $x$ in the given class,
 >
 > $$

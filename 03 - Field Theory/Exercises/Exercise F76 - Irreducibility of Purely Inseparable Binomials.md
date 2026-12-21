@@ -29,6 +29,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the unique root in an algebraic closure to restrict the possible degree of its minimal polynomial.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Choose $\alpha$ in an algebraic closure with $\alpha^{p^n}=a$, and let $m(X)$ be its monic minimal polynomial over $K$. Since

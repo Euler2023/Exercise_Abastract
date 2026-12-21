@@ -37,6 +37,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check the group laws under composition and find the kernel of the map sending each element to its conjugation action.
+>
+> ### Proof
 > **(a)** Composition of automorphisms is associative, the identity map is an automorphism, and the inverse of a bijective homomorphism is a homomorphism. Hence $\operatorname{Aut}G$ is a group.
 >
 > **(b)** Let $c_g(x)=gxg^{-1}$. Then

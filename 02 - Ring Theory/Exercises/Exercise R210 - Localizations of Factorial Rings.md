@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Follow each prime factor of the numerator through localization and distinguish the factors that become units.
+>
+> ### Proof
 > Let $p$ be a prime element of $A$. If $(p)\cap S\ne\varnothing$, choose $s=pc\in S$. Then
 >
 > $$

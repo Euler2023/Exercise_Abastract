@@ -30,6 +30,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Convert each regular extension into a strict increase of submodules and apply the ascending chain condition.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > For every regular extension $a_1,\ldots,a_j$ of the given sequence, consider $M_j=(a_1,\ldots,a_j)M$. This family of submodules is nonempty. The ascending chain condition on submodules of $M$ implies that it has a maximal member: otherwise repeated selection of a larger member would produce an infinite strictly ascending chain. Choose an extension $a_1,\ldots,a_q$ representing that member.

@@ -38,6 +38,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce to one more variable than equations and use conjugate pairing in an odd-degree projective intersection.
+>
+> ### Proof
 > **Step 1: reduction to $n=r+1$.** If $n>r+1$, set $X_{r+2}=\cdots=X_n=0$. The restricted $r$ polynomials in $r+1$ variables remain homogeneous of their assigned odd degrees; an identically zero restriction merely imposes no condition. A nonzero common zero of the restrictions extends by zero coordinates to one in $R^n$. We may therefore assume $n=r+1$.
 >
 > **Step 2: a generic infinitesimal perturbation.** For each form $f_i$ of odd degree $d_i$, introduce a distinct indeterminate $t_{i,\alpha}$ for every degree-$d_i$ monomial $X^\alpha$ and set
@@ -66,6 +70,10 @@ created: 2026-09-25
 - [[03 - Field Theory/Concepts/Real Places and Archimedean Valuation Rings|Real Places and Archimedean Valuation Rings]]
 - [[02 - Ring Theory/Concepts/Multivariate Resultants and Resultant Systems|Multivariate Resultants and Resultant Systems]]
 - [[02 - Ring Theory/Concepts/Hilbert Nullstellensatz|Hilbert Nullstellensatz]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F106 - Real Closed Extensions with Large Transcendence Degree|F106]] — The extension by independent infinitesimals provides the place used to specialize the generic system.
 
 ## Notes
 

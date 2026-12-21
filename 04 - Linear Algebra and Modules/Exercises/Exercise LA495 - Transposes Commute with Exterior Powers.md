@@ -28,6 +28,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the determinant pairings of both candidate maps on decomposable exterior vectors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Write $f^\vee(\lambda)=\lambda\circ f$. By the determinant pairing of LA494, for $v_i\in E$ and $\lambda_j\in F^\vee$,
@@ -56,6 +60,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Exterior Algebra]]
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor]]
 - [[04 - Linear Algebra and Modules/Concepts/Linear Transformations]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA494 - Duality of Exterior Powers|LA494]] — Use the perfect pairing of exterior powers to identify the transpose without choosing an inner product.
 
 ## Notes
 

@@ -28,6 +28,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Diagonalize a generator of the rotation subgroup and see how a reflection exchanges the two eigenlines.
+>
+> ### Proof
 > **(a)** The eigenvalues of $\rho(x)$ are fifth roots of unity, so $\chi(x)$ is a sum of two fifth roots. **(b)** Conjugacy gives $\chi(x)=\chi(x^{-1})=\overline{\chi(x)}$, so it is real; for a nontrivial irreducible it is $\zeta^k+\zeta^{-k}$.
 >
 > Put $a=\zeta+\zeta^{-1}$ and $b=\zeta^2+\zeta^{-2}$, with $\zeta=e^{2\pi i/5}$. On classes $1$, $\{x,x^{-1}\}$, $\{x^2,x^{-2}\}$, and the five reflections, the table is

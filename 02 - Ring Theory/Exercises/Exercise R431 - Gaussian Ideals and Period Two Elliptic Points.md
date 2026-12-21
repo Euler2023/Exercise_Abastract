@@ -38,6 +38,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Relate the fixed-point congruence to Gaussian prime splitting and assemble the local counts by the Chinese remainder theorem.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > We give an explicit route through roots, which also proves the desired bijection without choosing an ideal generator. If a finite unital ring $R$ has cyclic additive group of order $N$, its identity generates that group. Indeed, write $1=mt$ for an additive generator $t$ and $t^2=at$; then $t=1t=ma\,t$, so $ma\equiv1\pmod N$ and $m$ is a unit. Thus $R$ is canonically $\mathbb Z/N\mathbb Z$ as a unital ring. Applied to $\mathbb Z[i]/J$, its image of $i$ is a unique root $r^2+1\equiv0\pmod N$. Conversely each root gives the ideal $J_r=(N,i-r)$ and quotient $\mathbb Z/N\mathbb Z$. These operations are inverse.

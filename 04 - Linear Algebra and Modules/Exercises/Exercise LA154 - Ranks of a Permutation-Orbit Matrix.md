@@ -31,6 +31,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Generate coordinate differences by transposing entries and test whether the common row sum supplies a direction outside the sum-zero hyperplane.
+>
+> ### Proof
 > Put $s=\sum_i a_i$. If $v=0$, the rank is $0$. If $v$ is a nonzero constant vector, every row is equal and the rank is $1$.
 >
 > Suppose $v$ is nonconstant. For indices with $a_i\ne a_j$, subtracting the row obtained by transposing $i,j$ from $v$ produces a nonzero multiple of $e_i-e_j$. Permuting this difference shows that the row span contains the entire hyperplane

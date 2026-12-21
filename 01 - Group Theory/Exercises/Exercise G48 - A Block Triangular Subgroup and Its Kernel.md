@@ -34,16 +34,20 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Verify closure of the block pattern under products and inverses, then impose the identity on the projected block.
+>
+> ### Proof
 > Block multiplication preserves the form and multiplies the upper-left blocks. The inverse is
-> 
+>
 > $$
 > M^{-1}=\begin{bmatrix}A^{-1}&-A^{-1}BD^{-1}\\0&D^{-1}\end{bmatrix},
 > $$
-> 
+>
 > so $H$ is a subgroup. The projection $\pi(M)=A$ satisfies $\pi(MM')=AA'=\pi(M)\pi(M')$.
-> 
+>
 > Its kernel is
-> 
+>
 > $$
 > \ker\pi=\left\{\begin{bmatrix}I_r&B\\0&D\end{bmatrix}:B\text{ arbitrary},\ D\in GL_{n-r}(\mathbb R)\right\}.
 > $$

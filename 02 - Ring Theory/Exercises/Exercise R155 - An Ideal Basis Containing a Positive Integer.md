@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the least positive rational integer in the ideal to control the kernel of the second-coordinate projection.
+>
+> ### Proof
 > Choose $0\neq\alpha\in A$. Since $\overline\alpha\in R$ and $A$ is an ideal,
 >
 > $$

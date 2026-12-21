@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the conjugation action through the quotient by checking that each element of $A$ acts trivially on $A$.
+>
+> ### Proof
 > For $g\in G$, normality gives an automorphism
 >
 > $$

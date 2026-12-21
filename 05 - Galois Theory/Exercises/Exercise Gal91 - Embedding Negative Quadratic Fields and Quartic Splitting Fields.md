@@ -35,8 +35,12 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare complex conjugation with the unique involution in a cyclic group and recover the quartic roots in opposite pairs.
 >
-> ### (a) Impossibility of Embedding $K = \mathbb Q(\sqrt{a})$ ($a < 0$)
+> ### Proof
+>
+> #### (a) Impossibility of Embedding $K = \mathbb Q(\sqrt{a})$ ($a < 0$)
 >
 > Let $a < 0$, so $K = \mathbb Q(\sqrt{a})$ is an imaginary quadratic field; that is, $K \subset \mathbb C$ but $K \not\subset \mathbb R$.
 >
@@ -59,7 +63,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (b) $f(X) = X^4 + 30X^2 + 45$
+> #### (b) $f(X) = X^4 + 30X^2 + 45$
 >
 > 1. **Irreducibility:**
 >    The prime $p = 5$ divides the non-leading coefficients: $5 \mid 30$ and $5 \mid 45$. The leading coefficient is $1$, and $5^2 = 25 \nmid 45$. By Eisenstein's criterion at $p = 5$, $f(X)$ is irreducible over $\mathbb Q$.
@@ -93,7 +97,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (c) $f(X) = X^4 + 4X^2 + 2$
+> #### (c) $f(X) = X^4 + 4X^2 + 2$
 >
 > 1. **Irreducibility:**
 >    The prime $p = 2$ divides $4$ and $2$, does not divide the leading coefficient $1$, and $2^2 = 4 \nmid 2$. By Eisenstein's criterion at $p = 2$, $f(X)$ is irreducible over $\mathbb Q$.
@@ -121,8 +125,11 @@ created: 2026-09-12
 
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
 - [[05 - Galois Theory/Concepts/Galois Extensions|Galois Extensions]]
-- [[05 - Galois Theory/Exercises/Exercise Gal88 - Kummer-Type Criterion for Degree Four Cyclic Extensions|Exercise Gal88]]
 - [[05 - Galois Theory/Concepts/Automorphisms|Automorphisms]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal88 - Kummer-Type Criterion for Degree Four Cyclic Extensions|Gal88]] — Use the norm criterion for a quadratic tower to recognize a cyclic quartic field.
 
 ## Notes
 

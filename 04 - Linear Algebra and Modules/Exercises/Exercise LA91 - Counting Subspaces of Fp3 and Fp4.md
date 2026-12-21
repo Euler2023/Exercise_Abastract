@@ -31,20 +31,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count ordered independent tuples and divide by the number of ordered bases in each subspace.
+>
+> ### Proof
 > The number of $k$-dimensional subspaces of $\mathbb F_p^n$ is the Gaussian binomial coefficient
-> 
+>
 > $$
 > {n\brack k}_p=\prod_{i=0}^{k-1}\frac{p^n-p^i}{p^k-p^i}.
 > $$
-> 
+>
 > For $n=3$, the counts in dimensions $0,1,2,3$ are
-> 
+>
 > $$
 > 1,\quad p^2+p+1,\quad p^2+p+1,\quad1.
 > $$
-> 
+>
 > For $n=4$, the counts in dimensions $0,1,2,3,4$ are
-> 
+>
 > $$
 > 1,\quad p^3+p^2+p+1,\quad (p^2+1)(p^2+p+1),\quad p^3+p^2+p+1,\quad1.
 > $$

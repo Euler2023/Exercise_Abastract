@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Show that a chain union remains proper by excluding one and apply Zorn's lemma to the ideals containing the original ideal.
+>
+> ### Proof
 > Let
 >
 > $$

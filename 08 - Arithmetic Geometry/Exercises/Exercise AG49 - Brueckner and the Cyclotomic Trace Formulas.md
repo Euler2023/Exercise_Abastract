@@ -56,6 +56,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Specialize the residue calculation to the cyclotomic tower and compare consecutive Frobenius levels.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put

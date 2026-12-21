@@ -39,6 +39,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use coprimality of conjugate Gaussian factors to extract a square and recover the two legs by expansion.
+>
+> ### Proof
 > **(a), corrected conclusion.** Factor $\alpha$ in the Gaussian UFD. An integer prime $p\equiv3\pmod4$ is itself Gaussian prime, so it cannot divide $\alpha$ under the no-integer-factor hypothesis. The ramified prime $1+i$ cannot occur either: the square norm forces its exponent to be even, while exponent at least $2$ would make the integer $2=-i(1+i)^2$ divide $\alpha$.
 >
 > For a split rational prime $p\equiv1\pmod4$, choose nonassociate conjugate Gaussian primes $\pi,\overline\pi$ with $p=\pi\overline\pi$. If both divided $\alpha$, then the integer $p$ would divide $\alpha$, which is forbidden. Thus at most one of the two occurs. Since $N(\alpha)$ is an integer square, the sum of their exponents is even; the sole nonzero exponent is therefore even.

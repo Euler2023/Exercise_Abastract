@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Project the endomorphism onto the scalar commutant and recover the scalar from its trace.
+>
+> ### Proof
 > The averaged operator is
 >
 > $$
@@ -39,8 +43,11 @@ created: 2026-08-27
 
 ## Related Concepts
 
-- [[06 - Representation Theory/Exercises/Exercise Rep1 - Schurs Lemma|Exercise Rep1: Schur's Lemma]]
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory Definition]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep1 - Schurs Lemma|Rep1]] — Averaging produces an intertwiner, so irreducibility forces a scalar.
 
 ## Notes
 

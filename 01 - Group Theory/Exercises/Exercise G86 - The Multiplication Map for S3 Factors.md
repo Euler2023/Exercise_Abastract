@@ -28,12 +28,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the intersection and product to establish unique factorization, then test multiplicativity by reversing the order of the two factors.
+>
+> ### Proof
 > Here $H\cap K=\{1\}$ and $HK=S_3$, so the multiplication map
-> 
+>
 > $$
 > H\times K\longrightarrow S_3,qquad(h,k)\longmapsto hk
 > $$
-> 
+>
 > is bijective. The subgroup $H=A_3$ is normal, so $HK$ is a subgroup as Proposition 2.11.4(c) predicts. However, $H$ and $K$ do not commute and $K$ is not normal. Thus the bijection is not a homomorphism and $S_3$ is not the direct product $C_3\times C_2$; it is the nontrivial semidirect product $C_3\rtimes C_2$.
 
 ## Related Concepts

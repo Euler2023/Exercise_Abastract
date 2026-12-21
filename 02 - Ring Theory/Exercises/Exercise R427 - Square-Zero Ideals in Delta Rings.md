@@ -62,6 +62,10 @@ created: 2026-10-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the delta product and sum identities and discard the terms vanishing in the square-zero ideal.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of Proposition 2.10 and the stated additional consequences. Parts (a) and (b) use the delta identities directly and allow $p$-torsion. Part (c) uses the explicitly verified absence of $p$-torsion in $B$.
 >
 > **(a) Frobenius and semilinearity.** The additive delta identity gives

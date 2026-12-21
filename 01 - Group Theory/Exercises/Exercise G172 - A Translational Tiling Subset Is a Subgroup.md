@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Show that any translate by a member of the subset meets it and therefore coincides with it.
+>
+> ### Proof
 > By definition, $1\in H$. Let $h\in H$. Since $1\in H$, we also have $h=h\cdot1\in hH$. The two partition members $H$ and $hH$ intersect at $h$, so they must be equal:
 >
 > $$

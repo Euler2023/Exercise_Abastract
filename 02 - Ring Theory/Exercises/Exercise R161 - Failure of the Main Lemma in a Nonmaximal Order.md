@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply the ideal generators directly and compare the resulting conjugate product with the expected principal lattice.
+>
+> ### Proof
 > **(a)** Define
 >
 > $$

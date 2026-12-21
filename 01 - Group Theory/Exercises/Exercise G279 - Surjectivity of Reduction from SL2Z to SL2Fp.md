@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce matrices over $\mathbb F_p$ by elementary operations and lift each elementary factor to a determinant-one integer matrix.
+>
+> ### Proof
 > For $t\in\mathbb F_p$, put
 >
 > $$

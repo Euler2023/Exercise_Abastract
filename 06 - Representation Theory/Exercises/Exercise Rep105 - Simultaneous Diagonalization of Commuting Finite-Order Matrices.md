@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Diagonalize one finite-order operator and restrict the others to its invariant eigenspaces.
+>
+> ### Proof
 > Finite order makes both $A$ and $B$ diagonalizable over $\mathbb C$. Decompose the space into eigenspaces of $A$. Since $AB=BA$, each $A$-eigenspace is $B$-invariant. Restrict $B$ to each such eigenspace and choose a basis of $B$-eigenvectors there. Combining these bases yields a common eigenbasis, and its change-of-basis matrix $P$ diagonalizes both matrices. $\square$
 
 ## Related Concepts

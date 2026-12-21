@@ -39,6 +39,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use a supporting hyperplane to locate zero inside the convex hull and turn a positive dependence into positive coefficients for arbitrary vectors.
+>
+> ### Proof
 > **(a)** By definition, $S$ lies in a closed half space through the origin exactly when there is a nonzero $w$ such that $v_i\cdot w\ge0$ for every $i$. Negating this statement gives the required equivalence.
 >
 > **(b)** Delete $v_j$ and suppose the remaining vectors span a proper subspace $W$. Choose $0\ne w\in W^\perp$. After replacing $w$ by $-w$ if necessary, $v_j\cdot w\ge0$, while $v_i\cdot w=0$ for $i\ne j$. Then all of $S$ lies in the closed half space determined by $w$, a contradiction.

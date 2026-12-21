@@ -36,13 +36,17 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the lattice multiplier ring and select the powers of the fundamental unit compatible with the Pell constraints.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 >
-> ### 1. The multiplier ring
+> #### 1. The multiplier ring
 > The group $M=\mathbb Z[\sqrt2]$ is a ring containing $1$. If $\alpha M\subseteq M$, then $\alpha=\alpha\cdot1\in M$; conversely any element of this ring preserves it. Thus $\mathfrak o=\mathbb Z[\sqrt2]$.
 >
-> ### 2. Its entire unit group
+> #### 2. Its entire unit group
 > For $u=x+y\sqrt2$ with integers $x,y$, the conjugate is $u'=x-y\sqrt2$ and $N(u)=uu'=x^2-2y^2$. The element is a unit exactly when $N(u)=\pm1$: necessity follows by multiplicativity and integral norms; sufficiency follows from $u^{-1}=u'/N(u)\in\mathfrak o$. The element $\varepsilon=1+\sqrt2$ has norm $-1$ and inverse $\sqrt2-1$.
 >
 > Suppose a unit satisfies $1<u<\varepsilon$ in the chosen real embedding. Then $|u'|=1/u<1$, and
@@ -55,7 +59,7 @@ created: 2026-10-20
 > $$
 > which proves that $\varepsilon$ is fundamental. Norm-one units have even $k$, and are $\pm\eta^k$ with $\eta=\varepsilon^2=3+2\sqrt2$.
 >
-> ### 3. Reduce and enumerate all norm-seven elements
+> #### 3. Reduce and enumerate all norm-seven elements
 > Let $\alpha=x+y\sqrt2$ satisfy $N(\alpha)=7$. Its two real embeddings have the same sign. Choose an overall sign making $\alpha>0$; then $\alpha'=7/\alpha>0$. Since $\eta>1$, there is an integer power of $\eta$ taking it to an element $\beta$ in the half-open interval
 > $$
 > \sqrt7\le\beta<\eta\sqrt7.

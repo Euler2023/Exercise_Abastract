@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate irreducibles by degree in the Frobenius factorization and subtract the lower-degree contributions.
+>
+> ### Proof
 > **(a)** Testing the three possible roots gives the following eight monic irreducible cubics over $\mathbb F_3$:
 >
 > $$

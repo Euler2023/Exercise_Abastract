@@ -34,6 +34,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct the positive square root on spectral subspaces and use uniqueness there to determine the polar factors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation using the real symmetric spectral theorem
 >
 > Write $A^*$ for the adjoint relative to the given real scalar product; its matrix in an orthonormal basis is the transpose. We use Lang's real symmetric spectral theorem, Theorem XV.7.1 and Corollary 7.2: every symmetric operator on this finite-dimensional positive definite space has an orthonormal eigenbasis.
@@ -85,7 +89,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem|Normal Operators and the Spectral Theorem]]
 - [[04 - Linear Algebra and Modules/Concepts/Quadratic Forms|Quadratic Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA446 - Simultaneous Spectral Theorem for Hermitian Maps|Exercise LA446]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA446 - Simultaneous Spectral Theorem for Hermitian Maps|LA446]] — Compare the Hermitian spectral decomposition with its real symmetric analogue for positive square roots.
 
 ## Notes
 

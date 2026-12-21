@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify proper rotations by their axes, then compose them with central inversion to account for the other symmetries.
+>
+> ### Proof
 > The orientation-preserving symmetries are:
 >
 > - the identity: $1$ element;

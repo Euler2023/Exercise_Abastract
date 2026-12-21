@@ -35,6 +35,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Model the modulation by equivariant functions with restriction by composition and transfer by finite fiber sums.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use additive notation in the solution; in multiplicative notation, the fiber sum is the norm product. For any finite $G$-set, define

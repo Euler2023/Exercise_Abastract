@@ -33,6 +33,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate by an equilibrium to reduce the system to the homogeneous equation.
+>
+> ### Proof
 > The constant function $X_p=-A^{-1}B$ is a particular solution because
 >
 > $$

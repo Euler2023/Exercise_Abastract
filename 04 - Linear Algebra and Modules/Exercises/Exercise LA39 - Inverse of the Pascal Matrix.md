@@ -37,8 +37,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Verify the proposed signed binomial coefficients by multiplying and using the binomial theorem.
+>
+> ### Proof
 > The inverse is
-> 
+>
 > $$
 > P^{-1}=\begin{bmatrix}
 > 1&0&0&0&0\\
@@ -48,14 +52,14 @@ created: 2026-08-23
 > 1&-4&6&-4&1
 > \end{bmatrix}.
 > $$
-> 
+>
 > In general, $P_{ij}=\binom{i-1}{j-1}$ and $(P^{-1})_{ij}=(-1)^{i-j}\binom{i-1}{j-1}$ for $i\ge j$. Their product has $(i,j)$ entry
-> 
+>
 > $$
 > \sum_{k=j}^{i}(-1)^{k-j}\binom{i-1}{k-1}\binom{k-1}{j-1}
 > =\binom{i-1}{j-1}(1-1)^{i-j},
 > $$
-> 
+>
 > which is $1$ for $i=j$ and $0$ otherwise.
 
 ## Related Concepts

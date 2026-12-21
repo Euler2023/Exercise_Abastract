@@ -32,6 +32,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a continuous argument near zero, prove local linearity by rational approximation and extend by the homomorphism law.
+>
+> ### Proof
 > **Proof scope:** Independent derivation from a local argument function and continuity. The group law on $\mathbb R$ is addition, and that on $S^1=\{z\in\mathbb C:|z|=1\}$ is multiplication.
 >
 > The homomorphism identity gives $\Phi(0)=1$ and $\Phi(-x)=\Phi(x)^{-1}$. By continuity at zero, choose $\varepsilon>0$ such that $\operatorname{Re}\Phi(x)>0$ whenever $|x|<\varepsilon$. On that interval define

@@ -34,46 +34,50 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply each row operation to an identity matrix to recover its elementary factor.
+>
+> ### Proof
 > One valid sequence is
-> 
+>
 > $$
 > R_2\leftarrow R_2-R_1,\quad R_3\leftarrow R_3-R_1,\quad
 > R_2\leftrightarrow R_3,\quad R_3\leftarrow\tfrac15R_3,
 > $$
-> 
+>
 > $$
 > R_2\leftarrow R_2-R_3,\quad R_1\leftarrow R_1-R_3,\quad
 > R_1\leftarrow R_1-R_2.
 > $$
-> 
+>
 > The corresponding elementary matrices are
-> 
+>
 > $$
 > E_1=I-e_{21},\ E_2=I-e_{31},\ E_3=\begin{bmatrix}1&0&0\\0&0&1\\0&1&0\end{bmatrix},\ E_4=\operatorname{diag}(1,1,\tfrac15),
 > $$
-> 
+>
 > $$
 > E_5=I-e_{23},\qquad E_6=I-e_{13},\qquad E_7=I-e_{12}.
 > $$
-> 
+>
 > Their product is
-> 
+>
 > $$
 > P=E_7E_6E_5E_4E_3E_2E_1
 > =\begin{bmatrix}2&0&-1\\-\frac45&-\frac15&1\\-\frac15&\frac15&0\end{bmatrix}.
 > $$
-> 
+>
 > Direct multiplication gives
-> 
+>
 > $$
 > PM=\begin{bmatrix}1&0&-1&0&3\\0&1&3&0&1\\0&0&0&1&1\end{bmatrix},
 > $$
-> 
+>
 > which is the end result in Artin's display.
 
 ## Related Concepts
 
-- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Elementary Matrices|Matrix Representation — Elementary Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|Linear Transformations]]
 
 ## Notes

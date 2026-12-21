@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> The degree lost by squaring is at most two and must divide five.
+>
+> ### Proof
 > Put $K=F(\alpha)$. Since $\alpha$ is a root of $x^2-\alpha^2\in F(\alpha^2)[x]$,
 >
 > $$

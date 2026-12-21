@@ -21,15 +21,15 @@ created: 2026-08-11
 > Let $E$ be the set of rational Cauchy sequences, and let $\mathcal X$ be a nonempty subset of $E$. We call $\mathcal X$ an ideal of $E$ if it has the following properties:
 >
 > 1. For any $\langle r_n\rangle,\langle s_n\rangle\in\mathcal X$,
->    $$
+> $$
 >    \langle-r_n\rangle\in\mathcal X,
 >    \qquad
 >    \langle r_n\rangle+\langle s_n\rangle\in\mathcal X.
->    $$
+> $$
 > 2. For any $\langle a_n\rangle\in E$ and $\langle r_n\rangle\in\mathcal X$,
->    $$
+> $$
 >    \langle a_n\rangle\cdot\langle r_n\rangle\in\mathcal X.
->    $$
+> $$
 >
 > We call $\mathcal X$ a maximal ideal of $E$ if $\mathcal X$ is an ideal of $E$ and there is no ideal $\mathcal Y$ of $E$ satisfying
 > $$
@@ -39,20 +39,20 @@ created: 2026-08-11
 > 1. Prove that 
 > $$
 >    \mathcal{X}=\left\{ \langle r_n\rangle\in E \mid \lim_{n\to+\infty}r_n =0\right \}
->  $$  
+> $$
 >  is an ideal of $E$.
 > 2. Let $\mathcal Y$ be any ideal of $E$ such that $\mathcal X\subsetneq\mathcal Y$, and choose $\langle s_n\rangle\in\mathcal Y-\mathcal X$. Prove the following:
 >
 >    a. There exists $\langle r_n\rangle\in E$ such that
->       $$
+> $$
 >       \langle r_n\rangle+\langle s_n\rangle\in\mathcal Y,
 >       \qquad
 >       r_n+s_n\ne0\quad(\forall n\in\mathbb N),
->       $$
+> $$
 >       and
->       $$
+> $$
 >       \left\langle\frac1{r_n+s_n}\right\rangle\in E.
->       $$
+> $$
 >    b. The constant sequence $\langle1\rangle$ belongs to $\mathcal Y$.
 >    c. Deduce that $\mathcal X$ is a maximal ideal.
 
@@ -75,12 +75,16 @@ created: 2026-08-11
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Invert a non-null sequence on its tail and show that the finite initial discrepancy disappears in the quotient.
+>
+> ### Proof
 > Under termwise addition and multiplication, $E$ is a commutative ring. Put
 > $$
 > \mathcal X=\{\langle r_n\rangle\in E:r_n\to0\}.
 > $$
 >
-> ### 1. The set $\mathcal X$ is an ideal of $E$
+> #### 1. The set $\mathcal X$ is an ideal of $E$
 >
 > The zero sequence belongs to $\mathcal X$, so $\mathcal X$ is nonempty. If $r_n\to0$ and $s_n\to0$, then
 > $$
@@ -104,7 +108,7 @@ created: 2026-08-11
 > $$
 > proving that $\mathcal X$ is an ideal of $E$. The constant sequence $\langle1\rangle$ is not in $\mathcal X$, so $\mathcal X$ is proper.
 >
-> ### 2(a). Construction of a unit in $E$
+> #### 2(a). Construction of a unit in $E$
 >
 > Choose
 > $$
@@ -160,7 +164,7 @@ created: 2026-08-11
 > =\left\langle\frac1{t_n}\right\rangle\in E.
 > $$
 >
-> ### 2(b). The ideal $\mathcal Y$ contains $\langle1\rangle$
+> #### 2(b). The ideal $\mathcal Y$ contains $\langle1\rangle$
 >
 > We have $\langle t_n\rangle\in\mathcal Y$ and $\langle1/t_n\rangle\in E$. Since $\mathcal Y$ is an ideal of $E$,
 > $$
@@ -169,7 +173,7 @@ created: 2026-08-11
 > \in\mathcal Y.
 > $$
 >
-> ### 2(c). Maximality
+> #### 2(c). Maximality
 >
 > For any $\langle a_n\rangle\in E$, the absorption property of $\mathcal Y$ gives
 > $$

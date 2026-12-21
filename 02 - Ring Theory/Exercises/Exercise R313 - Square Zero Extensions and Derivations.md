@@ -33,6 +33,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Write multiplication in the square-zero extension componentwise and identify the relation imposed on the second coordinate.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The product is bilinear and commutative, has identity $(1,0)$, and is associative: either association of $(b,x),(c,y),(e,z)$ gives $(bce,bc\,z+be\,y+ce\,x)$. Thus the inclusion $B\to B\oplus M$ is a unital ring homomorphism and defines the required algebra. The ideal $0\oplus M$ has square zero.

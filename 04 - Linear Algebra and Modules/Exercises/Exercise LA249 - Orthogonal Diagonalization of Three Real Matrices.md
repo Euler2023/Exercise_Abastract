@@ -39,6 +39,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct orthonormal bases of the eigenspaces and concatenate them in the order of the diagonal entries.
+>
+> ### Proof
 > **(a)** Take
 >
 > $$

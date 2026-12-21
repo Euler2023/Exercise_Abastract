@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the norm to construct an inverse and a real absolute value greater than one to rule out finite order.
+>
+> ### Proof
 > Let $\alpha=1+\sqrt2$. Its norm is
 >
 > $$

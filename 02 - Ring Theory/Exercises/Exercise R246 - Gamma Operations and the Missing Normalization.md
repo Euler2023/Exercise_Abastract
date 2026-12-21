@@ -69,8 +69,11 @@ created: 2026-09-06
 
 - [[02 - Ring Theory/Concepts/Lambda and Gamma Operations|Lambda and Gamma Operations]]
 - [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]
-- [[02 - Ring Theory/Exercises/Exercise R244 - Lambda Operations as a Generating-Series Homomorphism|R244 — Lambda Operations as a Generating-Series Homomorphism]]
-- [[02 - Ring Theory/Exercises/Exercise R245 - Compositional Inversion and Grothendieck Power Series|R245 — Compositional Inversion and Grothendieck Power Series]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R244 - Lambda Operations as a Generating-Series Homomorphism|R244]] — The lambda series turns addition of inputs into multiplication of series.
+- [[02 - Ring Theory/Exercises/Exercise R245 - Compositional Inversion and Grothendieck Power Series|R245]] — An invertible change of parameter transports the generating-series identity.
 
 ## Notes
 

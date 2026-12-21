@@ -34,6 +34,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the remainders in successive digit extraction and sum a periodic tail as a geometric series.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Choose $m\ge0$ so that $\alpha=p^m a\in\mathbb Z_p$. Shifting by this finite number of digit positions preserves eventual periodicity and rationality. Use the unique digits $\alpha=\sum_{j\ge0}d_jp^j$, $0\le d_j<p$.

@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the quasiperiod's Lambert series and regroup equal powers to recover the Eisenstein divisor sums.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For $|q|<1$, the double sum is absolutely convergent, since $\sum_{m\ge1}m|q|^m/(1-|q|^m)<\infty$. Therefore

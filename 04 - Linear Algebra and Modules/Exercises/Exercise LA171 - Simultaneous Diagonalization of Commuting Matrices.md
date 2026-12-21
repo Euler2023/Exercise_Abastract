@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Diagonalize the second operator inside each eigenspace of the first.
+>
+> ### Proof
 > If the same $P$ diagonalizes both matrices, their diagonal forms commute, so $AB=BA$.
 >
 > Conversely, assume $AB=BA$. Decompose the space into eigenspaces of $A$:
@@ -46,7 +50,10 @@ created: 2026-08-24
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA118 - Sums and Intersections of Invariant Subspaces|Exercise LA118]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA118 - Sums and Intersections of Invariant Subspaces|LA118]] — Refine invariant subspaces by intersecting eigenspaces of commuting operators.
 
 ## Notes
 

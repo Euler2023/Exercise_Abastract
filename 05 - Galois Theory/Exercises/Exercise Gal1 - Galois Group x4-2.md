@@ -39,6 +39,10 @@ created: 2025-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the conjugates of the radical and use complex conjugation to invert the rotation through its four roots.
+>
+> ### Proof
 > Put $s=\alpha^2=\sqrt2$. Eisenstein's criterion at $2$ shows that $x^4-2$ is irreducible, so $[\mathbb Q(\alpha):\mathbb Q]=4$. Since $\mathbb Q(\alpha)\subset\mathbb R$, it does not contain $i$. Hence
 > $$
 > K=\mathbb Q(\alpha,i),

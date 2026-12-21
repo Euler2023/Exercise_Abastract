@@ -43,6 +43,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate positive and negative lattice directions and translate the torsion shifts into residue conditions on divisors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Use the source's normally convergent product expansion of sigma, whose logarithmic derivative gives

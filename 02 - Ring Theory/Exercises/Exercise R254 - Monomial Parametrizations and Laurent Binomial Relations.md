@@ -36,6 +36,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rescale the variables and identify the primitive relation between their exponents in the Laurent polynomial ring.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Let $d=\gcd(|m|,|n|)$, $m_0=m/d$, and $n_0=n/d$. Rescale the variables by $U=X/a$, $V=Y/b$. The map

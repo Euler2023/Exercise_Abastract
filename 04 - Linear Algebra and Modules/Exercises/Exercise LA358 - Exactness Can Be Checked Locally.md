@@ -58,6 +58,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Detect nonzero elements by placing their annihilators inside maximal ideals and apply this test to failures of exactness.
+>
+> ### Proof
 > **(a)** Let $x\in M$ map to zero in every $M_{\mathfrak m}$, where $\mathfrak m$ is maximal. For each $\mathfrak m$, the localization criterion gives an element
 >
 > $$

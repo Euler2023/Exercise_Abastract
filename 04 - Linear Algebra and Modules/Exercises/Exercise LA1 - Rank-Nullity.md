@@ -36,6 +36,9 @@ created: 2025-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend a kernel basis to a basis of the domain and prove that the images of the added vectors form a basis of the range.
+>
 > ### Proof
 > Let $\dim(\ker T)=k$ and choose a basis $\{u_1,\ldots,u_k\}$ for $\ker T$.
 >

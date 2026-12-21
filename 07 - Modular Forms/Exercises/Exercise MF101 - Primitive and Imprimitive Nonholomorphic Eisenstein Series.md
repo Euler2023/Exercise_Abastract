@@ -41,6 +41,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sort lattice vectors by their common divisor and invert the resulting scaling sum using the Mobius function.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $w=k+2s$. Every nonzero integer pair has a unique expression $m(c_0,d_0)$ with $m>0$ and primitive $(c_0,d_0)$. If its residue has order $N$, then $\gcd(m,N)=1$, since a prime dividing both would prevent order $N$. Absolute convergence for $\operatorname{Re}w>2$ permits regrouping, yielding

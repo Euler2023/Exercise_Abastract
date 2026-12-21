@@ -32,6 +32,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend derivations to fractions by the quotient rule and compare the two representing modules.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > For any derivation $D:A\to M$, where $M$ is an $S^{-1}A$-module, define

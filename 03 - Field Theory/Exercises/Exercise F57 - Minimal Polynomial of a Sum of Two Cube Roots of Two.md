@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Replace the sum of two cubic roots by the negative of the third and apply Eisenstein.
+>
+> ### Proof
 > The referenced labeling gives
 >
 > $$

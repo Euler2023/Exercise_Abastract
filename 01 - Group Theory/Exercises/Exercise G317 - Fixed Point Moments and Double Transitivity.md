@@ -35,6 +35,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Interpret the first two fixed-point moments as orbit counts and separate ordered pairs on and off the diagonal.
+>
+> ### Proof
 > **Proof scope:** Solution under the intended finite hypothesis
 >
 > **(a)** The action on $S$ is transitive, so Burnside's formula gives
@@ -56,7 +60,10 @@ created: 2026-08-28
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
-- [[01 - Group Theory/Exercises/Exercise G193 - Burnside Formula by Double Counting|Exercise G193]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G193 - Burnside Formula by Double Counting|G193]] — Apply the orbit-counting formula to the diagonal action on ordered pairs.
 
 ## Notes
 

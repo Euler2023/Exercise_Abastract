@@ -27,6 +27,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Clear the denominator of the rational expression for $\beta$ to obtain a polynomial over $F(\beta)$.
+>
+> ### Proof
 > Since $K=F(\alpha)$ is a rational function field, write
 > $$
 > \beta=\frac{p(\alpha)}{q(\alpha)}

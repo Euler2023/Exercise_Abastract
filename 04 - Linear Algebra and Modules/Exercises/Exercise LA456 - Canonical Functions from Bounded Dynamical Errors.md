@@ -40,6 +40,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Normalize the function along successive iterates and use geometric decay both to construct the limit and to establish uniqueness.
+>
+> ### Proof
 > **Proof scope:** Independent derivation under the corrected hypothesis
 >
 > Choose $C\ge0$ such that $|h(f(x))-dh(x)|\le C$ for every $x\in S$. Write $f^0=\operatorname{id}_S$ and $f^n$ for the $n$-fold iterate, and define
@@ -84,7 +88,10 @@ created: 2026-09-29
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|Linear Transformations]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA455 - Stability of Approximately Additive and Biadditive Maps|Exercise LA455]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA455 - Stability of Approximately Additive and Biadditive Maps|LA455]] — Compare the rescaled iterates with the dyadic limit for approximately additive maps.
 
 ## Notes
 

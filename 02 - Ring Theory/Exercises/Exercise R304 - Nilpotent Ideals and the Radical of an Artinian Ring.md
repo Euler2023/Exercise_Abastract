@@ -38,6 +38,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the descending chain condition to radical powers and analyze a minimal ideal witnessing any nonzero stable product.
+>
+> ### Proof
 > **Proof scope:** Independent derivation without assuming Artinian implies Noetherian
 >
 > **(a).** Choose $q\ge1$ with $J^q=0$, and let $E$ be any simple left $R$-module. The set $JE$ of finite sums of products $jx$ is a submodule, because $r(jx)=(rj)x$ and $rj\in J$. Hence $JE=0$ or $JE=E$. If $JE=E$, induction gives $J^mE=E$ for every $m\ge1$, whereas $J^qE=0$, contradicting $E\ne0$. Thus $JE=0$ for every simple module.
@@ -92,9 +96,12 @@ created: 2026-09-29
 - [[02 - Ring Theory/Concepts/Nilpotent and Idempotent Elements|Nilpotent and Idempotent Elements]]
 - [[04 - Linear Algebra and Modules/Concepts/Noetherian Modules|Noetherian and Artinian Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Finitely Generated Modules|Finitely Generated Modules]]
-- [[02 - Ring Theory/Exercises/Exercise R301 - The Jacobson Radical and Simple Modules|Exercise R301]]
-- [[02 - Ring Theory/Exercises/Exercise R302 - Descending Chains and Minimal Ideals in Artinian Rings|Exercise R302]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA484 - Nakayama's Lemma over Noncommutative Rings|Exercise LA484]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R301 - The Jacobson Radical and Simple Modules|R301]] — Test nilpotent ideals on simple modules to prove containment in the radical.
+- [[02 - Ring Theory/Exercises/Exercise R302 - Descending Chains and Minimal Ideals in Artinian Rings|R302]] — The descending chain of radical powers stabilizes in an Artinian ring.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA484 - Nakayama's Lemma over Noncommutative Rings|LA484]] — Apply Nakayama's lemma to the finitely generated module in the stabilized case.
 
 ## Notes
 

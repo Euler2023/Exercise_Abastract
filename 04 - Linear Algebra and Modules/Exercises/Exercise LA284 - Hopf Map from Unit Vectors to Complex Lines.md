@@ -42,6 +42,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Substitute the complex slope into inverse stereographic projection and test the resulting coordinates under phase changes and orthogonal complementation.
+>
+> ### Proof
 > **(a)** For $(x_0,x_1,x_2)\in S^2$ away from the north pole,
 >
 > $$

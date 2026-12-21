@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the two legs of the Hecke correspondence into pullback and trace and dualize their composite.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $h:X\to Y$ for the map induced by $\alpha\in\mathrm{GL}_2^+(\mathbb Q)$ with $H=\alpha\Gamma_X\alpha^{-1}\subseteq\Gamma_Y$. Put $\omega_f=f(\tau)\,d\tau$. The modular-form/differential identification is an input from Section 3.3.

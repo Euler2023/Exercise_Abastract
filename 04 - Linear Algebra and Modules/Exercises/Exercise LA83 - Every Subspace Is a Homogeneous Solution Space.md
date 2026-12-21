@@ -31,18 +31,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend a basis of the subspace and set the extra coordinates equal to zero.
+>
+> ### Proof
 > Choose a basis $w_1,\ldots,w_r$ of $W$ and extend it to a basis
-> 
+>
 > $$
 > w_1,\ldots,w_r,u_{r+1},\ldots,u_n
 > $$
-> 
+>
 > of $V$. For each $j>r$, let $\lambda_j:V\to F$ be the coordinate functional that extracts the $u_j$-coefficient in this basis. Then
-> 
+>
 > $$
 > W=\bigcap_{j=r+1}^n\ker\lambda_j.
 > $$
-> 
+>
 > Write each $\lambda_j$ as a row vector in the standard coordinates, and assemble those rows into a matrix $A$. The displayed equality is exactly $W=\{X:AX=0\}$. If $W=V$, take the system with no equations, or the zero matrix.
 
 ## Related Concepts

@@ -28,19 +28,23 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the order of the factors through both operations and apply the resulting map twice to establish bijectivity.
+>
+> ### Proof
 > For $A,B\in GL_n$,
-> 
+>
 > $$
 > \Phi(AB)=((AB)^{\mathsf T})^{-1}=(B^{\mathsf T}A^{\mathsf T})^{-1}
 > =(A^{\mathsf T})^{-1}(B^{\mathsf T})^{-1}=\Phi(A)\Phi(B).
 > $$
-> 
+>
 > Moreover,
-> 
+>
 > $$
 > \Phi(\Phi(A))=A,
 > $$
-> 
+>
 > so $\Phi$ is its own inverse and is therefore bijective. Hence it is an automorphism.
 
 ## Related Concepts

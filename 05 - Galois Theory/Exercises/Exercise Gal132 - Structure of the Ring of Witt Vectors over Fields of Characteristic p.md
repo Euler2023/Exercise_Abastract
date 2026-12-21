@@ -53,13 +53,17 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the first coordinate to test invertibility and the filtration by vanishing coordinates to describe the ideals.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $k$ be a field of characteristic $p$, and consider the ring of $p$-typical Witt vectors $W(k)$.
 >
 > ---
 >
-> ### 1. Properties of the Operators and Teichmüller Representatives
+> #### 1. Properties of the Operators and Teichmüller Representatives
 > 1. **The Frobenius $F$ and Verschiebung $V$:**
 >    - Because $\operatorname{char}(k) = p$, the map $a \mapsto a^p$ is a ring endomorphism of $k$. Consequently, $F: (x_0, x_1, \dots) \mapsto (x_0^p, x_1^p, \dots)$ is a ring endomorphism of $W(k)$.
 >    - The shift operator $V: (x_0, x_1, \dots) \mapsto (0, x_0, x_1, \dots)$ is an additive group endomorphism.
@@ -99,7 +103,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. Invertibility of Elements with $x_0 \ne 0$
+> #### 2. Invertibility of Elements with $x_0 \ne 0$
 > Let $x = (x_0, x_1, x_2, \dots) \in W(k)$ with $x_0 \ne 0$.
 >
 > - **Step 1: Normalization.**

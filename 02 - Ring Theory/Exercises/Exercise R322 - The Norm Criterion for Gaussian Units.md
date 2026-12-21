@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test invertibility by multiplicativity of the norm and recover an inverse by conjugation.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > For $\alpha=a+bi$ with $a,b\in\mathbb Z$, define $\overline\alpha=a-bi$. Conjugation respects products, so

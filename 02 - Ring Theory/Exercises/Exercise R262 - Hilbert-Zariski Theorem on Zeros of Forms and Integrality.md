@@ -36,9 +36,13 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate homogeneous vanishing into a radical containment and reduce high-degree monomials in the coordinate ring.
+>
+> ### Proof
 > We establish the equivalence in both directions.
 >
-> ### Preliminaries and Setup
+> #### Preliminaries and Setup
 >
 > Let $k[X] = k[X_1, \ldots, X_n]$ be the polynomial ring in $n$ variables, graded by standard degree.
 > Since $V$ is a homogeneous variety over $k$ with generic point $(x) = (x_1, \ldots, x_n)$, its vanishing ideal $\mathfrak{p} = I(V) \subset k[X]$ is a homogeneous prime ideal.
@@ -50,7 +54,7 @@ created: 2026-09-15
 > The intersection $V \cap \mathfrak{A}$ is the zero locus of the sum ideal $\mathfrak{p} + \mathfrak{a} = \mathfrak{p} + (f_1, \ldots, f_r)$ in $(k^a)^n$.
 > Let $\mathfrak{m} = (X_1, \ldots, X_n)$ be the irrelevant ideal of $k[X]$.
 >
-> ### Direction 1: $V \cap \mathfrak{A} = \{0\} \implies x_i$ is integral over $k[f(x)]$
+> #### Direction 1: $V \cap \mathfrak{A} = \{0\} \implies x_i$ is integral over $k[f(x)]$
 >
 > Suppose $V \cap \mathfrak{A}$ has only the trivial zero $(0, \ldots, 0)$.
 > By Hilbert's Nullstellensatz (Chapter IX, §1, Theorem 1.5 [S2, printed p. 380, PDF p. 395]), an algebraic set defined by a homogeneous ideal has no non-trivial zeros in $(k^a)^n$ if and only if the radical of that ideal contains the irrelevant ideal $\mathfrak{m}$.
@@ -80,7 +84,7 @@ created: 2026-09-15
 > where $R_e=0$ for $e<0$. Since $d_j\ge1$, every nonzero $h_j$ has smaller degree than $h$, so the induction hypothesis puts $h_j$ in $M$. Thus $h\in M$. Every element of $R$ is a finite sum of homogeneous elements, proving that $R$ is a finitely generated $B$-module.
 > Since $R$ is a finitely generated $B$-module and $B = k[f(x)]$, every element of $R$, and in particular each generator $x_i$, is integral over $B = k[f(x)]$.
 >
-> ### Direction 2: $x_i$ integral over $k[f(x)] \implies V \cap \mathfrak{A} = \{0\}$
+> #### Direction 2: $x_i$ integral over $k[f(x)] \implies V \cap \mathfrak{A} = \{0\}$
 >
 > Conversely, suppose each $x_i$ is integral over $B = k[f(x)]$.
 > Then for each $i \in \{1, \ldots, n\}$, $x_i$ satisfies a monic polynomial relation with coefficients in $B$:

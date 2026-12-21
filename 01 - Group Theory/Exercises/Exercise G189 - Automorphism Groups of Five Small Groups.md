@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Assign possible images to a generating set and impose the defining relations and generation condition.
+>
+> ### Proof
 > **(a)** $\operatorname{Aut}(C_4)\cong(\mathbb Z/4\mathbb Z)^\times=\{1,3\}\cong C_2$.
 >
 > **(b)** $\operatorname{Aut}(C_6)\cong(\mathbb Z/6\mathbb Z)^\times=\{1,5\}\cong C_2$.

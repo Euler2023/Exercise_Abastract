@@ -35,6 +35,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the representative of a direct-limit element with zero at a common later stage.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Recall the equivalence-relation construction of the direct limit. On the disjoint union of the modules $A_i$, declare

@@ -41,6 +41,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the intersection of the two splitting fields before listing subgroups of the resulting direct product.
+>
+> ### Proof
 > Put
 > $$
 > \alpha=\sqrt[3]5,\qquad

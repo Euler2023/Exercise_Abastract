@@ -52,10 +52,14 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
-> ### Part (a): Separability of $k_u(x)$ over $k_u(y)$
-> 
+> ### Approach
+> Express separability through independence of differentials and choose coefficients by a nonvanishing minor.
+>
+> ### Proof
+> #### Part (a): Separability of $k_u(x)$ over $k_u(y)$
+>
 > Let $K = k(x) = k(x_1, \ldots, x_n)$ have transcendence degree $r \ge 1$ over $k$, and assume $K/k$ is separable.
-> 
+>
 > 1. **Differentials of $K/k$**:
 >    By Lang, Chapter VIII, §5, Proposition 5.5 [printed p. 372, PDF p. 387]:
 >    Because $K/k$ is separable with transcendence degree $r$, the module of differentials $\Omega_{K/k}^1$ has dimension:
@@ -68,7 +72,7 @@ created: 2026-09-15
 >    $$
 >    dx_j = \sum_{l=1}^r a_{jl} dx_l \quad \text{with } a_{jl} \in K.
 >    $$
-> 
+>
 > 2. **Differentials in the base change $k_u$**:
 >    The extension $k_u/k$ is purely transcendental, and $u_{ij}$ are algebraically independent over $K$.
 >    A separating transcendence basis $t$ of $K/k$ remains algebraically independent over $k_u$, and $K(u)/k_u(t)$ is finite separable by base change of $K/k(t)$. Thus $K(u)/k_u$ is itself finitely generated and separably generated, as required when applying Proposition 5.5 below.
@@ -94,7 +98,7 @@ created: 2026-09-15
 >    The determinant $\det M(u)$ is a polynomial in the variables $u_{ij}$ with coefficients in $K$.
 >    Setting $u_{il} = \delta_{il}$ (the Kronecker delta) for $l \le r$ and $u_{ij} = 0$ for $j > r$, the matrix $M(u)$ specializes to $I_r$, whose determinant is $1 \neq 0$.
 >    Consequently, $\det M(u)$ is a **nonzero polynomial** in the indeterminates $u_{ij}$.
-> 
+>
 > 3. **Application of the differential criterion**:
 >    Because $u_{ij}$ are algebraically independent over $K$, $\det M(u) \neq 0$ in $k_u(x)$.
 >    Therefore, the matrix $M(u)$ is invertible over $k_u(x)$.
@@ -103,10 +107,10 @@ created: 2026-09-15
 >    By Lang Chapter VIII §5, Proposition 5.5 (printed p. 372, PDF p. 387):
 >    - $\{y_1, \ldots, y_r\}$ is algebraically independent over $k_u$;
 >    - $k_u(x)$ is a separable algebraic extension of $k_u(y_1, \ldots, y_r)$.
-> 
+>
 > ---
-> 
-> ### Part (b): A nonzero specialization polynomial over $k$
+>
+> #### Part (b): A nonzero specialization polynomial over $k$
 >
 > Put $\Delta(u)=\det M(u)\in K[u]$. Part (a) proves that $\Delta$ is nonzero and that $\Delta(U_0)=1$ for $U_0=(I_r,0)$.
 >

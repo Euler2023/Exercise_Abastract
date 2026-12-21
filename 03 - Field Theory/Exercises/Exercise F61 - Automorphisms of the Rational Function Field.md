@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> A rational generator must have degree one, so describe its numerator and denominator by a nonsingular matrix.
+>
+> ### Proof
 > **(a)** The rational function $f$ defines a map between the projective lines $T\cong\mathbb P^1_t$ and $T'\cong\mathbb P^1_f$. Its degree equals the function-field degree
 >
 > $$
@@ -72,6 +76,11 @@ created: 2026-08-28
 - [[05 - Galois Theory/Concepts/Automorphisms|Automorphisms]]
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
 - [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F62 - Automorphisms of K of X over an Arbitrary Field|F62]] — Use the degree of a rational function to classify automorphisms over an arbitrary base field.
+- [[05 - Galois Theory/Exercises/Exercise Gal119 - Degree of Rational Functions and Automorphisms of Rational Function Fields|Gal119]] — Compare the field-degree proof for a reduced quotient with the geometric argument on the projective line.
 
 ## Notes
 

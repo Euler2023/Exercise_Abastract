@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use continuity and compactness to descend the cocycle and its values to a finite Galois extension.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Write $G=G(L/K)$ and give $L^\times$ the discrete topology, making it a continuous module under its natural Galois action. Let $f:G\to L^\times$ be a continuous cocycle. Its image is finite. Choose an open normal subgroup $N$ such that $f|_N=1$ and $N$ fixes every image element. Such a subgroup is obtained using compactness, finiteness of the image, and the normal cores of finitely many stabilizers.

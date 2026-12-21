@@ -39,6 +39,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify subsets with indicator functions and diagonalize against a proposed enumeration.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > The map $B\mapsto\varphi_B$ is a bijection $\mathcal P(A)\to\{0,1\}^A$. Distinct subsets have different membership functions, and the inverse sends $u$ to $u^{-1}(\{1\})$. The empty subset corresponds to the zero function, extending the hint to all of $S$.

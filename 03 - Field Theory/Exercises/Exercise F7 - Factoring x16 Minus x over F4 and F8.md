@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the orbit lengths of the sixteen roots under the fourth-power and eighth-power maps.
+>
+> ### Proof
 > Let $\omega\in\mathbb F_4$ satisfy $\omega^2+\omega+1=0$. Since $\mathbb F_{16}/\mathbb F_4$ has degree $2$, the polynomial has four linear factors and six irreducible quadratic factors over $\mathbb F_4$:
 > $$
 > \begin{aligned}

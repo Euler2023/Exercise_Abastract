@@ -31,6 +31,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the separation of the row and column indices of any nonzero term in a matrix power.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > For $r\ge1$, the $(i,j)$ entry of $N^r$ is a sum of products

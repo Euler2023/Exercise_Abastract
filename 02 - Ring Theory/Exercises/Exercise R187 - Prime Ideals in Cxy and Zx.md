@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate primes by contraction to the coefficient ring and analyze the residual polynomial ideals.
+>
+> ### Proof
 > **(a)** The prime ideals of $\mathbb C[x,y]$ are exactly
 >
 > $$

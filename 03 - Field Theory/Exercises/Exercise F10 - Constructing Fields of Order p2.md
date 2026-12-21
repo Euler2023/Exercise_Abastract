@@ -38,6 +38,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the irreducible monic quadratics by subtraction and use one to form a quotient field.
+>
+> ### Proof
 > **(a)** There are $p^2$ monic quadratics. A reducible monic quadratic is determined by an unordered pair of roots in $F$, with repetition allowed. There are
 > $$
 > \binom{p+1}{2}=\frac{p(p+1)}2

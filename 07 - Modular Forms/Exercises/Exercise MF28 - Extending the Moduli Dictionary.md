@@ -40,6 +40,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the marked points in a lattice basis and translate the Weil pairing constraint into a determinant condition.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > We use Theorem 1.5.1(b) (proved in the text on printed pp. 39–40 / PDF pp. 54–55), the scalar description of torus isomorphisms (Corollary 1.3.3, printed p. 26 / PDF p. 41), and the surjectivity proved in Exercise 1.2.2 (printed p. 21 / PDF p. 36).

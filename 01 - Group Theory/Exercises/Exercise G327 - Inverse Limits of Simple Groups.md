@@ -33,6 +33,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the kernels of the transition maps and determine how far a surviving simple factor determines the limit.
+>
+> ### Proof
 > Write the inverse system as
 >
 > $$

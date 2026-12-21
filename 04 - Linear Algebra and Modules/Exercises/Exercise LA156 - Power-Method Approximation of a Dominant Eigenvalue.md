@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Estimate the leading eigenvalue from the ratio of matching coordinates in consecutive matrix powers.
+>
+> ### Proof
 > The iterates begin
 >
 > $$
@@ -44,7 +48,10 @@ created: 2026-08-23
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA155 - Convergence of the Power Method|Exercise LA155]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA155 - Convergence of the Power Method|LA155]] — Check the dominant eigenvalue and the initial projection before estimating the iterates.
 
 ## Notes
 

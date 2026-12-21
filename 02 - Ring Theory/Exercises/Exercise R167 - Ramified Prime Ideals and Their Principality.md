@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Locate the repeated residue root and test whether an element can have the norm of the corresponding prime ideal.
+>
+> ### Proof
 > Here $R=\mathbb Z[\delta]$ with $\delta^2=d$.
 >
 > **(a)** For an odd prime $p$, ramification means that $x^2-d$ has a repeated root modulo $p$. Its discriminant is $4d$, so this occurs exactly when $p\mid d$. For $p=2$, if $d$ is even then $x^2-d\equiv x^2$, while if $d$ is odd then $x^2-d\equiv x^2+1=(x+1)^2$. In either case the root is repeated. Hence

@@ -42,6 +42,10 @@ Here $K=\operatorname{Frac}(\mathfrak o)$, and $Cl_K$ is the source's notation f
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Adjust a fractional ideal by a principal factor with prescribed valuations at the primes of the modulus.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Fix an ideal class $C\in Cl_K$. Choose a fractional ideal in $C^{-1}$ and multiply it by a nonzero denominator in $\mathfrak o$. This does not change its class and produces a nonzero integral ideal $\mathfrak a$ with
@@ -57,7 +61,7 @@ Here $K=\operatorname{Frac}(\mathfrak o)$, and $Cl_K$ is the source's notation f
 > $$
 > where the $\mathfrak p_i$ are distinct nonzero prime ideals, hence distinct maximal ideals.
 >
-> ### 1. Choose one element avoiding every $\mathfrak p_i\mathfrak a$
+> #### 1. Choose one element avoiding every $\mathfrak p_i\mathfrak a$
 > For each $i$ the inclusion $\mathfrak p_i\mathfrak a\subseteq\mathfrak a$ is strict. Otherwise multiplying the equality by $\mathfrak a^{-1}$ would give $\mathfrak p_i=\mathfrak o$. Choose
 > $$
 > x_i\in\mathfrak a\setminus\mathfrak p_i\mathfrak a.
@@ -74,7 +78,7 @@ Here $K=\operatorname{Frac}(\mathfrak o)$, and $Cl_K$ is the source's notation f
 > $$
 > In particular $x\ne0$.
 >
-> ### 2. Construct the desired integral representative
+> #### 2. Construct the desired integral representative
 > Define
 > $$
 > \mathfrak b=(x)\mathfrak a^{-1}.

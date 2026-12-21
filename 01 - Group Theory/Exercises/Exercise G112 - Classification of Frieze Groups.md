@@ -53,7 +53,11 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
-> ### (a) Relations in $N'$
+> ### Approach
+> Enumerate the possible point groups and classify their lifts modulo the fundamental translation.
+>
+> ### Proof
+> #### (a) Relations in $N'$
 > Direct substitution gives
 >
 > $$
@@ -73,7 +77,7 @@ created: 2026-08-24
 >
 > Every ribbon isometry has one of the four forms $t_a,t_as,t_ar,t_a\rho$: its orthogonal part must preserve the horizontal and vertical axes as unoriented lines, so it is one of $1,s,r,\rho$.
 >
-> ### (b) Classification
+> #### (b) Classification
 > Let $G$ be a periodic discrete subgroup. Its translation subgroup is $\langle t_c\rangle$ for some least $c>0$. Rescale the horizontal unit so that $c=1$ and write $t=t_1$. The orthogonal-part map has kernel $\langle t\rangle$ and image in $\{1,s,r,\rho\}$.
 >
 > If an element has orthogonal part $s$, it is $t_as$, reflection in the vertical line $x=a/2$; translating the origin makes it $s$. The same argument centers an element $t_a\rho$ to $\rho$. An element $t_ar$ squares to $t_{2a}$. Modulo integral translations, discreteness and minimality of $t$ force either $a\equiv0$ or $a\equiv1/2\pmod{\mathbb Z}$; these give a horizontal reflection or a half-step glide.

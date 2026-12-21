@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the difference of the other two roots by dividing the Vandermonde product by the derivative at the known root.
+>
+> ### Proof
 > Division gives
 > $$
 > f(x)=(x-\alpha_1)(x^2+\alpha_1x+\alpha_1^2+p).

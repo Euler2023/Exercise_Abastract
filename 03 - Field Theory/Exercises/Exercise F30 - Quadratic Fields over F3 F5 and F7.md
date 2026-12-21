@@ -31,16 +31,20 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test whether the defining quadratic has a root by listing the squares of the prime field.
+>
+> ### Proof
 > The formal rule $i^2=-1$ identifies the construction with
-> 
+>
 > $$
 > \mathbb F_p[x]/(x^2+1).
 > $$
-> 
+>
 > Over $\mathbb F_3$, the squares are $0,1$, so $-1=2$ is not a square. Thus $x^2+1$ is irreducible, the quotient is a field, and its $3^2=9$ coefficient pairs are distinct.
-> 
+>
 > Over $\mathbb F_5$, $-1=4=2^2$, so $x^2+1=(x-2)(x+2)$ and the quotient has zero divisors; the method does not give a field.
-> 
+>
 > Over $\mathbb F_7$, the nonzero squares are $1,2,4$, so $-1=6$ is not a square. The polynomial is irreducible and the same method gives a field with $49$ elements.
 
 ## Related Concepts

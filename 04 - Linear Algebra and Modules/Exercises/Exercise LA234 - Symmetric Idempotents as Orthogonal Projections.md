@@ -34,6 +34,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use idempotence to split the space into kernel and image and symmetry to show that the splitting is orthogonal.
+>
+> ### Proof
 > **(a)** If $y=Tx\in\operatorname{im}T$ and $z\in\ker T$, symmetry gives
 >
 > $$

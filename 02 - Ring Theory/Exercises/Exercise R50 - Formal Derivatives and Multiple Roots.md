@@ -34,6 +34,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract a linear factor and evaluate the product rule at its root to detect a second copy.
+>
+> ### Proof
 > **(a)** For monomials, differentiating $x^{m+n}$ gives $(m+n)x^{m+n-1}$, equal to the product-rule expression. Bilinearity extends this to all products. Likewise, for $f=x^m$, differentiation of $g^m$ gives $m g^{m-1}g'$ by repeated use of the product rule; linearity then proves the chain rule for every $f$.
 >
 > **(b)** If $f=(x-\alpha)^2h$, the product rule gives $f(\alpha)=f'(\alpha)=0$. Conversely, $f(\alpha)=0$ gives $f=(x-\alpha)q$. Differentiating,

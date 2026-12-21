@@ -55,6 +55,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend from transitive sets by orbit decomposition and translate the pullback condition into the double-coset formula.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **The statement is missing an isomorphism compatibility condition.** The definition of a double functor in this section only requires the two functors to agree on objects. The Mackey property also forces $A^*(c)=A_*(c)^{-1}$ for every isomorphism $c$. Apply it to the pullback square formed by $c$ and its inverse. The printed induction formula alone does not recover this condition.

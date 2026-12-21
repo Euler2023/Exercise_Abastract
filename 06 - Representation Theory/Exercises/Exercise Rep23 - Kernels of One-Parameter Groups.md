@@ -30,7 +30,11 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
-> The notation $\mathbb R^+$ here denotes the additive real group. Since $\varphi$ is continuous,
+> ### Approach
+> Use the infimum of positive periods to distinguish a dense kernel from a discrete one, then apply closedness or division with remainder.
+>
+> ### Proof
+> Artin writes $\mathbb R^+$ for the additive group of all real numbers [S1, §9.5, printed p. 272, PDF p. 284]. The homomorphism $\varphi$ is differentiable, hence continuous, so
 >
 > $$
 > K=\ker\varphi=\varphi^{-1}(\{I\})
@@ -38,13 +42,13 @@ created: 2026-08-24
 >
 > is a closed subgroup of $\mathbb R$.
 >
-> If $K=\{0\}$ or $K=\mathbb R$, the first or third alternative holds. Otherwise, suppose $K$ contains positive elements and let
+> If $K=\{0\}$ or $K=\mathbb R$, the first or third alternative holds. Otherwise $K$ contains a nonzero element and its negative, so it contains positive elements. Put
 >
 > $$
 > a=\inf(K\cap(0,\infty)).
 > $$
 >
-> If $a=0$, then $K$ contains arbitrarily small positive elements. Integer multiples approximate every real number, so $K$ is dense; closedness would give $K=\mathbb R$, contrary to assumption. Hence $a>0$. Closedness gives $a\in K$. For any $x\in K$, division with remainder writes $x=qa+r$ with $q\in\mathbb Z$ and $0\le r<a$. Since $r=x-qa\in K$, minimality forces $r=0$. Thus
+> If $a=0$, given $x\in\mathbb R$ and $\varepsilon>0$, choose $h\in K$ with $0<h<\varepsilon$. Then $q=\lfloor x/h\rfloor$ satisfies $qh\in K$ and $0\le x-qh<h$. Density and closedness would give $K=\mathbb R$. Hence $a>0$. A sequence of positive elements of $K$ tends to $a$, so closedness gives $a\in K$. For any $x\in K$, division with remainder writes $x=qa+r$ with $q\in\mathbb Z$ and $0\le r<a$. Since $r=x-qa\in K$, minimality forces $r=0$. Thus
 >
 > $$
 > K=a\mathbb Z,
@@ -58,6 +62,12 @@ created: 2026-08-24
 
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep15 - Self-Intersections of One-Parameter Groups|Rep15]] — Two equal values of the flow yield a period in its kernel.
+- [[01 - Group Theory/Exercises/Exercise G115 - Discrete and Dense Subgroups|G115]] — The discrete-or-dense alternative for additive subgroups explains the infimum argument.
+- [[06 - Representation Theory/Exercises/Exercise Rep24 - Differentiable Homomorphisms from the Circle Group|Rep24]] — A kernel containing $2\pi\mathbb Z$ allows a flow to descend to the circle.
 
 ## Notes
 

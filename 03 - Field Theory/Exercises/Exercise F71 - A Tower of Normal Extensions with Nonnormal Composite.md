@@ -35,6 +35,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the two quadratic steps by squaring the proposed generator and test normality by looking for its conjugates.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Put $\delta=i\alpha^2$, $M=\mathbb Q(\delta)$, and $E=\mathbb Q(\beta)$ with $\beta=(1+i)\alpha$. Then

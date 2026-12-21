@@ -55,6 +55,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Resolve each recurrence into characteristic modes and determine the coefficients from the initial values.
+>
+> ### Proof
 > (a) We solve the intended corrected statement. The characteristic equation $r^2=r+1$ has roots
 >
 > $$

@@ -45,6 +45,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the character on a tensor basis and factor its inner product into the two individual character norms.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of the action, character, and irreducibility
 >
 > **The action in (a).** For each $(\sigma_1,\sigma_2)$, the map $(x,y)\mapsto\rho_1(\sigma_1)x\otimes\rho_2(\sigma_2)y$ is bilinear. The tensor universal property gives a unique linear map $A_{\sigma_1,\sigma_2}$ with the stated action on pure tensors. On such tensors,

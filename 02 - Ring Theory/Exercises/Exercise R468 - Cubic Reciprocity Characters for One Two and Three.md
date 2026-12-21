@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine each character on the relevant residue units after factoring out the rational and unit symmetries.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $\rho=\mu_3$ and fix $\zeta_3=e^{2\pi i/3}$ in the target. All characters below are extended by zero on nonunits of the indicated modulus.

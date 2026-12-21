@@ -47,6 +47,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Take the alternating product of group orders over one period of the cohomology exact sequence and check finite modules by counting kernels and images.
+>
+> ### Proof
 > **(a)** Define $\sigma(a+B)=\sigma a+B$. This is well defined because $B$ is $G$-stable, and it extends to the required $G$-action.
 >
 > **(b)** Put
@@ -92,7 +96,10 @@ created: 2026-08-28
 
 - [[01 - Group Theory/Concepts/Cyclic Groups|Cyclic Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Exact Sequences|Exact Sequences]]
-- [[01 - Group Theory/Exercises/Exercise G313 - Index Formula for an Abelian Homomorphism|Exercise G313]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G313 - Index Formula for an Abelian Homomorphism|G313]] — Split subgroup indices into kernel and image contributions for the difference and norm maps.
 
 ## Notes
 

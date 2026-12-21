@@ -34,6 +34,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find a full complex eigenbasis for each matrix and match the diagonal entries with the basis order.
+>
+> ### Proof
 > (a) $P=\begin{pmatrix}1&1\\i&-i\end{pmatrix}$ gives $P^{-1}AP=\operatorname{diag}(0,2)$.
 >
 > (b) Let $\omega=e^{2\pi i/3}$. With
@@ -48,6 +52,7 @@ created: 2026-08-23
 
 ## Related Concepts
 
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Why Linear Transformations Have Matrices|Matrix Representation — The Three-Cycle in Part (b)]]
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]]
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 

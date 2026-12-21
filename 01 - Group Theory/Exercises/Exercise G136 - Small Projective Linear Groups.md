@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the induced permutation groups on projective points by comparing kernels and orders.
+>
+> ### Proof
 > The natural action
 >
 > $$

@@ -39,6 +39,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Establish the theta transformation laws before comparing Eisenstein coefficients and cusp bounds for representation numbers.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $\Theta(\tau)=\sum_{n\in\mathbb Z}q^{n^2}$, $F=\Theta^2$, so $\theta(\tau,s)=\Theta(\tau)^s$. Gaussian Poisson summation gives $\Theta(-1/(4\tau))=(-2i\tau)^{1/2}\Theta(\tau)$, with the analytic square root positive on the imaginary axis. Consequently, for $W\tau=-1/(4\tau)$, $F(W\tau)=-2i\tau F(\tau)$. Also $F(\tau+1)=F(\tau)$ directly from the series. Put $U=\begin{pmatrix}1&0\\4&1\end{pmatrix}$; since $U=W T^{-1}W$ as fractional linear maps, applying these two identities gives

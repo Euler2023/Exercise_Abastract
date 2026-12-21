@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Diagonalize the generating rotation over the complex numbers to read off the two characters.
+>
+> ### Proof
 > If $x$ generates $C_n$ and $\zeta=e^{2\pi i/n}$, its rotation matrix has eigenvalues $\zeta$ and $\zeta^{-1}$ on the complexified plane. Hence
 >
 > $$

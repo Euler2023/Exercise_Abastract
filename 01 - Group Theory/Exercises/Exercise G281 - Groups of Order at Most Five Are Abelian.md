@@ -29,6 +29,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce to order four and distinguish a generator of order four from a group consisting of involutions and the identity.
+>
+> ### Proof
 > The trivial group is abelian. A group of order $2$, $3$, or $5$ is cyclic because any nonidentity element has order dividing the group order and greater than $1$; hence it has the full prime order.
 >
 > Let $|G|=4$. If some $a\in G$ has order $4$, then $G=\langle a\rangle$ is cyclic. Otherwise every nonidentity element has order $2$. For any $a,b\in G$, the claim is immediate if either is the identity or $a=b$. If $a,b$ are distinct nonidentity elements, then $ab\ne e$ and therefore $(ab)^2=e$. Thus

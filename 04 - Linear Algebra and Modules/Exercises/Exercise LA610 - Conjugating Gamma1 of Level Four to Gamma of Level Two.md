@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rescale the two off-diagonal entries by conjugation and check the level-two congruences in both directions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The preceding exercise gives $\{\pm I\}\Gamma_1(4)=\Gamma_0(4)$. Since $A^{-1}=\begin{pmatrix}0&-1\\2&0\end{pmatrix}$,

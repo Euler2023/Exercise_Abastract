@@ -49,6 +49,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Write the pairing identity in matrix form and take determinants of suitable products without inverting either endomorphism.
+>
+> ### Proof
 > **Proof scope:** Independent solution valid also for singular maps
 >
 > Choose bases of $V$ and $W$, and denote the matrices of the endomorphisms by the same letters $A,B$. There is an invertible matrix $C$ with $\langle v,w\rangle=v^{\mathsf T}Cw$. It is invertible because the pairing is non-singular and both spaces have the same finite dimension. The given equality for all coordinate vectors becomes

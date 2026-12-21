@@ -66,6 +66,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the irreducible residual case and follow the Hecke character through the characteristic-zero lifting argument.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **Scope of the argument.** Parts (b) and (h) use the case where $\overline\rho_{E,3}$ is irreducible. Langlands–Tunnell supplies a cuspidal weight-one form for the odd irreducible complex lift, whose projective image is solvable because it is a subgroup of $S_4$. If the residual representation is reducible, this cuspidal argument does not apply as written; the separate reducible/Eisenstein modularity statement is Theorem 9.6.6. We prove every requested step under the irreducible hypothesis implicit in this construction. Deep named inputs are listed in Notes.

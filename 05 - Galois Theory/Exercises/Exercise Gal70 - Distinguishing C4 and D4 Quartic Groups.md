@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Study the sign changes of the auxiliary expressions under permutations preserving the chosen pair partition.
+>
+> ### Proof
 > The stabilizer is the order-eight subgroup
 > $$
 > H=\langle(12),(34),(13)(24)\rangle\cong D_4,

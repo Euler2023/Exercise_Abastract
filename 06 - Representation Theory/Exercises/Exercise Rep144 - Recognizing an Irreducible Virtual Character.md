@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the squared norm to constrain the integral irreducible coefficients and evaluate at the identity to fix the sign.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $\chi_1,\ldots,\chi_s$ be the distinct irreducible complex characters of $G$. By definition of $X(G)$ and character orthogonality, every $f\in X(G)$ has a unique expansion

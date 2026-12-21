@@ -40,6 +40,10 @@ In the continued hint, $d$ is the field discriminant, whereas the table uses the
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the smallest admissible solutions of the signed norm equations in each quadratic integral basis.
+>
+> ### Proof
 > **Proof scope:** Independent finite verification
 >
 > We use [[02 - Ring Theory/Exercises/Exercise R350 - Fundamental Units from Pell Equations|Exercise R350]]: the least positive solution to $x^2-dy^2=-4$ gives a fundamental unit if the negative equation is solvable; otherwise use the least positive solution to $x^2-dy^2=4$. The quadratic discriminant formula gives
@@ -99,6 +103,10 @@ In the continued hint, $d$ is the field discriminant, whereas the table uses the
 - [[02 - Ring Theory/Concepts/Units in Real Quadratic Fields|Units in Real Quadratic Fields]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Number Fields and Rings of Integers]]
 - [[04 - Linear Algebra and Modules/Concepts/Dirichlets Unit Theorem and Logarithmic Unit Lattices|Dirichlet's Unit Theorem and Logarithmic Unit Lattices]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R350 - Fundamental Units from Pell Equations|R350]] — Apply the least-solution criterion for the two Pell equations to each discriminant in the table.
 
 ## Notes
 

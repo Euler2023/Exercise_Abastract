@@ -40,6 +40,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the leading coefficient in the root-difference formula and track its exponent for a cubic.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $F(x)=x^3+ux+v$ have roots $r_1,r_2,r_3$, initially assumed distinct. Vieta's formulas give

@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the coefficients in an integral power basis to count residue classes.
+>
+> ### Proof
 > Let the monic minimal polynomial of $\alpha$ have degree $n$. Reduction of higher powers by this polynomial shows that
 >
 > $$

@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify the square-zero action of the infinitesimal generator by its allowed Jordan blocks.
+>
+> ### Proof
 > Put
 >
 > $$

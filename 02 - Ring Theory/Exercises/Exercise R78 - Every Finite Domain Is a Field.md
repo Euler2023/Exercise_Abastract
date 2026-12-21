@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine cancellation with finiteness to ensure that every nonzero multiplication map takes some element to one.
+>
+> ### Proof
 > Let $R$ be a finite domain and $a\ne0$. The map $m_a:R\to R$, $x\mapsto ax$, is injective because $ax=ay$ implies $a(x-y)=0$ and cancellation gives $x=y$. An injective self-map of a finite set is surjective, so $1=ab$ for some $b\in R$. Thus every nonzero element has an inverse and $R$ is a field.
 
 ## Related Concepts

@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Define the finite powers through finite quotients and the infinite powers through real logarithms.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Fix a complex logarithm $L_v$ of $\epsilon_v$ at each complex embedding; at real embeddings total positivity allows us to take $L_v=\log\epsilon_v\in\mathbb R$. For $\lambda=(x,t)$, define the finite components to be $\epsilon_v^x$ (the continuous extension from the preceding exercise) and the infinite components to be $\exp(tL_v)$.

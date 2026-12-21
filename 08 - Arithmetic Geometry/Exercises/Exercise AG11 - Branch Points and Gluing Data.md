@@ -38,6 +38,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Locate multiple roots in each fiber and follow the sheets around each candidate, checking singular points separately.
+>
+> ### Proof
 > The following choices use counterclockwise loops and one common numbering of sheets. Different cuts or numbering simultaneously conjugate the permutations; this does not change the covering.
 >
 > **(a)** $f_x=2x$. Thus $x=0$ and $t=\pm1$. Each fibre has a double root and $f_t=-2t\ne0$, so

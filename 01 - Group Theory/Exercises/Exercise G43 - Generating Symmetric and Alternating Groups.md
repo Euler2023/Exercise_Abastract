@@ -33,20 +33,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express permutations through transpositions and combine pairs of them into products of three-cycles.
+>
+> ### Proof
 > Every cycle satisfies
-> 
+>
 > $$
 > (a_1a_2\cdots a_k)=(a_1a_k)\cdots(a_1a_3)(a_1a_2),
 > $$
-> 
+>
 > so disjoint-cycle decomposition proves that transpositions generate $S_n$.
-> 
+>
 > An even permutation is a product of an even number of transpositions. Pair them. If two transpositions share a letter, their product is a $3$-cycle; for example $(ab)(ac)=(acb)$. If they are disjoint, then
-> 
+>
 > $$
 > (ab)(cd)=(acb)(acd).
 > $$
-> 
+>
 > Thus every pair is a product of $3$-cycles, and these generate $A_n$.
 
 ## Related Concepts

@@ -37,6 +37,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose bases diagonalizing the inclusion and count the residue classes independently in the resulting cyclic quotients.
+>
+> ### Proof
 > **Proof scope:** Independent derivation using Smith normal form
 >
 > Put $A=(a_{ij})\in M_n(\mathbb Z)$ and use the basis $v_1,\ldots,v_n$ to identify $\Gamma$ with $\mathbb Z^n$. With column coordinates, the generators $w_i$ form the columns of $A^{\mathsf T}$, so
@@ -74,7 +78,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[01 - Group Theory/Concepts/Abelian Groups|Abelian Groups]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA414 - Index of a Full Rank Sublattice by Determinant|Exercise LA414]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA414 - Index of a Full Rank Sublattice by Determinant|LA414]] — Write the subgroup basis in ambient coordinates and take the absolute determinant.
 
 ## Notes
 

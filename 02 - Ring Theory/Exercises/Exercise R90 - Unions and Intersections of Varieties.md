@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Encode simultaneous vanishing by adjoining both families of equations and alternative vanishing by taking all pairwise products.
+>
+> ### Proof
 > If $U=V(I)$ and $V=V(J)$, then
 >
 > $$

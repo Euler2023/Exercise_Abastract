@@ -47,6 +47,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Unfold the Eisenstein sum against the invariant measure and use horizontal integration to extract Fourier terms.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** A holomorphic Fourier series converges uniformly on the horizontal period segment at any fixed $y>0$. Multiplying its $r$th term by $e^{-2\pi in(x+iy)/N}$ and integrating, the real-variable exponential has integral $N$ if $r=n$ and zero otherwise. The factor depending on $y$ is $1$ when $r=n$. This proves the coefficient formula. At $n=0$ it gives $\int_0^Nf(x+iy)dx=Na_0$. Therefore (5.29) follows when $f$ is cuspidal, as assumed in the surrounding proof, and has $a_0=0$; it is not true for an arbitrary modular form with nonzero constant term.

@@ -41,6 +41,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pull the identity class back to principal ideles and translate their restrictions into parameter relations.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Each power map and each $\phi_j$ is continuous and multiplicative. Taking their finite product and then projecting $I_K\to C_K$ gives the required continuous homomorphism. Part (i) of the preceding exercise proves that its image always has norm $1$, so it lies in the norm-one subgroup denoted here by $C_K^0$.

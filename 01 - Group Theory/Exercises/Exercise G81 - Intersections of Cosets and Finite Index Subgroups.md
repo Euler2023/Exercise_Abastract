@@ -35,23 +35,27 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate a nonempty intersection to the identity and bound the index using the product of the two coset spaces.
+>
+> ### Proof
 > If $z\in xH\cap yK$, then $xH=zH$ and $yK=zK$. Therefore
-> 
+>
 > $$
 > xH\cap yK=zH\cap zK=z(H\cap K).
 > $$
-> 
+>
 > This proves (a).
-> 
+>
 > For (b), define
-> 
+>
 > $$
 > G/(H\cap K)\longrightarrow G/H\times G/K,qquad
 > g(H\cap K)\longmapsto(gH,gK).
 > $$
-> 
+>
 > It is injective: equal pairs imply $g_2^{-1}g_1\in H\cap K$. Hence
-> 
+>
 > $$
 > [G:H\cap K]\le [G:H][G:K]<\infty.
 > $$

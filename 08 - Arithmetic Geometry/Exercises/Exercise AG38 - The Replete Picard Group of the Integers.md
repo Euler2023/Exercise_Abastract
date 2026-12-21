@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Remove the finite ideal by a principal representative and identify the surviving real parameter by its norm.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Here $\overline{\mathbb Z}$ is the chapter's replete notation, including the infinite place, not the integral closure of $\mathbb Z$. Every nonzero fractional ideal of $\mathbb Z$ is uniquely $(q)=q\mathbb Z$ with $q\in\mathbb Q_{>0}$. Hence

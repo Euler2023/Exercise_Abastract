@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use nonvanishing of the top coefficient to prove degree additivity and constrain the factors of the constant polynomial one.
+>
+> ### Proof
 > If $f,g\ne0$ have leading coefficients $a,b$, then the leading coefficient of $fg$ is $ab\ne0$ because $R$ is a domain. Hence $fg\ne0$, so $R[x]$ is a domain.
 >
 > Moreover,

@@ -54,6 +54,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the bad-prime actions on the Eisenstein generators and distinguish simultaneous eigenvectors by their tuples of eigenvalues.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > We prove the printed formulas and the corrected scope of (b) and the first sentence of (d).

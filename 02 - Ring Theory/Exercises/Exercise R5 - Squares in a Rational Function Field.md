@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Write the proposed square root in lowest terms and test the identity at an irreducible denominator factor.
+>
+> ### Proof
 > Write
 > $$
 > r=\frac ab,

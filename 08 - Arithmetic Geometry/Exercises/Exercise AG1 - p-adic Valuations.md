@@ -23,7 +23,9 @@ created: 2026-01-19
 > **(b)** Compute $v_5(125/8)$ and $v_2(125/8)$.
 >
 > **(c)** Verify the **product formula**: for $x = 12$, show that
-> $$\prod_{p \text{ prime}} p^{-v_p(x)} \cdot |x|_\infty = 1$$
+> $$
+> \prod_{p \text{ prime}} p^{-v_p(x)} \cdot |x|_\infty = 1
+> $$
 >
 > **(d)** What is the $p$-adic absolute value $|48|_3$?
 
@@ -42,7 +44,10 @@ created: 2026-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor numerator and denominator separately. Subtract their prime exponents and use the normalization $|p|_p=p^{-1}$.
 >
+> ### Proof
 > **(a)** Factor $72 = 2^3 \cdot 3^2$.
 > - $v_2(72) = 3$ (since $2^3 \| 72$)
 > - $v_3(72) = 2$ (since $3^2 \| 72$)
@@ -69,3 +74,7 @@ created: 2026-01-19
 - [[08 - Arithmetic Geometry/Concepts/p-adic Numbers|p-adic Numbers]]
 - [[08 - Arithmetic Geometry/Concepts/Valuations and Places|Valuations and Places]]
 - [[08 - Arithmetic Geometry/Concepts/Local-Global Principles|Local-Global Principles]]
+
+## Notes
+
+- In the product for $12$ only the places $2$, $3$ and infinity contribute factors different from $1$.

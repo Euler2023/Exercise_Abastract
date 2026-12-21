@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reindex the character sum by translation to obtain a scalar multiple of the same sum with multiplier different from one.
+>
+> ### Proof
 > Let
 >
 > $$

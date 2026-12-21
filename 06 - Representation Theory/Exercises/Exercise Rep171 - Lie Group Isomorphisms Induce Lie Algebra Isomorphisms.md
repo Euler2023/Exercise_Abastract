@@ -32,6 +32,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compose the induced Lie algebra maps in both orders and use the uniqueness of one-parameter generators.
+>
+> ### Proof
 > Let $\Phi:G\to H$ be a Lie group isomorphism, so both $\Phi$ and $\Phi^{-1}$ are continuous group homomorphisms by Definition 1.18 [S10, printed p. 22, PDF p. 34]. Write $\mathfrak g=\operatorname{Lie}(G)$ and $\mathfrak h=\operatorname{Lie}(H)$. Theorem 3.28 gives real-linear, bracket-preserving maps $\phi:\mathfrak g\to\mathfrak h$ and $\psi:\mathfrak h\to\mathfrak g$ associated to $\Phi$ and $\Phi^{-1}$, respectively [S10, printed pp. 60–62, PDF pp. 72–74]. In particular,
 > $$
 > \Phi(e^{tX})=e^{t\phi(X)},\qquad

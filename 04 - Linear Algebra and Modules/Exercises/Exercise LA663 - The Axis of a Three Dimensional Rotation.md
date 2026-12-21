@@ -32,6 +32,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find a fixed unit vector by pairing nonreal eigenvalues and use its orthogonal complement to describe the rotation.
+>
+> ### Proof
 > **Proof scope:** Independent derivation using the Fundamental Theorem of Algebra (a positive-degree complex polynomial has a root) and elementary inner product calculations.
 >
 > Regard $R$ as a complex matrix. If $Rz=\lambda z$ with $z\ne0$, then $R^*R=I$ gives

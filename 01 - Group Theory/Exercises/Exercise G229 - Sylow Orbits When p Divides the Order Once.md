@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the conjugation orbits of $H$ on the Sylow subgroups and exclude a second fixed point by the order of the subgroup product.
+>
+> ### Proof
 > Conjugation by $H$ gives orbits of size $1$ or $p$. The subgroup $H$ is fixed. If another $K$ were fixed, $H$ would normalize $K$, so $HK$ would be a subgroup of order $p^2$, impossible because $p^2\nmid|G|$. Hence
 >
 > $$

@@ -34,14 +34,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read the additive parameter from the upper-right entry before and after multiplication.
+>
+> ### Proof
 > Define $U(x)=\begin{bmatrix}1&x\\0&1\end{bmatrix}$. Then
-> 
+>
 > $$
 > U(x)U(y)=U(x+y).
 > $$
-> 
+>
 > Thus the map is a homomorphism. It is injective because $U(x)=I$ implies $x=0$, and surjective by the definition of $G'$. Hence it is an isomorphism
-> 
+>
 > $$
 > (\mathbb R,+)\cong G'.
 > $$

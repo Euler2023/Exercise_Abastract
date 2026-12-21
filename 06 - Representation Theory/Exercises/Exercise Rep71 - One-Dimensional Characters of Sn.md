@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the common scalar assigned to transpositions and extend it multiplicatively to all permutations.
+>
+> ### Proof
 > A one-dimensional representation $\chi:S_n\to\mathbb C^\times$ is constant on conjugacy classes. Every transposition therefore has the same value $\epsilon$, and $\epsilon^2=1$. Since transpositions generate $S_n$, $\epsilon=1$ gives the trivial character and $\epsilon=-1$ gives the sign character. For $n=1$ these coincide; for $n\ge2$ they are the only possibilities. $\square$
 
 ## Related Concepts

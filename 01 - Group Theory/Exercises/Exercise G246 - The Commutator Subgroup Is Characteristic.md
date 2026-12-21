@@ -28,6 +28,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply an automorphism and its inverse to the generating commutators to obtain both subgroup inclusions.
+>
+> ### Proof
 > For an automorphism $\alpha$, $\alpha([x,y])=[\alpha(x),\alpha(y)]$, so $\alpha([G,G])\subseteq[G,G]$; applying $\alpha^{-1}$ gives equality. Hence $[G,G]$ is characteristic, and therefore normal. In the quotient every commutator is trivial, so all cosets commute. Conversely any normal subgroup with abelian quotient contains every commutator, making $[G,G]$ the smallest such subgroup.
 >
 > If $f:G\to A$ and $A$ is abelian, then $f([x,y])=1$ for every commutator, so $[G,G]\subseteq\ker f$. The quotient universal property gives a unique homomorphism $\bar f:G/[G,G]\to A$ with $f=\bar f\circ\pi$. This is Lang's factorization assertion. $\square$

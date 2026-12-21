@@ -44,6 +44,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate the parameter and reduce modulo the proposed relation before testing whether a remainder can vanish.
+>
+> ### Proof
 > **(a)** The image is the subring
 >
 > $$

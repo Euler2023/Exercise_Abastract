@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate the element relating two representatives to show that the map descends to orbits.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Positive determinant makes $\alpha$ a bijection of $\mathcal H$, and rationality makes it permute $\mathbb Q\cup\{\infty\}$. Thus it acts bijectively on $\mathcal H^*$.
@@ -57,6 +61,10 @@ created: 2026-10-28
 - [[01 - Group Theory/Concepts/Cosets and Lagrange Theorem]]
 - [[07 - Modular Forms/Concepts/Congruence Subgroups]]
 - [[07 - Modular Forms/Concepts/Hecke Operators]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF39 - Holomorphic Maps Induced by Rational Matrices|MF39]] — The analytic descent of rational matrix actions complements the check on orbit representatives.
 
 ## Notes
 

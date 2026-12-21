@@ -38,6 +38,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the crystallographic restriction and distinguish the translation lattices and symmetry lifts for each allowed point group.
+>
+> ### Proof
 > Let $L$ be the translation lattice and $\overline G$ the point group. There is an exact sequence
 >
 > $$
@@ -73,11 +77,14 @@ created: 2026-08-27
 
 ## Related Concepts
 
-- [[01 - Group Theory/Exercises/Exercise G148 - Point Groups of the Seventeen Wallpaper Patterns|Exercise G148]]
-- [[01 - Group Theory/Exercises/Exercise G151 - Wallpaper Groups with Point Group D1|Exercise G151]]
-- [[01 - Group Theory/Exercises/Exercise G152 - Wallpaper Groups with Sixfold Point Symmetry|Exercise G152]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[01 - Group Theory/Concepts/Discrete Isometry Groups and Frieze Groups|Discrete Isometry Groups and Frieze Groups]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G148 - Point Groups of the Seventeen Wallpaper Patterns|G148]] — Organize the cases by the point group of each wallpaper pattern.
+- [[01 - Group Theory/Exercises/Exercise G151 - Wallpaper Groups with Point Group D1|G151]] — Distinguish reflections from glide reflections in the single-reflection case.
+- [[01 - Group Theory/Exercises/Exercise G152 - Wallpaper Groups with Sixfold Point Symmetry|G152]] — Check the remaining lattice possibilities when a rotation has order six.
 
 ## Notes
 

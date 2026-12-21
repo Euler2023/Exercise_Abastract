@@ -28,18 +28,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Place the two elementary matrices on opposite sides and apply associativity.
+>
+> ### Proof
 > Let the row operation be left multiplication by an elementary matrix $E$, and let the column operation be right multiplication by an elementary matrix $F$. Row first and column second gives
-> 
+>
 > $$
 > (EA)F.
 > $$
-> 
+>
 > Column first and row second gives
-> 
+>
 > $$
 > E(AF).
 > $$
-> 
+>
 > Associativity implies $(EA)F=E(AF)$. Thus every row operation commutes with every column operation in this sense.
 
 ## Related Concepts

@@ -41,6 +41,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply each rotational symmetry of the lattice to the Weierstrass function and its derivative.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > We use the following source results with their exact scope. Proposition 1.4.1(c), printed pp. 32–33 / PDF pp. 47–48, gives
@@ -123,6 +127,11 @@ created: 2026-10-24
 - [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 - [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG66 - Zeros Poles and Residues of Elliptic Functions|AG66]] — The equality of total zero and pole orders counts the two zeros of the Weierstrass function with multiplicity.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG67 - Periodicity of the Weierstrass Function|AG67]] — Evenness and periodicity identify the relevant half-period values on the two lattices.
 
 ## Notes
 

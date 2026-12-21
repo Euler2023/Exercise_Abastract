@@ -31,6 +31,10 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend the map between the two conjugate generators and use the prime degree to control its order.
+>
+> ### Proof
 >
 > Let $f(X) \in k[X]$ be the minimal polynomial of $\theta = \theta_1$ over $k$. Since $[K:k] = p$, $f(X)$ is an irreducible polynomial of degree $p$. The conjugates $\theta_1, \dots, \theta_p$ in an algebraic closure $\overline{k}$ are the $p$ distinct roots of $f(X)$ (distinct because $K/k$ is separable).
 >

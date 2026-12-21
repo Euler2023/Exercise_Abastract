@@ -31,14 +31,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reverse the additions by Euclidean subtraction and track the common divisor throughout.
+>
+> ### Proof
 > Every reachable pair has positive coordinates and gcd $1$, because
-> 
+>
 > $$
 > \gcd(a+b,b)=\gcd(a,b)=\gcd(a,a+b).
 > $$
-> 
+>
 > Conversely, let $(a,b)$ be a positive coprime pair. If $a=b$, coprimality forces $(a,b)=(1,1)$. Otherwise subtract the smaller coordinate from the larger. Positivity and gcd are preserved, while $a+b$ strictly decreases. Repeating therefore reaches $(1,1)$. Reversing these subtraction steps gives permitted forward moves from $(1,1)$ to $(a,b)$. Hence the reachable points are exactly
-> 
+>
 > $$
 > \{(a,b)\in\mathbb Z_{>0}^2:\gcd(a,b)=1\}.
 > $$

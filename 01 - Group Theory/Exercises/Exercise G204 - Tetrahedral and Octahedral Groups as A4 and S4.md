@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Embed each rotation group faithfully in $S_4$ and identify the image by its order and the parity of its permutations.
+>
+> ### Proof
 > The rotation group $T$ acts faithfully on the four vertices of a tetrahedron, giving an injection $T\hookrightarrow S_4$. All rotations induce even permutations and $|T|=12=|A_4|$, so $T\cong A_4$.
 >
 > The cube rotation group $O$ acts faithfully on its four body diagonals. Since $|O|=24=|S_4|$, this gives $O\cong S_4$.

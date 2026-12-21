@@ -34,26 +34,30 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
-> **(a)** The unitary equation differentiated at $t=0$ gives
+> ### Approach
+> Obtain the infinitesimal conditions at zero and prove their sufficiency by tracking the determinant and the preserved forms along the whole exponential curve.
+>
+> ### Proof
+> **(a)** Take $A\in M_n(\mathbb C)$. Differentiating $(e^{tA})^*e^{tA}=I$ at $t=0$ gives
 >
 > $$
 > A^*+A=0.
 > $$
 >
-> The determinant condition is
+> By Lemma 9.5.9 [S1, printed p. 274, PDF p. 286], the determinant condition is
 >
 > $$
 > 1=\det(e^{tA})=e^{t\operatorname{tr}A}
 > $$
 >
-> for all real $t$, hence $\operatorname{tr}A=0$. Conversely, these two conditions imply both unitarity and determinant one. Thus
+> for all real $t$. Differentiating at zero gives $\operatorname{tr}A=0$. Conversely, if $A^*=-A$, the power series gives $(e^{tA})^*=e^{-tA}$, and trace zero makes the determinant one. Thus
 >
 > $$
 > e^{tA}\in SU_n\ \text{for all }t
 > \iff A^*=-A\ \text{and }\operatorname{tr}A=0.
 > $$
 >
-> **(b)** Put $J=I_{3,1}=\operatorname{diag}(1,1,1,-1)$. Differentiating
+> **(b)** Since $O_{3,1}$ consists of real matrices, $A$ must itself be real as the derivative at zero. Take $A\in M_4(\mathbb R)$ and put $J=I_{3,1}=\operatorname{diag}(1,1,1,-1)$. Differentiating
 >
 > $$
 > (e^{tA})^{\mathsf T}Je^{tA}=J
@@ -65,7 +69,14 @@ created: 2026-08-24
 > A^{\mathsf T}J+JA=0.
 > $$
 >
-> Conversely, if this identity holds, the derivative of $(e^{tA})^{\mathsf T}Je^{tA}$ is zero, so that expression is constantly $J$. Therefore this condition is necessary and sufficient.
+> Conversely, under this condition
+>
+> $$
+> \frac{d}{dt}\left((e^{tA})^{\mathsf T}Je^{tA}\right)
+> =(e^{tA})^{\mathsf T}(A^{\mathsf T}J+JA)e^{tA}=0.
+> $$
+>
+> The expression in parentheses equals $J$ at zero, so it equals $J$ for every $t$.
 >
 > $\square$
 
@@ -74,6 +85,12 @@ created: 2026-08-24
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[04 - Linear Algebra and Modules/Concepts/Indefinite Bilinear Forms and Lorentz Groups|Indefinite Bilinear Forms and Lorentz Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep31 - Lie Algebras of Four Classical Groups|Rep31]] — The same differentiated equations describe the tangent spaces of both groups.
+- [[06 - Representation Theory/Exercises/Exercise Rep35 - Lie Algebra of an Orthogonal Group of a Bilinear Form|Rep35]] — Replacing the Lorentz matrix by a general bilinear form gives the same derivative test.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA177 - Determinant of the Matrix Exponential|LA177]] — The determinant of the exponential detects the trace constraint.
 
 ## Notes
 

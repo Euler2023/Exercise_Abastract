@@ -36,6 +36,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Interpolate the semisimple part on the primary components and use commutation to compare it with any competing decomposition.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > If $E=0$, all operators are zero and the conclusion holds with $g=0$. Otherwise use the primary decomposition from Lang XIV §2: $E=\bigoplus_iE_i$, where $E_i=\ker(A-\lambda_i I)^{m_i}$ for the factorization in the hint. On $E_i$ set $S=\lambda_i I$ and $N=A-\lambda_i I$. Combining bases of the $E_i$ makes $S$ diagonal, and $N^m=0$ for $m=\max_i m_i$. Each $E_i$ is $A$-invariant, so the definitions also give $SN=NS$ and $A=S+N$.
@@ -51,7 +55,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form|Jordan Canonical Form]]
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]]
 - [[02 - Ring Theory/Concepts/Product Rings and the Chinese Remainder Theorem|Chinese Remainder Theorem]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA429 - Diagonalizability and Simultaneous Diagonalization|Exercise LA429]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA429 - Diagonalizability and Simultaneous Diagonalization|LA429]] — Simultaneously diagonalize commuting candidates for the semisimple part to compare them.
 
 ## Notes
 

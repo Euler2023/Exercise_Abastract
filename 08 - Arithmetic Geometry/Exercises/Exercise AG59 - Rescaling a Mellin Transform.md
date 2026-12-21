@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Change variables in the multiplicative measure and keep track of the resulting power of the scale factor.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The source defines

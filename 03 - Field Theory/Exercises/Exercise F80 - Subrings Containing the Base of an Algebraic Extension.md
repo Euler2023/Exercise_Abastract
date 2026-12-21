@@ -26,6 +26,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Solve the minimal polynomial relation for the inverse as a polynomial in the original element.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Let $R$ be a subring with $F\subseteq R\subseteq E$, and let $0\ne a\in R$. Its monic minimal polynomial over $F$ has the form

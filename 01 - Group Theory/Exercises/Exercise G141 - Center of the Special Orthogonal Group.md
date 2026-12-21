@@ -32,9 +32,13 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
-> **(a)** Since $A^{\mathsf T}=-A$, the curve $e^{tA}$ lies in $SO_n$. Centrality gives $Pe^{tA}=e^{tA}P$ for all $t$. Differentiating at $t=0$ yields $PA=AP$.
+> ### Approach
+> Use infinitesimal plane rotations to force a central matrix to be scalar in dimensions at least three, then impose the determinant condition.
 >
-> **(b)** If $n\ge3$, commuting with every $E_{ij}-E_{ji}$ forces a matrix to be scalar: the off-diagonal entries vanish and all diagonal entries are equal. Hence a central element of $SO_n$ is $P=\lambda I$. Orthogonality gives $\lambda=\pm1$, while the determinant condition gives $\lambda^n=1$.
+> ### Proof
+> **(a)** Since $A^{\mathsf T}=-A$, we have $(e^{tA})^{\mathsf T}e^{tA}=e^{-tA}e^{tA}=I$. Its determinant is continuous, takes values in $\{\pm1\}$ and starts at $1$, so $e^{tA}\in SO_n$. Centrality gives $Pe^{tA}=e^{tA}P$ for all $t$. Differentiating at $t=0$ yields $PA=AP$.
+>
+> **(b)** For $n=1$ the group itself is trivial. For $n\ge3$ put $A_{ij}=E_{ij}-E_{ji}$. If $k$ differs from $i,j$, then $A_{ij}Pe_k=PA_{ij}e_k=0$, so the $i$-th and $j$-th entries of $Pe_k$ vanish. For each $i\ne k$ we may choose such a third index $j$, forcing $P$ to be diagonal. Comparing $PA_{ij}e_j$ and $A_{ij}Pe_j$ now gives $P_{ii}=P_{jj}$. Hence a central element of $SO_n$ is $P=\lambda I$. Orthogonality gives $\lambda=\pm1$, while the determinant condition gives $\lambda^n=1$.
 >
 > Thus for odd $n$, only $I$ occurs. For even $n\ge4$, both $I$ and $-I$ occur, so
 >
@@ -55,6 +59,12 @@ created: 2026-08-24
 - [[01 - Group Theory/Concepts/Conjugacy Classes Centralizers and the Class Equation|Conjugacy Classes, Centralizers, and the Class Equation]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep31 - Lie Algebras of Four Classical Groups|Rep31]] — Identify the infinitesimal orthogonal directions.
+- [[06 - Representation Theory/Exercises/Exercise Rep30 - Adjoint Action of O2 on Its Lie Algebra|Rep30]] — The missing dimension-two case has a one-dimensional Lie algebra.
+- [[06 - Representation Theory/Exercises/Exercise Rep45 - Adjoint Representation and the Invariant Trace Form|Rep45]] — Central elements act trivially by conjugation.
 
 ## Notes
 

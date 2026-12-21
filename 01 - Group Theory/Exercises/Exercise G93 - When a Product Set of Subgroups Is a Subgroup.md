@@ -27,22 +27,26 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare $HK$ with its inverse set and use the ability to switch the two subgroup factors to prove closure under products.
+>
+> ### Proof
 > If $HK=KH$, then
-> 
+>
 > $$
 > (HK)(HK)=H(KH)K=HHKK=HK,
 > $$
-> 
+>
 > and
-> 
+>
 > $$
 > (HK)^{-1}=K^{-1}H^{-1}=KH=HK.
 > $$
-> 
+>
 > Thus $HK$ is a subgroup.
-> 
+>
 > Conversely, if $HK$ is a subgroup, then it is closed under inverses, so
-> 
+>
 > $$
 > HK=(HK)^{-1}=KH.
 > $$

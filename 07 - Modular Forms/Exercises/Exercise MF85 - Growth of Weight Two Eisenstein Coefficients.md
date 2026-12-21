@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound each signed divisor contribution and control the number of contributions at a given index.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For $n\ge1$, equation (4.23) gives

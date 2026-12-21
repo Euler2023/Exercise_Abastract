@@ -35,6 +35,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Encode the local cyclic extensions by characters with a common target and check the conditions for globalization.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Clarification of the hypotheses.** Here $n$ must be the least common multiple of $d_v=[L_v:K_v]$, and the sufficient condition in Exercise 6 must be checked for this $n$. Checking it for an unrelated $n$ does not allow arbitrary local degrees to be prescribed. If $S$ is empty, take $n=1,L=K$.

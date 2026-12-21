@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the shift along the basis and use its final column to compute the characteristic determinant.
+>
+> ### Proof
 > The matrix is
 >
 > $$

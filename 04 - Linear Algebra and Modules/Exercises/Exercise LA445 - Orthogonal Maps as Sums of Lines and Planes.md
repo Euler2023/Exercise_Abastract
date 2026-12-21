@@ -43,6 +43,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use a real irreducible polynomial factor to generate a cyclic invariant line or plane and iterate orthogonally.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > Finite dimensionality makes $I,T,T^2,\ldots$ linearly dependent, so a nonzero real polynomial $q$ satisfies $q(T)=0$. Factor $q$ over $\mathbb R$ into irreducible factors, all of degree one or two by the fundamental theorem of algebra. At least one factor $p$ has $p(T)$ noninvertible, since otherwise the product $q(T)$ would be invertible. Choose $v\ne0$ with $p(T)v=0$.
@@ -69,7 +73,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem|Normal Operators and the Spectral Theorem]]
 - [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct Sum]]
 - [[04 - Linear Algebra and Modules/Concepts/Cyclic Vectors and Companion Matrices|Cyclic Vectors and Companion Matrices]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA444 - Real Unitary Spectral Decomposition|Exercise LA444]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA444 - Real Unitary Spectral Decomposition|LA444]] — Pair conjugate eigenvalues to obtain invariant real planes.
 
 ## Notes
 

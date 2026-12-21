@@ -34,12 +34,16 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Convert the specified class sizes into subgroup orders by taking centralizers.
+>
+> ### Proof
 > The group has order $20$ and trivial center.
 >
-> ### (a) Order $5$
+> #### (a) Order $5$
 > If $x$ belongs to the class of size $4$, then $|Z_G(x)|=20/4=5$, so $H=Z_G(x)$ is a subgroup of order $5$. Every nonidentity element of $H$ has a centralizer containing $H$, hence its class has size at most $4$. The only noncentral class size at most $4$ in the displayed equation is $4$, so the four nonidentity elements of $H$ are exactly that class. Thus $H=\{1\}\cup C(x)$ is conjugation-stable and therefore normal.
 >
-> ### (b) Order $4$
+> #### (b) Order $4$
 > If $y$ belongs to any class of size $5$, then $|Z_G(y)|=20/5=4$, so $K=Z_G(y)$ is a subgroup of order $4$. It cannot be normal: a normal subgroup is a union of conjugacy classes containing the identity, but no selection from class sizes $4,5,5,5$ together with the initial $1$ has total $4$. Hence subgroups of order $4$ exist but these centralizers are not normal. $\square$
 
 ## Related Concepts

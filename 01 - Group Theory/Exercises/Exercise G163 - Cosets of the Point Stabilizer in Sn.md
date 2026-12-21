@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Label the left cosets by the image of the distinguished point under a representative.
+>
+> ### Proof
 > The subgroup
 >
 > $$

@@ -32,6 +32,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Convert divisibility to reverse inclusion using fractional ideal inverses, then interpret the sum as the least ideal containing both inputs.
+>
+> ### Proof
 > **(a)** If $\mathfrak b=\mathfrak a\mathfrak c$ for an integral ideal $\mathfrak c$, then $\mathfrak c\subseteq\mathfrak o$, so
 >
 > $$

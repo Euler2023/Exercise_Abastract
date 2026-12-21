@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the two distinct real roots to construct the Chinese remainder isomorphism explicitly.
+>
+> ### Proof
 > The resulting ring is $\mathbb R[x]/(x^2-1)$. Since $(x-1)$ and $(x+1)$ are comaximal, the Chinese remainder theorem yields
 >
 > $$

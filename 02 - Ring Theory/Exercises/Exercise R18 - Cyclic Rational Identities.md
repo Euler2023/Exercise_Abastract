@@ -32,6 +32,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Put the cyclic sums over the Vandermonde denominator and track the sign of each complementary product using the shifted index.
+>
+> ### Proof
 > Let $\Delta=\prod_{i<j}(u_i-u_j)$. A direct sign check gives
 > $$
 > \frac{\Delta}{p_{i+1}}=(-1)^iP'(u_i).

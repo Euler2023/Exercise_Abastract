@@ -33,6 +33,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test exponential membership block by block and compare the matrix bracket with the componentwise bracket.
+>
+> ### Proof
 > **Proof scope:** Independent block calculation using Hall's exponential definition of the Lie algebra of a matrix group [S10, §3.3, Definition 3.18, printed p. 56, PDF p. 68].
 >
 > Let $G$ consist of the block diagonal matrices $\operatorname{diag}(A_1,A_2)$ with $A_i\in G_i$. This is a subgroup under block multiplication and inversion. It is closed in $\operatorname{GL}(n_1+n_2;\mathbb C)$ because any convergent sequence of such matrices with invertible limit has block diagonal limit. Invertibility makes both limit blocks invertible, and closedness of each $G_i$ then places the blocks in $G_i$.

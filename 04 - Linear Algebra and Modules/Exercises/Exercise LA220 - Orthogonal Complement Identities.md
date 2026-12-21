@@ -36,6 +36,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate orthogonality to a sum into simultaneous orthogonality conditions and use double complements for the dual identity.
+>
+> ### Proof
 > **(a)** A vector $v$ lies in $(W_1+W_2)^\perp$ exactly when
 >
 > $$

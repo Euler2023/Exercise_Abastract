@@ -36,6 +36,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the factors above each place and compare the local degree sums for extension and norm.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use the standard absolute values for the number-field product formula: at finite places, $|x|_\mathfrak p=(\#\kappa_\mathfrak p)^{-v_\mathfrak p(x)}$, and at complex places, use the square of the usual complex modulus. The local extension formula gives

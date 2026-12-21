@@ -44,6 +44,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the candidate coset images using the original point stabilizer and test their new stabilizers.
+>
+> ### Proof
 > **Proof scope:** Independent counterexamples to both necessity questions, using the single subgroup $\Gamma(2)$.
 >
 > Both answers are **no**. Let

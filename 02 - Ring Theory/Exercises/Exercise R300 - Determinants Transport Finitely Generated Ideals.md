@@ -29,6 +29,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the generator relations in matrix form and apply the adjugate to extract the determinant factor.
+>
+> ### Proof
 > Regard $x=(x_1,\ldots,x_r)^{\mathsf T}$ and $y=(y_1,\ldots,y_r)^{\mathsf T}$ as columns. Then $y=Cx$. Since $A$ is commutative, the adjugate identity is valid over $A$:
 >
 > $$

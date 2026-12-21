@@ -48,6 +48,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sum over the redundant residue parameter to find the support, then evaluate the remaining Gauss sums.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > In the first definition the parameters range over $c\pmod u$, $d\pmod v$, $e\pmod u$; these give a unique description of each supported vector. For the transformed support use $c\pmod v$, $d\pmod u$, $e\pmod v$.
@@ -70,6 +74,10 @@ created: 2026-10-28
 
 - [[06 - Representation Theory/Concepts/Characters|Characters]]
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF104 - Analytic Continuation in Zero and Negative Weight|MF104]] — The negative odd-weight sign calculation determines the scope of the final functional equation.
 
 ## Notes
 

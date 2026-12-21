@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the possible group orders by expressing the class equation in terms of centralizer orders.
+>
+> ### Proof
 > With one class, the group is trivial. With two classes, write $|G|=1+a$. Since $a$ divides $|G|$, it divides $1$, so $a=1$ and the group is $C_2$.
 >
 > Suppose there are three classes. If the group is abelian, all classes are singletons, so the group has order $3$ and is $C_3$. In the nonabelian case the center cannot have order $2$: otherwise the equation would be $|G|=1+1+a$, where $a=|G|-2$ divides $|G|$, so $a\mid2$ and $|G|\le4$, forcing $G$ to be abelian. Thus the center contributes only the identity class, and the equation has the form
@@ -59,6 +63,10 @@ created: 2026-08-24
 - [[01 - Group Theory/Concepts/Conjugacy Classes Centralizers and the Class Equation|Conjugacy Classes, Centralizers, and the Class Equation]]
 - [[01 - Group Theory/Concepts/Abelian Groups|Abelian Groups]]
 - [[01 - Group Theory/Concepts/Symmetric Groups|Symmetric Groups]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G100 - Classification of Groups of Order Six|G100]] — The order-six classification identifies the nonabelian group left by the class equation.
 
 ## Notes
 

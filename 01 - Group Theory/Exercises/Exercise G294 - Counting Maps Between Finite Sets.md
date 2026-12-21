@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Encode each map by an ordered tuple of image values and count the tuples.
+>
+> ### Proof
 > Write $S=\{s_1,\ldots,s_m\}$ and $|T|=n$. A map $f:S\to T$ is determined uniquely by the ordered $m$-tuple $(f(s_1),\ldots,f(s_m))\in T^m$. Conversely every such tuple defines a map. Thus $\operatorname{Map}(S,T)\cong T^m$ and has $n^m=|T|^{|S|}$ elements. This also covers $S=\varnothing$, using $n^0=1$.
 
 ## Related Concepts

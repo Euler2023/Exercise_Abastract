@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Square the isolated radical and simplify to a monic equation over the integers.
+>
+> ### Proof
 > Yes. Let
 >
 > $$

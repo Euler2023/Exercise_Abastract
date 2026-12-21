@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use descending powers of the shifted variable so that multiplication has a single Jordan chain.
+>
+> ### Proof
 > In $M$, put $u=t-\alpha$. Then $u^n=0$, and
 >
 > $$

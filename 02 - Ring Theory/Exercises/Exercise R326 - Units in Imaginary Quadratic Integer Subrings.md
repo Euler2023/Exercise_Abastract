@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the imaginary coordinate by solving the positive norm-one equation in integers.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $R=\mathbb Z[\sqrt{-d}]$, where $d$ is any integer greater than $1$. Complex conjugation maps $R$ to itself and sends $a+b\sqrt{-d}$ to $a-b\sqrt{-d}$. Define
@@ -50,7 +54,10 @@ created: 2026-09-29
 - [[02 - Ring Theory/Concepts/Ring Definition]]
 - [[02 - Ring Theory/Concepts/Subrings]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers]]
-- [[02 - Ring Theory/Exercises/Exercise R322 - The Norm Criterion for Gaussian Units]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R322 - The Norm Criterion for Gaussian Units|R322]] — Compare the norm-one criterion in imaginary quadratic orders with the Gaussian case.
 
 ## Notes
 

@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the poles according to the geometric type of the rotation axis and count each orbit.
+>
+> ### Proof
 > The octahedral rotation group $O$ has order $24$. Its poles fall into three geometric types:
 >
 > - the $6$ directions through the vertices, with stabilizer order $4$;
@@ -47,7 +51,10 @@ created: 2026-08-27
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
-- [[01 - Group Theory/Exercises/Exercise G164 - Rotation Groups of the Cube and Tetrahedron|Exercise G164]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G164 - Rotation Groups of the Cube and Tetrahedron|G164]] — Use the dual cube to identify the axes through opposite faces, edges and vertices.
 
 ## Notes
 

@@ -35,41 +35,66 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check the candidate inverses on both sides and use uniqueness to identify them.
+>
+> ### Proof
 > Let $e$ denote the identity element.
 >
-> ### 1. Uniqueness of Inverses
+> #### 1. Uniqueness of Inverses
 > Suppose $b$ and $c$ are both inverses of $a$. Thus
-> $$ba=ab=e,\qquad ca=ac=e.$$
+> $$
+> ba=ab=e,\qquad ca=ac=e.
+> $$
 > Using associativity,
-> $$b=be=b(ac)=(ba)c=ec=c.$$
+> $$
+> b=be=b(ac)=(ba)c=ec=c.
+> $$
 > Hence the inverse of $a$ is unique.
 >
-> ### 2. The Inverse of the Identity
+> #### 2. The Inverse of the Identity
 > Since
-> $$ee=e,$$
+> $$
+> ee=e,
+> $$
 > the element $e$ is an inverse of itself. By uniqueness,
-> $$e^{-1}=e.$$
+> $$
+> e^{-1}=e.
+> $$
 >
-> ### 3. The Inverse of an Inverse
+> #### 3. The Inverse of an Inverse
 > The equations
-> $$aa^{-1}=a^{-1}a=e$$
+> $$
+> aa^{-1}=a^{-1}a=e
+> $$
 > show that $a$ is an inverse of $a^{-1}$. Therefore
-> $$(a^{-1})^{-1}=a.$$
+> $$
+> (a^{-1})^{-1}=a.
+> $$
 >
-> ### 4. The Inverse of a Product
+> #### 4. The Inverse of a Product
 > We compute
-> $$(ab)(b^{-1}a^{-1})=a(bb^{-1})a^{-1}=aea^{-1}=aa^{-1}=e,$$
+> $$
+> (ab)(b^{-1}a^{-1})=a(bb^{-1})a^{-1}=aea^{-1}=aa^{-1}=e,
+> $$
 > and similarly
-> $$(b^{-1}a^{-1})(ab)=b^{-1}(a^{-1}a)b=b^{-1}eb=b^{-1}b=e.$$
+> $$
+> (b^{-1}a^{-1})(ab)=b^{-1}(a^{-1}a)b=b^{-1}eb=b^{-1}b=e.
+> $$
 > Thus $b^{-1}a^{-1}$ is the inverse of $ab$. By uniqueness,
-> $$(ab)^{-1}=b^{-1}a^{-1}.\qquad\square$$
+> $$
+> (ab)^{-1}=b^{-1}a^{-1}.\qquad\square
+> $$
 
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Binary Operations and Associativity|Binary Operations and Associativity]]
 - [[01 - Group Theory/Concepts/Semigroups Monoids and Units|Semigroups, Monoids, and Units]]
 - [[01 - Group Theory/Concepts/Group Definition|Group Definition]]
-- [[01 - Group Theory/Exercises/Exercise G2 - Uniqueness of Inverses|Exercise G2: Uniqueness of Inverses]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G2 - Uniqueness of Inverses|G2]] — Identify an inverse by checking both products and invoking uniqueness.
 
 ## Notes
 

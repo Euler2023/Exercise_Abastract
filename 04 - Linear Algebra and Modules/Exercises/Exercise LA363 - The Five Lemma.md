@@ -50,6 +50,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Chase elements in both directions through the exact rows to prove injectivity and surjectivity of the middle map separately.
+>
+> ### Proof
 > Let
 >
 > $$
@@ -137,7 +141,10 @@ created: 2026-08-29
 
 - [[04 - Linear Algebra and Modules/Concepts/Exact Sequences|Exact Sequences]]
 - [[04 - Linear Algebra and Modules/Concepts/Module Homomorphisms|Module Homomorphisms]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA362 - A Few Consequences of the Snake Lemma|Exercise LA362]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA362 - A Few Consequences of the Snake Lemma|LA362]] — Compare the kernel and cokernel arguments in the two exact-sequence lemmas.
 
 ## Notes
 

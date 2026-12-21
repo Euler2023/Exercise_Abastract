@@ -42,6 +42,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct a cochain contraction by inserting the evaluation variable and check cancellation with the coboundary operator.
+>
+> ### Proof
 > **Proof scope:** Independent cochain contraction
 >
 > Write $M=M_G(B)$, with $(g\cdot u)(x)=u(xg)$. A degree-$q$ cochain is a function $f:G^q\to M$. For $q\ge1$ define

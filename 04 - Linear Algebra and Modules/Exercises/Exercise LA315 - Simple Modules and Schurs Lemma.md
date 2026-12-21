@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply simplicity to cyclic submodules and to the kernel and image of a nonzero module map.
+>
+> ### Proof
 > **(a)** Choose $0\ne s\in S$. The cyclic submodule $Rs$ is nonzero, so simplicity gives $Rs=S$. Thus
 >
 > $$

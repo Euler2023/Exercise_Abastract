@@ -32,28 +32,45 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Cancel a subgroup element using its ambient inverse to compare identities, then invoke uniqueness of inverses.
+>
+> ### Proof
 > Let $e_G$ be the identity of $G$, and suppose $H$ has an identity element $e_H$ for the operation inherited from $G$.
 >
 > Since $H$ is nonempty, choose $h\in H$. The identity property in $H$ gives
-> $$e_Hh=h.$$
+> $$
+> e_Hh=h.
+> $$
 > This equation also holds in $G$. Multiplying on the right by the inverse $h^{-1}$ computed in $G$, we obtain
-> $$e_H=e_H(hh^{-1})=(e_Hh)h^{-1}=hh^{-1}=e_G.$$
+> $$
+> e_H=e_H(hh^{-1})=(e_Hh)h^{-1}=hh^{-1}=e_G.
+> $$
 > Thus any identity possessed by $H$ must equal the identity of $G$.
 >
 > Now let $h\in H$, and suppose $k\in H$ is an inverse of $h$ relative to the group law on $H$. Then
-> $$hk=kh=e_H.$$
+> $$
+> hk=kh=e_H.
+> $$
 > Since $e_H=e_G$, these equations become
-> $$hk=kh=e_G.$$
+> $$
+> hk=kh=e_G.
+> $$
 > Hence $k$ is an inverse of $h$ in $G$. By uniqueness of inverses in $G$,
-> $$k=h^{-1}.$$
+> $$
+> k=h^{-1}.
+> $$
 > Therefore an inverse computed in $H$ is necessarily the same as the inverse computed in $G$. $\square$
 
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Subgroups|Subgroups]]
 - [[01 - Group Theory/Concepts/Group Definition|Group Definition]]
-- [[01 - Group Theory/Exercises/Exercise G1 - Uniqueness of Identity|Exercise G1: Uniqueness of Identity]]
-- [[01 - Group Theory/Exercises/Exercise G2 - Uniqueness of Inverses|Exercise G2: Uniqueness of Inverses]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G1 - Uniqueness of Identity|G1]] — Compare the subgroup identity with the unique ambient identity by cancellation.
+- [[01 - Group Theory/Exercises/Exercise G2 - Uniqueness of Inverses|G2]] — Compare the two candidates for the inverse of a subgroup element.
 
 ## Notes
 

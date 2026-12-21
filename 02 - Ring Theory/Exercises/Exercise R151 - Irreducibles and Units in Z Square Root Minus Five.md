@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> List the available small norms and compare them with the norms required by a proper factorization.
+>
+> ### Proof
 > For $\alpha=a+b\sqrt{-5}$, define
 >
 > $$

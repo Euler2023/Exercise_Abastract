@@ -40,8 +40,12 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate the field questions into statements about the natural action of the symmetric group and its point stabilizers.
 >
-> ### (a) Irreducibility of $f(X)$ over $\mathbb Q$
+> ### Proof
+>
+> #### (a) Irreducibility of $f(X)$ over $\mathbb Q$
 >
 > Let $R = \{\alpha_1, \dots, \alpha_n\}$ be the roots of $f(X)$ in $K$. By hypothesis, $\operatorname{Gal}(K/\mathbb Q) \cong S_n$ acts as the full group of permutations of $R$.
 >
@@ -58,7 +62,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (b) $\operatorname{Aut}(\mathbb Q(\alpha)) = \{\operatorname{id}\}$
+> #### (b) $\operatorname{Aut}(\mathbb Q(\alpha)) = \{\operatorname{id}\}$
 >
 > Let $\alpha = \alpha_1$. In the Galois correspondence for $K/\mathbb Q$, the intermediate field $\mathbb Q(\alpha)$ corresponds to the subgroup of $S_n$ fixing $\alpha_1$:
 > $$
@@ -91,7 +95,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (c) $\alpha^n \notin \mathbb Q$ for $n \ge 4$
+> #### (c) $\alpha^n \notin \mathbb Q$ for $n \ge 4$
 >
 > Suppose, for contradiction, that $\alpha^n = c \in \mathbb Q$.
 > Since $\alpha$ is a root of $X^n - c \in \mathbb Q[X]$ and $f(X)$ is the minimal polynomial of $\alpha$ over $\mathbb Q$ of degree $n$, we must have

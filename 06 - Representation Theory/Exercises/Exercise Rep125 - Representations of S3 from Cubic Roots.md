@@ -40,6 +40,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split the fixed line from the permutation representation and diagonalize a three-cycle on the remaining plane.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of the representations and idempotents
 >
 > **(a).** Conjugation relabels cycles, so cycle type is invariant. All transpositions are conjugate, and the two $3$-cycles are conjugate. Thus the three classes are $\{1\}$, $\{(12),(13),(23)\}$, and $\{(123),(132)\}$, of sizes $1,3,2$.

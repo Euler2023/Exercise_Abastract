@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Close the connected archimedean subgroup and detect the remaining classes by finite quotients.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $H_\infty$ be the subgroup of infinite idèles which equal $1$ at all finite places, are positive at the real places, and have norm $1$. Their logarithmic absolute values lie in the hyperplane $\sum_v\log|a_v|_v=0$, and their complex phases form circles; hence $H_\infty\cong\mathbb R^t\times(S^1)^s$ is connected. The logarithmic basis from the unit theorem shows that this is exactly the image of the parameters in the preceding exercise with all profinite coordinates zero. Its closure in $C_K^0$ is therefore $D_K^0$: since the integers are dense in $\widehat{\mathbb Z}$, the diagonal unit relations allow us to approximate every profinite coordinate.

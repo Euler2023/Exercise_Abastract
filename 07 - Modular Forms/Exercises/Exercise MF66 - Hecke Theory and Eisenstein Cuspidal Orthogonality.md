@@ -46,6 +46,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the Hecke action with its Petersson adjoint, tracking the subgroup changes in the level maps.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **Scope.** The final orthogonality assertion is valid, but (a) and the displayed subgroup equality in (d) are false in the stated generality. We first prove the valid Hecke argument in its stated range and give explicit counterexamples, then prove the general orthogonality and its correct trace formula. Inner products are linear in their first argument and normalized by hyperbolic volume.

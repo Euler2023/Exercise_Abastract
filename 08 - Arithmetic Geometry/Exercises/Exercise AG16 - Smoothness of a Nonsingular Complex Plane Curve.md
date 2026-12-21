@@ -37,6 +37,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Solve locally for a coordinate with nonzero partial derivative and use projection onto the other coordinate as a chart.
+>
+> ### Proof
 > Let
 >
 > $$

@@ -25,7 +25,9 @@ created: 2026-08-10
 > **(c)** List the subgroups of $D_6$ that do not contain $x^3$.
 
 Throughout,
-$$D_n=\langle x,y\mid x^n=1,\ y^2=1,\ yxy=x^{-1}\rangle$$
+$$
+D_n=\langle x,y\mid x^n=1,\ y^2=1,\ yxy=x^{-1}\rangle
+$$
 has order $2n$.
 
 ## Hints
@@ -42,64 +44,102 @@ has order $2n$.
 ## Solution
 
 > [!success]- Solution
-> ### (a) Subgroups of $D_4$
+> ### Approach
+> Intersect each subgroup with the rotations and test whether a reflection coset completes it.
+>
+> ### Proof
+> #### (a) Subgroups of $D_4$
 > The complete list is:
 >
 > **Order $1$**
-> $$\{1\}.$$
+> $$
+> \{1\}.
+> $$
 >
 > **Order $2$**
-> $$\langle x^2\rangle,$$
+> $$
+> \langle x^2\rangle,
+> $$
 > and the four reflection subgroups
-> $$\langle y\rangle,\quad\langle xy\rangle,\quad
-> \langle x^2y\rangle,\quad\langle x^3y\rangle.$$
+> $$
+> \langle y\rangle,\quad\langle xy\rangle,\quad
+> \langle x^2y\rangle,\quad\langle x^3y\rangle.
+> $$
 >
 > **Order $4$**
-> $$\langle x\rangle,$$
+> $$
+> \langle x\rangle,
+> $$
 > together with the two Klein four groups
-> $$\langle x^2,y\rangle=\{1,x^2,y,x^2y\},$$
-> $$\langle x^2,xy\rangle=\{1,x^2,xy,x^3y\}.$$
+> $$
+> \langle x^2,y\rangle=\{1,x^2,y,x^2y\},
+> $$
+> $$
+> \langle x^2,xy\rangle=\{1,x^2,xy,x^3y\}.
+> $$
 >
 > **Order $8$**
-> $$D_4.$$
+> $$
+> D_4.
+> $$
 >
 > This list is exhaustive: a subgroup contained in $\langle x\rangle$ is one of its cyclic subgroups; a subgroup containing a reflection is obtained by adjoining that reflection to its rotational part.
 >
 > The normal subgroups are
-> $$\{1\},\quad \langle x^2\rangle,\quad \langle x\rangle,
-> \quad\langle x^2,y\rangle,\quad\langle x^2,xy\rangle,\quad D_4.$$
+> $$
+> \{1\},\quad \langle x^2\rangle,\quad \langle x\rangle,
+> \quad\langle x^2,y\rangle,\quad\langle x^2,xy\rangle,\quad D_4.
+> $$
 > Here $\langle x^2\rangle$ is central, and each order-$4$ subgroup has index $2$. None of the four reflection subgroups is normal; conjugation by $x$ carries each reflection to a different reflection of the same parity class.
 >
-> ### (b) Proper normal subgroups of $D_{15}$
+> #### (b) Proper normal subgroups of $D_{15}$
 > Every subgroup of the cyclic rotation group $\langle x\rangle$ is characteristic in $\langle x\rangle$ and hence normal in $D_{15}$. These give
-> $$\{1\},\qquad \langle x^5\rangle,
-> \qquad\langle x^3\rangle,qquad\langle x\rangle.$$
+> $$
+> \{1\},\qquad \langle x^5\rangle,
+> \qquad\langle x^3\rangle,qquad\langle x\rangle.
+> $$
 > Their orders are $1,3,5,15$, respectively.
 >
 > There are no other proper normal subgroups. Because $15$ is odd, all reflections are conjugate; a normal subgroup containing one reflection would contain them all, and the reflections generate $D_{15}$.
 >
 > The quotients are
-> $$D_{15}/\{1\}\cong D_{15},$$
-> $$D_{15}/\langle x^5\rangle\cong D_5,$$
-> $$D_{15}/\langle x^3\rangle\cong D_3\cong S_3,$$
-> $$D_{15}/\langle x\rangle\cong C_2.$$
+> $$
+> D_{15}/\{1\}\cong D_{15},
+> $$
+> $$
+> D_{15}/\langle x^5\rangle\cong D_5,
+> $$
+> $$
+> D_{15}/\langle x^3\rangle\cong D_3\cong S_3,
+> $$
+> $$
+> D_{15}/\langle x\rangle\cong C_2.
+> $$
 > In general, quotienting by a rotational subgroup leaves the image of $y$ as a reflection and reduces the order of the image of $x$.
 >
-> ### (c) Subgroups of $D_6$ not containing $x^3$
+> #### (c) Subgroups of $D_6$ not containing $x^3$
 > The complete list consists of ten subgroups.
 >
 > First, two purely rotational subgroups:
-> $$\{1\},\qquad \langle x^2\rangle=\{1,x^2,x^4\}.$$
+> $$
+> \{1\},\qquad \langle x^2\rangle=\{1,x^2,x^4\}.
+> $$
 >
 > Next, the six reflection subgroups
-> $$\langle x^ky\rangle=\{1,x^ky\},
-> \qquad k=0,1,2,3,4,5.$$
+> $$
+> \langle x^ky\rangle=\{1,x^ky\},
+> \qquad k=0,1,2,3,4,5.
+> $$
 >
 > Finally, two subgroups of order $6$:
-> $$\langle x^2,y\rangle
-> =\{1,x^2,x^4,y,x^2y,x^4y\},$$
-> $$\langle x^2,xy\rangle
-> =\{1,x^2,x^4,xy,x^3y,x^5y\}.$$
+> $$
+> \langle x^2,y\rangle
+> =\{1,x^2,x^4,y,x^2y,x^4y\},
+> $$
+> $$
+> \langle x^2,xy\rangle
+> =\{1,x^2,x^4,xy,x^3y,x^5y\}.
+> $$
 >
 > None contains $x^3$. Conversely, the general subgroup form shows that any omitted nontrivial rotational subgroup, or any omitted dihedral subgroup, has rotational part containing $x^3$. Hence the list is exhaustive. $\square$
 

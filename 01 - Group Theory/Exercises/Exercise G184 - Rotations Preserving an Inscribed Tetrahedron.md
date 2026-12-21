@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the action on the two complementary tetrahedra to identify the index-two subgroup preserving one of them.
+>
+> ### Proof
 > The eight cube vertices split into two regular tetrahedra, and a quarter-turn of the cube exchanges them. Hence the action of $O$ on this two-element set is transitive. Its stabilizer $H$ of one tetrahedron has index $2$, so
 >
 > $$
@@ -46,8 +50,11 @@ created: 2026-08-27
 
 ## Related Concepts
 
-- [[01 - Group Theory/Exercises/Exercise G164 - Rotation Groups of the Cube and Tetrahedron|Exercise G164]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G164 - Rotation Groups of the Cube and Tetrahedron|G164]] — Compare the orders of the cube and tetrahedron rotation groups.
 
 ## Notes
 

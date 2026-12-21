@@ -46,6 +46,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct polynomial projections onto the distinct eigenspaces and refine the decomposition by restricting commuting maps to those spaces.
+>
+> ### Proof
 > **Proof scope:** Independent derivation expanding the printed hints
 >
 > We use the convention that the minimal polynomial of the unique endomorphism of the zero space is $1$. In that case the product in (a) is empty, and all the basis assertions hold using the empty basis. We may otherwise suppose $E\ne0$.
@@ -102,8 +106,11 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 - [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct Sum]]
 - [[04 - Linear Algebra and Modules/Concepts/Vandermonde Matrices and Polynomial Interpolation|Vandermonde Matrices and Polynomial Interpolation]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA427 - Eigenspaces Are Linear Subspaces|Exercise LA427]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA428 - Commuting Maps Preserve Eigenvectors|Exercise LA428]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA427 - Eigenspaces Are Linear Subspaces|LA427]] — Organize the eigenvectors into a direct sum of eigenspaces.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA428 - Commuting Maps Preserve Eigenvectors|LA428]] — Restrict a commuting operator to each eigenspace before choosing a common basis.
 
 ## Notes
 

@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate a block determinant in two ways and convert the resulting polynomial identity into the characteristic polynomial identity.
+>
+> ### Proof
 > For square matrices $X,Y$ of size $n$ over any commutative ring, put
 >
 > $$
@@ -64,7 +68,10 @@ created: 2026-09-29
 
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA418 - Determinant of a Block Upper Triangular Matrix|Exercise LA418]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA418 - Determinant of a Block Upper Triangular Matrix|LA418]] — Compare the determinants obtained by reducing a block matrix in two different orders.
 
 ## Notes
 

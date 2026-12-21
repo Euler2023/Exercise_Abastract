@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair the cube-root choices by their required product before forming each sum.
+>
+> ### Proof
 > For $x^3+3x$, the radicands are $\pm i$, and compatible cube roots $u,v$ satisfy $uv=-1$, producing $0,\pm i\sqrt3$. For $x^3+2$, one radicand is $-2$ and the other $0$, giving the three cube roots of $-2$.
 >
 > For $x^3-3x+2=(x-1)^2(x+2)$, the inner square root vanishes and $u^3=v^3=-1$. Compatible choices satisfy $uv=1$, giving $u=v=-1$ and $x=-2$, or $u,v=-\omega,-\omega^2$ in either order, giving the double root $x=1$.

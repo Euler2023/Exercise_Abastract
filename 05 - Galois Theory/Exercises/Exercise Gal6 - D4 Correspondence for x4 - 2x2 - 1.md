@@ -37,6 +37,10 @@ created: 2026-08-11
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Describe the splitting field with two square roots and match the subgroups with elements fixed under signed permutations.
+>
+> ### Proof
 > Let
 > $$
 > s=\sqrt2,\qquad

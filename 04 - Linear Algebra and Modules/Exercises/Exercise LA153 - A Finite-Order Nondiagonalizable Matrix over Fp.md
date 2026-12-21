@@ -28,6 +28,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a nonzero square-zero perturbation of the identity whose powers repeat modulo $p$.
+>
+> ### Proof
 > Take
 >
 > $$

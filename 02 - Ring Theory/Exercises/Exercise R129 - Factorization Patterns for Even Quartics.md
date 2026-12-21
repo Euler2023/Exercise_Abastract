@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the odd coefficients of two monic quadratic factors to distinguish the possible symmetric patterns.
+>
+> ### Proof
 > Any factorization into monic quadratics can be written
 >
 > $$

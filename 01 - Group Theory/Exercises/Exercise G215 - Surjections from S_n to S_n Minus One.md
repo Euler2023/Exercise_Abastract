@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the required kernel size with the normal subgroups of $S_n$ and construct the exceptional small-degree maps separately.
+>
+> ### Proof
 > For $n=2$, $S_2\to S_1$ is onto; for $n=3$, use the sign map $S_3\to S_2$; for $n=4$, use $S_4/V_4\cong S_3$. Conversely, a surjection has kernel of order $n!/(n-1)!=n$. For $n\ge5$, the only normal subgroups of $S_n$ are $1,A_n,S_n$, and none has order $n$. Thus, with $S_1=1$, precisely $n=2,3,4$ work. $\square$
 
 ## Related Concepts

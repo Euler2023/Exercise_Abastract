@@ -50,6 +50,10 @@ created: 2026-10-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate a block-diagonal element into the triangular subgroup and solve the compatibility condition between its diagonal blocks.
+>
+> ### Proof
 > **Proof scope:** Independent matrix derivation of one general linear group component of Graham's stabilizer calculation. Parts (c) and (d) are added applications.
 >
 > **(a) Conjugation and triangularity.** Multiplication gives

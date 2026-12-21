@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use independence modulo squares to justify all eight independent sign choices.
+>
+> ### Proof
 > If $2^a3^b5^c$ is a rational square with $a,b,c\in\{0,1\}$, unique factorization forces $a=b=c=0$. Thus the three square classes are independent and $[K:\mathbb Q]=2^3=8$.
 >
 > The field is the splitting field of $(x^2-2)(x^2-3)(x^2-5)$, hence is Galois. Each independent choice of signs of the three square roots defines an automorphism. Therefore

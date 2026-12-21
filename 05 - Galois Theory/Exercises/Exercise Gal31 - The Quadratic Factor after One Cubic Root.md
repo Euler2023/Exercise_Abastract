@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use synthetic division at the known root to express both coefficients of the quadratic quotient.
+>
+> ### Proof
 > For
 > $$
 > f(x)=x^3+a x^2+b x+c

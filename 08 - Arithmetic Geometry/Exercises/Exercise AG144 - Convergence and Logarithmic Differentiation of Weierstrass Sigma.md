@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Control the logarithms of the canonical product factors uniformly on compact sets before differentiating.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** For $|w|<1$ the analytic logarithm of the factor, continued from zero, is

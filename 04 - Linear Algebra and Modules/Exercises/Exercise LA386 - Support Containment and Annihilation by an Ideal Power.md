@@ -31,6 +31,10 @@ The chapter uses commutative rings, and $\subset$ allows equality.
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate support containment into a radical inclusion and combine powers of the generators into a single annihilating ideal power.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put $J=\operatorname{ann}_A(M)$. By [[04 - Linear Algebra and Modules/Exercises/Exercise LA385 - Support of a Finite Module and Its Annihilator|Exercise LA385 (Lang X.11)]],
@@ -55,6 +59,10 @@ The chapter uses commutative rings, and $\subset$ allows equality.
 - [[04 - Linear Algebra and Modules/Concepts/Noetherian Modules|Noetherian Modules]]
 - [[02 - Ring Theory/Concepts/Nilpotent and Idempotent Elements|Nilpotent and Idempotent Elements]]
 - [[Partially Ordered Sets and Zorns Lemma|Zorn's Lemma]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA385 - Support of a Finite Module and Its Annihilator|LA385]] — Identify the support with the vanishing locus of the annihilator before passing to an ideal power.
 
 ## Notes
 

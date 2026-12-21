@@ -34,12 +34,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> For each condition, test whether linear combinations preserve it and give a counterexample when they fail.
+>
+> ### Proof
 > The symmetric matrices form a subspace because
-> 
+>
 > $$
 > (aA+bB)^t=aA^t+bB^t=aA+bB.
 > $$
-> 
+>
 > The invertible matrices do not form a subspace: the zero matrix is not invertible, and $A+(-A)=0$ even when $A$ is invertible. Upper-triangular matrices form a subspace because every entry below the diagonal remains zero under arbitrary linear combinations. Thus **(a)** and **(c)** are subspaces, while **(b)** is not.
 
 ## Related Concepts

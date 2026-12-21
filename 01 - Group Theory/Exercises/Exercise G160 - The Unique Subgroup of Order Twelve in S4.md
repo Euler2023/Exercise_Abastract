@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use index two to force normality and test which unions of conjugacy classes can have order twelve.
+>
+> ### Proof
 > Let $H\le S_4$ have order $12$. Then $[S_4:H]=2$, so $H$ is normal. The conjugacy classes of $S_4$, indexed by cycle type, have sizes
 >
 > $$

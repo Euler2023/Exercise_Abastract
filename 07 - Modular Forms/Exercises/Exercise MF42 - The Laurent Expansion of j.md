@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Divide the integral Fourier expansions after extracting the simple zero of the discriminant.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Use the Chapter 1 normalizations

@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Label rotations by their induced permutations of the body diagonals, then match fixed-object counts to the character table.
+>
+> ### Proof
 > Under $O\cong S_4$, the five classes have cycle types $1,(12),(12)(34),(123),(1234)$ and sizes $1,6,3,8,6$. The irreducible degrees are $1,1,2,3,3$. In that class order the character table is
 >
 > $$

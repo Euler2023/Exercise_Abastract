@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reindex the coset factors of the transfer under conjugation and pass to the abelian quotient.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put $\Gamma=G_K$, $H=G_L\triangleleft\Gamma$, and $Q=\Gamma/H$. For $q\in Q$, choose a lift $\gamma\in\Gamma$ and define $q[h]=[\gamma h\gamma^{-1}]$ on $H^{\mathrm{ab}}$. Another lift has the form $\gamma h_0$, and the two conjugations differ by an inner automorphism of $H$, which acts trivially on its abelianization. The action is therefore independent of the lift and satisfies the group-action laws. Continuity follows from finite quotients and continuous conjugation.

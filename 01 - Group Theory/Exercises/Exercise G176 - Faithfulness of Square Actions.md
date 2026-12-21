@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the kernel on each collection of square features and test whether a nonidentity symmetry fixes them all.
+>
+> ### Proof
 > The vertex action is faithful: an isometry fixing all four vertices is the identity, so its kernel is trivial.
 >
 > The action on the two diagonals is not faithful. If $r$ is a quarter-turn and $s$ is reflection in one diagonal, then the kernel is

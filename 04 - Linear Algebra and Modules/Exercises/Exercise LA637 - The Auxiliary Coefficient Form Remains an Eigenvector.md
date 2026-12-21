@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Commute each relevant operator past the two terms of the auxiliary form and extract the shared eigenvalue.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The Hecke algebra commutativity relations give $T_nT_m=T_mT_n$ and $\langle n\rangle T_m=T_m\langle n\rangle$. Hence, for $(n,N)=1$,

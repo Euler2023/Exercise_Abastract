@@ -38,6 +38,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the even-weight correspondence to the square and compare local orders at ordinary points, elliptic points and cusps.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The weight-$2k$ differential correspondence sends $f^2$ to $\omega$. At an elliptic point of period $h=3$, its local order is $2\nu_x(f)-k(1-1/3)$; at an ordinary interior point it is $2\nu_x(f)$; and at either type of cusp it is $2\nu_x(f)-k$. These statements follow by substituting $q=z^3$ or $q=e^{2\pi i\tau/h_s}$ in the pulled-back differential. They give the corrected identity coefficient by coefficient:

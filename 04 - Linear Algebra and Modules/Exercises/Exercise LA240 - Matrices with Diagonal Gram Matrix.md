@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate vanishing off-diagonal Gram entries into pairwise orthogonality of columns.
+>
+> ### Proof
 > If $a_1,\ldots,a_n$ are the columns of $A$, then
 >
 > $$

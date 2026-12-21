@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Scale the rows of the transpose by the reciprocal diagonal entries of the column Gram matrix.
+>
+> ### Proof
 > Let $P=(p_1\ \cdots\ p_n)$ be square, with nonzero mutually orthogonal columns. Then
 >
 > $$

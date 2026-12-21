@@ -66,6 +66,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate polynomial coefficient bounds into estimates after a cusp change and inspect the negative Fourier terms.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > **(a)** The triangle inequality applied to the absolutely convergent power series gives (1.6). Put $a=2\pi/N$. Then

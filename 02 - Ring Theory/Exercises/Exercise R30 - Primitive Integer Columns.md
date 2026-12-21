@@ -31,18 +31,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Write the determinant condition for the missing column as a Bezout equation.
+>
+> ### Proof
 > The required vectors are exactly the primitive integer vectors, namely those satisfying $\gcd(a,c)=1$.
-> 
+>
 > Indeed, if
-> 
+>
 > $$
 > A=\begin{pmatrix}a&b\\c&d\end{pmatrix}
 > $$
-> 
+>
 > and $A^{-1}$ has integer entries, then $\det A$ is an integer unit, so $ad-bc=\pm1$. Hence every common divisor of $a$ and $c$ divides $1$.
-> 
+>
 > Conversely, if $\gcd(a,c)=1$, Bézout's identity gives integers $d$ and $b$ with $ad-bc=1$. The displayed matrix then has integer inverse
-> 
+>
 > $$
 > A^{-1}=\begin{pmatrix}d&-b\\-c&a\end{pmatrix}.
 > $$

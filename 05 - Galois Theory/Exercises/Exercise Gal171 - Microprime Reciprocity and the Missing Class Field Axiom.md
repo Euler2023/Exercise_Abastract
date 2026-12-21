@@ -54,6 +54,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the proposed reciprocity isomorphism against the norm quotient before applying any class field axiom.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The final isomorphism claim is false under the printed hypotheses; the missing abelianization is not the only problem. The explicit norm-quotient counterexample below precludes a valid complete proof of the original assertion.

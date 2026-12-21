@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply inner-product invariance to a pair of eigenvectors and use their distinct unit eigenvalues to force a zero pairing.
+>
+> ### Proof
 > Since $P$ is unitary,
 >
 > $$

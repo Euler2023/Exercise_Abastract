@@ -38,6 +38,10 @@ proof_status: source-ambiguity
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the quintic signature to bound the norms of class representatives and inspect the possible small prime ideals.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Source issue.** The printed problem uses uppercase $K$, while the hint explicitly uses the integer ring of lowercase $k$ and the Minkowski bound for a quintic field. We prove the intended corrected assertion $h_k=1$. This does not prove the class-number assertion for the degree-$120$ splitting field $K$.

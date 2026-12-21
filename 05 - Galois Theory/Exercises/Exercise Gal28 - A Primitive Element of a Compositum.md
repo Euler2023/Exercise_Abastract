@@ -28,6 +28,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the quadratic relation to reduce the cubic equation for the difference to a linear equation in the quadratic radical.
+>
+> ### Proof
 > Put
 >
 > $$

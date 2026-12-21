@@ -39,6 +39,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the one-dimensional Gaussian integral in polar coordinates after squaring and separate variables for higher dimensions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** Fix real $x$ and integrate $e^{-\pi z^2}$ around the rectangle with vertices $-R,R,R+ix,-R+ix$ (reverse the vertical direction when $x<0$). Cauchy's theorem makes the boundary integral zero. On a vertical edge $z=\pm R+iy$, $|e^{-\pi z^2}|=e^{-\pi R^2+\pi y^2}\le e^{-\pi R^2+\pi x^2}$, so its integral tends to zero. The horizontal integrals converge absolutely and their orientations are opposite. Letting $R\to\infty$ proves the equality.

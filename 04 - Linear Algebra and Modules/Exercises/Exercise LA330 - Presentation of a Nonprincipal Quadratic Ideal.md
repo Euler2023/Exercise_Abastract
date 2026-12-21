@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Present the ideal by finding generators of the kernel of the map from a free module on its two generators.
+>
+> ### Proof
 > Let
 >
 > $$

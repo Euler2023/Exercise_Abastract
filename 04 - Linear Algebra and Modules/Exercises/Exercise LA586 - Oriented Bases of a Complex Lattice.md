@@ -40,6 +40,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the two integral transition matrices and use the orientation condition to select the determinant sign.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Suppose first that $\Lambda'=\Lambda$. There are integer matrices $A,B$ such that the column of primed basis elements is $A$ times the unprimed column and conversely the unprimed column is $B$ times the primed column. Substitution gives

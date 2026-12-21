@@ -33,6 +33,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compose the canonical places and identify their residue fields by algebraicity and real closedness.
+>
+> ### Proof
 > For real closed fields $F\subseteq E$ with $F$ maximal archimedean in $E$, the canonical place of $E$ over $F$ has residue field exactly $F$. Indeed, Exercise 6 makes the residue field algebraic over $F$, Proposition 1.1 makes it real, and the real closed field $F$ has no proper real algebraic extension. Equivalently, every $x\in E$ finite over $F$ has a unique $a\in F$ such that $x-a$ is infinitesimal over $F$.
 >
 > Now take $x\in K_2$ finite over $K$. It is also finite over $K_1$. By the preceding observation for $K_1\subseteq K_2$, there is $a\in K_1$ with $\varepsilon=x-a$ infinitesimal over $K_1$. In particular $|\varepsilon|<1$. Since $|x|<c$ for some $c\in K_{>0}$, we have $|a|<c+1$; thus $a$ is finite over $K$. Apply the observation again to $K\subseteq K_1$: there is $b\in K$ with $a-b$ infinitesimal over $K$. The element $\varepsilon$ is infinitesimal over $K$ as well, so $x-b=(x-a)+(a-b)$ is infinitesimal over $K$.

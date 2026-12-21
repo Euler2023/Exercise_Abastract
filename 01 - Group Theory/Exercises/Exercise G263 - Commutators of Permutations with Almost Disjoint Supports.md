@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the disjoint case and follow the commutator on the points affected by the single overlap.
+>
+> ### Proof
 > If the supports are disjoint, each permutation fixes every point moved by the other, so they commute and the commutator is $1$. Now suppose $U_1\cap U_2=\{a\}$. Away from the three points obtained by following $a$ backward through $p_1$ and $p_2$, the four factors cancel in pairs. Direct tracking shows that the commutator $p_1p_2p_1^{-1}p_2^{-1}$ cyclically permutes those three distinct points and fixes all others. Hence it is a $3$-cycle (with the inverse orientation if the opposite commutator convention is used). $\square$
 
 ## Related Concepts

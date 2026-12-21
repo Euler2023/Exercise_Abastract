@@ -31,6 +31,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass the operator through its commuting partner to check the eigenvalue equation and allow for a zero image.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Since $v$ is an eigenvector, $v\ne0$ and $Av=\alpha v$ for some $\alpha\in k$. The commutation relation and linearity imply
@@ -54,7 +58,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 - [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|Linear Transformations]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity|Matrix Centralizers and Similarity]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA427 - Eigenspaces Are Linear Subspaces|Exercise LA427]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA427 - Eigenspaces Are Linear Subspaces|LA427]] — Work with the whole eigenspace to include the possible zero image.
 
 ## Notes
 

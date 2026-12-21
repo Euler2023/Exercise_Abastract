@@ -28,6 +28,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the determinant to restrict commutators and realize rotations explicitly by conjugation with reflections.
+>
+> ### Proof
 > Since $SO_2$ is abelian, its commutator subgroup is $1$. In $O_2$, reflection conjugates a rotation to its inverse, so commutators yield all rotations (the squaring map on the circle is onto); thus $[O_2,O_2]=SO_2$. For $M=\mathbb R^2\rtimes O_2$, determinant gives an abelian quotient $C_2$, while reflection commutators generate every translation and every rotation, so $[M,M]=M^+=\mathbb R^2\rtimes SO_2$. Also $[S_n,S_n]=A_n$ ($n\ge2$), and $[SO_3,SO_3]=SO_3$ because the commutator subgroup is nontrivial normal and $SO_3$ has no nontrivial proper closed normal subgroup; equivalently rotations are explicit commutators. $\square$
 
 ## Related Concepts

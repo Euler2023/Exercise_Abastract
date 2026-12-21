@@ -51,6 +51,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use a projective presentation to encode extensions by maps from the relation module and reconstruct them by pushout.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > An isomorphism of extensions is required to be the identity on the fixed end modules $N,M$. We use the displayed cokernel description of $\operatorname{Ext}^1$, which also follows by applying $\operatorname{Hom}(-,N)$ to a projective resolution starting with $P$.

@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Subdivide the path into pieces lying in disks and evaluate each piece by endpoint differences of local primitives.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Continuity makes every $\gamma^{-1}(D_t)$ relatively open. It contains $t$, so these preimages cover $[0,1]$. For each point choose a relatively open interval contained in a suitable preimage; compactness gives a finite interval subcover. By the Lebesgue number lemma for compact metric spaces, some $\delta>0$ has the property that any subset of $[0,1]$ of diameter less than $\delta$ lies in one of those intervals. A partition $0=t_0<\cdots<t_m=1$ with mesh less than $\delta$ therefore satisfies $\gamma([t_{j-1},t_j])\subset D_j$ for suitable disks $D_j\subset V$.

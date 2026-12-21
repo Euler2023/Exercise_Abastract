@@ -47,6 +47,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count primitive rows and determinant-one completions at prime powers before combining the local counts.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > **(a)** Put $R=\mathbb Z/p^e\mathbb Z$. The first row $(a,b)$ of a determinant-one matrix must be primitive: at least one entry is a unit. There are $p^{2e}-p^{2e-2}$ such rows. For each, the map

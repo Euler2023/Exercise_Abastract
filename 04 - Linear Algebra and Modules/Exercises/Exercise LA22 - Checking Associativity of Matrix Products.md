@@ -33,25 +33,29 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the two bracketings independently and compare corresponding entries.
+>
+> ### Proof
 > Let the three factors be $X,Y,Z$. First,
-> 
+>
 > $$
 > YZ=\begin{bmatrix}10\\14\end{bmatrix},\qquad
 > X(YZ)=\begin{bmatrix}38\\14\end{bmatrix}.
 > $$
-> 
+>
 > On the other hand,
-> 
+>
 > $$
 > XY=\begin{bmatrix}2&3&8\\1&1&3\end{bmatrix},
 > $$
-> 
+>
 > and therefore
-> 
+>
 > $$
 > (XY)Z=\begin{bmatrix}38\\14\end{bmatrix}.
 > $$
-> 
+>
 > Both parenthesizations agree.
 
 ## Related Concepts

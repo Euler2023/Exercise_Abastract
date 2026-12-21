@@ -38,6 +38,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a suitable reduction or Eisenstein prime for each polynomial and check that the leading term survives.
+>
+> ### Proof
 > All four polynomials are irreducible.
 >
 > **(a)** Modulo $2$ the polynomial becomes

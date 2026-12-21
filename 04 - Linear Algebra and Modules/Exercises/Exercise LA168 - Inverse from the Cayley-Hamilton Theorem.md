@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the constant term in the characteristic identity and solve for the inverse.
+>
+> ### Proof
 > Since $A$ is invertible, $c_0=(-1)^n\det A\ne0$. Cayley-Hamilton gives
 >
 > $$

@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Differentiate the invariance of $j$ to produce a weight-two factor and use powers to change the weight.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For $\gamma=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in SL_2(\mathbb Z)$, invariance of $j$ and the chain rule give

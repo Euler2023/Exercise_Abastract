@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the extensions cut out by the degree map with the unramified tower via residue degrees.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $d_K:G_K\to\widehat{\mathbb Z}$ be the usual unramified degree map. The answer is

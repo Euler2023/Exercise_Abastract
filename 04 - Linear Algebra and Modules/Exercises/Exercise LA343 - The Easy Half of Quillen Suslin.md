@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the dimension of each specialized cokernel with the rank of the given free module.
+>
+> ### Proof
 > Let $R=\mathbb C[x_1,\ldots,x_k]$ and suppose the $m\times n$ matrix $A$ presents a free module $V\cong R^r$:
 >
 > $$

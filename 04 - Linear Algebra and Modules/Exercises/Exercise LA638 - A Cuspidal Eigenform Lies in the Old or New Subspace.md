@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Project the eigenform onto the stable old and new summands and use uniqueness from Fourier coefficients to exclude two nonzero projections.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write the Petersson orthogonal decomposition $f=g+h$, with $g$ old and $h$ new. Proposition 5.6.2 preserves both subspaces under every $T_n$ and diamond. Comparing the two components in $T_nf=\lambda_nf$ gives $T_ng=\lambda_ng$ and $T_nh=\lambda_nh$; the same holds for diamonds. Thus each nonzero component is a cusp eigenform with precisely the same Hecke eigenvalues.

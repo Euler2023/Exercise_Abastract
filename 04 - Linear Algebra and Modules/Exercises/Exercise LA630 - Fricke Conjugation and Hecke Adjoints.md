@@ -42,6 +42,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute Fricke conjugation on the relevant double cosets and apply the adjoint identities while tracking the complex normalization.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $Wf=f[\gamma]_k$ and $\Gamma=\Gamma_1(N)$. Composition of operators is the usual right-to-left composition; the slash law is $f[AB]_k=(f[A]_k)[B]_k$.

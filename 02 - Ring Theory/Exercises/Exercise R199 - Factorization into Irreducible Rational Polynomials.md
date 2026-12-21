@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the rational unit and repeatedly apply degree induction to nonconstant factors of a reducible polynomial.
+>
+> ### Proof
 > Let $f\in\mathbb Q[x]$ be nonzero. We prove the intended statement by induction on $\deg f$.
 >
 > A nonzero constant is already a rational unit times an empty product. Now suppose $\deg f>0$. If $f$ is irreducible, there is nothing to prove. If it is reducible, then

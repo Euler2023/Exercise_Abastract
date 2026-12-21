@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Unfold the trace over coset representatives and transfer the slash action across the Petersson pairing.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $\mathcal F$ be the union of full-modular fundamental-region translates for $\Gamma$. Since both groups contain $-I$, the matrix cosets in the question are exactly the effective cosets, so $\bigcup_i\alpha_i\mathcal F$ is an integration region for $\Gamma'$ with boundary overlaps of measure zero. Absolute convergence follows from cusp decay.

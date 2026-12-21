@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split each nonzero series into its lowest power of the variable and a series with invertible constant term.
+>
+> ### Proof
 > A series
 >
 > $$

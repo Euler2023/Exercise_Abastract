@@ -60,17 +60,21 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Stabilize powers of the nilradical and separate the resulting local factors by the Chinese remainder theorem.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > We assume rings have identity. The zero ring satisfies the assertions with empty spectra and the empty product interpreted as the zero ring, so suppose $A\ne0$. Artinian means that every descending chain of ideals stabilizes. Equivalently, every nonempty collection of ideals has a minimal member.
 >
-> ### (a) Every prime is maximal
+> #### (a) Every prime is maximal
 >
 > Let $\mathfrak p$ be prime. The quotient $D=A/\mathfrak p$ is an Artinian domain: ideals of the quotient correspond to ideals containing $\mathfrak p$, so descending chains stabilize.
 >
 > For $0\ne y\in D$, the chain $(y)\supseteq(y^2)\supseteq\cdots$ stabilizes. Thus $(y^n)=(y^{n+1})$ for some $n\ge1$, and there is $z\in D$ with $y^n=zy^{n+1}$. Cancellation in the domain gives $1=zy$. Every nonzero element of $D$ is invertible, so $D$ is a field and $\mathfrak p$ is maximal.
 >
-> ### (b) There are finitely many maximal ideals
+> #### (b) There are finitely many maximal ideals
 >
 > By the descending chain condition, choose a minimal member
 >
@@ -87,7 +91,7 @@ created: 2026-09-22
 >
 > The prime-ideal product criterion, applied repeatedly, gives $\mathfrak m_j\subseteq\mathfrak m$ for some $j$. Maximality implies $\mathfrak m_j=\mathfrak m$. Thus the displayed list contains all maximal ideals, and by (a) it also contains all prime ideals.
 >
-> ### (c) The nilradical is nilpotent without a Noetherian assumption
+> #### (c) The nilradical is nilpotent without a Noetherian assumption
 >
 > In a commutative ring, nilpotent elements form an ideal $N$: scalar multiples stay nilpotent, and if $u^a=v^b=0$, then $(u+v)^{a+b-1}=0$ by the binomial expansion.
 >
@@ -107,7 +111,7 @@ created: 2026-09-22
 >
 > As $\mathfrak a\subseteq N$, the element $c$ is nilpotent. Therefore $1-c$ is invertible: if $c^h=0$, its inverse is $1+c+\cdots+c^{h-1}$. The equality $(1-c)x=0$ forces $x=0$, contradicting $\mathfrak a x\ne0$. Hence $\mathfrak a=N^k=0$.
 >
-> ### (d) The ring is Noetherian
+> #### (d) The ring is Noetherian
 >
 > First recall why $N$ is the intersection of all prime ideals. Every prime contains every nilpotent element. If $u$ is not nilpotent, the powers $\{1,u,u^2,\ldots\}$ avoid the zero ideal. By Zorn's lemma there is an ideal $P$ maximal among those disjoint from this multiplicative set. It is prime: if $ab\in P$ with $a,b\notin P$, each of $P+(a)$ and $P+(b)$ meets the set, and multiplying the two corresponding powers of $u$ gives a power in $P$, a contradiction. Thus $u\notin P$, proving the reverse inclusion.
 >
@@ -137,7 +141,7 @@ created: 2026-09-22
 >
 > It proves that $A$ is Noetherian as a module over itself, that is, every ideal of $A$ is finitely generated.
 >
-> ### (e) Product of quotients by powers of maximal ideals
+> #### (e) Product of quotients by powers of maximal ideals
 >
 > Choose $r\ge1$ with $N^r=0$, as in (c). The ideals $\mathfrak m_j^r$ are pairwise comaximal. To see this, if $a\in\mathfrak m_i$, $b\in\mathfrak m_j$, and $a+b=1$, expand $(a+b)^{2r-1}$: every term belongs to $\mathfrak m_i^r$ or $\mathfrak m_j^r$.
 >
@@ -159,7 +163,7 @@ created: 2026-09-22
 >
 > Each factor is local: a maximal ideal containing $\mathfrak m_j^r$ contains $\mathfrak m_j$ by primality, and hence equals $\mathfrak m_j$.
 >
-> ### (f) Product of the localizations
+> #### (f) Product of the localizations
 >
 > Write $C_j=A/\mathfrak m_j^r$ and use (e) to identify $A$ with $\prod_j C_j$. Under this identification, $\mathfrak m_j$ has the maximal ideal of $C_j$ in its $j$th coordinate and all of $C_\ell$ in every other coordinate.
 >
@@ -189,8 +193,11 @@ created: 2026-09-22
 - [[02 - Ring Theory/Concepts/Product Rings and the Chinese Remainder Theorem|Product Rings and the Chinese Remainder Theorem]]
 - [[02 - Ring Theory/Concepts/Local Rings|Local Rings]]
 - [[02 - Ring Theory/Concepts/Localization and Laurent Polynomials|Localization and Laurent Polynomials]]
-- [[02 - Ring Theory/Exercises/Exercise R281 - Products of Ideals Contained in a Prime Ideal|Exercise R281]]
-- [[02 - Ring Theory/Exercises/Exercise R287 - Idempotents in a Local Ring|Exercise R287]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R281 - Products of Ideals Contained in a Prime Ideal|R281]] — Primality forces one factor of a finite ideal product into the prime.
+- [[02 - Ring Theory/Exercises/Exercise R287 - Idempotents in a Local Ring|R287]] — The absence of nontrivial idempotents distinguishes the local factors.
 
 ## Notes
 

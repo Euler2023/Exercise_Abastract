@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Substitute the chord or tangent into the general equation and apply the Weierstrass inverse to the third point.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Write $f(x)=x^3+a_2x^2+a_4x+a_6$, $D_P=2y_P+a_1x_P+a_3$. Points at infinity and vertical lines are interpreted projectively; the following finite formulas apply where their denominators are nonzero.

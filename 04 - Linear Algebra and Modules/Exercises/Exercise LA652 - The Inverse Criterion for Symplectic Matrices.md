@@ -40,6 +40,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the square of the symplectic form matrix to convert the preservation identity into an explicit inverse and reverse the calculation.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Multiplication by $\Omega$ sends $(y_1,\ldots,y_n,y_{n+1},\ldots,y_{2n})$ to $(y_{n+1},\ldots,y_{2n},-y_1,\ldots,-y_n)$. Consequently,

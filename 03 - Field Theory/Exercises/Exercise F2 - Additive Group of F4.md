@@ -29,6 +29,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use coordinates over the prime field to identify addition with two independent binary sums.
+>
+> ### Proof
 > Let $\alpha^2+\alpha+1=0$. Then
 > $$
 > \mathbb F_4=\{0,1,\alpha,1+\alpha\}.

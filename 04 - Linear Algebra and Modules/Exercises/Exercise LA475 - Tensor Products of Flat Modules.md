@@ -31,6 +31,10 @@ The modules and tensor products are over one commutative ring $R$, as in the cha
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Associate the tensor factors so that the two flat modules preserve an injection in succession.
+>
+> ### Proof
 > **Proof scope:** Independent proof by preservation of injections
 >
 > Let $u:U\to V$ be an injective homomorphism of $R$-modules. Since $N$ is flat,

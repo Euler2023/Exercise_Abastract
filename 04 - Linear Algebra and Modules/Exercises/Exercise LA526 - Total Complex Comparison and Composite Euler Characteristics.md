@@ -33,6 +33,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Remove cocycle components one column at a time and use the resulting total complex comparison to evaluate the composite Euler map.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Conventions and source inputs.** Double complexes here are first quadrant, with anticommuting differentials of degrees $(1,0),(0,1)$, as defined in §9, printed p. 819 / PDF p. 834. Their total differential is the sum. The same proof works if either lower bound is shifted by a fixed finite amount.

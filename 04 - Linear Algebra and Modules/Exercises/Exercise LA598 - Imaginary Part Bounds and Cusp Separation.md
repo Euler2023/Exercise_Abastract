@@ -41,6 +41,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the transformed height using the lower row and transport the two cusp neighborhoods to coordinates at infinity.
+>
+> ### Proof
 > **Proof scope:** Independent solution using the determinant-one identity and compactness of $K$.
 >
 > **(a).** Let $\tau=x+iy$, $y>0$, and $\gamma=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in SL_2(\mathbb Z)$. Since $ad-bc=1$,

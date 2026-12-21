@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sum the sizes of the disjoint fibers of the first projection of the correspondence.
+>
+> ### Proof
 > For each $x\in X$, put $C_x=\{(x,y)\in C:y\in Y\}$. The sets $C_x$ are pairwise disjoint, their union is $C$, and $|C_x|=\varphi(x)$. Finite additivity therefore gives
 >
 > $$
@@ -39,7 +43,10 @@ created: 2026-08-28
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
-- [[01 - Group Theory/Exercises/Exercise G193 - Burnside Formula by Double Counting|Exercise G193]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G193 - Burnside Formula by Double Counting|G193]] — Apply the fiber count to pairs consisting of a group element and a point it fixes.
 
 ## Notes
 

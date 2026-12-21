@@ -65,6 +65,10 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the splitting of the outgoing differential to relate the preceding comparison map to splitting the cycles modulo boundaries.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Put $k=A/\mathfrak m$ and $\beta^j:H^j(K)\otimes_Ak\to H^j(K\otimes_Ak)$. Write $Z^j=\ker d^j$ and $B^j=\operatorname{Im}d^{j-1}$, extending the complex by zero outside its finite range.
@@ -135,7 +139,10 @@ created: 2026-09-22
 - [[04 - Linear Algebra and Modules/Concepts/Exact Sequences|Exact Sequences]]
 - [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]
 - [[02 - Ring Theory/Concepts/Local Rings|Local Rings]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA391 - Surjective Fibre Comparison Splits the Differential|Exercise LA391]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA391 - Surjective Fibre Comparison Splits the Differential|LA391]] — Apply the splitting criterion in successive degrees to compare cycles and boundaries.
 
 ## Notes
 

@@ -49,6 +49,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair each rotation character with its inverse and test the induced module on the two cosets.
+>
+> ### Proof
 > **Proof scope:** Independent construction and completeness proof
 >
 > We work over $\mathbb C$ and read subscripts $r$ modulo $n$.

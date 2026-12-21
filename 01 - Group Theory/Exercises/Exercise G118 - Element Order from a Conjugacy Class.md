@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the prime order of the centralizer from orbit size and locate the nonidentity element inside it.
+>
+> ### Proof
 > Orbit–stabilizer for conjugation gives
 >
 > $$

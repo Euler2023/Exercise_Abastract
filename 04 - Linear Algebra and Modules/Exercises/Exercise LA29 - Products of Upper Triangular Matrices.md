@@ -27,12 +27,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check that no summation index allows both factors to contribute below the diagonal.
+>
+> ### Proof
 > Let $A,B$ be upper triangular and take $i>j$. Then
-> 
+>
 > $$
 > (AB)_{ij}=\sum_k a_{ik}b_{kj}.
 > $$
-> 
+>
 > For each $k$, either $k<i$, in which case $a_{ik}=0$, or $k\ge i>j$, in which case $b_{kj}=0$. Every summand vanishes, so $(AB)_{ij}=0$. Hence $AB$ is upper triangular.
 
 ## Related Concepts

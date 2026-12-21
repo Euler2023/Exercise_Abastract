@@ -31,6 +31,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Encode one basis in the other and translate an elementary column reduction into successive basis changes.
+>
+> ### Proof
 > Let $C$ be the invertible matrix whose columns are the coordinates of the new basis $\mathcal B'$ relative to $\mathcal B$. The three allowed changes of basis are exactly the three elementary column operations on $C$. Gaussian elimination reduces any invertible matrix to $I$ using finitely many such operations. Reversing that finite sequence transforms $I$ into $C$, and applying the corresponding operations to $\mathcal B$ transforms it into $\mathcal B'$.
 
 ## Related Concepts

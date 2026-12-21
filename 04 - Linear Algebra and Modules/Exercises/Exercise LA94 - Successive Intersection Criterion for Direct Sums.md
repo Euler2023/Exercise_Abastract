@@ -37,13 +37,17 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Isolate the final component of a zero sum and apply the intersection hypothesis recursively.
+>
+> ### Proof
 > Suppose
-> 
+>
 > $$
 > w_1+\cdots+w_k=0,
 > \qquad w_i\in W_i.
 > $$
-> 
+>
 > Then $w_k=-(w_1+\cdots+w_{k-1})$ belongs to both $W_k$ and $W_1+\cdots+W_{k-1}$, so $w_k=0$. Repeating the argument with $k-1,k-2,\ldots,2$ gives every $w_i=0$. Thus a sum representation is unique. Since the assumed ordinary sum already equals $V$, it is a direct sum.
 
 ## Related Concepts

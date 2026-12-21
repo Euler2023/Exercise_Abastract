@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand in the quaternion basis and collect the scalar and imaginary coefficients using the multiplication rules.
+>
+> ### Proof
 > Write
 >
 > $$

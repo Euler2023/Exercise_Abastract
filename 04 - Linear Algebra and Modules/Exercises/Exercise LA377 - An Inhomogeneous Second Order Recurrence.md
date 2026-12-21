@@ -51,6 +51,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Subtract an exponential particular solution and use the initial conditions to determine the homogeneous coefficients.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Use the corrected characteristic relation

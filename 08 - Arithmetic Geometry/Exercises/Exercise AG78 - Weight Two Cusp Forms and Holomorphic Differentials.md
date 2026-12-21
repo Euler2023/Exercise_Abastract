@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check the differential of a weight-two form at branch points and in the exponential cusp coordinate.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Theorem 3.3.1, printed p. 81 / PDF p. 95, gives a complex linear isomorphism

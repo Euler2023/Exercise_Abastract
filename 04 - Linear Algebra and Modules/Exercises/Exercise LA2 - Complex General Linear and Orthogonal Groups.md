@@ -33,7 +33,11 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
-> ### (a) Realification
+> ### Approach
+> Express complex linear maps by real block matrices and use complex rotation angles to test boundedness of the orthogonal group.
+>
+> ### Proof
+> #### (a) Realification
 > Write $A=B+iC$, where $B,C\in M_n(\mathbb R)$, and define
 > $$
 > \rho(A)=
@@ -57,7 +61,7 @@ created: 2026-08-10
 > $$
 > Therefore the answer is **yes**.
 >
-> ### (b) The complex orthogonal group is unbounded
+> #### (b) The complex orthogonal group is unbounded
 > For $t\in\mathbb R$, set
 > $$
 > P_t=

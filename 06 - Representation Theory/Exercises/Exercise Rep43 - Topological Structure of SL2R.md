@@ -30,24 +30,32 @@ created: 2026-08-24
 > [!hint]- Hint 1
 > Use the unique upper-triangular-times-rotation decomposition with positive diagonal.
 
+> [!hint]- Hint 2
+> Normalize the second row of $Q$ first. It determines the second row of the rotation factor.
+
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the rotation continuously from the bottom row and use the remaining ray stabilizer to parametrize the other two coordinates.
+>
+> ### Proof
 > **(a)** Stabilizing the positive ray forces the first column to be $(a,0)^{\mathsf T}$ with $a>0$. The determinant condition then gives
 >
 > $$
 > H=\left\{\begin{pmatrix}a&b\\0&a^{-1}\end{pmatrix}:a>0,\ b\in\mathbb R\right\}.
 > $$
 >
-> **(b)** Applying Gram–Schmidt to the rows of $Q\in SL_2(\mathbb R)$ gives a unique decomposition
+> **(b)** Write the bottom row of $Q$ as $(c,d)$ and set $r=\sqrt{c^2+d^2}>0$. Define
 >
 > $$
-> Q=PB,
-> \qquad P\in H,
-> \qquad B\in SO_2.
+> B=\frac1r\begin{pmatrix}d&-c\\c&d\end{pmatrix},
+> \qquad P=QB^{\mathsf T}.
 > $$
 >
-> This is the two-dimensional $RQ$ decomposition with positive diagonal. Its formulas use square roots of positive sums of squares, so both the factors and the inverse map depend continuously on $Q$. Thus $f$ is a homeomorphism. It is not a homomorphism because $SO_2$ does not commute with $H$.
+> Then $B\in SO_2$, the bottom row of $P$ is $(0,r)$ and $\det P=1$, so $P\in H$ and $Q=PB$. Conversely the second row of $Q$ is a positive multiple of the second row of $B$, which determines $B$ uniquely in $SO_2$. Both formulas are continuous, so they give a continuous inverse to multiplication.
+>
+> In $H\times SO_2$ the elements $(\operatorname{diag}(2,1/2),I)$ and $(I,R_{\pi/2})$ commute, but their images do not. Here $R_{\pi/2}$ is the quarter-turn, which exchanges the coordinate lines.
 >
 > **(c)** The parameterization $(a,b)\mapsto(\log a,b)$ identifies $H$ with $\mathbb R^2$, while $SO_2\cong S^1$. Therefore
 >
@@ -64,6 +72,11 @@ created: 2026-08-24
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep44 - Adjoint Map from SL2R to the Lorentz Group|Rep44]] — Path connectedness of the source controls the image in the Lorentz group.
+- [[06 - Representation Theory/Exercises/Exercise Rep20 - Conjugacy and Flows in a Positive Borel Group|Rep20]] — Study conjugacy and one-parameter subgroups in this same ray stabilizer.
 
 ## Notes
 

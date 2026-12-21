@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Encode multiplication by $i$ as an additive operator and reconstruct the action of every Gaussian integer.
+>
+> ### Proof
 > If $V$ is a $\mathbb Z[i]$-module, define
 >
 > $$

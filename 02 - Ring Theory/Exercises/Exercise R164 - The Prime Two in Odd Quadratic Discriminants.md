@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the integral generator's polynomial modulo two and use the parity of its constant term to distinguish the two residue classes of $d$ modulo eight.
+>
+> ### Proof
 > Put
 >
 > $$

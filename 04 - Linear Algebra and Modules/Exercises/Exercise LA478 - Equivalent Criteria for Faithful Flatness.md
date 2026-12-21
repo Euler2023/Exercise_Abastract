@@ -46,6 +46,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use exactness to track images and homology under tensoring and test faithfulness by detection of nonzero modules.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of all four equivalences
 >
 > Write $T=M\otimes_A-$, and suppress the subscript $A$ on tensors. We use right exactness of tensor product and its elementary quotient identification

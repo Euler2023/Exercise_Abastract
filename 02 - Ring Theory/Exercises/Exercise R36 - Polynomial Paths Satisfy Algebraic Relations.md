@@ -38,22 +38,26 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the number of bounded-degree monomials with the dimension available after substitution of the polynomial path.
+>
+> ### Proof
 > **(a)** After substitution, the six polynomials
-> 
+>
 > $$
 > 1,x(t),y(t),x(t)^2,x(t)y(t),y(t)^2
 > $$
-> 
+>
 > all have degree at most $4$, a vector space of dimension $5$. They are dependent, giving the required nonzero quadratic $f$.
-> 
+>
 > **(b)** Since $y=tx$ and $t^2=x+1$,
-> 
+>
 > $$
 > y^2=t^2x^2=(x+1)x^2.
 > $$
-> 
+>
 > Thus $f(x,y)=y^2-x^3-x^2$. Its real locus has a node at $(0,0)$, a loop from $(0,0)$ through $(-1,0)$ and back, and two unbounded branches for $x>0$. The parametrized path traverses the entire locus: $-1\le t\le1$ traces the loop, while $|t|>1$ traces the two unbounded branches.
-> 
+>
 > **(c)** Let $m=\deg x$ and $n=\deg y$. For a sufficiently large $N$, the $(N+1)^2$ polynomials $x(t)^iy(t)^j$ with $0\le i,j\le N$ all have degree at most $N(m+n)$. Since $(N+1)^2>N(m+n)+1$ for large $N$, they are linearly dependent. Their dependence is a nonzero polynomial $f(X,Y)$ with $f(x(t),y(t))=0$.
 
 ## Related Concepts

@@ -51,6 +51,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate the modular subgroup by the rational matrix and read off the resulting level conditions.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > **(a)** For any invertible real matrices inducing maps of $\mathcal H$, direct multiplication gives $j(\gamma\gamma',\tau)=j(\gamma,\gamma'\tau)j(\gamma',\tau)$. Combining this with determinant multiplicativity yields

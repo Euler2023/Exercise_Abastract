@@ -30,6 +30,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Fix a paired eigenbasis and scale the opposite phase angles together to construct a path and evaluate the determinant.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **Named source input:** The forward direction of Hall's Theorem 1.6 gives, for each $U\in Sp(n)$, an orthonormal basis $u_1,\ldots,u_n,v_1,\ldots,v_n$ with $Ju_j=v_j$, $\omega(u_j,v_k)=\delta_{jk}$, zero same-type pairings, and eigenvalues $e^{i\theta_j}$ on $u_j$ and $e^{-i\theta_j}$ on $v_j$. Hall proves this forward direction on printed pp. 15–16 / PDF pp. 27–28; the converse is proved in Exercise LA656.
@@ -54,9 +58,13 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA656 - The Converse Symplectic Eigenbasis Criterion|LA656]] — The converse eigenbasis criterion tests symplectic membership using the same paired eigenvectors as the path construction.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise and printed hints were checked on the original 200 dpi page image. The solution is independently supplied; the exercise statement is not a source-written proof.
 - **Method boundary:** Theorem 1.6 is used as the exercise explicitly requests. The conclusion concerns compact $Sp(n)$; the noncompact real group $Sp(n;\mathbb R)$ requires a different connectedness argument.
-- **Related exercise:** [[04 - Linear Algebra and Modules/Exercises/Exercise LA656 - The Converse Symplectic Eigenbasis Criterion|Exercise LA656]].
+
 - **Archive navigation:** [[00 - Home/Hall Lie Groups Exercise Archive|Hall Lie Groups Exercise Archive]].

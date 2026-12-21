@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Diagonalize the second operator within the orthogonal eigenspaces of the first.
+>
+> ### Proof
 > The Hermitian spectral theorem gives an orthogonal direct sum of eigenspaces
 >
 > $$

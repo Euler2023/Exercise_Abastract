@@ -29,6 +29,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Derive restrictions on each eigenvalue from the matrix identities before multiplying the eigenvalues.
+>
+> ### Proof
 > **(a)** A real orthogonal matrix has eigenvalues on the unit circle. Its real eigenvalues are $\pm1$, and nonreal eigenvalues occur in conjugate pairs. Its determinant is $\pm1$.
 >
 > **(b)** A unitary matrix has all eigenvalues on the unit circle and determinant of modulus $1$. Conversely, every unit complex number can occur as an eigenvalue or determinant.

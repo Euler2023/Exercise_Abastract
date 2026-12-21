@@ -43,6 +43,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use structural induction on polynomial expressions, checking the two derivative identities together under complex multiplication.
+>
+> ### Proof
 > Both assertions are immediate for constants and for $f=x$, since their derivatives with respect to $y$ vanish. For $f=y$, one has $f_0=y_0$, $f_1=y_1$, and the formulas reduce to $1=1+0i$ and the elementary Cauchy-Riemann identities.
 >
 > The assertions are preserved under addition. It remains to check products. Write

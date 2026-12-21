@@ -28,6 +28,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transport each function by a bijection on its values and the inverse bijection on its arguments.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Choose a bijection $v:B\to B'$. The map

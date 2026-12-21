@@ -39,6 +39,10 @@ created: 2026-10-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Scale a symmetric body until its volume exceeds the ideal lattice threshold and read off simultaneous embedding bounds.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $K$ be a number field of degree $n\ge1$ and signature $(r,s)$, so it has $r$ real embeddings and $s$ conjugate pairs of nonreal embeddings, with $n=r+2s$. Let $d_K\ne0$ be the discriminant of its ring of integers. Set

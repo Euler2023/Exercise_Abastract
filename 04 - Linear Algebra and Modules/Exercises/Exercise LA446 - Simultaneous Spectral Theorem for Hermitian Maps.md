@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Refine the orthogonal eigenspace decomposition of one Hermitian map by diagonalizing the other on each summand.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > We first prove the Hermitian spectral fact needed here. Use Lang's convention that the inner product is linear in its first variable. For a Hermitian operator $C$ on a nonzero finite-dimensional complex space, the fundamental theorem of algebra gives an eigenvector $v\ne0$, say $Cv=\lambda v$. Then

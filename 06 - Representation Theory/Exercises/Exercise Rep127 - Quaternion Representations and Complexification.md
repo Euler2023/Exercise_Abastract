@@ -43,6 +43,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the quaternion classes and compare the linear characters with the trace of the complex matrix model.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > We use the usual quaternion orientation $xy=z$; then $yx=-z$, $yz=x$, and $zx=y$. The displayed matrices use this orientation.

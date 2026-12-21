@@ -25,6 +25,7 @@ This section covers linear algebra (vector spaces over fields) and its generaliz
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension#Standard Coordinate Basis|Standard Coordinate Basis]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension#Standard Matrix Basis|Standard Matrix Basis]]
+- [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension#Bases and Norm Convergence|Bases and Norm Convergence]]
 
 ### Core Topics
 - [[04 - Linear Algebra and Modules/Concepts/Linear Independence|Linear Independence]]
@@ -40,6 +41,7 @@ This section covers linear algebra (vector spaces over fields) and its generaliz
   - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors#Characteristic Polynomial|Characteristic Polynomial]]
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]]
 - [[04 - Linear Algebra and Modules/Concepts/Cyclic Vectors and Companion Matrices|Cyclic Vectors and Companion Matrices]]
+  - [[04 - Linear Algebra and Modules/Concepts/Cyclic Vectors and Companion Matrices#Rational Canonical Form|Rational Canonical Form]]
 - [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form|Jordan Canonical Form]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
   - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces#Orthogonal Complement|Orthogonal Complement]]
@@ -52,8 +54,12 @@ This section covers linear algebra (vector spaces over fields) and its generaliz
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Matrix Units|Matrix Units]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Special Matrices|Special Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms#Transpose and Conjugate Transpose|Transpose and Conjugate Transpose]]
+- [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms#Symmetric Matrices|Symmetric Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms#Hermitian Matrices|Hermitian Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Elementary Matrices|Elementary Matrices]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Change of Basis|Change of Basis]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Invariants Under Similarity|Invariants Under Similarity]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Canonical Forms|Canonical Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Infinite Matrices|Infinite Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity|Matrix Centralizers and Similarity]]
   - [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity#Trace|Matrix Trace]]

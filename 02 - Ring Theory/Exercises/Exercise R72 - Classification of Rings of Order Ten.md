@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Exclude prime characteristics by vector-space cardinality and compare the size of the prime subring with the whole ring.
+>
+> ### Proof
 > Let $R$ be a ring with identity and $|R|=10$. Its characteristic divides $10$. It cannot be $2$: then the additive group would be an $\mathbb F_2$-vector space and have order a power of $2$. Likewise it cannot be $5$. Hence $\operatorname{char}R=10$.
 >
 > The canonical homomorphism $\mathbb Z/10\mathbb Z\to R$ is injective because its kernel is determined by the characteristic. Both rings have ten elements, so it is bijective. Thus, up to isomorphism, the only ring of order $10$ is

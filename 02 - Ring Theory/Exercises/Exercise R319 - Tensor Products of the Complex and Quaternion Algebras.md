@@ -50,6 +50,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct algebra maps from commuting actions and test their images on real bases of the tensor factors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > All tensor products in this proof are over $\mathbb R$ and carry the ordinary tensor-product algebra structure.

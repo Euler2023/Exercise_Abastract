@@ -38,6 +38,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use proper discontinuity to isolate the stabilizer and examine its nonidentity fixed points in the chart.
+>
+> ### Proof
 > **Proof scope:** Independent deduction of both conclusions from Proposition 2.1.1, with the uniqueness of a fixed point in $\mathcal H$ proved explicitly.
 >
 > Proposition 2.1.1, printed p. 46 / PDF p. 61, gives neighborhoods $U_1,U_2$ of $\tau$ such that $g(U_1)\cap U_2\ne\varnothing$ implies $g\tau=\tau$ for every $g\in SL_2(\mathbb Z)$. Replace them by open neighborhoods inside them and set $U=U_1\cap U_2$. Then
@@ -63,6 +67,10 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA592 - Matrix Bounds for Proper Discontinuity|LA592]] — Use the matrix bounds to exclude translates by elements outside the point stabilizer.
 
 ## Notes
 

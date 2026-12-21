@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Permute the three finite branch points by affine coordinate changes and compare the resulting parameter valuations.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > (a) The equation is nonsingular in the elliptic-curve setting of the section. Complete the square in $y$; its cubic right side factors over $\overline{\mathbb Q}$ as $(x-\alpha)(x-\beta)(x-\gamma)$ with distinct roots. Choose $u$ with $u^2=\beta-\alpha$ and put $x=u^2X+\alpha$, $y=u^3Y$ after the square completion. The equation becomes

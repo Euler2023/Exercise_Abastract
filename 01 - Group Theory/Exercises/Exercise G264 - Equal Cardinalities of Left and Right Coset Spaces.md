@@ -28,6 +28,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Invert all elements of a left coset and verify that the same construction on right cosets gives the inverse bijection.
+>
+> ### Proof
 > Define
 >
 > $$

@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track how a commuting permutation sends each three-point orbit to an orbit of the same length while preserving cyclic order.
+>
+> ### Proof
 > The point $7$ is fixed. The two $3$-cycle supports may be rotated independently and interchanged compatibly, so
 >
 > $$

@@ -26,14 +26,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Solve for a pivot variable and parametrize the remaining coordinates independently.
+>
+> ### Proof
 > Let $x_2=s$, $x_3=t$, and $x_4=u$. Then
-> 
+>
 > $$
 > x_1=3-s-2t+u.
 > $$
-> 
+>
 > Thus the full solution set is
-> 
+>
 > $$
 > (x_1,x_2,x_3,x_4)=(3-s-2t+u,s,t,u),\qquad s,t,u\in F.
 > $$

@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the characteristic discriminant in terms of the diagonal difference and the modulus of the off-diagonal entry.
+>
+> ### Proof
 > A $2\times2$ Hermitian matrix has the form
 >
 > $$

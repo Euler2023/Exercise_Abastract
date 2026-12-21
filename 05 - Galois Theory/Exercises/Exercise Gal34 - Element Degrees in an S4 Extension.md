@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Convert the possible degrees into subgroup indices and realize them using generators of fixed fields.
+>
+> ### Proof
 > Every subgroup $H\le S_4$ is the stabilizer of some element of $K$, so the possible degrees are precisely the indices $[S_4:H]$. Subgroup orders occurring in $S_4$ are
 > $$
 > 1,2,3,4,6,8,12,24.
@@ -36,6 +40,10 @@ created: 2026-08-12
 
 - [[05 - Galois Theory/Concepts/Fundamental Theorem|Galois Correspondence]]
 - [[01 - Group Theory/Concepts/Symmetric Groups|Symmetric Groups]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal27 - An Element with Prescribed Stabilizer|Gal27]] — Realize each subgroup index as an element degree by prescribing its stabilizer.
 
 ## Notes
 

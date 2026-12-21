@@ -36,6 +36,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split off a Frobenius lift and compute what survives from inertia after passing to the abelianization.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > We use the usual Weil topology: $I_K$ is open with its profinite topology and $W_K/I_K=\mathbb Z$ is discrete. Abelianization means quotient by the **closed** commutator subgroup. Choose a Frobenius lift $\Phi\in G_K$. Its integer powers split the Weil quotient, so

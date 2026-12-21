@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Substitute the slope into the double-angle formulas and compare both circle coordinates, including the vertical line.
+>
+> ### Proof
 > A line has an unoriented angle $\theta$ modulo $\pi$. Thus the double-angle map sends it to
 >
 > $$

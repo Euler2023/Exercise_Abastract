@@ -68,7 +68,7 @@ status: not-started
 > [!example] Example 3: $M_n(R)$
 > $n \times n$ matrices over ring $R$ form a ring (non-commutative if $n > 1$).
 > - Unity: identity matrix $I_n$
-> - Units: invertible matrices
+> - Units: invertible matrices. Compare [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Matrix Units|matrix units]] over a field.
 
 > [!example] Example 4: $R[x]$
 > Polynomials over ring $R$ form a ring.

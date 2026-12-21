@@ -37,12 +37,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine the two binomial powers and apply the characteristic-seven Frobenius identity.
+>
+> ### Proof
 > The factors are $(x+1)^3$ and $(x+1)^4$, so their product is $(x+1)^7$. In characteristic $7$, all intermediate binomial coefficients are divisible by $7$. Therefore
-> 
+>
 > $$
 > (x+1)^7=x^7+1
 > $$
-> 
+>
 > in $\mathbb F_7[x]$.
 
 ## Related Concepts

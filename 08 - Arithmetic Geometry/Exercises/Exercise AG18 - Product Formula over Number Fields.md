@@ -43,6 +43,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the local factors by rational place and apply the rational product formula to the field norm.
+>
+> ### Proof
 > Every nonzero rational $a$ has a unique expression $a=\pm\prod_p p^{e_p}$ with $e_p\in\mathbb Z$ and only finitely many $e_p\ne0$. Therefore
 >
 > $$

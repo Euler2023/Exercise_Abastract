@@ -31,12 +31,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split a matrix into the two transpose eigenspaces by taking its half-sum and half-difference with its transpose.
+>
+> ### Proof
 > Every real matrix has the decomposition
-> 
+>
 > $$
 > A=\frac{A+A^t}{2}+\frac{A-A^t}{2}.
 > $$
-> 
+>
 > The first summand is symmetric and the second is skew-symmetric. If $C$ belongs to both subspaces, then $C=C^t=-C$, so $2C=0$ and therefore $C=0$ over $\mathbb R$. The intersection is zero, making the sum direct.
 
 ## Related Concepts

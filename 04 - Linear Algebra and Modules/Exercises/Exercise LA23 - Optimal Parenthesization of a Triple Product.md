@@ -27,20 +27,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Add the costs of the two matrix multiplications for each possible intermediate shape.
+>
+> ### Proof
 > The matrix $AB$ has $\ell n$ entries, each requiring $m$ scalar multiplications, so the cost is $\ell mn$.
-> 
+>
 > The two possible total costs are
-> 
+>
 > $$
 > \operatorname{cost}((AB)C)=\ell mn+\ell np=\ell n(m+p),
 > $$
-> 
+>
 > and
-> 
+>
 > $$
 > \operatorname{cost}(A(BC))=mnp+\ell mp=mp(n+\ell).
 > $$
-> 
+>
 > Compute $(AB)C$ when $\ell n(m+p)\le mp(n+\ell)$, and compute $A(BC)$ otherwise.
 
 ## Related Concepts

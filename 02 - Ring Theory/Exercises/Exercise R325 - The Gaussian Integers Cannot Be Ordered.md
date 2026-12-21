@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the order constraints on nonzero squares with the defining relation for the imaginary unit.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Here an ordering means a total order compatible with addition and multiplication: $a<b$ implies $a+c<b+c$, and $0<a$, $0<b$ imply $0<ab$.

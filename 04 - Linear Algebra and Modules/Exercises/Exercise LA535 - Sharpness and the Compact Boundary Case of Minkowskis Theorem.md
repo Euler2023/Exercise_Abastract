@@ -37,6 +37,10 @@ created: 2026-10-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the threshold on a lattice box and pass to the compact boundary case by retaining a repeated nonzero lattice point.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $n\ge1$ and let $\Gamma$ be a complete lattice in the Euclidean vector space $V$ of dimension $n$. Choose a lattice basis $b_1,\ldots,b_n$ and define the linear isomorphism

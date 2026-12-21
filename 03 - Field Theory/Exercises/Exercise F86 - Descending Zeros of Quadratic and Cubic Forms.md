@@ -29,6 +29,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Represent a proposed zero by coordinate polynomials and descend using the other factors of the substituted form.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > A nontrivial zero means a vector not all of whose coordinates vanish. No restriction on characteristic is imposed.

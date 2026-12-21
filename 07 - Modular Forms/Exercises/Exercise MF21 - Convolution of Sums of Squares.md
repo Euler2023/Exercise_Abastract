@@ -36,6 +36,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Partition each representation as a sum of squares according to the norm contributed by its first coordinate block.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > Let $A_{n,k}$ be the finite set in the definition. For $v\in A_{n,k}$ put $l=\sum_{a=1}^{i}v_a^2$ and $m=\sum_{a=i+1}^{k}v_a^2$. These are nonnegative and $l+m=n$. Splitting the coordinates defines a bijection

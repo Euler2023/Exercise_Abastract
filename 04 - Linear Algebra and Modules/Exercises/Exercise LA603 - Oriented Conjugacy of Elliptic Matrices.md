@@ -41,6 +41,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track orientation of a conjugator interchanging the elliptic eigenvalues and test the integral possibilities against the lower-left congruence.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** The intended nontrivial isotropy is effective: its generator has order four or six. Its characteristic polynomial has nonreal roots. Over $\mathbb R$ it can be written $\gamma=aI+bJ$ with $b\ne0$, $J^2=-I$, and $\gamma^{-1}=aI-bJ$. If $P\gamma P^{-1}=\gamma^{-1}$, then $PJ=-JP$. In a real basis with $J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$, solving that equation gives $P=\begin{pmatrix}r&s\\s&-r\end{pmatrix}$ and $\det P=-r^2-s^2<0$. Therefore such a $P$ cannot lie in $\operatorname{GL}_2^+(\mathbb Q)$.

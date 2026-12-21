@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare rotations with the same first column by taking their relative rotation in the stabilizer of $e_1$.
+>
+> ### Proof
 > Let
 >
 > $$

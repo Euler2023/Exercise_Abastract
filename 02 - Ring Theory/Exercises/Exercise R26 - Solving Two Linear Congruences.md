@@ -27,12 +27,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the coefficient gcd with the right-hand side and invert the coefficient where possible.
+>
+> ### Proof
 > Modulo $9$, the inverse of $2$ is $5$, so
-> 
+>
 > $$
 > x\equiv5\cdot5\equiv7\pmod9.
 > $$
-> 
+>
 > Modulo $6$, $2x$ is always even but $5$ is odd. Equivalently $\gcd(2,6)=2$ does not divide $5$. Hence there is no solution modulo $6$.
 
 ## Related Concepts

@@ -36,6 +36,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare similarity invariants of the adjoint operators for the two real Lie algebras.
+>
+> ### Proof
 > **Distinguish the real algebras.** For a real Lie algebra $\mathfrak g$, set $q_{\mathfrak g}(X)=\operatorname{tr}((\operatorname{ad}_X)^2)$, where $\operatorname{ad}_X(Y)=[X,Y]$ as a real-linear map on $\mathfrak g$. If $f:\mathfrak g\to\mathfrak h$ is a Lie algebra isomorphism, then
 > $$
 > f\operatorname{ad}_X f^{-1}=\operatorname{ad}_{f(X)}
@@ -61,6 +65,10 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|Adjoint Representation and Invariant Trace Forms]]
 - [[06 - Representation Theory/Concepts/Semisimple Lie Algebras|Semisimple Lie Algebras]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep172 - The Cross Product Model of su2|Rep172]] — Use the cross-product bracket to test skew-adjointness on the compact real form.
 
 ## Notes
 

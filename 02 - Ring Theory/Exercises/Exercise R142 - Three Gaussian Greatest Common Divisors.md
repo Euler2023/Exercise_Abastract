@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Perform Gaussian Euclidean division and normalize the last nonzero remainder up to a unit.
+>
+> ### Proof
 > **(a)** Euclidean division gives
 >
 > $$

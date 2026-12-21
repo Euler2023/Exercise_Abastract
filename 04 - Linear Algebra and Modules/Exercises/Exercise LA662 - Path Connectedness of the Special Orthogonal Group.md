@@ -38,6 +38,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rotate the first column to the first coordinate vector and induct inside its stabilizer.
+>
+> ### Proof
 > **Proof scope:** Independent derivation following the printed induction.
 >
 > **1. Rotate a unit vector to $e_1$.** Suppose $n\ge2$. If $v=e_1$, take the constant path $Q_t=I$.

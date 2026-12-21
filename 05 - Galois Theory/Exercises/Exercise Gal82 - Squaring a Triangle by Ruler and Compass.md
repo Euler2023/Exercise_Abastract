@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct the geometric mean of two segments whose product equals the triangular area.
+>
+> ### Proof
 > Yes. Construct an altitude $h$ to a chosen base of length $b$, and bisect the altitude to obtain $h/2$. The triangle has area
 >
 > $$

@@ -27,18 +27,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Describe the possible partners of each real number and test whether following two allowed steps gives another allowed pair.
+>
+> ### Proof
 > **(a)** Equality is reflexive, symmetric, and transitive, hence an equivalence relation.
-> 
+>
 > **(b)** The empty relation is symmetric and transitive vacuously, but not reflexive on the nonempty set $\mathbb R$.
-> 
+>
 > **(c)** The relation $xy=-1$ is symmetric but not reflexive. It is not transitive: from $y=-1/x$ and $z=-1/y=x$, transitivity would require $x^2=-1$, impossible over $\mathbb R$.
-> 
+>
 > **(d)** The equation factors as
-> 
+>
 > $$
 > (x-y)(xy-1)=0.
 > $$
-> 
+>
 > Thus $x\sim y$ when $y=x$ or $y=1/x$. It is reflexive and symmetric. It is transitive because composing the involution $x\mapsto1/x$ with itself gives the identity (and $0$ is related only to itself). Hence it is an equivalence relation.
 
 ## Related Concepts

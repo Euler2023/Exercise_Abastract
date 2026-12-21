@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Write multiplication by the variable in the cyclic basis and reduce its last image using the cubic relation.
+>
+> ### Proof
 > **Proof scope:** Solution of the intended presentation
 >
 > Since the defining polynomial is monic of degree three,

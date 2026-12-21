@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair rotation characters with their inverses and distinguish the fixed characters from the two-element orbits.
+>
+> ### Proof
 > Let $D_n=\langle r,s\mid r^n=s^2=1,\ srs=r^{-1}\rangle$ and $\zeta=e^{2\pi i/n}$. The characters $\lambda_k(r)=\zeta^k$ and $\lambda_{-k}$ form a conjugate pair unless $2k\equiv0\pmod n$. Their induction is irreducible of degree $2$, with
 >
 > $$

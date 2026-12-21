@@ -33,6 +33,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor each composite degeneracy map through a prime step and collect the corresponding lower-level images.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > At levels $L\mid N$ and $m=N/L$, put $V_m=[\alpha_m]_k$, so $V_m f(\tau)=m^{k-1}f(m\tau)$, and $i_m(f,g)=f+V_mg$. The slash composition law gives $V_pV_d=V_{pd}$. A form of level $N/(pd)$ is also of level $N/p$ by Exercise 5.6.1, and $V_dg=i_d(0,g)$ belongs to the latter space. Consequently

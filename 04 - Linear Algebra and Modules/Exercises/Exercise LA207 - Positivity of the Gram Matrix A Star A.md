@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Interpret the quadratic form of $A^*A$ as a squared length and test strict positivity through the kernel of $A$.
+>
+> ### Proof
 > First,
 >
 > $$

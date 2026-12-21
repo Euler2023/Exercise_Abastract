@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Encode successive gcd reductions as invertible integer row operations.
+>
+> ### Proof
 > For two integers $a,b$, let $g=\gcd(a,b)$ and choose $u,v$ with $ua+vb=g$. Then
 >
 > $$

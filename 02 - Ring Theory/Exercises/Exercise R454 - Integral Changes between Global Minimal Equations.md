@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use equality of minimal discriminant valuations to constrain the scale and inspect the remaining parameters at two and three.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > (a) Equivalent global minimal equations have the same minimal discriminant valuation at every prime. Since $\Delta=u^{12}\Delta'$, $12\nu_p(u)=0$ for every prime $p$. A nonzero rational number with zero valuations everywhere is $\pm1$.

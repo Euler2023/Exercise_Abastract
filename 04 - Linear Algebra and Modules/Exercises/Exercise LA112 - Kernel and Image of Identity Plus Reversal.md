@@ -32,6 +32,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate vectors fixed by reversal from those sent to their negatives.
+>
+> ### Proof
 > The kernel consists of antisymmetric vectors $x_i=-x_{n+1-i}$, while the image is the symmetric subspace $y_i=y_{n+1-i}$. Each pair of opposite coordinates contributes one free parameter to each space; when $n$ is odd, the middle coordinate must be zero in the kernel and is free in the image. Hence
 >
 > $$

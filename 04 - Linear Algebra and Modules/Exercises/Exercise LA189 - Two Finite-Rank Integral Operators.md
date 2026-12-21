@@ -35,6 +35,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor each operator through the finite list of integrals multiplying its output functions.
+>
+> ### Proof
 > For $A(u,v)=uv$,
 >
 > $$

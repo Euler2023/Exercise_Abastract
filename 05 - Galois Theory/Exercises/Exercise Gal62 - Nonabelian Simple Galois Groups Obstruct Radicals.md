@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the solvability required of a radical extension with the absence of proper nontrivial normal subgroups.
+>
+> ### Proof
 > If the roots were solvable by radicals, after adjoining the needed roots of unity one could embed the splitting field into a tower of Galois extensions of prime cyclic degree. Intersections with the splitting field would produce a normal series of its Galois group with cyclic quotients. Thus the Galois group would be solvable.
 >
 > A nonabelian simple group has no nontrivial proper normal subgroup, so its only possible normal series is $G\triangleright\{1\}$, whose quotient $G$ is not cyclic. It is therefore not solvable, a contradiction.

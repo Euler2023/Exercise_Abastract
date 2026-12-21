@@ -40,12 +40,16 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Prescribe several factorization patterns at distinct primes and combine the coefficient conditions by the Chinese remainder theorem.
+>
+> ### Proof
 >
 > We construct a monic polynomial $f(X) \in \mathbb Z[X]$ of degree $n$ whose Galois group over $\mathbb Q$ is isomorphic to $S_n$. For $n = 1$, $f(X) = X$ works trivially with $S_1 = \{1\}$. For $n = 2$, $f(X) = X^2 - 2$ has Galois group $S_2 \cong C_2$. For $n = 3$, $f(X) = X^3 - X - 1$ has discriminant $-23$ (non-square), so its Galois group is $S_3$.
 >
 > We now assume $n \ge 4$.
 >
-> ### 1. Group-Theoretic Criterion for Generating $S_n$
+> #### 1. Group-Theoretic Criterion for Generating $S_n$
 >
 > > [!abstract] Lemma
 > > Let $G$ be a transitive subgroup of $S_n$. If $G$ contains an $(n-1)$-cycle $\sigma$ and a transposition $\tau$, then $G = S_n$.
@@ -66,7 +70,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. Prescribing Local Reductions
+> #### 2. Prescribing Local Reductions
 >
 > Choose three distinct prime numbers $p_1, p_2, p_3$:
 >
@@ -96,7 +100,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. Synthesis via the Chinese Remainder Theorem
+> #### 3. Synthesis via the Chinese Remainder Theorem
 >
 > Write the target polynomial as
 > $$
@@ -118,7 +122,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 4. Conclusion
+> #### 4. Conclusion
 >
 > The resulting polynomial $f(X) \in \mathbb Z[X]$ is monic of degree $n$.
 > - Because $f(X) \equiv g_1(X) \pmod{p_1}$ is irreducible over $\mathbb F_{p_1}$, $f(X)$ is irreducible over $\mathbb Q$. Thus $G = \operatorname{Gal}(f/\mathbb Q) \le S_n$ is a transitive subgroup.

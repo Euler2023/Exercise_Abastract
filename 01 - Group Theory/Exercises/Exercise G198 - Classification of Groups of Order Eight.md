@@ -28,6 +28,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify the abelian groups separately and analyze the action and square of an element outside a cyclic subgroup of order four.
+>
+> ### Proof
 > The abelian classification gives
 >
 > $$

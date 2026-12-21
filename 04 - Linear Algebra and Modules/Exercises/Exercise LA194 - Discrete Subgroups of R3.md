@@ -31,6 +31,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose independent subgroup elements spanning the real span and count coset representatives in a bounded fundamental region.
+>
+> ### Proof
 > Let $\Gamma\le\mathbb R^3$ be discrete and put $V=\operatorname{span}_{\mathbb R}(\Gamma)$, with $r=\dim V\le3$. Choose $\mathbb R$-linearly independent elements $v_1,\ldots,v_r\in\Gamma$ spanning $V$, and set
 >
 > $$

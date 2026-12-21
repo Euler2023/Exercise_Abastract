@@ -39,14 +39,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the final generator by subtracting the smaller column from the larger and iterate on the decreasing entry sum.
+>
+> ### Proof
 > The semigroup is
-> 
+>
 > $$
 > S=SL_2(\mathbb Z)\cap M_2(\mathbb Z_{\ge0}).
 > $$
-> 
+>
 > Every word in $U,L$ lies in this set. Conversely, let $A$ be a nonidentity matrix in this set. Its two columns are comparable componentwise: otherwise the inequalities would cross, forcing the positive determinant to have absolute value greater than $1$ or the opposite sign. If the second column dominates the first, then $A=BU$, where $B$ is obtained by subtracting the first column from the second. If the first dominates the second, then $A=BL$, subtracting the second from the first. In either case $B$ again has nonnegative integer entries and determinant $1$, and its sum of entries is smaller. Induction reduces to $I$ and yields a word in $U,L$.
-> 
+>
 > The dominating column also determines the last letter uniquely: second dominates for a last $U$, first dominates for a last $L$. Removing that last letter and inducting proves uniqueness. Thus $S$ is the free monoid on $U$ and $L$, with the empty word representing $I$.
 
 ## Related Concepts

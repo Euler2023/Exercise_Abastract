@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the fixed-point height equation and the nonzero integral lower-left entry to bound the imaginary part.
+>
+> ### Proof
 > **Proof scope:** Independent solution from the determinant-one matrix formula.
 >
 > Suppose $\gamma=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in SL_2(\mathbb Z)$ fixes $\tau=x+iy\in\mathcal H$ and $\gamma\notin\{I,-I\}$.

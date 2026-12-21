@@ -54,6 +54,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Prescribe simultaneous approximations to the local coordinate changes at the finitely many exceptional primes.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > (a) Minimality implies $0\le\nu_p(\Delta_p')\le\nu_p(\Delta)$, so $\nu_p(u_p)\ge0$. Write $r=r_p,s=s_p,t=t_p,u=u_p$ temporarily. Since $u$ and all transformed coefficients are $p$-integral, the weighted $a_i',b_i'$ of Exercise 8.1.1 are $p$-integral.

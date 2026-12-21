@@ -44,25 +44,29 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate a clopen decomposition into complementary ideals and recover a nontrivial idempotent from their sum.
+>
+> ### Proof
 > Let $A$ be a commutative ring with identity $1$.
 > The spectrum $X = \operatorname{spec}(A)$ is the set of all prime ideals of $A$, equipped with the Zariski topology where closed sets are of the form
 > $$
 > V(\mathfrak{a}) = \{\mathfrak{p} \in \operatorname{spec}(A) : \mathfrak{a} \subseteq \mathfrak{p}\}.
 > $$
 > A topological space is connected if it cannot be partitioned into two disjoint, non-empty closed subsets (or equivalently, two disjoint, non-empty open subsets).
-> 
-> ### Part (a): Idempotents $\implies \operatorname{spec}(A)$ is not Connected
-> 
+>
+> #### Part (a): Idempotents $\implies \operatorname{spec}(A)$ is not Connected
+>
 > Suppose there exist elements $e_1, e_2 \in A$ such that
 > $$
 > e_1^2 = e_1, \quad e_2^2 = e_2, \quad e_1, e_2 \notin \{0, 1\}, \quad e_1 e_2 = 0, \quad e_1 + e_2 = 1.
 > $$
-> 
+>
 > Consider the closed sets:
 > $$
 > Y_1 = V(e_1) = \{\mathfrak{p} \in \operatorname{spec}(A) : e_1 \in \mathfrak{p}\}, \qquad Y_2 = V(e_2) = \{\mathfrak{p} \in \operatorname{spec}(A) : e_2 \in \mathfrak{p}\}.
 > $$
-> 
+>
 > 1. **Disjointness:**
 >    The intersection of the closed sets is
 >    $$
@@ -73,7 +77,7 @@ created: 2026-09-15
 >    $$
 >    Y_1 \cap Y_2 = V(A) = \varnothing.
 >    $$
-> 
+>
 > 2. **Union is the Entire Space:**
 >    The union of the closed sets is
 >    $$
@@ -84,25 +88,25 @@ created: 2026-09-15
 >    $$
 >    Y_1 \cup Y_2 = \operatorname{spec}(A).
 >    $$
-> 
+>
 > 3. **Non-emptiness:**
 >    Suppose $Y_1 = \varnothing$.
 >    Then $V(e_1)=\varnothing$, so $(e_1)=A$: otherwise a maximal ideal containing $(e_1)$ would give a point of $V(e_1)$. Choose $a\in A$ with $ae_1=1$.
 >    Using $e_1^2=e_1$, we obtain $e_1=(ae_1)e_1=ae_1^2=ae_1=1$, contradicting $e_1\ne1$.
 >    Similarly, if $Y_2 = \varnothing$, then $e_2 = 1$, so $e_1 = 1 - e_2 = 0$, contradicting $e_1 \neq 0$.
 >    Therefore, both $Y_1$ and $Y_2$ are non-empty.
-> 
+>
 > Since $\operatorname{spec}(A) = Y_1 \cup Y_2$ with $Y_1, Y_2$ disjoint, non-empty closed sets, $\operatorname{spec}(A)$ is **not connected**.
-> 
-> ### Part (b): $\operatorname{spec}(A)$ not Connected $\implies$ Idempotents Exist
-> 
+>
+> #### Part (b): $\operatorname{spec}(A)$ not Connected $\implies$ Idempotents Exist
+>
 > Suppose $\operatorname{spec}(A)$ is disconnected.
 > Then there exist non-empty closed subsets $Y_1, Y_2 \subset \operatorname{spec}(A)$ such that
 > $$
 > \operatorname{spec}(A) = Y_1 \cup Y_2, \qquad Y_1 \cap Y_2 = \varnothing.
 > $$
 > Since $Y_1$ and $Y_2$ are closed, there exist ideals $\mathfrak{a}, \mathfrak{b} \subseteq A$ such that $Y_1 = V(\mathfrak{a})$ and $Y_2 = V(\mathfrak{b})$.
-> 
+>
 > 1. **Disjointness condition:**
 >    $$
 >    V(\mathfrak{a} + \mathfrak{b}) = V(\mathfrak{a}) \cap V(\mathfrak{b}) = \varnothing \implies \sqrt{\mathfrak{a} + \mathfrak{b}} = A \implies \mathfrak{a} + \mathfrak{b} = A.
@@ -111,7 +115,7 @@ created: 2026-09-15
 >    $$
 >    x + y = 1.
 >    $$
-> 
+>
 > 2. **Union condition:**
 >    $$
 >    V(\mathfrak{a} \cap \mathfrak{b}) = V(\mathfrak{a}) \cup V(\mathfrak{b}) = \operatorname{spec}(A) \implies \mathfrak{a} \cap \mathfrak{b} \subseteq \operatorname{nil}(A).
@@ -121,7 +125,7 @@ created: 2026-09-15
 >    $$
 >    (xy)^N = 0.
 >    $$
-> 
+>
 > 3. **Lifting to Idempotents:**
 >    In the equation $x + y = 1$, raise both sides to the power $2N$:
 >    $$
@@ -147,16 +151,16 @@ created: 2026-09-15
 >      e_1^2 + e_1 e_2 = e_1 \implies e_1^2 + 0 = e_1 \implies e_1^2 = e_1.
 >      $$
 >      Similarly, $e_2^2 = e_2$.
-> 
+>
 > 4. **Non-triviality of $e_1, e_2$:**
 >    If $e_1 = 0$, then $1 = e_2 \in \mathfrak{b}$, which would mean $V(\mathfrak{b}) = \varnothing$, contradicting that $Y_2$ is non-empty.
 >    If $e_1 = 1$, then $e_2 = 0 \in \mathfrak{a}$, so $1 = e_1 \in \mathfrak{a}$, which would mean $Y_1 = \varnothing$, contradicting that $Y_1$ is non-empty.
 >    Therefore, $e_1, e_2 \notin \{0, 1\}$.
-> 
+>
 > Thus, $e_1$ and $e_2$ are non-trivial orthogonal idempotents summing to $1$.
-> 
-> ### Equivalence with the Product of Two Rings
-> 
+>
+> #### Equivalence with the Product of Two Rings
+>
 > - If $e_1, e_2$ are orthogonal idempotents with $e_1 + e_2 = 1$ and $e_1, e_2 \neq 0$, define
 >   $$
 >   A_1 = A e_1, \qquad A_2 = A e_2.

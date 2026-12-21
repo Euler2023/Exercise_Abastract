@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Record the direction of each map on functions, differentials and divisors before passing to duals or divisor classes.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Fix a nonconstant holomorphic map $h:X\to Y$ of compact connected Riemann surfaces. The arrows and definitions are as follows; $W_Z=\Omega^1_{\mathrm{hol}}(Z)$.

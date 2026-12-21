@@ -26,6 +26,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare two distributive expansions of the same product and cancel the matching outer summands without interchanging terms.
+>
+> ### Proof
 > Associativity, an additive identity, and additive inverses make addition a group law, so cancellation is available. Distributing in the two orders gives
 >
 > $$

@@ -48,6 +48,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use norm compatibility to descend the calculation to finite subextensions and then pass to the inverse limit.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Write $K_\alpha$ for the finite levels. All limits below use norm transition maps; choose the finite levels of $L,K$ in a compatible common directed system. For fixed finite $K_\alpha$, the norm from a sufficiently large finite $L_\beta$ to $K_\alpha$ is unchanged by further enlarging $\beta$, by transitivity of norms. These maps give each coordinate of the norm and define $N_{L/K}$.

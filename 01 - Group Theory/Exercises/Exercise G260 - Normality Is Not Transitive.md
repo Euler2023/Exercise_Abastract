@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose an order-two subgroup of the normal Klein four group and move it by a three-cycle in $A_4$.
+>
+> ### Proof
 > No. Let $G=A_4$, let $K=V_4=\{1,(12)(34),(13)(24),(14)(23)\}$, and let $H=\langle(12)(34)\rangle$. Since $K$ is abelian, $H\trianglelefteq K$; and $K\trianglelefteq A_4$. But conjugation by a $3$-cycle sends $(12)(34)$ to a different double transposition, so $H$ is not normal in $A_4$. $\square$
 
 ## Related Concepts

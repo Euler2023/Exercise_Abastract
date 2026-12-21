@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply integrality to the inverse of each denominator and clear its monic equation in the original domain.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use the source convention $1\in S$, $0\notin S$. Since $A$ is a domain, the canonical map $A\to A_S$ is injective and identifies $A_S$ with the subring of $\operatorname{Frac}(A)$ consisting of the fractions $a/s$.

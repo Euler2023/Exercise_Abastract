@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare supports and multiplicities on individual points before extending the divisor maps linearly.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **First case.** If $\Gamma_1\supseteq\Gamma_2$ and $\alpha=I$, the double coset has one left orbit. The point formula is $\Gamma_2\tau\mapsto\Gamma_1\tau$. Every target point has a representative $\tau\in\mathcal H^*$ and a preimage $\Gamma_2\tau$. Thus each target basis divisor has a preimage basis divisor. Taking finite integer linear combinations proves surjectivity.

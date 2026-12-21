@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Approximate the quotient by a Gaussian lattice point and apply the Euclidean norm argument to a nonzero ideal.
+>
+> ### Proof
 > For $\alpha=a+bi\in\mathbb Z[i]$, define
 >
 > $$
@@ -72,7 +76,10 @@ created: 2026-08-28
 - [[02 - Ring Theory/Concepts/Euclidean Domains|Euclidean Domains]]
 - [[02 - Ring Theory/Concepts/Principal Ideal Domains|Principal Ideal Domains]]
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]
-- [[02 - Ring Theory/Exercises/Exercise R113 - Gaussian Division with Remainder|Exercise R113]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R113 - Gaussian Division with Remainder|R113]] — Division with decreasing norm gives a generator of each nonzero ideal.
 
 ## Notes
 

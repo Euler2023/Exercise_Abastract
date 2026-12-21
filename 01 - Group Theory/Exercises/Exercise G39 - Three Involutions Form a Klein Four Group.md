@@ -28,12 +28,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the involution relations to commute the two generators and reduce each exponent modulo two.
+>
+> ### Proof
 > From $xyxy=1$, multiply on the left by $x$ and on the right by $y$ to obtain $yx=xy$. Hence products of elements in $H$ reduce using
-> 
+>
 > $$
 > x^2=y^2=1,\qquad xy=yx,
 > $$
-> 
+>
 > and remain in $H$; inverses also remain in $H$. The elements are distinct: $x,y\ne1$, and $xy=1$ would imply $x=y$, contradicting that $xy$ has order $2$. Thus $H$ is a subgroup with four elements, isomorphic to $C_2\times C_2$.
 
 ## Related Concepts

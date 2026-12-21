@@ -35,6 +35,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track how weights and constant terms behave under multiplication to identify the graded cusp ideal.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use Definition 1.1.2: a weight-$k$ modular form is holomorphic on $\mathcal H$, satisfies $f(\gamma\tau)=(c\tau+d)^kf(\tau)$ for every $\gamma\in\mathrm{SL}_2(\mathbb Z)$, and has a Fourier expansion $f(\tau)=\sum_{n\geq0}a_n(f)q^n$ holomorphic at $q=0$. Here $q=e^{2\pi i\tau}$ [S7, Definition 1.1.2, printed p. 4, PDF p. 19]. A cusp form additionally has $a_0(f)=0$ [S7, Definition 1.1.3, printed p. 6, PDF p. 21].

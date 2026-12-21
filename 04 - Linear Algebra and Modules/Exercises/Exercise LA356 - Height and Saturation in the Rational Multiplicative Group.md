@@ -48,6 +48,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transfer multiplicative relations to integer valuation vectors and analyze saturation in their rational span.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > **(a)** Clearly $h(x)\ge0$. If $n>0$ and $x=a/b$ is reduced, then $a^n/b^n$ is reduced, so

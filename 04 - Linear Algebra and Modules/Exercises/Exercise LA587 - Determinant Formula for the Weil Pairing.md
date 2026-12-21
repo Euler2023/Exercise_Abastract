@@ -54,6 +54,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Write torsion points in a lattice basis and track the coordinate determinant under representative and basis changes.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Well-defined coordinates.** Changing $a,b,c,e$ by multiples of $N$ changes $ae-bc$ by a multiple of $N$, so the exponential is unchanged. This first removes any dependence on the chosen integer representatives.

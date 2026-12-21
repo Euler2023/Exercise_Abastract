@@ -36,6 +36,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Insert a fixed base point into each tuple and check the contracting homotopy identity through the augmentation.
+>
+> ### Proof
 > **Proof scope:** Independent calculation of the augmented contraction
 >
 > For $i\ge0$, let $E_i=\mathbb Z[S^{i+1}]$. Define

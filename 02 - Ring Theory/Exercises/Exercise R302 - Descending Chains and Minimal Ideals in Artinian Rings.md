@@ -39,6 +39,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare stabilization of descending chains with recursive selection of strictly smaller members of a family.
+>
+> ### Proof
 > **Proof scope:** Independent derivation from the descending chain condition
 >
 > **(a).** Let $R$ be a finite dimensional algebra over $k$, of dimension $d$. A left ideal $L$ is stable under addition and under multiplication by each scalar element $c1_R$, so it is a $k$-vector subspace of $R$. In a strictly descending chain of left ideals, their dimensions are strictly decreasing nonnegative integers bounded above by $d$. There can be at most $d$ strict decreases. Thus $R$ is Artinian.

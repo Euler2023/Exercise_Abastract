@@ -32,6 +32,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the two candidate formal series after Frobenius and exploit uniqueness with the prescribed linear coefficient.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $\varphi$ be Frobenius on $\widehat K$, write $\pi=u\bar\pi$, and use Lemma (2.1) to choose $\varepsilon\in U_{\widehat K}$ with $\varepsilon^{\varphi-1}=u$. Corollary (2.3) gives a unique integral series

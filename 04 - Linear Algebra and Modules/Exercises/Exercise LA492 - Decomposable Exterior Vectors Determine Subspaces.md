@@ -34,6 +34,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand an extra vector in a basis extending the wedge factors and identify which terms survive exterior multiplication.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put $w=x_1\wedge\cdots\wedge x_p$. The $x_i$ are linearly independent: a linear dependence expressing one vector in terms of the others makes the wedge zero by multilinearity and alternation. Extend them to a basis $x_1,\ldots,x_p,e_{p+1},\ldots,e_n$ of $E$. For

@@ -38,6 +38,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Detect nonzero elements of the kernel or cokernel by localizing at a maximal ideal containing their annihilator.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > All modules are unital over a commutative ring $A$. Localization sends $f$ to $f_S(m/s)=f(m)/s$; the witness relation shows this is well-defined. We prove injectivity and surjectivity separately. The implication (ii)$\Rightarrow$(iii) in either chain holds because maximal ideals are prime.

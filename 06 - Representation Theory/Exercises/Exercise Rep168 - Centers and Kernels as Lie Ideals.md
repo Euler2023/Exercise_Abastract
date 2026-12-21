@@ -32,6 +32,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Verify bracket stability by applying the center condition and the bracket-preserving property of the homomorphism.
+>
+> ### Proof
 > **Proof scope:** Independent derivation using Hall's definitions of center, ideal, and homomorphism [S10, §3.1, Definitions 3.5–3.6, printed p. 51, PDF p. 63].
 >
 > **(a)** Let $Z(\mathfrak g)=\{z\in\mathfrak g:[z,x]=0\text{ for all }x\in\mathfrak g\}$. For $z_1,z_2\in Z(\mathfrak g)$ and scalars $a,b$, bilinearity gives

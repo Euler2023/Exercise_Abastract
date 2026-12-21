@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count fixed cosets modulo $p$ to enlarge the normalizer and apply the result to a maximal subgroup.
+>
+> ### Proof
 > A coset $gH$ is fixed by the left action of $H$ exactly when $g\in N_G(H)$. Hence the fixed-point congruence gives
 >
 > $$

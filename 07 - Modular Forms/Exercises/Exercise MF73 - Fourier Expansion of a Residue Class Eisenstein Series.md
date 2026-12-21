@@ -44,6 +44,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sum over each horizontal residue class first and pair opposite rows with the appropriate weight sign.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > We use the Lipschitz Fourier identity $\sum_{d\in\mathbb Z}(z+d)^{-k}=C_k\sum_{r\ge1}r^{k-1}e^{2\pi irz}$ for $\operatorname{Im}z>0$, stated as equation (1.2) and recalled on printed p.114/PDF p.128. It follows, for example, by differentiating the cotangent partial-fraction Fourier expansion $k-1$ times; it is an imported Fourier identity here.

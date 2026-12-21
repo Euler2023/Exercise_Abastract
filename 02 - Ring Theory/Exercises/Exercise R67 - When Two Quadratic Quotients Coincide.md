@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare nilpotents after factoring $x^2-1$ and use a change of variable in the repeated-root case.
+>
+> ### Proof
 > In $F[x]/(x^2)$, the residue of $x$ is a nonzero nilpotent. If $\operatorname{char}F\ne2$, then
 >
 > $$

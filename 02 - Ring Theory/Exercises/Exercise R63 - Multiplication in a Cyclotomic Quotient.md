@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Derive the fifth-power relation from the cyclotomic polynomial and reduce the product using that periodicity.
+>
+> ### Proof
 > In $R$,
 >
 > $$

@@ -29,6 +29,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Isolate the radicals by translation or squaring until a rational polynomial relation remains.
+>
+> ### Proof
 > If $u=7+\sqrt[3]{2}$, then $(u-7)^3=2$, so $u$ is a root of the nonzero polynomial
 >
 > $$

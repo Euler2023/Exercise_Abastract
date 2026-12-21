@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use cancellation in the domain to justify the fraction equivalence relation and verify the operations on representatives.
+>
+> ### Proof
 > Define $(a,b)\sim(c,d)$ when $ad=bc$. Because $R$ is a domain and $b,d\ne0$, this is an equivalence relation. On classes define
 >
 > $$

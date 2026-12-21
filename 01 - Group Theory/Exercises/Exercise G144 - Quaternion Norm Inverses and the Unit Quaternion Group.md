@@ -33,6 +33,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply by the quaternion conjugate to obtain a scalar norm, then use it to construct inverses and check closure of the unit sphere.
+>
+> ### Proof
 > **(a)** Direct multiplication gives
 >
 > $$

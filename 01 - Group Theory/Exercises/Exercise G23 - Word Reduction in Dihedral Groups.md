@@ -18,9 +18,13 @@ created: 2026-08-10
 
 > [!question] Exercise
 > In the dihedral group
-> $$D_n=\langle x,y\mid x^n=1,\ y^2=1,\ yx=x^{-1}y\rangle,$$
+> $$
+> D_n=\langle x,y\mid x^n=1,\ y^2=1,\ yx=x^{-1}y\rangle,
+> $$
 > write
-> $$x^2yx^{-1}y^{-1}x^3y^3$$
+> $$
+> x^2yx^{-1}y^{-1}x^3y^3
+> $$
 > in the form $x^iy^j$.
 
 ## Hints
@@ -34,10 +38,18 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Move every reflection to the right, reversing intervening rotation exponents and canceling pairs of reflections.
+>
+> ### Proof
 > Since $y^2=1$, we have
-> $$y^{-1}=y,\qquad y^3=y.$$
+> $$
+> y^{-1}=y,\qquad y^3=y.
+> $$
 > Also, substituting $k=-1$ into $yx^k=x^{-k}y$ gives
-> $$yx^{-1}=xy.$$
+> $$
+> yx^{-1}=xy.
+> $$
 > Therefore
 > $$
 > \begin{aligned}
@@ -49,7 +61,9 @@ created: 2026-08-10
 > \end{aligned}
 > $$
 > Thus the requested normal form is
-> $$x^6y,$$
+> $$
+> x^6y,
+> $$
 > with the exponent $6$ reduced modulo $n$ if desired. $\square$
 
 ## Related Concepts

@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test prime membership on numerators and follow each ideal through extension and contraction.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $A$ be commutative with identity and let $1\in S$, $0\notin S$. Write $\iota:A\to A_S$ for $a\mapsto a/1$; this map need not be injective.

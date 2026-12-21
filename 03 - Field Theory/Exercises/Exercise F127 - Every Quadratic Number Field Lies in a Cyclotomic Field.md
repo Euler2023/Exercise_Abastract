@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Break the radicand into signed prime factors and realize their square roots in suitable cyclotomic fields.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Every quadratic number field can be written as $K=\mathbb Q(\sqrt d)$ with $d$ squarefree and $d\ne0,1$: completing the square in an irreducible quadratic gives a nonsquare rational radicand, and clearing its square factors gives this integer form.

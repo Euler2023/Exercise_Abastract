@@ -37,6 +37,10 @@ These are the exact two assertions assigned by the exercise. [S1, Proposition 8.
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Move the operator across the inner product and use nondegeneracy to convert the resulting identities into operator equations.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of the assigned adjoint characterizations. Unitary diagonalization is not assumed.
 >
 > **(c)** If $T^*=T$, then

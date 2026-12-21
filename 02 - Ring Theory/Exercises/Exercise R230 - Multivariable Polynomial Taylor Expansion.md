@@ -59,7 +59,10 @@ created: 2026-09-06
 
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
 - [[02 - Ring Theory/Concepts/Polynomial Derivations|Polynomial Derivations]]
-- [[02 - Ring Theory/Exercises/Exercise R229 - Taylor Expansion and Hasse Derivatives|R229 — Taylor Expansion and Hasse Derivatives]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R229 - Taylor Expansion and Hasse Derivatives|R229]] — Apply the one-variable Hasse derivative expansion in each variable.
 
 ## Notes
 

@@ -29,6 +29,10 @@ created: 2026-10-11
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Simplify the fraction in the quadratic field and recover an integral equation from its conjugates.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put $\alpha=(3+2\sqrt6)/(1-\sqrt6)$. Since $\sqrt6\ne1$, the denominator is nonzero. Rationalizing gives

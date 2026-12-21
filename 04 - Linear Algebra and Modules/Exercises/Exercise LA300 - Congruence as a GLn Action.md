@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check composition of the transformations by tracking the reversed order of the two transposed factors.
+>
+> ### Proof
 > Yes. The identity matrix acts trivially:
 >
 > $$

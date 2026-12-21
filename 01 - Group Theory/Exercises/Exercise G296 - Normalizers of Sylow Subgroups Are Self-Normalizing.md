@@ -33,6 +33,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the Sylow subgroup uniquely from its normalizer and track that recovery under conjugation.
+>
+> ### Proof
 > **(a)** Both $P$ and $P'$ are Sylow $p$-subgroups of $N_G(P)$: their orders already contain the full $p$-part of $|G|$. Since $P\trianglelefteq N_G(P)$, it is the unique Sylow $p$-subgroup there. Thus $P'=P$.
 >
 > **(b)** Put $N=N_G(P)=N_G(P')$. Both $P$ and $P'$ are normal Sylow $p$-subgroups of $N$, so uniqueness gives $P=P'$.

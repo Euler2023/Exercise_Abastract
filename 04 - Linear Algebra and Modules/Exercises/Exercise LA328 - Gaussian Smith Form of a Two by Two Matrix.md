@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Create a unit pivot over the Gaussian integers and clear its row and column.
+>
+> ### Proof
 > Start with
 >
 > $$

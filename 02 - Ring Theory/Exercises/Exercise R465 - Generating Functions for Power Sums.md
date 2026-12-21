@@ -41,6 +41,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Encode the finite power sum by exponentials and compare coefficients after summing the geometric progression.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** A finite interchange gives

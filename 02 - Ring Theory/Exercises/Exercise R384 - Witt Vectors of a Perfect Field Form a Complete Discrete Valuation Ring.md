@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read units from the first coordinate and identify the successive coordinate kernels with the valuation filtration.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > The projection $a\mapsto a_0$ is a ring homomorphism $W(k)\to k$, since $S_0=a_0+b_0$ and $P_0=a_0b_0$. Its kernel is $VW(k)$. The coordinate Frobenius is bijective because $k$ is perfect. II.4.5 therefore gives $pW(k)=VW(k)$, and inductively $p^rW(k)=V^rW(k)$. Multiplication by $p=VF$ is injective, since both maps are injective.

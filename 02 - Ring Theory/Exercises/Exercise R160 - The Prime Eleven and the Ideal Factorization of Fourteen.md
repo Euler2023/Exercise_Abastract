@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the quadratic relation at each relevant prime and recover the prime ideal multiplicities from the norms.
+>
+> ### Proof
 > Put $\delta=\sqrt{-5}$.
 >
 > **(a)** Since $N(11)=121$, a proper factorization of $11$ would require a factor of norm $11$. But

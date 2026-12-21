@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare finite coset tables with concrete models and use the normal form for an amalgamated product in the infinite case.
+>
+> ### Proof
 > The completed enumerations give:
 >
 > | part | order | group |

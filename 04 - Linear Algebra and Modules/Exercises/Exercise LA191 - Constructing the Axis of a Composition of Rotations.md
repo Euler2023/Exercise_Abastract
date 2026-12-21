@@ -28,6 +28,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Cancel a shared reflection in the two factorizations and intersect the remaining reflection planes.
+>
+> ### Proof
 > Let the rotation axes be lines $\ell_1$ and $\ell_2$ through the origin, and choose a plane $\Pi$ containing both lines. A rotation about a line is the product of reflections in two planes through that line; the rotation angle is twice the oriented angle between the planes.
 >
 > Choose planes $\Pi_1\supset\ell_1$ and $\Pi_2\supset\ell_2$ so that, with $s_\Sigma$ denoting reflection in the plane $\Sigma$,

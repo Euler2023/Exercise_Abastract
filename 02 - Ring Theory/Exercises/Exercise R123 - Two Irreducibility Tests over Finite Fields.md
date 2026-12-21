@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check possible root orders in the finite multiplicative group before testing the remaining factor degrees.
+>
+> ### Proof
 > **(a)** The square residues modulo $7$ are $0,1,2,4$. Since $-1=6$ is not among them, $x^2+1$ has no root in $\mathbb F_7$. It is therefore irreducible.
 >
 > **(b)** A root of $x^3-9$ would make $9$ a cube in the cyclic group $\mathbb F_{31}^{\times}$ of order $30$. Every cube $a^3$ satisfies

@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the integrated absolute Fourier sum before evaluating each exponential term by the gamma integral.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The cusp coefficient bound from Exercise 5.9.1 and Cauchy's coefficient formula is $|a_n|\le Cn^{k/2}$. Indeed $a_n=e^{2\pi}\int_0^1f(x+i/n)e^{-2\pi inx}\,dx$ and $y^{k/2}|f(x+iy)|$ is bounded, giving this estimate directly.

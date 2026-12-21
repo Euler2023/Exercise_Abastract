@@ -74,6 +74,7 @@ status: not-started
 
 ## Related Concepts
 
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Basic Matrix Notation|Matrices over a Field]]
 - [[02 - Ring Theory/Concepts/Ring Definition|Ring Definition]]
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]

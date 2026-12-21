@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Substitute a fraction in lowest terms into the monic relation and test divisibility by its denominator.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Every integer $a$ is a root of the monic integer polynomial $x-a$, so $\mathbb Z\subseteq\overline{\mathbb Z}\cap\mathbb Q$.

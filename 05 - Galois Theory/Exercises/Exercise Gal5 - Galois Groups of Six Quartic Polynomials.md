@@ -39,6 +39,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the polynomials with cyclotomic roots from those whose roots can be recovered by two successive square roots.
+>
+> ### Proof
 > **(a)** Let $s=\sqrt2$ and choose roots $\alpha,\beta$ with
 > $$
 > \alpha^2=-2+s,\qquad \beta^2=-2-s,\qquad \alpha\beta=-s.

@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test each proposed lattice under multiplication by a ring generator and simplify its integral spanning set.
+>
+> ### Proof
 > **(a)** Let $L=(5,1+\delta)_{\mathbb Z}$. Although $5\delta=-5+5(1+\delta)$ lies in $L$, the other generator fails:
 >
 > $$

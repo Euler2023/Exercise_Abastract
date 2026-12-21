@@ -46,8 +46,12 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test for rational-function roots and inspect orders of zeros and poles to decide whether each discriminant is a square.
 >
-> ### (a) $X^3 + X + t$
+> ### Proof
+>
+> #### (a) $X^3 + X + t$
 > Regarded in $\mathbb C[X][t]$, the polynomial is linear in $t$:
 > $$
 > t + (X^3 + X).
@@ -62,7 +66,7 @@ created: 2026-09-12
 > \operatorname{Gal}(f/k) \cong S_3.
 > $$
 >
-> ### (b) $X^3 - X + t$
+> #### (b) $X^3 - X + t$
 > In $\mathbb C[X][t]$, the polynomial is $t + (X^3 - X)$. The content in $\mathbb C[X]$ is $\gcd(1, X^3 - X) = 1$, so it is irreducible in $\mathbb C(t)[X]$.
 > Its discriminant is
 > $$
@@ -73,7 +77,7 @@ created: 2026-09-12
 > \operatorname{Gal}(f/k) \cong S_3.
 > $$
 >
-> ### (c) $X^3 + tX + 1$
+> #### (c) $X^3 + tX + 1$
 > In $\mathbb C[X][t]$, the polynomial is $t X + (X^3 + 1)$. Since $\gcd(X, X^3 + 1) = 1$, it is irreducible in $\mathbb C[X, t]$ and has no constant roots in $\mathbb C$. Thus it is irreducible in $\mathbb C(t)[X]$.
 > With $p = t$ and $q = 1$, the discriminant is
 > $$
@@ -84,7 +88,7 @@ created: 2026-09-12
 > \operatorname{Gal}(f/k) \cong S_3.
 > $$
 >
-> ### (d) $X^3 - 2tX + t$
+> #### (d) $X^3 - 2tX + t$
 > In $\mathbb C[X][t]$, the polynomial is $t(1 - 2X) + X^3$. Because $\gcd(1 - 2X, X^3) = 1$, it is irreducible in $\mathbb C(t)[X]$.
 > With $p = -2t$ and $q = t$, the discriminant is
 > $$
@@ -95,7 +99,7 @@ created: 2026-09-12
 > \operatorname{Gal}(f/k) \cong S_3.
 > $$
 >
-> ### (e) $X^3 - X - t$
+> #### (e) $X^3 - X - t$
 > In $\mathbb C[X][t]$, the polynomial is $-t + (X^3 - X)$, which is irreducible by Gauss's lemma.
 > With $p = -1$ and $q = -t$, the discriminant is
 > $$
@@ -106,7 +110,7 @@ created: 2026-09-12
 > \operatorname{Gal}(f/k) \cong S_3.
 > $$
 >
-> ### (f) $X^3 + t^2X - t^3$
+> #### (f) $X^3 + t^2X - t^3$
 > Substitute $X = t Y$ into the polynomial:
 > $$
 > (tY)^3 + t^2(tY) - t^3 = t^3 Y^3 + t^3 Y - t^3 = t^3(Y^3 + Y - 1).

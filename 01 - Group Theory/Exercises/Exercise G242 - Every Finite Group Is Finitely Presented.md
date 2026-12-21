@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Turn the multiplication table into relations that reduce any word to a single symbol determined by its image.
+>
+> ### Proof
 > Yes. For finite $G$, take generators $x_g$ indexed by $g\in G$ and the finite set of relations $x_gx_h=x_{gh}$ for every pair $g,h$. The map $x_g\mapsto g$ is onto. The relations reduce every word to a single $x_g$, so the presented group has at most $|G|$ elements; surjectivity gives at least $|G|$. Hence it is isomorphic to $G$. $\square$
 
 ## Related Concepts

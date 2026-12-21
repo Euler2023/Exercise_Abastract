@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate the transitive quintic groups whose orders cannot accommodate a three-cycle.
+>
+> ### Proof
 > Irreducibility makes $G$ transitive. The transitive subgroups are
 > $$
 > C_5,\ D_5,\ F_{20},\ A_5,\ S_5.
@@ -31,8 +35,11 @@ created: 2026-08-12
 
 ## Related Concepts
 
-- [[01 - Group Theory/Exercises/Exercise G26 - Transitive Subgroups of S5|Transitive Subgroups of S5]]
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G26 - Transitive Subgroups of S5|G26]] — Combine the cycle information with the list of transitive subgroups on five letters.
 
 ## Notes
 

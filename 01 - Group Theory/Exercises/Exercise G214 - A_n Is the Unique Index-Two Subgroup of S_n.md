@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use conjugacy and generation by transpositions to identify the quotient homomorphism with the sign map.
+>
+> ### Proof
 > Let $H\le S_n$ have index $2$ ($n\ge2$). The quotient map $\varphi:S_n\to C_2$ is surjective. All transpositions are conjugate and generate $S_n$, so every transposition has the same nontrivial image. Thus a product lies in $H$ exactly when it is a product of an even number of transpositions. Hence $H=\ker(\operatorname{sgn})=A_n$. $\square$
 
 ## Related Concepts

@@ -39,6 +39,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the constant and nonconstant Fourier terms separately to determine the weight-two normalization.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Both characters in the displayed left-hand notation are $1_1$, the trivial character of modulus one. Thus in their defining construction $u=v=1$ and $N=uv=1$. The triple sum defining $G_{2,1_1,1_1}$ then has one term and is precisely the level-one holomorphic Fourier series $G_2$ from (4.23). The normalized character series is

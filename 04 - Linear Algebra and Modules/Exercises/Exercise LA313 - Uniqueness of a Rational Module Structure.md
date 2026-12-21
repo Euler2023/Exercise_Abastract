@@ -26,6 +26,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover rational scalar multiplication from integer multiplication and the uniqueness of division by a nonzero integer.
+>
+> ### Proof
 > Suppose a $\mathbb Q$-module structure exists. For every nonzero integer $n$, the additive endomorphism
 >
 > $$

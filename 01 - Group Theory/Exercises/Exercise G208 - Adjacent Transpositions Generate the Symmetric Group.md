@@ -34,6 +34,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Build arbitrary transpositions from adjacent swaps and obtain the adjacent swaps by cycling the labels of a single pair.
+>
+> ### Proof
 > For $i<j$,
 >
 > $$

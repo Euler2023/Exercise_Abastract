@@ -28,12 +28,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use values and derivatives at zero to force the coefficients of a putative relation to vanish.
+>
+> ### Proof
 > Suppose
-> 
+>
 > $$
 > ax^2+b\cos x+ce^x=0
 > $$
-> 
+>
 > for all $x$. At $x=0$ this gives $b+c=0$. Differentiating and evaluating at $0$ gives $c=0$, hence $b=0$. The original relation is then $ax^2=0$ for all $x$, so $a=0$. Thus only the trivial linear relation exists.
 
 ## Related Concepts

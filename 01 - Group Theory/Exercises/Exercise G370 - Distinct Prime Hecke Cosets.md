@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test pairwise coset equality by computing the quotient matrices and checking their entries.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For finite indices $j,l$,

@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the idempotence equation for twice the identity and use nontriviality of the ring to determine its characteristic.
+>
+> ### Proof
 > The statement is true. Since every element is idempotent,
 >
 > $$

@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair each incomplete column with the degree column and solve the resulting linear equation.
+>
+> ### Proof
 > The class sizes sum to $24$. The known degree squares total $1+1+9+9=20$, so the missing degree is $2$. Let the row be $(2,a,b,c,d)$. Orthogonality with the four displayed rows, weighted by class sizes, yields a unique solution:
 >
 > $$

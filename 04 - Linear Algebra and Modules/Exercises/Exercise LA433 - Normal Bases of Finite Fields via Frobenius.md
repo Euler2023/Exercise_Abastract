@@ -37,6 +37,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the root bound for a polynomial in Frobenius powers to force a full-degree minimal polynomial and hence a cyclic vector.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $[K:k]=n\ge1$, so $K$ has $q^n$ elements. The map $\sigma(x)=x^q$ is additive in characteristic $p$ and fixes every element of $k$, hence is $k$-linear. It is injective, so bijective on the finite set $K$. Lagrange's theorem in $K^\times$ gives $x^{q^n}=x$ for every $x\in K$, including zero. Thus $\sigma^n=I$, and the monic minimal polynomial $m_\sigma(T)$ divides $T^n-1$.

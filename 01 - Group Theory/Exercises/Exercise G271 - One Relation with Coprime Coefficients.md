@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend the primitive relation vector to an integral basis and retain the complementary basis direction in the quotient.
+>
+> ### Proof
 > The presented group is
 >
 > $$

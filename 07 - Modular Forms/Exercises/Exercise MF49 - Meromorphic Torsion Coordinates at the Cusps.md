@@ -46,6 +46,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Organize lattice terms by the coefficient of the moving period and inspect the resulting cusp expansions.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Write $z_v=(c_v\tau+d_v)/N$, choosing $0\le c_v<N$ and, when $c_v=0$, $d_v\not\equiv0\pmod N$. Changing representatives does not change $\wp_\tau(z_v)$.

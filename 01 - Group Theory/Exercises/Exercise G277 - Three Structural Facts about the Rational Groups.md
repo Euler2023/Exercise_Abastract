@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use prime valuations for multiplication, idempotent endomorphisms for additive decompositions and divisibility to test cyclic summands of $\mathbb Q/\mathbb Z$.
+>
+> ### Proof
 > **(a)** Every nonzero rational has a unique factorization
 >
 > $$

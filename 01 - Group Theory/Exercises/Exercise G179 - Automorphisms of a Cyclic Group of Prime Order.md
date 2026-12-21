@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify every automorphism with its nonzero multiplier on a generator over the prime field.
+>
+> ### Proof
 > For $a\in\mathbb F_p^*$ define
 >
 > $$

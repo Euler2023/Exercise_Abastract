@@ -39,13 +39,17 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply out the symplectic condition in blocks and compare the surviving terms with the original alternating form.
+>
+> ### Proof
 > Put
 > $$
 > J=\begin{pmatrix}0&I\\-I&0\end{pmatrix}.
 > $$
 > A matrix $P$ is symplectic exactly when $P^{\mathsf T}JP=J$.
 >
-> ### First matrix
+> #### First matrix
 > Let
 > $$
 > P_1=\begin{pmatrix}0&-I\\I&0\end{pmatrix}=-J.
@@ -56,7 +60,7 @@ created: 2026-08-10
 > =J\,J(-J)=J.
 > $$
 >
-> ### Second matrix
+> #### Second matrix
 > Let
 > $$
 > P_2=\begin{pmatrix}A^{\mathsf T}&0\\0&A^{-1}\end{pmatrix}.
@@ -76,7 +80,7 @@ created: 2026-08-10
 > \end{aligned}
 > $$
 >
-> ### Third matrix
+> #### Third matrix
 > Let
 > $$
 > P_3=\begin{pmatrix}I&B\\0&I\end{pmatrix}.

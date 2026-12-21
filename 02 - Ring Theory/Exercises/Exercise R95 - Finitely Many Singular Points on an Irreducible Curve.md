@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Intersect the curve with a lower-degree nonzero partial derivative and use irreducibility to exclude a common component.
+>
+> ### Proof
 > Since $\mathbb C$ has characteristic zero and $f$ is nonconstant, at least one partial derivative, say $f_x$, is nonzero. Its degree is lower than that of $f$, so the irreducible polynomial $f$ does not divide $f_x$. Thus $f$ and $f_x$ have no common nonconstant factor. Artin's finite-intersection theorem for plane curves implies that $V(f,f_x)$ is finite. Every singular point belongs to this set, so the singular locus is finite.
 
 ## Related Concepts

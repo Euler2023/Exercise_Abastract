@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the subgroup fixing every point as the kernel of the permutation representation.
+>
+> ### Proof
 > The action gives a homomorphism
 >
 > $$

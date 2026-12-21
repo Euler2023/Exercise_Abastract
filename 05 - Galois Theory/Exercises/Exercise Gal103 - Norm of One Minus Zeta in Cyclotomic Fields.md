@@ -42,6 +42,10 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the cyclotomic polynomial at one, separating prime powers from integers with several prime factors.
+>
+> ### Proof
 >
 > Let $\zeta = \zeta_n$ be a primitive $n$-th root of unity and $K = \mathbb Q(\zeta_n)$.
 > The extension $K/\mathbb Q$ is Galois of degree $\varphi(n)$, with Galois group
@@ -63,7 +67,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (a) $n = p^r$ is a Prime Power ($r \ge 1$)
+> #### (a) $n = p^r$ is a Prime Power ($r \ge 1$)
 >
 > The cyclotomic polynomial for a prime power satisfies:
 > $$
@@ -85,7 +89,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (b) $n$ is Divisible by at Least Two Distinct Primes
+> #### (b) $n$ is Divisible by at Least Two Distinct Primes
 >
 > By the product formula over divisors,
 > $$
@@ -141,7 +145,10 @@ created: 2026-09-12
 
 - [[05 - Galois Theory/Concepts/Cyclotomic Extensions|Cyclotomic Extensions]]
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
-- [[05 - Galois Theory/Exercises/Exercise Gal101 - Roots of Unity in Characteristic Prime to 2n and Finite Number of Roots of Unity|Exercise Gal101]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal101 - Roots of Unity in Characteristic Prime to 2n and Finite Number of Roots of Unity|Gal101]] — Compare the change from odd order to twice that order when choosing primitive roots.
 
 ## Notes
 

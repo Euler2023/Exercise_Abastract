@@ -36,6 +36,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use a scalar power-series majorant to justify convergence and differentiation on bounded parameter intervals.
+>
+> ### Proof
 > Define
 >
 > $$

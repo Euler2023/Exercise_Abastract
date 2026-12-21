@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rewrite the quadratic as a difference of squares after scaling by the invertible element $4$.
+>
+> ### Proof
 > Because $\operatorname{char}F\ne2$, the element $2$ is invertible. If $\delta^2=b^2-4c$ and $r=(-b+\delta)/2$, then
 >
 > $$

@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Differentiate the translated elementary symmetric functions and test the cubic expression against translation invariance.
+>
+> ### Proof
 > Direct expansion gives
 > $$
 > s_1'=s_1+3t,\quad s_2'=s_2+2s_1t+3t^2,\quad

@@ -36,6 +36,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Move rotation axes by conjugation and compare the resulting angles up to reversal of axis orientation.
+>
+> ### Proof
 > **(a)** Every $R\in SO_3$ is a rotation through a uniquely determined principal angle $\alpha\in[0,\pi]$. If $Q\in SO_3$, then $QRQ^{-1}$ has the same angle and its axis is the image under $Q$ of the axis of $R$. Conversely, $SO_3$ acts transitively on oriented axes, with the usual reversal of axis changing $\alpha$ to $2\pi-\alpha$. Thus two rotations are conjugate exactly when they have the same principal angle $\alpha$.
 >
 > **(b)** Write an element of $SU_2$ as

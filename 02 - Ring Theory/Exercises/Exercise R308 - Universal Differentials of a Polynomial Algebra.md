@@ -35,6 +35,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Prescribe the derivative of each variable and use the monomial expansion to establish uniqueness.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > All sums are finite for each polynomial, so $d$ is well defined. Formal differentiation is additive, vanishes on $R$, and satisfies the product rule; checking a product of two monomials proves these identities over any commutative coefficient ring.

@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use determinant invariance for the spectrum and compare the eigenspaces of a triangular example.
+>
+> ### Proof
 > They have the same characteristic polynomial because
 >
 > $$

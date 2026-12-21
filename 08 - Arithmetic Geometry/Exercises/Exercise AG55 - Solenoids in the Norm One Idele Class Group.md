@@ -37,6 +37,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the parametrization through its kernel and use compactness to control the image topology.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > By the preceding kernel calculation, $f$ induces a continuous bijection from the displayed quotient group to $D_K^0$. Each solenoid factor $\Sigma=(\widehat{\mathbb Z}\times\mathbb R)/\mathbb Z$ has a compact set of representatives $\widehat{\mathbb Z}\times[0,1]$, so $\Sigma$ is compact; the circle $\mathbb R/\mathbb Z$ is compact as well. Their finite product is compact, and $C_K$ is Hausdorff, so this continuous bijection is a homeomorphism. This proves (ii) and compactness.

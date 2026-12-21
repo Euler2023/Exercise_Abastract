@@ -44,6 +44,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use conjugate eigenvalues and trace zero to determine the spectrum and split a complex eigenvector into a real basis.
+>
+> ### Proof
 > **(a)** The real characteristic polynomial has degree two, so its two roots are a nonreal number $\lambda$ and its conjugate $\bar\lambda$. Their sum is $\operatorname{tr}X=0$. Therefore $2\operatorname{Re}\lambda=0$ and $\lambda=ia$ for a nonzero real $a$.
 >
 > **(b)** Choose a nonzero complex eigenvector $v$ with $Xv=ia v$. Since the entries of $X$ are real, complex conjugation gives $X\bar v=-ia\bar v$. Thus $v,\bar v$ are eigenvectors for the two distinct eigenvalues and are linearly independent over $\mathbb C$.

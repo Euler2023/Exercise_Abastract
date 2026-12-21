@@ -30,6 +30,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the separable minimal polynomial over the new base and apply the Chinese remainder theorem.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > By [[03 - Field Theory/Exercises/Exercise F115 - Base Change of a Simple Algebraic Extension|Exercise F115]], there is a $k'$-algebra isomorphism
@@ -67,6 +71,10 @@ created: 2026-09-29
 - [[03 - Field Theory/Concepts/Algebraic Closure|Algebraic Closure]]
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
 - [[02 - Ring Theory/Concepts/Product Rings and the Chinese Remainder Theorem|Product Rings and the Chinese Remainder Theorem]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F115 - Base Change of a Simple Algebraic Extension|F115]] — Present the tensor product as a polynomial quotient over the new base before separating its factors.
 
 ## Notes
 

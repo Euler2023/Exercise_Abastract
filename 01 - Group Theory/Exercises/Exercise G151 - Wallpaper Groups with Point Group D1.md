@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Align the mirror direction with one coordinate axis and classify reflection lifts modulo the translation lattice.
+>
+> ### Proof
 > Let $L$ be the translation lattice. Since $\overline r(L)=L$, choose orthogonal axes along the $+1$ and $-1$ eigenspaces of $\overline r$. Up to rescaling, an invariant lattice has one of two forms.
 >
 > **Primitive rectangular lattice.** Take $L=\mathbb Ze_1\oplus\mathbb Ze_2$ and $r(x,y)=(x,-y)$. A lift of $\overline r$ can be normalized, by translating the origin and multiplying by a lattice translation, to either

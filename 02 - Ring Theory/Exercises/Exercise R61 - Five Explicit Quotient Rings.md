@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate the variable between each pair of relations, then reduce the remaining polynomial condition over the resulting coefficient ring.
+>
+> ### Proof
 > **(a)** Multiply $2x+4=0$ by $2x-4$. Using $x^2=3$ gives
 >
 > $$

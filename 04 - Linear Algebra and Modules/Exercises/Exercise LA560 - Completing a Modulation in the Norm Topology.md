@@ -34,6 +34,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Prove continuity of the two operations in the norm topology and extend their identities to the completions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > For connected $X$, write $N_f=f_*A(Y)$. Given two subgroups arising from $f_1,f_2$, choose a common Galois refinement $q$. Then $N_q\subset N_{f_1}\cap N_{f_2}$. These subgroups and their translates therefore define a group topology. The kernel of separation is $\bigcap_fN_f=NA(X)$.

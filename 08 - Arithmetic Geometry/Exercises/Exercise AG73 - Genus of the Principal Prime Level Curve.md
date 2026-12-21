@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the common cusp width to recover the cusp count from the principal covering degree.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > We use Theorem 3.1.1,

@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express one as a finite sum of products from the ideal and its inverse, then multiply by an arbitrary ideal element to obtain generators.
+>
+> ### Proof
 > By the Dedekind-ring definition used by Lang, the nonzero fractional ideal $\mathfrak a$ has an inverse $\mathfrak b=\mathfrak a^{-1}$ satisfying
 >
 > $$

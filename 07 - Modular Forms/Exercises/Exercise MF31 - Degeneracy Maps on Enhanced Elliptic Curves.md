@@ -30,6 +30,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare forgetting the additional level structure with quotienting by its distinguished prime-order subgroup.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > For an order-$p$ subgroup $K$ write $q_K:E\to E/K$ for the quotient. All quotients below are holomorphic group quotients.

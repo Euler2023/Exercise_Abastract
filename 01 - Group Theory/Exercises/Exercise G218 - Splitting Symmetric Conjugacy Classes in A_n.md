@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the two centralizer indices and detect odd commuting permutations from the lengths and multiplicities of the cycles.
+>
+> ### Proof
 > An even $S_n$-class stays one $A_n$-class when $Z_{S_n}(p)$ contains an odd permutation; otherwise it splits into two equal classes. Equivalently, splitting occurs exactly for cycle types with distinct odd parts, including $1$-cycles. Therefore
 >
 > $$

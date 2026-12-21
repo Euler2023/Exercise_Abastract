@@ -35,6 +35,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Generate the first congruence quotient by conjugation and take successive $p$-th powers of its generators to correct a lift one level at a time.
+>
+> ### Proof
 > **Proof scope:** Independently derived congruence-filtration proof
 >
 > Write $R_n=\mathbb Z/p^n\mathbb Z$. If $n=1$, the claim is its hypothesis. Suppose $n\ge2$. For $1\le i\le n$ let
@@ -49,7 +53,7 @@ created: 2026-09-26
 > \det(I+p^iX)\equiv1+p^i\operatorname{tr}X\pmod{p^{i+1}}.
 > $$
 >
-> Hence $X\bmod p$ is traceless. Conversely each traceless class occurs: the reduction maps between the $SL_2$ levels are surjective, as proved in [[04 - Linear Algebra and Modules/Exercises/Exercise LA408 - Order of SL2 Modulo an Integer|Exercise LA408]]. Multiplication of representatives adds their $X$ classes, so
+> Hence $X\bmod p$ is traceless. Conversely, lift a traceless class to a matrix $Y$ over $R_n$ and put $B=I+p^iY$. Its determinant is congruent to $1$ modulo $p^{i+1}$ and is therefore a unit. Then $B\operatorname{diag}(1,(\det B)^{-1})$ has determinant $1$ and still agrees with $B$ modulo $p^{i+1}$. Thus every traceless class occurs. Multiplication adds classes since $2i\ge i+1$, and the zero class corresponds exactly to $K_{i+1}$. Hence
 >
 > $$
 > K_i/K_{i+1}\cong\mathfrak{sl}_2(\mathbb F_p)
@@ -78,19 +82,19 @@ created: 2026-09-26
 > g^p\equiv U^p=I+pE\pmod{p^2}.
 > $$
 >
-> Thus $(G\cap K_1)K_2/K_2$ contains $E$. It is an $\mathbb F_p$-subspace of $K_1/K_2$ and is stable under conjugation by $G$. Since $G$ maps onto $SL_2(\mathbb F_p)$, it contains the entire conjugation orbit of $E$. Put $F=E_{21}$ and $H=E_{11}-E_{22}$. Conjugation by $S=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ sends $E$ to $-F$, while conjugation by $L=I+F$ sends $E$ to $E-H-F$. These three classes span $\mathfrak{sl}_2(\mathbb F_p)$, so
+> Thus $V=(G\cap K_1)K_2/K_2$ contains $E$. This additive subgroup is an $\mathbb F_p$-subspace since multiplication by a prime-field scalar is repeated addition. It is stable under conjugation by $G$ since both $K_1$ and $K_2$ are normal. As $G$ maps onto $SL_2(\mathbb F_p)$, the subspace $V$ contains the entire conjugation orbit of $E$. Put $F=E_{21}$ and $H=E_{11}-E_{22}$. Conjugation by $S=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ sends $E$ to $-F$, while conjugation by $L=I+F$ sends $E$ to $E-H-F$. These three classes span $\mathfrak{sl}_2(\mathbb F_p)$, so
 >
 > $$
 > (G\cap K_1)K_2=K_1.
 > $$
 >
-> **Higher layers.** Suppose for some $1\le i\le n-2$ that $(G\cap K_i)K_{i+1}=K_i$. For any $X\in\mathfrak{sl}_2(\mathbb F_p)$ choose $h\in G\cap K_i$ with $h\equiv I+p^iX\pmod{p^{i+1}}$. The binomial expansion, using $p\ge5$, gives
+> **Higher layers.** Suppose for some $1\le i\le n-2$ that $(G\cap K_i)K_{i+1}=K_i$. For any $X\in\mathfrak{sl}_2(\mathbb F_p)$ choose $h=I+p^iY\in G\cap K_i$ with $Y\bmod p=X$. The binomial expansion gives
 >
 > $$
 > h^p\equiv I+p^{i+1}X\pmod{p^{i+2}}.
 > $$
 >
-> Indeed, every term involving at least two factors of $p^i$ has valuation at least $i+2$ after its binomial coefficient is included. Therefore $(G\cap K_{i+1})K_{i+2}=K_{i+1}$. Induction proves surjectivity on every layer.
+> Indeed, for $2\le m<p$ the term $\binom pm p^{im}Y^m$ is divisible by $p^{1+im}$ with $1+im\ge i+2$. The final term is divisible by $p^{ip}$ with $ip\ge i+2$. Thus $h^p\in G\cap K_{i+1}$ represents $X$ in the next layer, giving $(G\cap K_{i+1})K_{i+2}=K_{i+1}$. Induction proves surjectivity on every layer.
 >
 > Finally, take any $A\in SL_2(R_n)$. Choose $g_0\in G$ with the same reduction modulo $p$. Then $Ag_0^{-1}\in K_1$. Successively choose $g_i\in G\cap K_i$ matching the current error modulo $K_{i+1}$. After the $(n-1)$-st correction the error is in $K_n=\{I\}$, so $A\in G$. Hence $G=SL_2(R_n)$.
 
@@ -99,7 +103,11 @@ created: 2026-09-26
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[01 - Group Theory/Concepts/Normal Subgroups|Normal Subgroups]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA408 - Order of SL2 Modulo an Integer|Exercise LA408]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA408 - Order of SL2 Modulo an Integer|LA408]] — Counts the $p^3$ elements in each congruence layer by expanding the determinant.
+- [[06 - Representation Theory/Exercises/Exercise Rep121 - Irreducibility of the Adjoint SLn Representation|Rep121]] — Studies conjugation on trace-zero matrices in characteristic zero. Here the orbit of $E$ is computed directly over $\mathbb F_p$.
 
 ## Notes
 

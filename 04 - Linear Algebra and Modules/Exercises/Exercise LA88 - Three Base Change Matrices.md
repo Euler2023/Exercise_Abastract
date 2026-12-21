@@ -32,18 +32,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express each new basis vector in the original coordinates and assemble the columns in the given order.
+>
+> ### Proof
 > Using Artin's second-edition convention $\mathcal B=\mathcal EP$:
-> 
+>
 > **(a)** Since $M_{\mathcal B}=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$,
-> 
+>
 > $$
 > P=\begin{pmatrix}1&1\\1&-1\end{pmatrix}.
 > $$
-> 
+>
 > **(b)** $P$ is the reversal permutation matrix, with ones on the anti-diagonal. It equals its own inverse.
-> 
+>
 > **(c)** Taking $v_2=(-1/2,\sqrt3/2)^t$ gives
-> 
+>
 > $$
 > M_{\mathcal B}=\begin{pmatrix}1&-1/2\\0&\sqrt3/2\end{pmatrix},
 > \qquad

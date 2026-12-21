@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the product of conjugate radicals to decide which sign changes extend to automorphisms.
+>
+> ### Proof
 > Assuming $\operatorname{char}F\ne2$,
 > $$
 > f(x)=(x^2-r)^2-t=x^4-2rx^2+(r^2-t).

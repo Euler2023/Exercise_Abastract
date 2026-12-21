@@ -26,6 +26,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the independent sign changes of $i$ and $\sqrt2$ to determine the orbit polynomial and its power basis.
+>
+> ### Proof
 > The conjugates are $\pm i\pm\sqrt2$. Their product gives
 > $$
 > ((x-\sqrt2)^2+1)((x+\sqrt2)^2+1)=x^4-2x^2+9.

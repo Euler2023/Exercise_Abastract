@@ -28,6 +28,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate each transposed Jordan block back to the original block by reversing its basis.
+>
+> ### Proof
 > Yes. Each Jordan block $J_k(\lambda)$ is similar to its transpose by the permutation matrix that reverses the order of the $k$ basis vectors. If $A=PJP^{-1}$, then $A^t=(P^{-1})^tJ^tP^t$, and $J^t$ is similar to $J$ block by block. Therefore $A^t$ is similar to $A$.
 
 ## Related Concepts

@@ -33,6 +33,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Injectivity of multiplication by a nonzero element becomes surjectivity by finite dimensionality.
+>
+> ### Proof
 > Fix $0\ne a\in R$. The map
 >
 > $$

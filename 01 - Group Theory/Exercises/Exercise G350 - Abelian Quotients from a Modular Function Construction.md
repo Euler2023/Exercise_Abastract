@@ -41,6 +41,10 @@ created: 2026-10-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rewrite the generators so that commutativity and the order relations directly constrain the quotient.
+>
+> ### Proof
 > **Proof scope:** Independent finite-group calculation from the displayed presentation.
 >
 > **(a)** Since $r=st^{-1}$, the elements $r,t$ commute, $r^4=1$, $t^8=1$, and $s=rt$. Thus there is a surjection

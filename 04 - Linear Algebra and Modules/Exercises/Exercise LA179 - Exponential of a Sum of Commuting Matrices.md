@@ -28,6 +28,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the exponential series and regroup the binomial terms into the product of two absolutely convergent series.
+>
+> ### Proof
 > Since $AB=BA$,
 >
 > $$
@@ -55,7 +59,10 @@ created: 2026-08-24
 ## Related Concepts
 
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA171 - Simultaneous Diagonalization of Commuting Matrices|Exercise LA171]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA171 - Simultaneous Diagonalization of Commuting Matrices|LA171]] — For commuting diagonalizable matrices, a common eigenbasis reduces the exponential identity to scalars.
 
 ## Notes
 

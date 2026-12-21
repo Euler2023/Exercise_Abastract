@@ -51,11 +51,15 @@ created: 2025-01-19
 >
 > Define $a \sim b$ iff $a^{-1}b \in H$ (equivalently, $aH = bH$).
 > This is an equivalence relation, so the cosets partition $G$:
-> $$G = \bigsqcup_{i=1}^{[G:H]} g_i H$$
+> $$
+> G = \bigsqcup_{i=1}^{[G:H]} g_i H
+> $$
 >
 > **Step 3: Count elements.**
 >
-> $$|G| = \sum_{i=1}^{[G:H]} |g_i H| = \sum_{i=1}^{[G:H]} |H| = |H| \cdot [G:H]$$
+> $$
+> |G| = \sum_{i=1}^{[G:H]} |g_i H| = \sum_{i=1}^{[G:H]} |H| = |H| \cdot [G:H]
+> $$
 >
 > Therefore $|H|$ divides $|G|$. $\square$
 

@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the square in a biquadratic basis and determine which cross terms can survive.
+>
+> ### Proof
 > Assume $\operatorname{char}F\ne2$ and independent square classes. If $\alpha^2=r+\sqrt t$, then $F(\alpha)$ has degree at most $4$ and its conjugates must be stable under the Klein group. Solving the coefficient equations shows that, up to multiplying by an element of $F^\times$ and choosing signs, $\alpha$ lies in one of the three quadratic subfields or has the form
 > $$
 > x\sqrt a+y\sqrt b,\quad x\sqrt a+y\sqrt{ab},\quad x\sqrt b+y\sqrt{ab}\qquad(x,y\in F).

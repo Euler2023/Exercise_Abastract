@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Build a real basis from diagonal units and the two independent Hermitian combinations of each off-diagonal pair.
+>
+> ### Proof
 > Let $E_{ij}$ denote the matrix unit with a $1$ in position $(i,j)$ and zeros elsewhere. Consider the collection
 >
 > $$

@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group basis wedges by the number of factors from each summand and use block Gram determinants to prove orthogonality.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $n\ge0$. For $i+j=n$, define

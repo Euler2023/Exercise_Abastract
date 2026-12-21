@@ -29,6 +29,10 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transport components by quotient and inverse image and compare the resulting quotient modules to verify the primary condition.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Lang calls $Q\subsetneq M$ primary if multiplication by every $a\in A$ on $M/Q$ is either injective or nilpotent. Its belonging prime is $\sqrt{\operatorname{ann}_A(M/Q)}$ [S2, Ch. X, §3, printed p. 421, PDF p. 436].

@@ -30,6 +30,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express each group element as a finite product of exponentials and combine the commuting exponents into one.
+>
+> ### Proof
 > Let $A\in G$. Since $G$ is connected, Hall's Corollary 3.47 gives $X_1,\ldots,X_m\in\mathfrak g$ with
 > $$
 > A=e^{X_1}\cdots e^{X_m}.

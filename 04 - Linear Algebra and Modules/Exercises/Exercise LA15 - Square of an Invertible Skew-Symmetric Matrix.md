@@ -30,6 +30,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the quadratic form of the square as a negative squared norm and use injectivity to get strict negativity.
+>
+> ### Proof
 > Since $A^{\mathsf T}=-A$,
 >
 > $$

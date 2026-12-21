@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass powers through conjugation to describe the entire image of a conjugacy class.
+>
+> ### Proof
 > For all $g,x\in G$,
 >
 > $$

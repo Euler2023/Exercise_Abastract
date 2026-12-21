@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the exponent of the abelian subgroup with its order using the root bound for a polynomial.
+>
+> ### Proof
 > Let $H\le F^\times$ be finite. It is abelian, so the structure theorem gives
 > $$
 > H\cong C_{d_1}\times\cdots\times C_{d_s},

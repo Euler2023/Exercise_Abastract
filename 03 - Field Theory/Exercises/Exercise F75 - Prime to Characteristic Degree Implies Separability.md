@@ -26,6 +26,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Exclude a nontrivial inseparable factor in the degree using prime-to-$p$ divisibility.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > For a finite extension in characteristic $p>0$, Lang's separable/inseparable degree theorem gives

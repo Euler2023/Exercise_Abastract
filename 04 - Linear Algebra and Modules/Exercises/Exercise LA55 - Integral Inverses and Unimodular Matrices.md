@@ -28,20 +28,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare determinant units in the integers with integrality of the adjugate formula.
+>
+> ### Proof
 > If $\det A=\pm1$, every entry of $\operatorname{adj}(A)$ is an integer and
-> 
+>
 > $$
 > A^{-1}=\frac{\operatorname{adj}(A)}{\det A}
 > $$
-> 
+>
 > therefore has integer entries.
-> 
+>
 > Conversely, if both $A$ and $A^{-1}$ have integer entries, their determinants are integers and
-> 
+>
 > $$
 > (\det A)(\det A^{-1})=1.
 > $$
-> 
+>
 > The only integer units are $1$ and $-1$, so $\det A=\pm1$.
 
 ## Related Concepts

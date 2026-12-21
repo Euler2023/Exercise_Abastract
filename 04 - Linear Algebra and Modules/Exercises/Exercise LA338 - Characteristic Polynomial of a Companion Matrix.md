@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the sparsity of the characteristic determinant to recover the defining polynomial one coefficient at a time.
+>
+> ### Proof
 > Write
 >
 > $$

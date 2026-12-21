@@ -33,6 +33,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Equate the characteristic coefficients with expressions in the unknown entries and solve the resulting system.
+>
+> ### Proof
 > The coefficient of $t^2$ is $-\operatorname{tr}A=-(1+y)$, so $y=-1$. Then $\det A=-y+2x-2=2x-1$. Since the constant term of $\det(tI-A)$ is $-\det A=-1$, one has $\det A=1$, hence $x=1$. Therefore the missing entries are
 >
 > $$

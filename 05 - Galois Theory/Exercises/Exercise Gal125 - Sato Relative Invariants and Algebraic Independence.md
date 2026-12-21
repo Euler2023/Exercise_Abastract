@@ -54,13 +54,17 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the characters of the monomials in a proposed relation and use their independence to isolate coefficients.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $K/k$ be a field extension and $G \le \operatorname{Aut}_k(K)$ with fixed field $K^G = k$.
 >
 > ---
 >
-> ### Part (a): $\chi$ is a Homomorphism
+> #### Part (a): $\chi$ is a Homomorphism
 > Let $P \in K^*$ be a relative invariant with character $\chi: G \to k^*$, so $P^\sigma = \chi(\sigma) P$ for all $\sigma \in G$.
 > Let $\sigma, \tau \in G$. Since $\tau$ acts as a field automorphism fixing $k$, and $\chi(\sigma) \in k$, we compute:
 > $$
@@ -78,7 +82,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (b): Character Determines Relative Invariant up to Scalar
+> #### Part (b): Character Determines Relative Invariant up to Scalar
 > Let $P$ and $Q$ be two relative invariants belonging to the same character $\chi$:
 > $$
 > P^\sigma = \chi(\sigma) P, \quad Q^\sigma = \chi(\sigma) Q \quad \text{for all } \sigma \in G.
@@ -95,7 +99,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (c): The Multiplicative Group of Relative Invariants
+> #### Part (c): The Multiplicative Group of Relative Invariants
 > - **Closure:** If $P, Q \in I$ with characters $\chi_P, \chi_Q$, then
 >   $$
 >   (PQ)^\sigma = P^\sigma Q^\sigma = \chi_P(\sigma) P \cdot \chi_Q(\sigma) Q = (\chi_P(\sigma) \chi_Q(\sigma)) PQ.
@@ -120,7 +124,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (d): Algebraic Independence of Multiplicatively Independent Invariants
+> #### Part (d): Algebraic Independence of Multiplicatively Independent Invariants
 > Let $P_1, \dots, P_m \in I$ be multiplicatively independent mod $k^*$.
 > Suppose for contradiction that $P_1, \dots, P_m$ are algebraically dependent over $k$.
 > Then there exists a non-trivial polynomial relation:
@@ -163,7 +167,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (e): The Case $K = k(X_1, \dots, X_n)$
+> #### Part (e): The Case $K = k(X_1, \dots, X_n)$
 > Let $R = k[X_1, \dots, X_n]$ be the polynomial ring, and assume $G$ acts as automorphisms of $R$.
 >
 > 1. **G.C.D. of Relative Invariant Polynomials:**

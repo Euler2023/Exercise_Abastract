@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate the sum of a nontrivial character to multiply it by a scalar different from one.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For a nontrivial character $\chi$, choose $a\in G_N$ with $\chi(a)\ne1$. Multiplication by $a$ permutes $G_N$, so for $S=\sum_n\chi(n)$ we have $S=\sum_n\chi(an)=\chi(a)S$. Thus $S=0$. A trivial character contributes $1$ on each of the $\phi(N)$ group elements.

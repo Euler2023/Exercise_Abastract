@@ -34,6 +34,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the fixed-point condition coordinatewise and identify the resulting Witt vectors over the prime field.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > For $a=(a_0,\ldots,a_{n-1})\in W_n(\overline K)$, the Witt Frobenius is

@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test freeness using dependence among ideal elements and the annihilator of the quotient module.
+>
+> ### Proof
 > **(a)** The zero ideal is free of rank zero. A nonzero ideal cannot have two or more basis elements: for any $a,b\in I$, commutativity gives the relation
 >
 > $$

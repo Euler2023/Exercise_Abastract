@@ -34,6 +34,10 @@ Use the section's general setting: $\mathfrak o$ is an arbitrary Dedekind domain
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass from a subgroup to the intersection of its conjugates to express the splitting criterion in the normal closure.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > We use the following orbit description, including its proof. Let $N/K$ be finite Galois, let $G=\operatorname{Gal}(N/K)$, fix a prime $\mathfrak P$ of its integral closure above $\mathfrak p$, and let $D$ stabilize $\mathfrak P$. For an intermediate field $F$ put $H_F=\operatorname{Gal}(N/F)$. Let $D$ act by left multiplication on $G/H_F$. Its orbits correspond to the primes of $F$ above $\mathfrak p$ via
@@ -73,10 +77,13 @@ Use the section's general setting: $\mathfrak o$ is an arbitrary Dedekind domain
 - [[05 - Galois Theory/Concepts/Fundamental Theorem]]
 - [[01 - Group Theory/Concepts/Group Actions]]
 
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal145 - Complete Splitting and the Normal Closure|Gal145]] — The number-field version supplies a double-coset hint and an independent proof of complete splitting in the normal closure.
+
 ## Notes
 
 - **Source verification:** The complete problem was visually checked in [S4, Ch. I, §8, Exercise 4, printed p. 53, PDF p. 72]. No source figure is required.
 - **Proof status and inputs:** This is an independent derivation. The orbit description is proved here, rather than imported as a proved statement from the source's remark. Its inputs are lying over for integral extensions, transitivity of primes in a finite Galois extension [S4, Proposition (9.1), printed p. 54, PDF p. 73], the fundamental identity (8.2), printed pp. 46–47 / PDF pp. 65–66, and the decomposition-group order and tower formulas in the proof of (9.3), printed pp. 55–56 / PDF pp. 74–75. The source states its double-coset bijection on printed p. 55 / PDF p. 74 and leaves its proof to the reader.
-- **Related source exercise:** [[05 - Galois Theory/Exercises/Exercise Gal145 - Complete Splitting and the Normal Closure|Exercise I.9.4]] repeats the assertion for number fields and supplies a double-coset hint. The two numbered source exercises retain separate notes. Neither proof depends on the other.
+- **Proof independence.** The two numbered exercises on this splitting criterion have separate proofs, neither of which assumes the other.
 - **Boundary and routing:** Separability ensures a finite Galois closure. The residue fields need not be finite or perfect; the orbit-size proof uses their degrees, not a Frobenius generator. Galois Theory is primary.
-

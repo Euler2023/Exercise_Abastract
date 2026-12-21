@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the image of the limit with the compatible finite-stage images and track the closed commutator subgroups.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Write $D(H)=\overline{[H,H]}$. Inverse limits preserve short exact sequences of compact groups: given compatible quotient coordinates, impose compatibility conditions on the product of their compact fibers. Every finite collection of conditions can be satisfied by lifting to a common subsequent stage and then projecting, so the finite-intersection property gives a global lift. Thus

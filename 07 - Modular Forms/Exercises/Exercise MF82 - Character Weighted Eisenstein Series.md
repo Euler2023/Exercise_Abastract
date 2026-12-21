@@ -39,6 +39,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reindex the lattice sum by the modular matrix and evaluate the character factors modulo their conductors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The transformation rule for the principal-level series is $E_k^{\overline v}[\gamma]_k=E_k^{\overline v\gamma}$ and the identical rule holds for $G_k^{\overline v}$. Every finite sum used here is already holomorphic on $\mathcal H$ and at cusps, so it remains to check its transformation character.

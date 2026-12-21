@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate to lattice coordinates and translate integrality of the matrix into restrictions on its invariants.
+>
+> ### Proof
 > A matrix stabilizes a lattice exactly when it is real-conjugate to an element of $\operatorname{GL}_2(\mathbb Z)$. Indeed, if the columns of $B$ form a lattice basis and $A(L)=L$, then
 >
 > $$

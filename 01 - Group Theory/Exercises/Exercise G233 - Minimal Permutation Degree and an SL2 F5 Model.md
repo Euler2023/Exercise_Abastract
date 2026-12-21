@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare kernels of small coset actions to minimize faithful degree and realize the presentation by matrices of orders four and three.
+>
+> ### Proof
 > The degree-$3$ coset action on $\langle x\rangle$ has kernel $\langle x^2\rangle$, while the degree-$4$ action on $\langle y\rangle$ has kernel $\langle y\rangle$. Their product is faithful, so $G\hookrightarrow S_7$. No faithful action of degree at most $6$ exists: every degree-$3$ constituent retains the central $\langle x^2\rangle$, the degree-$4$ constituent retains $\langle y\rangle$, and the only possible sums of smaller transitive constituents have nontrivial kernel. Thus $n=7$.
 >
 > In $SL_2(\mathbb F_5)$ take

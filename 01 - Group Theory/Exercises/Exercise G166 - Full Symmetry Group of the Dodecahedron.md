@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the symmetries of a chosen pentagonal face that extend to the solid and apply orbit-stabilizer.
+>
+> ### Proof
 > The full symmetry group acts transitively on the $12$ faces. Once a face is fixed setwise, every symmetry of its regular pentagon extends uniquely to the dodecahedron; its stabilizer is $D_5$ of order $10$. Thus
 >
 > $$

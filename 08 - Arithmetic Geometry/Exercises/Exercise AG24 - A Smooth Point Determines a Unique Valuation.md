@@ -41,6 +41,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose the coordinate with nonzero partial derivative as the dependent variable in a formal expansion.
+>
+> ### Proof
 > **Proof scope:** Complete derivation
 >
 > Work in the intended curve setting inherited from Exercise 18, as specified in the source-issue notice. Then $A=k[x,y]\cong k[X,Y]/(f)$, and $\mathfrak m_0=(x-a,y-b)A$ is the kernel of evaluation at $(a,b)$. Set $B=A_{\mathfrak m_0}$. It is a local domain with maximal ideal $\mathfrak m_0B$ and residue field $k$.
@@ -72,11 +76,14 @@ created: 2026-09-25
 ## Related Concepts
 
 - [[03 - Field Theory/Concepts/Function Fields|Function Fields]]
-- [[08 - Arithmetic Geometry/Exercises/Exercise AG23 - Local Uniformization at a Rational Place|Exercise AG23]]
 - [[08 - Arithmetic Geometry/Concepts/Valuations and Places|Valuations and Places]]
 - [[08 - Arithmetic Geometry/Concepts/Algebraic Varieties|Algebraic Varieties]]
 - [[02 - Ring Theory/Concepts/Local Rings|Local Rings]]
 - [[02 - Ring Theory/Concepts/Localization and Laurent Polynomials|Localization and Laurent Polynomials]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG23 - Local Uniformization at a Rational Place|AG23]] — Compare the unique valuation at a smooth point with the construction of a smooth model at a given place.
 
 ## Notes
 

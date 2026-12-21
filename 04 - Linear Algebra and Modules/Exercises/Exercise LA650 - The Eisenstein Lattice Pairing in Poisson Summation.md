@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the Eisenstein product in lattice coordinates and track the dual pairing and scale factors through Poisson summation.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $u=u_1+u_2\rho$, $v=v_1+v_2\rho$. Multiplication gives $(vu^*)_2=v_2u_1-v_1u_2$. On row vectors $vS=(v_2,-v_1)$, so $\langle u,vS\rangle=u_1v_2-u_2v_1=(vu^*)_2$, proving the exponent identity.

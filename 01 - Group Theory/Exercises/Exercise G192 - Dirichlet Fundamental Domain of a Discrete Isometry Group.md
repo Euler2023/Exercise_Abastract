@@ -39,6 +39,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Intersect the perpendicular-bisector half-planes and use nearest orbit points to prove coverage by translates.
+>
+> ### Proof
 > The half-plane has the metric description
 >
 > $$
@@ -63,7 +67,10 @@ created: 2026-08-27
 
 - [[01 - Group Theory/Concepts/Discrete Isometry Groups and Frieze Groups|Discrete Isometry Groups and Frieze Groups]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
-- [[01 - Group Theory/Exercises/Exercise G191 - Areas and Fundamental Domains of Wallpaper Patterns|Exercise G191]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G191 - Areas and Fundamental Domains of Wallpaper Patterns|G191]] — Compare the nearest-orbit-point construction with explicit wallpaper regions.
 
 ## Notes
 

@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a generator of a cubic fixed field and show its conjugates generate the whole extension.
+>
+> ### Proof
 > Yes. Let $H\le S_3$ be an order-two subgroup. Its fixed field $L=K^H$ has degree $[S_3:H]=3$ over $F$. Choose $\alpha$ with $L=F(\alpha)$; its minimal polynomial is irreducible cubic. The splitting field inside $K$ is fixed by the core $\bigcap_{g\in G}gHg^{-1}$. The three transposition subgroups have trivial intersection, so the core is trivial. Hence the splitting field is all of $K$.
 
 ## Related Concepts

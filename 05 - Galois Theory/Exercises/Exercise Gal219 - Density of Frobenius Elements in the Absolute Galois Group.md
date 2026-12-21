@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Prescribe a conjugacy class at a finite level and choose the prime above it to realize a specified representative.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $\sigma U(F)$ be any nonempty basic open subset of $G_{\mathbb Q}$, with $F/\mathbb Q$ finite Galois. By the weak Chebotarev theorem, Theorem 9.1.2, the element $\sigma|_F$ is Frobenius at infinitely many prime ideals of $F$. Exclude the finitely many rational primes omitted in Theorem 9.3.1 and those ramified in $F$. There is still an eligible prime $\mathfrak p_F$ with this Frobenius. Choose a prime $\mathfrak p$ of the algebraic integers of $\overline{\mathbb Q}$ over it. The absolute Frobenius already chosen at $\mathfrak p$ restricts to $\operatorname{Frob}_{\mathfrak p_F}$, since the inertia ambiguity vanishes in the unramified quotient. Its restriction therefore equals $\sigma|_F$, placing it in $\sigma U(F)$. Every basic open set is met, which is precisely density.

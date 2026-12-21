@@ -28,12 +28,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Verify that multiplying on the two sides by subgroup elements gives an equivalence relation whose classes are the double cosets.
+>
+> ### Proof
 > Yes. Define $x\sim y$ if $y=hxk$ for some $h\in H$ and $k\in K$. It is reflexive by taking $h=k=1$. If $y=hxk$, then $x=h^{-1}yk^{-1}$, so it is symmetric. If $y=h_1xk_1$ and $z=h_2yk_2$, then
-> 
+>
 > $$
 > z=(h_2h_1)x(k_1k_2),
 > $$
-> 
+>
 > so it is transitive. The equivalence class of $g$ is exactly $HgK$, and equivalence classes partition $G$.
 
 ## Related Concepts

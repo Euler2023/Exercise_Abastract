@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sum the local contributions over each base place before computing the composite and its degree.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Retain $\tau:K\hookrightarrow L$ from the preceding two exercises, identify $K$ with $\tau K$, and write $d=[L:K]$. This section's (1.2)(i)–(ii) give, including at infinite places,

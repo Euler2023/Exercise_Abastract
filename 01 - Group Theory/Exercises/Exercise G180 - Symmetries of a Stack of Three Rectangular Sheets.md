@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine the independent symmetries of the sheets with permutations of the three positions.
+>
+> ### Proof
 > Each individual rectangular sheet has symmetry group $D_2\cong C_2\times C_2$ of order $4$. The choices on the three sheets are independent, giving a normal subgroup
 >
 > $$

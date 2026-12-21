@@ -32,6 +32,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the actual lattice from its zero class and examine the integral basis changes fixing the period one.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > The equality in this exercise is equality of the actual enhanced objects used in (1.13), before passing to their isomorphism classes. Equal quotients of the specified form have the same lattice. Indeed the zero class, as a subset of $\mathbb C$, is the lattice. Oriented basis change therefore gives

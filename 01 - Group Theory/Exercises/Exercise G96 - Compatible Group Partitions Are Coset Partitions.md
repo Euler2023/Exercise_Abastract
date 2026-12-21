@@ -31,14 +31,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover a normal subgroup from the identity block and translate it to identify the remaining blocks.
+>
+> ### Proof
 > Because $NN$ contains $1$, compatibility forces $NN\subseteq N$. If $n\in N$ and $n^{-1}$ lies in a block $B$, then $NB$ contains $nn^{-1}=1$, so $NB\subseteq N$; since $1\in N$, this gives $B\subseteq N$ and $n^{-1}\in N$. Thus $N$ is a subgroup.
-> 
+>
 > Let $A$ be the block containing $g$. Compatibility gives $AN\subseteq A$ and $NA\subseteq A$, because both product sets contain $g$. Hence $gN,Ng\subseteq A$. Conversely, for $a\in A$, compatibility applied to the blocks containing $g^{-1}$ and $a$ shows $g^{-1}a\in N$, so $a\in gN$. Thus
-> 
+>
 > $$
 > A=gN=Ng.
 > $$
-> 
+>
 > Every block is therefore a left and right coset of $N$, and equality $gN=Ng$ for all $g$ proves $N\triangleleft G$.
 
 ## Related Concepts

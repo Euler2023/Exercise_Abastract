@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the two degrees by Eisenstein and use their coprimality to force the full compositum degree.
+>
+> ### Proof
 > Let $K=\mathbb Q(\sqrt[3]{2})$. Eisenstein at $2$ shows $[K:\mathbb Q]=3$. The polynomial
 >
 > $$

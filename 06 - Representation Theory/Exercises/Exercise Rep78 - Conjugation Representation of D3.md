@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the permutation character from centralizer orders and take inner products with irreducible characters.
+>
+> ### Proof
 > Identify $D_3\cong S_3$ and order its classes as identity, reflections, and $3$-cycles. Their centralizer sizes are $6,2,3$, so the permutation character is $(6,2,3)$. With irreducible characters
 >
 > $$

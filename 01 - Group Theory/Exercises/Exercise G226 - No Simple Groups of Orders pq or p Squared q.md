@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate prime powers, compare the two Sylow counts for distinct primes and handle any remaining order by counting elements.
+>
+> ### Proof
 > If $p=q$, the orders in **(a)** and **(b)** are $p^2$ and $p^3$; a finite $p$-group has nontrivial center and is not simple (apart from order $p$, which does not occur here). Thus assume $p\ne q$.
 >
 > For **(a)** relabel so that $p<q$. Then $n_q\mid p$ and $n_q\equiv1\pmod q$, so $n_q=1$.

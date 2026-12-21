@@ -38,6 +38,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the degeneracy basis by its underlying newforms and compare the good-prime eigenvalues of the nonzero components.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **Inputs.** We use the newform degeneracy basis of Theorem 5.8.3 [S7, printed p.198/PDF p.212]. Its linear independence uses the imported Strong Multiplicity One theorem: two normalized cuspidal newforms whose prime eigenvalues agree outside a finite set are equal, including their primitive level and character. Neither that deep theorem nor the resulting independence is claimed proved here.

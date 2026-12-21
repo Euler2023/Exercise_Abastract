@@ -37,6 +37,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Modify a cocycle by a coboundary to kill its restriction, then descend the values through the quotient using the invariants.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use multiplicative notation and the book's right action. Inflation composes $\bar f:G/\mathfrak g\to A^{\mathfrak g}$ with the quotient map; restriction restricts a cocycle to $\mathfrak g$. Both preserve cocycles and coboundaries, so they are well-defined on $H^1$. An inflated cocycle equals $1$ on $\mathfrak g$, so the composite is zero.

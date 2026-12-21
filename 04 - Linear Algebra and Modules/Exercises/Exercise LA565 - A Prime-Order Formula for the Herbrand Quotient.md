@@ -45,6 +45,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate invariants from the image of $\sigma-1$ and use the cyclotomic relation on that image to compare the finite Euler quotients.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use additive notation and write $T=\sigma-1$, $B=A^G$, and $C=TA$, giving the short exact sequence in the statement. Both $A[p]$ and $A/pA$ are finite.

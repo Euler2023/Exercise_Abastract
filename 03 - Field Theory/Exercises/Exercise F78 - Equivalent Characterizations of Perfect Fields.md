@@ -33,6 +33,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Relate the surjectivity of Frobenius to whether an irreducible polynomial can have zero derivative.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > **(b) implies (a).** In characteristic zero, the derivative of every nonconstant polynomial is nonzero. Thus an irreducible polynomial is relatively prime to its derivative and is separable.
@@ -49,6 +53,10 @@ created: 2026-09-06
 
 - [[03 - Field Theory/Concepts/Separable Extensions|Separable Extensions]]
 - [[03 - Field Theory/Concepts/Purely Inseparable Extensions|Purely Inseparable Extensions]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F76 - Irreducibility of Purely Inseparable Binomials|F76]] — Test nonsurjectivity of Frobenius by adjoining a root of an irreducible purely inseparable binomial.
 
 ## Notes
 

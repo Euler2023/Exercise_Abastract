@@ -76,7 +76,7 @@ For completeness, $\|X\|_{\mathrm{op}}\le\|X\|_{\mathrm{HS}}\le\sqrt n\|X\|_{\ma
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
-- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Basic Matrix Notation|Matrix Representation — Basic Matrix Notation]]
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Logarithms|Matrix Logarithms]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]

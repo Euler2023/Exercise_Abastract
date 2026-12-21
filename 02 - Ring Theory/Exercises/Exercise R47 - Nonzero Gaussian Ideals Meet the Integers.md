@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use ideal absorption to put the positive integer norm of a nonzero element inside the ideal.
+>
+> ### Proof
 > Let $I\ne0$ be an ideal of $\mathbb Z[i]$ and choose $z=a+bi\in I$, $z\ne0$. Since $\overline z=a-bi\in\mathbb Z[i]$ and $I$ absorbs multiplication,
 >
 > $$

@@ -27,20 +27,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Associate the inverse of the product with each neighboring factor to construct one-sided inverses.
+>
+> ### Proof
 > Let $C=(AB)^{-1}$. Then
-> 
+>
 > $$
 > A(BC)=(AB)C=I,
 > $$
-> 
+>
 > so $A$ has a right inverse, while
-> 
+>
 > $$
 > (CA)B=C(AB)=I,
 > $$
-> 
+>
 > so $B$ has a left inverse. A square matrix with either a left or a right inverse is invertible. Thus both factors are invertible; in fact
-> 
+>
 > $$
 > A^{-1}=BC,\qquad B^{-1}=CA.
 > $$

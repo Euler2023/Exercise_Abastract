@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Verify that the characteristic polynomial contains a factor annihilating every Jordan block.
+>
+> ### Proof
 > Work first over $\mathbb C$. Let $A=PJP^{-1}$, where $J$ is a direct sum of Jordan blocks. Fix a block $J_r(\lambda)=\lambda I+N$, with $N^r=0$. If $m_\lambda$ is the algebraic multiplicity of $\lambda$ in $A$, then $m_\lambda\ge r$ and
 >
 > $$
@@ -50,7 +54,10 @@ created: 2026-08-24
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA168 - Inverse from the Cayley-Hamilton Theorem|Exercise LA168]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA168 - Inverse from the Cayley-Hamilton Theorem|LA168]] — Use the characteristic polynomial identity to express the inverse of a nonsingular matrix.
 
 ## Notes
 

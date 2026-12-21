@@ -34,10 +34,14 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine irreducibility with a count of real roots to produce a transposition in a transitive group of prime degree.
+>
+> ### Proof
 >
 > Let $f(X) = X^5 - 4X + 2 \in \mathbb Q[X]$.
 >
-> ### 1. Irreducibility over $\mathbb Q$
+> #### 1. Irreducibility over $\mathbb Q$
 >
 > The prime $p = 2$ satisfies:
 > - $2 \nmid 1$ (the leading coefficient);
@@ -50,7 +54,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. Determining the Number of Real Roots
+> #### 2. Determining the Number of Real Roots
 >
 > Consider the real function $f(x) = x^5 - 4x + 2$. Its derivative is
 > $$
@@ -82,7 +86,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. Action of Complex Conjugation
+> #### 3. Action of Complex Conjugation
 >
 > Complex conjugation $\tau: \mathbb C \to \mathbb C$ fixes $\mathbb Q$ and leaves the splitting field $K \subset \mathbb C$ invariant. Hence $\tau|_K \in G = \operatorname{Gal}(K/\mathbb Q)$.
 > Under $\tau$:
@@ -93,7 +97,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 4. Conclusion
+> #### 4. Conclusion
 >
 > The Galois group $G \le S_5$ is a transitive subgroup containing:
 > - A 5-cycle (from Cauchy's theorem applied to $5 \mid |G|$);

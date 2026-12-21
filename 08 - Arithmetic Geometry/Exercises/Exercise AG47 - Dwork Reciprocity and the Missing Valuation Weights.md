@@ -36,6 +36,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the unit and uniformizer parts of each factor and track their valuation multiplicities.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Source issue.** The printed statement is false without weights. In a nontrivial totally ramified abelian extension take $x=y=z_1=1$ and any nonidentity $\sigma_1$. The displayed hypothesis holds, but its claimed conclusion would say $1=\sigma_1^{-1}$. The valid statement replaces $\sigma$ by

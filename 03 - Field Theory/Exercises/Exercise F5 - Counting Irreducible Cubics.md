@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Remove the base-field elements from the cubic extension and divide the remaining count by the orbit size.
+>
+> ### Proof
 > The field $\mathbb F_{q^3}$ has $q^3-q$ elements outside $\mathbb F_q$. Since $3$ is prime, each such element has degree exactly $3$ over $\mathbb F_q$. Every monic irreducible cubic has three distinct roots in one Frobenius orbit, so the number is
 > $$
 > N_q(3)=\frac{q^3-q}{3}.

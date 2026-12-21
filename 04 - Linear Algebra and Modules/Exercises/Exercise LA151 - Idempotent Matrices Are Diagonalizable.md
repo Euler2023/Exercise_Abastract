@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test diagonalizability with the split square-free polynomial supplied by the idempotent equation.
+>
+> ### Proof
 > Yes. The identity $A(A-I)=0$ shows that the minimal polynomial divides $t(t-1)$, which has distinct roots. Hence $A$ is diagonalizable, with diagonal entries only $0$ and $1$. Equivalently, $V=\ker A\oplus\operatorname{im}A$.
 
 ## Related Concepts

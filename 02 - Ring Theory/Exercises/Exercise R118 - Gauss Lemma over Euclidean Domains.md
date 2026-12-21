@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce a product of primitive polynomials modulo a candidate common prime of its coefficients.
+>
+> ### Proof
 > **Gauss's Lemma over a Euclidean domain.** Let $R$ be a Euclidean domain, and call $f\in R[x]$ primitive if no nonunit of $R$ divides all of its coefficients. If $f$ and $g$ are primitive, then $fg$ is primitive.
 >
 > Because every Euclidean domain is a PID and hence a UFD, every nonunit has an irreducible divisor, and every irreducible element $\pi$ is prime. Suppose for contradiction that $fg$ is not primitive. Then some irreducible $\pi\in R$ divides every coefficient of $fg$.

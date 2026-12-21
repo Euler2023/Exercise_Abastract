@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct an integral basis for each ideal and expand the pairwise products with its conjugate.
+>
+> ### Proof
 > **(a)** Let $x=3+5\delta$ and $y=2+2\delta$. Their coefficient determinant is
 >
 > $$

@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Induct on the domain size, distinguishing whether removing a chosen point also removes its image from the range.
+>
+> ### Proof
 > We induct on $|S|$. If $S$ is empty, surjectivity forces $T$ to be empty, and the assertion holds.
 >
 > Let $S$ be nonempty, choose $s\in S$, and put $t=\varphi(s)$. There are two cases.

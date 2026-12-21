@@ -40,6 +40,10 @@ These matrices form the real vector space $V$ of traceless self-adjoint $2\times
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the common centralizer of the matrices defining the action and impose the special unitary conditions on the remaining scalars.
+>
+> ### Proof
 > **Proof scope:** Independent matrix calculation. The definition of the conjugation map is taken from the verified source context; the kernel conclusion of Proposition 1.19 is not used as an input.
 >
 > **(a) Compute the common centralizer.** Put

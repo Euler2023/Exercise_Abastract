@@ -32,6 +32,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Round in the quadratic basis for division and reduce the defining polynomial to study rational primes.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Write $R=\mathbb Z[\sqrt2]$, use conjugation $\overline{a+b\sqrt2}=a-b\sqrt2$, and put

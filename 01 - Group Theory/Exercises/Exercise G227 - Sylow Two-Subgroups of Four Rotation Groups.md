@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract the largest power of two in each group order and exhibit a subgroup of that size in the corresponding rotation or permutation model.
+>
+> ### Proof
 > With Artin's convention $|D_{10}|=20$, a Sylow $2$-subgroup is $\langle r^5,s\rangle\cong V_4$. In $T\cong A_4$, it is the normal Klein four group. In $O\cong S_4$, it is a dihedral group of order $8$, for example $\langle(1234),(13)\rangle$. In $I\cong A_5$, it is any Klein four group consisting of the identity and three double transpositions. $\square$
 
 ## Related Concepts

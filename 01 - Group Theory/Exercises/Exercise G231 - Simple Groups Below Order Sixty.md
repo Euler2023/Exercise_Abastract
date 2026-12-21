@@ -25,15 +25,33 @@ created: 2026-08-27
 > [!hint]- Hint 1
 > Sylow counting reduces the composite candidates to $12,24,30,36,48,56$.
 
+> [!hint]- Hint 2
+> If a simple group has several Sylow subgroups for one prime, conjugating them gives a faithful permutation action. For the solvability assertion, apply induction to a normal subgroup and the quotient.
+
 ## Solution
 
 > [!success]- Solution
-> A $p$-group has nontrivial center, and Sylow III gives a normal Sylow subgroup for every composite order below $60$ except possibly $12,24,30,36,48,56$. For $12$, counting leaves a unique Sylow $2$-subgroup. For $24$ and $36$, the action on four Sylow $3$-subgroups would embed a simple group into $S_4$, impossible (for $24$ it would be $S_4$, not simple). For $30$, $n_5=6$ and $n_3=10$ would account for $24+20>29$ nonidentity elements. For $48$, either $n_3=4$ gives an impossible embedding in $S_4$, or $n_3=16$; then $n_2=3$ gives an impossible embedding in $S_3$. For $56$, $n_7=8$ uses $48$ nonidentity elements, leaving only seven; all seven Sylow $2$-subgroups would then coincide. Thus no composite order below $60$ is simple. Prime-order groups are cyclic and simple. $\square$
-
-> [!success]- Solution
-> **Lang Exercise 27**
+> ### Approach
+> Bound the Sylow counts using the largest prime divisor of the order. Use the resulting obstruction to simplicity as the induction step for solvability.
 >
-> Proceed by induction on $|G|<60$. Prime-order groups are cyclic and hence solvable. If $|G|$ is composite, the result just proved shows that $G$ is not simple, so it has a nontrivial proper normal subgroup $N$. Both $N$ and $G/N$ have smaller order and are solvable by induction. Since an extension of a solvable group by a solvable normal subgroup is solvable, $G$ is solvable. $\square$
+> ### Proof
+> ##### Artin, Exercise 7.10
+>
+> A group of prime order is cyclic and simple. The trivial group is excluded by the definition of a simple group. A group of composite prime-power order has a nontrivial center by the class equation, hence a central subgroup of prime order, which is proper and normal.
+>
+> Suppose that a simple group of order $m<60$ has at least two prime divisors. For every prime $q\mid m$, the number $n_q$ of Sylow $q$-subgroups exceeds one. Conjugation on them is transitive with a proper normal kernel, so the kernel is trivial and $G$ embeds in $S_{n_q}$.
+>
+> Let $p$ be the largest prime divisor. By Sylow's theorems $n_p\ge p+1$ and $pn_p\mid m$. Thus $p\le7$.
+>
+> - If $p=7$, then $m=56$ and $n_7=8$. The $48$ elements of order seven leave exactly eight elements including the identity. Every Sylow $2$-subgroup consists of those eight elements, contradicting $n_2>1$.
+> - If $p=5$, then $n_5$ is $6$ or $11$. The latter would give a larger prime divisor of $m$. Thus $m=30$. Now $n_3=10$ by divisibility and congruence. The distinct subgroups of orders five and three would supply $6\cdot4+10\cdot2=44$ nonidentity elements.
+> - If $p=3$, then $m=2^a3^b$ with $a,b\ge1$. Since $n_3$ divides $2^a$ and is $1$ modulo $3$, it is either $4$ or $16$. For $n_3=4$, the embedding in $S_4$ leaves orders $12$ and $24$ by Lagrange's theorem. Order $24$ gives $S_4$, which has $A_4$ as a proper normal subgroup. At order $12$ the four Sylow $3$-subgroups use eight nonidentity elements, so just one Sylow $2$-subgroup is possible. For $n_3=16$ we have $m=48$ and $n_2=3$, which would embed $G$ in $S_3$.
+>
+> These contradictions exhaust all cases.
+>
+> ##### Lang, Exercise 27
+>
+> Induct on $m$, starting with the trivial group and groups of prime order, all abelian. If $m$ is composite, the preceding argument provides a nontrivial proper normal subgroup $N$. Both $N$ and $G/N$ are solvable by induction. The derived series of $G$ maps onto that of $G/N$, so it eventually lies in $N$. Its subsequent terms lie in the successive derived subgroups of $N$, and hence reach the identity. $\square$
 
 ## Related Concepts
 

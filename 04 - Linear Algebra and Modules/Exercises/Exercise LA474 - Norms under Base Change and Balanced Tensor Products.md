@@ -72,6 +72,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare multiplication matrices after base change and use multiplicativity of the determinant over the common tensor base.
+>
+> ### Proof
 > **Proof scope:** Independent proof with all norm bases specified
 >
 > For a commutative $R$-algebra $T$, write $B_T=T\otimes_R B$. The given basis of $B$ identifies $B_T$ with $T^r$: the mutually inverse maps are

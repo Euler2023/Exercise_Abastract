@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find a square remainder after subtracting $26b^2$ from each target and check the resulting quadratic integer by conjugation.
+>
+> ### Proof
 > Put $\delta=\sqrt{-26}$. The norm is
 >
 > $$
@@ -57,7 +61,10 @@ created: 2026-08-28
 
 - [[02 - Ring Theory/Concepts/Ideal Classes and Class Groups|Ideal Classes and Class Groups]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Number Fields and Rings of Integers]]
-- [[02 - Ring Theory/Exercises/Exercise R172 - Four Norm Tests in Q Square Root Minus Twenty-Six|Four Norm Tests in Q[sqrt(-26)]]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R172 - Four Norm Tests in Q Square Root Minus Twenty-Six|R172]] — Use the same norm form to test which integers admit representations.
 
 ## Notes
 

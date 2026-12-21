@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the two exponents of a normal form on the prescribed commuting images to establish existence and uniqueness.
+>
+> ### Proof
 > The relation says $xy=yx$, so every element has form $x^m y^n$. Define $\phi(x^m y^n)=u^m v^n$. Since $A$ is abelian, this respects multiplication and the defining relation. It has the prescribed values, and uniqueness follows because $x,y$ generate $G$. Thus $G$ has the universal property of $\mathbb Z^2$. $\square$
 
 ## Related Concepts

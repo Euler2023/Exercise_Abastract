@@ -75,6 +75,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the cochain differential under the three operations and test descent of a cocycle after removing its restriction.
+>
+> ### Proof
 > **Proof scope:** Independent cochain construction and exactness argument
 >
 > Use inhomogeneous cochains $C^q(G,A)=\operatorname{Map}(G^q,A)$ with

@@ -34,6 +34,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Approximate the exponents modulo $2n$ and transfer the resulting power conditions to coordinates in the free part of the unit group.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Set $E=\mathcal O_K^\times$ and choose a basis of the free quotient $E/\mu(K)\cong\mathbb Z^r$. Let the columns of $B\in M_{r,t}(\mathbb Z)$ be the coordinates of the $\epsilon_i$ in this basis. Independence means that the columns of $B$ are linearly independent over $\mathbb Q$.

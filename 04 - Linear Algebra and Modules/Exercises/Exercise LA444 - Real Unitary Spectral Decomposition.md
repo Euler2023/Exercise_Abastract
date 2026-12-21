@@ -38,6 +38,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split off real eigenlines or planes associated with conjugate complex eigenvalues and continue on their orthogonal complements.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > In this real setting, “unitary” means orthogonal: $U$ preserves the given positive definite form. It is injective because $\langle Uv,Uv\rangle=\langle v,v\rangle$, and hence invertible in finite dimension.

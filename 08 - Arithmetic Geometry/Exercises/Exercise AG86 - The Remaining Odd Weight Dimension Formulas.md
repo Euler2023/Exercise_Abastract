@@ -39,6 +39,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the action of $-I$ first, then compare the modular and cusp divisors by Riemann-Roch.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For $-I\in\Gamma$, invariance requires $f=f[-I]_k=-f$ for odd $k$, hence $f=0$. Suppose henceforth $-I\notin\Gamma$.

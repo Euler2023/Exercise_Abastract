@@ -33,6 +33,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover symmetry and idempotence from the Gram identity and identify the kernel as the orthogonal complement of the image.
+>
+> ### Proof
 > If $A$ is the orthogonal projection onto $W=\operatorname{im}A$, then $A^2=A$ and $A^{\mathsf T}=A$. Therefore
 >
 > $$

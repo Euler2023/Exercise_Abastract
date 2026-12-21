@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the norm-kernel calculation through the filtration of truncated Witt vectors and apply additive Hilbert 90.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Continuity follows from the coordinatewise action: a Witt vector has finitely many coordinates, contained in a finite separable extension, so its stabilizer is open. Invariants are also identified coordinatewise, giving $A^{G_L}=W_n(L)$.

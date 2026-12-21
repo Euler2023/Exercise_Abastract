@@ -28,6 +28,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate $y$ using the invertibility of $x$ and decompose the quotient along the four distinct roots of the resulting polynomial.
+>
+> ### Proof
 > Let $I=(x^2+y^2-5,xy-2)$. In the quotient by $xy-2$, $x$ is a unit and $y=2x^{-1}$. The other relation becomes, up to the unit $x^{-2}$,
 >
 > $$

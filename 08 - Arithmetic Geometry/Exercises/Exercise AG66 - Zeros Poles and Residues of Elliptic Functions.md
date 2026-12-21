@@ -56,6 +56,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Integrate the logarithmic derivative around a fundamental parallelogram and identify each local contribution.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Fix the normalized basis $\omega_1/\omega_2\in\mathcal H$. The counterclockwise boundary runs through

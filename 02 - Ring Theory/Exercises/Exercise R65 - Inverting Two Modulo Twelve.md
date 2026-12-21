@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the elements annihilated by powers of two and check that the surviving quotient already makes two a unit.
+>
+> ### Proof
 > In $\mathbb Z/12\mathbb Z$, the elements killed by some power of $2$ are exactly the multiples of $3$:
 >
 > $$

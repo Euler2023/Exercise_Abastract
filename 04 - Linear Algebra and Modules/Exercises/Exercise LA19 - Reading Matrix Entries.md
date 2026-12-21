@@ -30,8 +30,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Locate the second row and read the two requested column positions.
+>
+> ### Proof
 > The entry in row $2$, column $1$ is $2$, while the entry in row $2$, column $3$ is $8$. Hence
-> 
+>
 > $$
 > a_{21}=2,\qquad a_{23}=8.
 > $$

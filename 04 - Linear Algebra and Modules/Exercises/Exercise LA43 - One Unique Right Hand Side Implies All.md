@@ -27,14 +27,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Add arbitrary kernel vectors to the known solution and use uniqueness to force invertibility.
+>
+> ### Proof
 > Let $X_0$ be the unique solution for the given $B$. If $Y\in\ker A$, then
-> 
+>
 > $$
 > A(X_0+Y)=AX_0+AY=B.
 > $$
-> 
+>
 > Uniqueness forces $Y=0$, so $\ker A=0$. For a square matrix this is equivalent to invertibility. Therefore, for every column vector $B'$, the unique solution is
-> 
+>
 > $$
 > X=A^{-1}B'.
 > $$

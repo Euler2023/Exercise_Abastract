@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Enlarge a nonconstant principal ideal by adjoining a prime that preserves its degree on reduction, then treat constant generators separately.
+>
+> ### Proof
 > None are maximal. If $f$ is nonconstant, choose a prime $p$ not dividing its leading coefficient. Then the reduction $\bar f\in\mathbb F_p[x]$ is nonconstant, so $(\bar f)$ is proper. Hence $(f,p)$ is a proper ideal strictly containing $(f)$; it is strict because $p$ cannot be a multiple of a nonconstant polynomial.
 >
 > If $f=n$ is constant, then $(n)$ is not maximal: for $|n|>1$, it is contained in a maximal ideal $(p,x)$ for a prime $p\mid n$; $(0)$ is not maximal; and $(\pm1)$ is not proper. Therefore no principal ideal of $\mathbb Z[x]$ is maximal.

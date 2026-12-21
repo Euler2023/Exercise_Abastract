@@ -30,6 +30,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Show that extending scalars on a spanning set gives a finite-dimensional domain, hence a field.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Let $e_1,\ldots,e_m$ be a $k$-basis of $E$ and let $V=\sum_iFe_i\subseteq K$. Multiplication of basis elements has coefficients in $k$, so $V$ is closed under multiplication and contains $1,E,F$. For $0\ne v\in V$, multiplication by $v$ is an injective $F$-linear map $V\to V$. Finite dimension makes it surjective; thus $vw=1$ for some $w\in V$. Consequently $V$ is a field and equals $EF$.

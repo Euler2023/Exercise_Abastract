@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the translation average to one Fourier mode and evaluate the resulting root-of-unity sum.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Translations have determinant $1$ and automorphy factor $1$, so their slash action is literal substitution $\tau\mapsto\tau+bN/d$. It follows that

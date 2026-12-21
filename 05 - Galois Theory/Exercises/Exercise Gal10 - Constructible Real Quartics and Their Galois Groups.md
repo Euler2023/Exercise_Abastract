@@ -33,6 +33,10 @@ created: 2026-08-11
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the powers of two through the normal closure of a quadratic tower and use subgroup chains for the converse.
+>
+> ### Proof
 > Let $f$ be the irreducible polynomial of the real number $\alpha$ over $\mathbb Q$, let $K$ be its splitting field, and put
 > $$
 > G=\operatorname{Gal}(K/\mathbb Q).

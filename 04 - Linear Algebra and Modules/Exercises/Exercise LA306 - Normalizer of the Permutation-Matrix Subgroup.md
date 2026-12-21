@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the matrices acting trivially by conjugation from those inducing automorphisms of the permutation group.
+>
+> ### Proof
 > For $n\ge2$, the matrices commuting with every permutation matrix are exactly $aI+bJ$, where $J$ is all ones; invertibility means $a\ne0$ and $a+nb\ne0$. If $g$ normalizes $P$, conjugation induces an automorphism of $S_n$. Every automorphism realized by this permutation representation is inner. For $n=6$, the exceptional outer automorphism cannot occur because it exchanges transpositions and triple transpositions, whose permutation matrices have different traces. Hence, after multiplying $g$ by a permutation matrix, it centralizes $P$. Thus
 >
 > $$

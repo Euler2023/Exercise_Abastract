@@ -75,6 +75,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare coefficients in the Bernoulli and partial-fraction expansions of the cotangent before normalizing the Eisenstein series.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **(a)** The recurrence first gives $B_0=1$, $B_1=-1/2$. The equations for $n=3,5,7$ are respectively

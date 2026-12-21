@@ -35,9 +35,13 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the functional by trace duality and analyze its quadratic form on the real and complex factors.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
-> ### Trace representation and real completion
+> #### Trace representation and real completion
 > Since $F/\mathbb Q$ is finite and separable, the trace pairing $(u,v)\mapsto\operatorname{Tr}_{F/\mathbb Q}(uv)$ is nondegenerate. Hence there is a unique $\beta\in F$ with
 > $$
 > \varphi(x)=\operatorname{Tr}_{F/\mathbb Q}(\beta x)\qquad(x\in F).
@@ -58,7 +62,7 @@ created: 2026-09-25
 >
 > If $r_2>0$, fix a complex coordinate $j$ and set all other coordinates to zero. Because $\beta\ne0$ and an embedding is injective, $\tau_j(\beta)\ne0$. Choose $z_j\in\mathbb C$ so that $\operatorname{Re}(\tau_j(\beta)z_j^2)<0$. This contradicts $q_{\mathbb R}\ge0$. Thus $r_2=0$, and every embedding of $F$ into $\mathbb C$ is real: $F$ is totally real. Testing the individual real coordinates now gives $\sigma_i(\beta)\ge0$. Injectivity and $\beta\ne0$ improve this to $\sigma_i(\beta)>0$ for all $i$.
 >
-> ### Positivity of $\alpha$
+> #### Positivity of $\alpha$
 > Apply the same density argument to the continuous extension of $x\mapsto\varphi(\alpha x^2)$. It is nonnegative on $F\otimes_{\mathbb Q}\mathbb R$, so for every real embedding $\sigma_i$,
 > $$
 > \sigma_i(\beta\alpha)\ge0.
@@ -70,7 +74,10 @@ created: 2026-09-25
 - [[03 - Field Theory/Concepts/Ordered and Real Closed Fields|Ordered and Real Closed Fields]]
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
 - [[04 - Linear Algebra and Modules/Concepts/Quadratic Forms|Quadratic Forms]]
-- [[03 - Field Theory/Exercises/Exercise F96 - Positive Conjugates and Sums of Squares|Exercise F96]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F96 - Positive Conjugates and Sums of Squares|F96]] — Relate positivity under real embeddings to the positivity of the trace form.
 
 ## Notes
 

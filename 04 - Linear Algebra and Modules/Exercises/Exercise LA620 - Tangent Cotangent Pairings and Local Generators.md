@@ -46,6 +46,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Linearize the defining equations at the point and use the resulting tangent pairing to test cotangent generators modulo the squared maximal ideal.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 >

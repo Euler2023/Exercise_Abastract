@@ -59,6 +59,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Move a representative to a stage where its image is already zero and use exactness at that stage.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Write
@@ -107,7 +111,10 @@ created: 2026-08-29
 - [[04 - Linear Algebra and Modules/Concepts/Direct and Inverse Limits|Direct and Inverse Limits]]
 - [[04 - Linear Algebra and Modules/Concepts/Exact Sequences|Exact Sequences]]
 - [[04 - Linear Algebra and Modules/Concepts/Module Homomorphisms|Module Homomorphisms]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA365 - Vanishing in a Direct Limit|Exercise LA365]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA365 - Vanishing in a Direct Limit|LA365]] — Test when a representative becomes zero at a later stage of the directed system.
 
 ## Notes
 

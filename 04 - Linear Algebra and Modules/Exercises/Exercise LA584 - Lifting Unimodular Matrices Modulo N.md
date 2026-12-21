@@ -37,6 +37,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift the bottom row to a primitive integer pair, complete it to determinant one and adjust the top row without changing the determinant.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > **(a)** Since $ad-bc\equiv1\pmod N$, every common divisor of $c,d,N$ divides $1$, proving the first assertion. Choose $s=0$ if $c\ne0$, and $s=1$ otherwise, so that $c'=c+sN\ne0$. Then $\gcd(c',d,N)=1$.

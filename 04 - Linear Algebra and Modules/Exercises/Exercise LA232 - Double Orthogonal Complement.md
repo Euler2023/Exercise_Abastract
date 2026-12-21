@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Establish the natural inclusion and compare dimensions using the orthogonal direct sum.
+>
+> ### Proof
 > Every $w\in W$ is orthogonal to every vector in $W^\perp$, so
 >
 > $$

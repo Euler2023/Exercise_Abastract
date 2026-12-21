@@ -37,8 +37,12 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Realize each cyclic factor as a cyclotomic quotient at a separate prime and combine the quotients.
 >
-> ### (a) Realizing $G$ over $\mathbb Q$
+> ### Proof
+>
+> #### (a) Realizing $G$ over $\mathbb Q$
 >
 > By the fundamental theorem of finite abelian groups, every finite abelian group $G$ can be decomposed as a direct product of finite cyclic groups:
 > $$
@@ -82,7 +86,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (b) Infinitely Many Abelian Extensions over a Number Field $k$
+> #### (b) Infinitely Many Abelian Extensions over a Number Field $k$
 >
 > Let $k$ be a finite extension of $\mathbb Q$ with discriminant $\Delta_k \in \mathbb Z$.
 > Write $G \cong C_{n_1} \times \dots \times C_{n_m}$.
@@ -128,8 +132,11 @@ created: 2026-09-12
 
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
 - [[05 - Galois Theory/Concepts/Cyclotomic Extensions|Cyclotomic Extensions]]
-- [[05 - Galois Theory/Exercises/Exercise Gal105 - Cyclotomic Prime Divisors and Infinitude of Primes Congruent to One Modulo n|Exercise Gal105]]
 - [[05 - Galois Theory/Concepts/Composita and Restriction Maps|Composita and Restriction Maps]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal105 - Cyclotomic Prime Divisors and Infinitude of Primes Congruent to One Modulo n|Gal105]] — Choose distinct primes in the progression needed to realize the cyclic factors.
 
 ## Notes
 

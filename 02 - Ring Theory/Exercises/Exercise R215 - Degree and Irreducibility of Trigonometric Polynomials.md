@@ -54,6 +54,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express sines and cosines as Laurent polynomials and track their extreme powers under multiplication.
+>
+> ### Proof
 > Set $z=e^{ix}$. The displayed identities express every $\cos mx$ and $\sin mx$ as a Laurent polynomial in $z$. Conversely, de Moivre's formula shows that $\cos mx$ and $\sin mx$ are polynomials in $\cos x$ and $\sin x$. Products and sums of these functions therefore have exactly the finite Fourier form in the statement.
 >
 > This representation is unique. Indeed, after multiplication by a large power of $z$, a vanishing Laurent polynomial becomes an ordinary complex polynomial vanishing at every point of the unit circle. A nonzero polynomial cannot have infinitely many roots.

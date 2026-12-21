@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Substitute the base-$p$ expansion into the floor sum and collect the contribution of each digit.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Each integer $m\le n$ contributes once for every power $p^j$ dividing $m$. Thus the following finite sums count the same pairs $(m,j)$:

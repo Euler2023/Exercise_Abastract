@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test independence against the entire preceding compositum and translate simultaneous splitting into a Frobenius condition.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Source issue / counterexample.** Take $K=\mathbb Q$, $L_1=\mathbb Q(\sqrt6)$, $L_2=\mathbb Q(\sqrt2)$, and $L_3=\mathbb Q(\sqrt3)$. Their pairwise intersections are $\mathbb Q$. However, an unramified prime splitting completely in both fields $L_2,L_3$ splits completely in their compositum, and therefore also in its subfield $L_1$. The original conclusion is false.

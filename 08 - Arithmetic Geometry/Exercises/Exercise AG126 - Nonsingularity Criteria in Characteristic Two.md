@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute both partial derivatives in characteristic two and split the singularity test according to the mixed coefficient.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Use the polynomial $F=y^2+a_1xy+a_3y-x^3-a_2x^2-a_4x-a_6$. “Algebraically nonsingular” means $\Delta\ne0$; geometrically nonsingular means no geometric point of the curve has both affine partial derivatives zero. Infinity is always nonsingular, as the homogenization calculation below shows. In characteristic two,

@@ -46,6 +46,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use class sizes to test simplicity and element orders to locate the given matrices in the table.
+>
+> ### Proof
 > **(a)** No proper union of the nonidentity classes, together with $1$, has size dividing $168$; hence there is no proper nontrivial normal subgroup. Alternatively, the kernel columns of every nontrivial irreducible character contain only the identity, so a proper quotient cannot have a nontrivial irreducible character.
 >
 > **(b)** The unipotent matrix has order $7$ in $PSL_2(\mathbb F_7)$, so it lies in one of the two size-$24$ columns $b,c$; its inverse lies in the other when the classes differ. The diagonal matrix has order $3$, hence lies in the size-$56$ column $e$. Representatives for the size-$21$ and size-$42$ columns may be chosen as

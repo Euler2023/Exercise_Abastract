@@ -32,6 +32,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the cyclotomic degree by the field degree and identify the fields for the surviving orders.
+>
+> ### Proof
 > Let $K=\mathbb Q(\sqrt d)$ be quadratic and suppose that it contains a primitive $n$th root $\zeta_n$. Then
 > $$
 > \mathbb Q\subseteq \mathbb Q(\zeta_n)\subseteq K,

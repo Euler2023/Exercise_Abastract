@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare prime factors of two ideal products by containment and remove matched factors by ideal cancellation.
+>
+> ### Proof
 > **Existence.** Exercise II.13 shows that $\mathfrak o$ is Noetherian. Suppose there is a proper nonzero ideal having no prime-ideal factorization, and choose one, $\mathfrak a$, maximal under inclusion. Choose a maximal ideal $\mathfrak p$ containing $\mathfrak a$. It is nonzero because $\mathfrak a\ne(0)$, and it is prime.
 >
 > Since $\mathfrak a\subseteq\mathfrak p$,

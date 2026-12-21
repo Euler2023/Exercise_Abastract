@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find a basis from independent initial coefficients and express the four-square theta series in that basis.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The index of $\Gamma_0(4)$ is $4(1+1/2)=6$. It also follows by counting primitive pairs modulo $4$: there are $16-4=12$, and the free action of the two units gives six projective rows. The cusp count formula is $\sum_{d\mid4}\phi(\gcd(d,4/d))=1+1+1=3$. There are no elliptic points of order two: a determinant-one matrix in $\Gamma_0(4)$ of trace zero would require $a^2+1\equiv0\pmod4$, impossible. Trace $\pm1$ for order three would require $a^2\mp a+1\equiv0\pmod4$, also impossible on all four residues. The Chapter 3 genus formula therefore gives $g=1+6/12-3/2=0$. Its weight-two dimension theorem gives $\dim S_2=g=0$ and $\dim M_2=g-1+3=2$.

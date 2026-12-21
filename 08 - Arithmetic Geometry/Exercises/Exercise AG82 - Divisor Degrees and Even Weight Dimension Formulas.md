@@ -51,6 +51,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the divisor degrees before and after imposing cusp vanishing to identify the applicable Riemann-Roch range.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $n=k/2$, $C=\sum x_i$, $D=\lfloor\operatorname{div}(f)\rfloor$, and let $g$ be the genus. The local differential calculation gives

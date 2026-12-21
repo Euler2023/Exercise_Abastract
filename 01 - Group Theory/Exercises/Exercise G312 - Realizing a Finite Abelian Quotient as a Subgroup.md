@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pull characters back along the quotient map and transfer the resulting inclusion through finite abelian self-duality.
+>
+> ### Proof
 > For a finite abelian group $A$, its character group
 >
 > $$

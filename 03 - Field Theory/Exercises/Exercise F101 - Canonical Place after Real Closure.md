@@ -33,6 +33,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use bounds on algebraic elements to compare the canonical valuation rings before and after real closure.
+>
+> ### Proof
 > Write $\mathcal O_F=\{x\in K:|x|\le c\text{ for some }c\in F_{>0}\}$ and $\mathfrak m_F=\{x\in K:|x|<c\text{ for every }c\in F_{>0}\}$. Define $\mathcal O_{F'}$ and $\mathfrak m_{F'}$ similarly inside $K'$. These are the canonical valuation rings and maximal ideals of Chapter XI, §1.
 >
 > **Step 1: restriction of the valuation.** Lang's root bound (Lemma 2.6, printed p. 453 / PDF p. 468) shows that each element of the ordered algebraic extension $F'/F$ is bounded by some element of $F$. If $x\in K$ is bounded by $c\in F'$, it is therefore bounded by an element of $F$. Consequently $\mathcal O_{F'}\cap K=\mathcal O_F$. Applying the same observation to the reciprocals of nonzero elements gives $\mathfrak m_{F'}\cap K=\mathfrak m_F$. Thus the restricted place and the canonical place on $K$ have the same valuation ring and maximal ideal, which is precisely equivalence of places.

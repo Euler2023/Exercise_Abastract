@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Differentiate the transformed Gaussian with respect to complex coordinates to recover the harmonic polynomial factor.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** The derivative of the Fourier kernel with respect to frequency $\xi_j$ is $-2\pi ix_j e^{-2\pi i\langle x,\xi\rangle}$. The difference quotient is bounded by $2\pi|x_jf(x)|$, which is integrable. Dominated convergence proves $\partial_{\xi_j}\widehat f=-2\pi i\widehat{x_jf}$, with continuity of the derivative following by the same argument.

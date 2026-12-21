@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the groups after adjoining the central sign and use the even-weight transformation law to compare their dimensions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > If $\gamma=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in\Gamma_0(N)$, then $ad\equiv1\pmod N$, so $a$ is a unit and $d\equiv a^{-1}$. For $N=2,3,4$, each unit is $1$ or $-1$ and equals its own inverse. Choose the common sign so that $\pm a\equiv\pm d\equiv1$; then $\pm\gamma\in\Gamma_1(N)$. This proves the claimed equality, since the reverse inclusion holds for every $N$.

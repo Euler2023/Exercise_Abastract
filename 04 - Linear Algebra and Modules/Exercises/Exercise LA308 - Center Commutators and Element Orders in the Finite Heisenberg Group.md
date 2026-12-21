@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Derive the commutator and power formulas from the multiplication law in the three upper entries.
+>
+> ### Proof
 > Write
 >
 > $$

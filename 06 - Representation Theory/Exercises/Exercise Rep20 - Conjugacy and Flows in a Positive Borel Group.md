@@ -39,6 +39,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the unipotent slice where conjugation preserves a sign, then use even and odd powers of the generator to recover the flows.
+>
+> ### Proof
 > Write a matrix as $(x,y)$. A direct multiplication gives
 >
 > $$
@@ -48,7 +52,7 @@ created: 2026-08-24
 >
 > Thus $x$ is a conjugacy invariant. If $x\ne1$, then $x^{-1}-x\ne0$, and varying $b$ makes the second coordinate arbitrary. Hence for each fixed $x\ne1$, all matrices $(x,y)$ form one conjugacy class.
 >
-> If $x=1$, conjugation sends $y$ to $a^2y$. Since $a^2>0$, there are three classes:
+> If $x=1$, conjugation sends $y$ to $a^2y$. The factor is positive, and any two nonzero $y,y'$ of the same sign are related by $a=\sqrt{y'/y}$. Thus the classes on this slice are
 >
 > $$
 > \{(1,0)\},
@@ -58,7 +62,7 @@ created: 2026-08-24
 > \{(1,y):y<0\}.
 > $$
 >
-> The tangent condition at the identity gives exactly
+> For a path $e^{tA}=(x(t),y(t))$ the lower left entry is zero. Since $x(0)=1$, the derivative of $x(t)^{-1}$ at zero is $-x'(0)$. Thus the generators must have the form
 >
 > $$
 > A=
@@ -66,7 +70,7 @@ created: 2026-08-24
 > \qquad a,b\in\mathbb R.
 > $$
 >
-> Indeed,
+> Conversely $A^2=a^2 I$. For $a\ne0$, summing the even and odd powers separately gives $\cosh(at)I+\sinh(at)A/a$. For $a=0$, the series stops at $I+tA$. Thus
 >
 > $$
 > e^{tA}=
@@ -90,8 +94,13 @@ created: 2026-08-24
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep19 - One-Parameter Groups of the Positive Affine Group|Rep19]] — The action on projective coordinates gives the positive affine group via $(x,y)\mapsto(x^2,xy)$.
+- [[06 - Representation Theory/Exercises/Exercise Rep21 - One-Parameter Groups of Upper Triangular Matrices|Rep21]] — Dropping the determinant constraint allows arbitrary triangular generators.
+
 ## Notes
 
 - The sign of $y$ becomes invariant only on the unipotent slice $x=1$.
-- The action on lines sends $z$ to $x^2z+xy$. This identifies $G$ with the [[06 - Representation Theory/Exercises/Exercise Rep19 - One-Parameter Groups of the Positive Affine Group|positive affine group in Rep19]] via $(x,y)\mapsto(x^2,xy)$.
+- In the projective chart $[z:1]$, the action is $z\mapsto x^2z+xy$. Each transformation $z\mapsto uz+v$ with $u>0$ comes from the unique $x=\sqrt u$, $y=v/x$, giving the group isomorphism in Rep19's coordinates.
 - **Source status:** The matrix form and Ex. 5.6 were visually checked at [S1, Ch. 9, §9.5, printed p. 285, PDF p. 297]. The conjugation formula and exponential classification are independent.

@@ -40,6 +40,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the number and norms of the prime ideals above each rational prime before multiplying their Euler factors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > We use the arithmetic of the Eisenstein integers stated in the source: $A$ is a principal ideal domain with six units; primes $p\equiv1\pmod3$ factor into the two nonassociate primes $\pi_p,\overline\pi_p$ of norm $p$; primes $p\equiv2\pmod3$ remain prime of norm $p^2$; and $3$ has one prime up to associates, $\sqrt{-3}$, of norm $3$. These facts are the imported ring-theoretic inputs.

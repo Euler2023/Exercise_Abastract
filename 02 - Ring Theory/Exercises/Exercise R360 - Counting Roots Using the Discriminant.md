@@ -34,6 +34,10 @@ Here $p$ is the odd prime used in the surrounding source discussion. Solutions a
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Complete the square and relate the number of roots to the quadratic character of the discriminant.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put $\Delta=b^2-4ac$ in $\mathbb F_p$. The identity

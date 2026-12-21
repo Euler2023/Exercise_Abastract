@@ -28,8 +28,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Produce a subgroup of order five from a cyclic subgroup, then use an element outside it to test uniqueness in the noncyclic case.
+>
+> ### Proof
 > Choose $x\ne1$. Its order is $5$ or $25$. In the first case $\langle x\rangle$ has order $5$; in the second case $G$ is already cyclic and $\langle x^5\rangle$ has order $5$.
-> 
+>
 > Now assume the subgroup of order $5$ is unique. If $G$ were not cyclic, every nonidentity element would have order $5$. Let $H$ be the unique subgroup and choose $y\notin H$. Then $\langle y\rangle$ is another subgroup of order $5$, a contradiction. Hence $G$ is cyclic.
 
 ## Related Concepts

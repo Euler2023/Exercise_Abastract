@@ -34,6 +34,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a nonzero linear combination vanishing on a line and show that five common points would force a common linear factor.
+>
+> ### Proof
 > Under the intended nonproportionality hypothesis, **(a)** choose a third point $r\in L$ distinct from $p,q$. There is a nonzero pair $(c_1,c_2)$ with $c_1f_1(r)+c_2f_2(r)=0$, and linear independence ensures that $g=c_1f_1+c_2f_2$ is not the zero polynomial. Its restriction to $L$ has degree at most $2$ and vanishes at $p,q,r$, so it vanishes identically. Hence the equation of $L$ divides $g$; since $g$ is quadratic, its other factor is linear.
 >
 > **(b)** Suppose there were five common points. Apply (a) to two of them and write $g=L_1L_2$. Every common point lies on $V(g)=L_1\cup L_2$. Among five points, one line contains at least three. The restrictions of both $f_1$ and $f_2$ to that line are quadratics with at least three zeros, so both vanish identically there. That line is a common linear factor, contrary to hypothesis. Thus there are at most four common points.

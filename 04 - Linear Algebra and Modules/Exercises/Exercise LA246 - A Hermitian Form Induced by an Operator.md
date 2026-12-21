@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transfer the operator between the two arguments to check conjugate symmetry of the induced pairing.
+>
+> ### Proof
 > Because the original form is conjugate-linear in its first variable, linear in its second, and $T$ is linear, the rule $\{v,w\}=(v,Tw)$ is sesquilinear.
 >
 > Furthermore,

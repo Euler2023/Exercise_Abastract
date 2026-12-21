@@ -43,6 +43,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare unique internal factorizations with the external multiplication rule determined by conjugation.
+>
+> ### Proof
 > **(a)** Normality makes $\gamma_x(N)=N$ for every $x\in H$, and
 >
 > $$
@@ -94,7 +98,10 @@ created: 2026-08-28
 - [[01 - Group Theory/Concepts/Direct Products|Direct Products]]
 - [[01 - Group Theory/Concepts/Normal Subgroups|Normal Subgroups]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
-- [[01 - Group Theory/Exercises/Exercise G91 - A Retraction Gives an Internal Semidirect Product|Exercise G91]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G91 - A Retraction Gives an Internal Semidirect Product|G91]] — A retraction supplies the normal kernel and complementary subgroup for the internal construction.
 
 ## Notes
 

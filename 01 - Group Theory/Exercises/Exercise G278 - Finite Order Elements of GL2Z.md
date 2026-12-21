@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Constrain the eigenvalue orders by the degrees of their cyclotomic polynomials and test which pairs can occur.
+>
+> ### Proof
 > Let $A\in GL_2(\mathbb Z)$ have finite order.
 >
 > **(a) Field theory.** Since $A^m=I$ for some $m$, its minimal polynomial divides $x^m-1$, which has no repeated roots in characteristic zero. Thus $A$ is diagonalizable over $\mathbb C$, and its eigenvalues are roots of unity. Any nonrational eigenvalue $\lambda$ has degree at most $2$ over $\mathbb Q$, so if its order is $n$, then $\varphi(n)\le2$. Hence $n\in\{3,4,6\}$; the rational roots of unity give $n=1,2$. If both eigenvalues are rational, diagonalizability makes the order at most $2$; if they are nonreal, they are a conjugate pair of the same order. Therefore the order of $A$ belongs to

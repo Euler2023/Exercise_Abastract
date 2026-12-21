@@ -34,6 +34,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Vary one point in an otherwise fixed subset and bound all such subsets above by a finite Cartesian power.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > For $n=1$, the singleton map is a bijection $A\to\Phi_1$. For $n>1$, fix an $(n-1)$-element set $F\subseteq A$. The map $a\mapsto F\cup\{a\}$ injects $A\setminus F$ into $\Phi_n$, since $a$ is the unique element outside $F$ in its image.

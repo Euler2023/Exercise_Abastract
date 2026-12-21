@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the two class groups via the sign map and translate the quotient into a field degree.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The book's big Hilbert class field permits real places to become complex and has Galois group the narrow class group $\mathrm{Cl}_K^1$. The small Hilbert class field requires real places to split completely and corresponds to the ordinary class group $\mathrm{Cl}_K$. Their inclusion is $H\subseteq K^1$.

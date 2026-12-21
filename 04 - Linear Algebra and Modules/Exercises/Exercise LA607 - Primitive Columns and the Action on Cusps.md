@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Represent each cusp by a primitive column and use unimodularity to track primitivity and the sign ambiguity under the action.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** Put $A=pa+qc$, $C=ra+tc$. Since $pt-qr=1$,

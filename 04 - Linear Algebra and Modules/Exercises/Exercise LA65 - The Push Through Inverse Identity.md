@@ -33,6 +33,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transfer eigenvectors through a factor and verify the reversed inverse formula by direct multiplication.
+>
+> ### Proof
 > (a) If $ABx=\lambda x$ with $\lambda\ne0$, then $Bx\ne0$ and
 >
 > $$
@@ -73,7 +77,10 @@ created: 2026-08-23
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 - [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|Linear Transformations]]
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA140 - Similarity of AB and BA When A Is Invertible|Exercise LA140]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA140 - Similarity of AB and BA When A Is Invertible|LA140]] — Compare the rectangular case with similarity of the two products when one factor is invertible.
 
 ## Notes
 

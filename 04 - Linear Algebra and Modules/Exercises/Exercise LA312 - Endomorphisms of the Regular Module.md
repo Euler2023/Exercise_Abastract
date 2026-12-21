@@ -26,6 +26,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the image of each ring element through the image of the module generator $1$.
+>
+> ### Proof
 > Put $a=\varphi(1)$. For every $r\in R$, left $R$-linearity gives
 >
 > $$

@@ -34,15 +34,19 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track transcendence bases under the freeness hypothesis and isolate the algebraic elements after adjoining the other field.
+>
+> ### Proof
 > We say that $k$ is **relatively algebraically closed** in $K$ when every element of $K$ algebraic over $k$ lies in $k$. Freeness ensures that a transcendence basis of either factor remains algebraically independent over the other. We do not replace freeness by a cardinal equality when transcendence degrees are infinite.
 >
-> ### 1. When $K/k$ is separable
+> #### 1. When $K/k$ is separable
 >
 > The two assumptions on $K/k$ say that it is regular. Lang VIII, Theorem 4.13 states that if $K/k$ is regular and $K,L$ are free over $k$, then $KL/L$ is regular [printed p. 367, PDF p. 382]. In particular, $L$ is relatively algebraically closed in $KL$. All hypotheses of that theorem are present here.
 >
 > For the remaining case assume $L/k$ is separable. If $k$ is finite, it is perfect, so every extension of $k$ is separable and the preceding case applies. We may therefore suppose that $k$ is infinite. We prove the two preservation statements needed below.
 >
-> ### 2. Pure transcendental base change
+> #### 2. Pure transcendental base change
 >
 > Let $E$ be an infinite field relatively algebraically closed in a field $M$, and let $T$ be transcendental over $M$. We prove that $E(T)$ is relatively algebraically closed in $M(T)$.
 >
@@ -62,7 +66,7 @@ created: 2026-09-15
 >
 > Iterating this argument proves that $k(T_1,\ldots,T_s)$ is relatively algebraically closed in $K(T_1,\ldots,T_s)$ whenever the $T_i$ are algebraically independent over $K$.
 >
-> ### 3. Finite separable base change
+> #### 3. Finite separable base change
 >
 > Let $E$ be relatively algebraically closed in $M$, and let $N/E$ be finite separable in a common algebraically closed overfield. Let $G/E$ be a finite Galois closure of $N/E$.
 >
@@ -79,7 +83,7 @@ created: 2026-09-15
 >
 > Now let $\beta\in MN$ be algebraic over $N$. It is algebraic over $G$, so $\beta\in G$ by the preceding paragraph. Every automorphism of $G/N$ extends to $MG$ fixing $M$ and fixes $MN$ pointwise. Thus $\beta\in G^{\operatorname{Gal}(G/N)}=N$. This proves that $N$ is relatively algebraically closed in $MN$.
 >
-> ### 4. Apply the two lemmas when $L/k$ is separable
+> #### 4. Apply the two lemmas when $L/k$ is separable
 >
 > Let $\alpha\in KL$ be algebraic over $L$. A rational expression for $\alpha$ uses finitely many elements of $K$ and $L$, and one algebraic equation for $\alpha$ uses finitely many further coefficients in $L$. Choose a finitely generated intermediate field $L_0/k$ containing all these elements of $L$. Then
 > $$

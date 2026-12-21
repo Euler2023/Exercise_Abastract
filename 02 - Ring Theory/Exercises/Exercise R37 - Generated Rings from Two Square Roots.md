@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce powers of each radical and determine which coefficient combinations survive the integral parity constraints.
+>
+> ### Proof
 > Since $(\alpha+\beta)(\beta-\alpha)=1$, we have $\gamma^{-1}=\beta-\alpha$. Also
 >
 > $$

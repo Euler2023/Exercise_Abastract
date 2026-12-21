@@ -26,6 +26,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a common shift that removes the quadratic term while preserving all root differences.
+>
+> ### Proof
 > For $f(x)=x^3+ax^2+bx+c$, put $x=y-a/3$. All roots are translated equally, so pairwise differences and the discriminant are unchanged. Expansion gives
 > $$
 > y^3+py+q,\qquad

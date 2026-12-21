@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transport conjugation to rotations of vectors via the cross product and express the orbit radius in terms of the trace of the matrix square.
+>
+> ### Proof
 > Every $A\in W$ has a unique expression
 >
 > $$
@@ -42,7 +46,7 @@ created: 2026-08-24
 > \qquad(a\in\mathbb R^3).
 > $$
 >
-> For $x\in\mathbb R^3$ and $P\in SO_3$, preservation of the oriented cross product gives
+> For $x\in\mathbb R^3$ and $P\in SO_3$, the identity $\langle (Pa)\times(Pb),Pc\rangle=\det(P)\det(a,b,c)=\langle P(a\times b),Pc\rangle$ for all $c$ shows that $P$ preserves the cross product. Hence
 >
 > $$
 > P[a]_{\times}P^{\mathsf T}x
@@ -51,13 +55,13 @@ created: 2026-08-24
 > =[Pa]_{\times}x.
 > $$
 >
-> Thus this action is equivalent to the standard action of $SO_3$ on $\mathbb R^3$. The origin is one orbit, and for every $r>0$ the sphere
+> Thus this action is equivalent to the standard action of $SO_3$ on $\mathbb R^3$. Two nonzero vectors of equal length can be normalized and extended to positively oriented orthonormal bases. The map taking the first basis to the second is a rotation, so vectors of equal length lie in the same orbit. The origin is one orbit, and for every $r>0$ the sphere
 >
 > $$
 > \mathcal O_r=\{[a]_{\times}:\|a\|=r\}
 > $$
 >
-> is one orbit. Equivalently, the orbits are the level sets of
+> is one orbit. The vector triple product gives $[a]_{\times}^2=aa^{\mathsf T}-\|a\|^2 I_3$. Taking traces shows that the orbits are the level sets of
 >
 > $$
 > \sqrt{-\frac12\operatorname{tr}(A^2)}=\|a\|.
@@ -69,6 +73,13 @@ created: 2026-08-24
 
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
+- [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|Adjoint Representation and Invariant Trace Forms]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep33 - Cross Product su2 and so3 as Lie Algebras|Rep33]] — The same map takes cross products to commutators.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA290 - Matrix of the Spin Rotation|LA290]] — The cross-product matrix also appears in the spin rotation formula.
+- [[06 - Representation Theory/Exercises/Exercise Rep27 - Conjugacy Orbits of Traceless Two by Two Matrices|Rep27]] — Compare the orbit geometry of a different three-dimensional real Lie algebra.
 
 ## Notes
 

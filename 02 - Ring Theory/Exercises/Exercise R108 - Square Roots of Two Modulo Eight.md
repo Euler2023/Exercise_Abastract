@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate odd and even representatives and list the square residues in each case.
+>
+> ### Proof
 > If $x$ is odd, write $x=2k+1$. Then
 >
 > $$

@@ -33,6 +33,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use determinant one to put the conjugate eigenvalues on the circle and read the rotation block in the real basis from an eigenvector.
+>
+> ### Proof
 > Let $\lambda$ be a nonreal eigenvalue. Since the characteristic polynomial is real of degree two, the other eigenvalue is $\bar\lambda$. The determinant condition gives $\lambda\bar\lambda=1$, so $\lambda=e^{i\theta}$ for some real $\theta$. Since $\lambda$ is nonreal, $\theta\notin\pi\mathbb Z$.
 >
 > Choose a nonzero eigenvector $v=p+iq$ for $e^{i\theta}$ with $p,q\in\mathbb R^2$. The conjugate $\bar v=p-iq$ is an eigenvector for $e^{-i\theta}$. As in Chapter 3, Exercise 20, these vectors are linearly independent over $\mathbb C$ because their eigenvalues are distinct. Since $p,q$ span them over $\mathbb C$, the two real vectors form a basis of $\mathbb R^2$.
@@ -56,7 +60,10 @@ created: 2026-11-25
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA689 - Real Normal Form for a Trace Zero Matrix|Real Normal Form for a Trace Zero Matrix]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA689 - Real Normal Form for a Trace Zero Matrix|LA689]] — Compare the real rotation block with the block for a traceless matrix having imaginary eigenvalues.
 
 ## Notes
 

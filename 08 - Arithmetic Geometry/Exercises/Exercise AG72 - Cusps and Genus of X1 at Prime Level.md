@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count cusps above each cusp of $X_0(p)$ and insert the relative covering degrees in the genus formula.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** Choose $\delta\in SL_2(\mathbb Z)$ with $\delta(s)=\infty$. Then $\delta\gamma\delta^{-1}$ is an integral determinant-one matrix with lower left entry zero. Its diagonal entries are both $1$ or both $-1$, so its trace is $\pm2$. Trace is unchanged under conjugation.

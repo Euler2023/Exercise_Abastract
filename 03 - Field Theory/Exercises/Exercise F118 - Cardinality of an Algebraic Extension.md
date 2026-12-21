@@ -32,6 +32,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Cover the extension by the finite root sets of polynomials over its base field.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Let $\kappa=|K|$, an infinite cardinal. For each $d\ge0$, polynomials of degree at most $d$ identify with $K^{d+1}$, so there are $\kappa$ of them. A countable union gives $|K[t]|=\kappa$: the upper bound follows from $\kappa\aleph_0=\kappa$, and constant polynomials give the lower bound.

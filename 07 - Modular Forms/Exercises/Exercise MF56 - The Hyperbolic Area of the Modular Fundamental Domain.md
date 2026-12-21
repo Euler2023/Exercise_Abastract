@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Integrate the hyperbolic density vertically from the unit circle and evaluate the remaining real integral.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The cusp and the identified boundary arcs have measure zero, so they contribute nothing to the integral. Thus

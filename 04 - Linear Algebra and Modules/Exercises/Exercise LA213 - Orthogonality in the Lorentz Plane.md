@@ -34,6 +34,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Swap the two coordinates to find a Lorentz-orthogonal direction and determine when it coincides with the original line.
+>
+> ### Proof
 > For $u=(a,b)^{\mathsf T}$, the vector $v=(b,a)^{\mathsf T}$ satisfies
 >
 > $$

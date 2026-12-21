@@ -1,7 +1,7 @@
 ---
 title: "Exercise G66: Counting Equivalence Relations on Five Elements"
 topic: group-theory
-difficulty: Advanced
+difficulty: advanced
 status: in-progress
 tags:
   - exercise
@@ -28,13 +28,17 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Fix one element, choose the remaining members of its block and count partitions of the complement.
+>
+> ### Proof
 > The number is the Bell number $B_5$. Partition by the size $k$ of the block containing a fixed element. Using $B_0=1,B_1=1,B_2=2,B_3=5,B_4=15$,
-> 
+>
 > $$
 > B_5=\sum_{k=1}^5\binom4{k-1}B_{5-k}
 > =15+4\cdot5+6\cdot2+4\cdot1+1=52.
 > $$
-> 
+>
 > Therefore there are $52$ equivalence relations.
 
 ## Related Concepts

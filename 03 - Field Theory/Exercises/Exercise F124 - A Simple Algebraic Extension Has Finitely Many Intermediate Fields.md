@@ -35,6 +35,10 @@ created: 2026-10-02
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover each intermediate field from the coefficients of a monic divisor of the original minimal polynomial.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Put $K=F(\alpha)$ and let $f\in F[X]$ be the monic minimal polynomial of $\alpha$ over $F$. Since $\alpha$ is algebraic, $[K:F]=\deg f$ is finite. Consequently every intermediate field $E$ has finite degree over $F$ and $K$ has finite degree over $E$.
@@ -80,6 +84,10 @@ created: 2026-10-02
 - [[03 - Field Theory/Concepts/Degree of Extension|Degree of Extension]]
 - [[03 - Field Theory/Concepts/Algebraic Extensions|Algebraic Extensions]]
 - [[03 - Field Theory/Concepts/Purely Inseparable Extensions|Purely Inseparable Extensions]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F123 - Finitely Many Intermediate Fields Imply a Primitive Element|F123]] — The reverse implication turns the finite-intermediate-field condition into a criterion for simplicity.
 
 ## Notes
 

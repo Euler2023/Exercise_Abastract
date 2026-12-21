@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Turn a nontrivial factorization of the exponent into two integer factors greater than one by a geometric sum.
+>
+> ### Proof
 > Suppose $n$ is composite, say $n=ab$ with $a,b>1$. Then
 >
 > $$

@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Show that any normalizing matrix must preserve the unique invariant full flag.
+>
+> ### Proof
 > Let $F_i=\langle e_1,\ldots,e_i\rangle$. The group $B$ is precisely the stabilizer of the complete flag $(F_i)$, and conjugation by $B$ preserves $U$, so $B\subseteq N(U)\cap N(B)$. The common fixed space of $U$ is $F_1$; applying the same observation to the induced action on $\mathbb C^n/F_1$ successively recovers every $F_i$. Hence a normalizer of $U$ preserves the flag and lies in $B$. Similarly $F_1$ is the unique common invariant line of $B$, and successive quotients recover the flag, so $N(B)\subseteq B$. Therefore $N(U)=B=N(B)$. $\square$
 
 ## Related Concepts

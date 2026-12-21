@@ -45,10 +45,14 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift a generator through the Artin-Schreier equation and compute its iterate using the trace.
+>
+> ### Proof
 >
 > Let $F$ be a field of characteristic $p > 0$, and let $K/F$ be a cyclic extension of degree $[K:F] = p^{m-1}$ ($m \ge 2$) with Galois group $G = \operatorname{Gal}(K/F) = \langle \sigma \rangle$.
 >
-> ### (a) Existence of $\alpha \in K$ via Additive Hilbert 90
+> #### (a) Existence of $\alpha \in K$ via Additive Hilbert 90
 >
 > Let $\beta \in K$ satisfy $\operatorname{Tr}_F^K(\beta) = 1$.
 > In characteristic $p$, the Frobenius map $x \mapsto x^p$ commutes with every field automorphism:
@@ -76,7 +80,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (b) Irreducibility of $X^p - X - \alpha$ over $K$
+> #### (b) Irreducibility of $X^p - X - \alpha$ over $K$
 >
 > By the [[05 - Galois Theory/Concepts/Artin-Schreier Extensions|Artin–Schreier theorem]], the polynomial $f(X) = X^p - X - \alpha$ is irreducible over $K$ if and only if $\alpha \notin \wp(K)$, where $\wp(x) = x^p - x$.
 >
@@ -125,7 +129,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (c) The Cyclic Extension $F(\theta)/F$ of Degree $p^m$
+> #### (c) The Cyclic Extension $F(\theta)/F$ of Degree $p^m$
 >
 > Let $\theta$ be a root of $X^p - X - \alpha = 0$ in an algebraic closure.
 > Since $X^p - X - \alpha$ is irreducible of degree $p$ over $K$, $[K(\theta) : K] = p$.

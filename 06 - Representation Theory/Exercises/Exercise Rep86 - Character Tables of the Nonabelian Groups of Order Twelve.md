@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the tables separately using the linear characters and the remaining irreducible degrees in each group.
+>
+> ### Proof
 > For $A_4$, on class sizes $1,3,4,4$, the rows are
 >
 > $$

@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test for an index-two subgroup of the tetrahedral rotation group using its abelian quotients.
+>
+> ### Proof
 > An action on two points is a homomorphism $T\cong A_4\to S_2\cong C_2$. If it were nontrivial, its kernel would be a normal subgroup of $A_4$ of order $6$. But $A_4$ has no subgroup of order $6$: such a subgroup would contain all four Sylow $3$-subgroups or contradict their conjugacy/count.
 >
 > Therefore every homomorphism $A_4\to C_2$ is trivial. The only action fixes both points. $\square$

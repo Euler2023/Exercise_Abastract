@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the two principal products after cross-multiplication and cancel their common invertible ideal.
+>
+> ### Proof
 > Suppose first that $A$ and $A'$ are similar, so $A'=\lambda A$ for some $0\neq\lambda$ in the quadratic field. By the Main Lemma,
 >
 > $$

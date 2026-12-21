@@ -42,6 +42,10 @@ created: 2026-11-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Differentiate the finite sums defining the entries of the product and collect the two ordered matrix terms.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $A,B:J\to M_n(\mathbb C)$ be smooth on an open real interval $J$. The entry

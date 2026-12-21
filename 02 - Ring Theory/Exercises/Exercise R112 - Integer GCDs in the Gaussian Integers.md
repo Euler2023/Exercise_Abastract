@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use an integral Bezout combination to compare ordinary and Gaussian common divisors.
+>
+> ### Proof
 > Assume $a$ and $b$ are not both zero, and let
 >
 > $$

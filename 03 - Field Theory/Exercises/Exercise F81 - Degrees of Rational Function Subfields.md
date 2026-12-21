@@ -34,6 +34,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Introduce an independent variable for the rational function and prove irreducibility by comparing its linear coefficient and constant term.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > **(a)** Choose $y\in K\setminus F$, and write $y=f(x)/g(x)$ with $f,g\in F[X]$, $g\ne0$. The polynomial $f(T)-yg(T)\in K[T]$ vanishes at $x$. It is nonzero: if every coefficient vanished, comparison with any nonzero coefficient of $g$ would give $y\in F$. Thus $x$ is algebraic over $K$.
@@ -50,9 +54,13 @@ created: 2026-09-06
 - [[03 - Field Theory/Concepts/Degree of Extension|Degree of Extension]]
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]
 
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F62 - Automorphisms of K of X over an Arbitrary Field|F62]] — Apply the degree calculation to classify automorphisms of the rational function field over an arbitrary field.
+
 ## Notes
 
 - **Imported input:** Gauss’s lemma over a UFD [S2, Ch. IV, §2, printed pp. 181–182, PDF pp. 196–197].
-- **Related exercise:** [[03 - Field Theory/Exercises/Exercise F62 - Automorphisms of K of X over an Arbitrary Field|F62]] uses this degree calculation to classify automorphisms; that different numbered task keeps its own note.
+- **Source scope.** The degree calculation and its application to field automorphisms are separate numbered exercises.
 
 - **Source status:** The numbered statement, multipart structure, and notation were checked against the original PDF [S2, Ch. V, Ex. 20, printed p. 254, PDF p. 269]. The solution is an independent derivation except where a source-contained argument, external input, or conjectural boundary is explicitly identified.

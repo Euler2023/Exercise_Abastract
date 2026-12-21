@@ -33,6 +33,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate the adjoined element to find constraints on the coefficient ring and substitute back to identify each quotient.
+>
+> ### Proof
 > **(a)** Multiplying $2\alpha=6$ by $3$ gives $6\alpha=18$. Comparing with $6\alpha=15$ yields $3=0$. Then $2$ is invertible and $2\alpha=0$ gives $\alpha=0$. Thus $R'\cong\mathbb F_3$.
 >
 > **(b)** The relation $\alpha=10$ reduces $2\alpha-6$ to $14$. Hence $R'\cong\mathbb Z/14\mathbb Z$, with $\alpha$ represented by $10$.

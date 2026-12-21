@@ -26,6 +26,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test for rational roots first, then use the discriminant to distinguish the transitive cubic groups.
+>
+> ### Proof
 > The rational-root test proves (a), (c), (d), (e), and (f) irreducible. Polynomial (b) factors:
 > $$
 > x^3+3x+14=(x+2)(x^2-2x+7).

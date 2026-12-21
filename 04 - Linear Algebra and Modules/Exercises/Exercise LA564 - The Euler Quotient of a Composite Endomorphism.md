@@ -34,6 +34,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Place the two maps and their composite in the kernel-cokernel exact sequence and cancel the intermediate orders.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > By definition, $q_{0,f}(A)=\#\operatorname{coker}f/\#\ker f$. Consider the exact sequence

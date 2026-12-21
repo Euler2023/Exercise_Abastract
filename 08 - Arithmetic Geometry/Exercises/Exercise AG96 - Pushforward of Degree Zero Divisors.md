@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Collect divisor coefficients by image point and compare the resulting degree with the original sum.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The divisor group is the free abelian group on the points of the surface. For a finite divisor $D=\sum_x n_x[x]$, the source defines

@@ -38,8 +38,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the determinant in each field and solve the reduced equations separately in the singular characteristic.
+>
+> ### Proof
 > Since $\det A=3$, the homogeneous system has only $0$ over $\mathbb Q$, $\mathbb F_2$, and $\mathbb F_7$. Substitution in $AX=B$ gives $3x=1$, $y=1-x$, and $z=-1-x$. Hence
-> 
+>
 > $$
 > \begin{array}{c|c|c}
 > \text{field}&AX=0&AX=B\\ \hline
@@ -48,13 +52,13 @@ created: 2026-08-23
 > \mathbb F_7&\{0\}&\{(5,3,1)^t\}
 > \end{array}
 > $$
-> 
+>
 > Over $\mathbb F_3$, the homogeneous equations give
-> 
+>
 > $$
 > \ker A=\{t(1,2,2)^t:t\in\mathbb F_3\}.
 > $$
-> 
+>
 > For $AX=B$, the first two equations still give $y=1-x$ and $z=2-x$, but the third then reduces to $0=1$. Thus $AX=B$ has no solution over $\mathbb F_3$.
 
 ## Related Concepts

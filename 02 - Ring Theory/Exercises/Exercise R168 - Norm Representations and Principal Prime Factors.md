@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the principal ideal of the represented prime into conjugate principal ideals using the field norm.
+>
+> ### Proof
 > Put $\delta=\sqrt d$ and $\alpha=a+b\delta$. Then
 >
 > $$

@@ -33,6 +33,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the defining rational function modulo squares and track odd orders, including the order at infinity.
+>
+> ### Proof
 > Put $F=\mathbb C(t)$. Because $\operatorname{char}F=0$, every nontrivial quadratic extension has the form
 > $$
 > K=F(\sqrt a),\qquad a\in F^\times/F^{\times2}.

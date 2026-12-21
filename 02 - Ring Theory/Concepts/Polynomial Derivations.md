@@ -39,6 +39,7 @@ A derivation retains the algebraic product rule of differentiation. It depends o
 
 ## Related Concepts
 
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Examples|Matrix of Differentiation on Quadratic Polynomials]]
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
 - [[02 - Ring Theory/Concepts/Integral Domains|Integral Domains]]
 - [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]

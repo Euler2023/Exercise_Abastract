@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Adjoin the coefficients first and use transitivity of algebraicity for each complex root.
+>
+> ### Proof
 > Let $\overline{\mathbb Q}\subset\mathbb C$ be the field of algebraic numbers, and take a nonconstant polynomial
 > $$
 > f(x)\in\overline{\mathbb Q}[x].

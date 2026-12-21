@@ -18,9 +18,9 @@ created: 2026-08-24
 ## Problem Statement
 
 > [!question] Exercise 2.3
-> Let $A$ be an $n\times n$ complex matrix, and define $T$ on $\mathbb C^{n\times n}$ by $T(M)=AM-MA$.
+> Let $A$ be an $n\times n$ complex matrix.
 >
-> (a) Prove that the rank of $T$ is at most $n^2-n$.
+> (a) Consider the linear operator $T$ defined on the space $\mathbb C^{n\times n}$ of all complex matrices by the rule $T(M)=AM-MA$. Prove that the rank of this operator is at most $n^2-n$.
 >
 > (b) Determine the eigenvalues of $T$ in terms of the eigenvalues $\lambda_1,\ldots,\lambda_n$ of $A$.
 
@@ -29,27 +29,42 @@ created: 2026-08-24
 > [!hint]- Hint 1
 > Put $A$ in Jordan form. Each Jordan block of size $r$ supplies $r$ independent matrices commuting with $A$.
 
+> [!hint]- Hint 2
+> For the spectrum, order the units by increasing row and, within each row, decreasing column.
+
 ## Solution
 
 > [!success]- Solution
-> (a) Similarity of $A$ induces similarity of its commutator operator, so put $A$ in Jordan form. For every Jordan block $J_r(\lambda)=\lambda I+N$, place $I,N,\ldots,N^{r-1}$ in that block and zeros in all other blocks. These matrices commute with $A$ and are linearly independent. Summing over the blocks gives $n$ independent elements of $\ker T$. Hence
+> ### Approach
+> Bound the rank using commuting powers within each Jordan block and read the spectrum from a triangular matrix for the commutator.
+>
+> ### Proof
+> **(a)** If $J=P^{-1}AP$, then $P^{-1}T(M)P=J(P^{-1}MP)-(P^{-1}MP)J$. This intertwining identity permits a change to Jordan form over $\mathbb C$.
+>
+> In a block $J_r(\lambda)=\lambda I+N$, the powers $I,N,\ldots,N^{r-1}$ commute with the block. They are independent since each occupies a different superdiagonal, counting the diagonal as the zeroth. Extend them by zero outside this block. Different blocks have disjoint support, giving $n$ independent elements of $\ker T$ in all. Rank-nullity gives $\operatorname{rank}T\le n^2-n$.
+>
+> **(b)** Take $A=(a_{ij})$ upper triangular in this basis, with diagonal entries $\lambda_i$. Then
 >
 > $$
-> \operatorname{rank}T=n^2-\dim\ker T\le n^2-n.
+> T(E_{ij})=(\lambda_i-\lambda_j)E_{ij}
+> +\sum_{p<i}a_{pi}E_{pj}-\sum_{q>j}a_{jq}E_{iq}.
 > $$
 >
-> (b) Triangularize $A$ with diagonal entries $\lambda_1,\ldots,\lambda_n$. In a suitable ordering of the matrix units, $T$ is triangular and its diagonal entries are
->
-> $$
-> \lambda_i-\lambda_j\qquad(1\le i,j\le n).
-> $$
+> Order the units by increasing $i$ and then decreasing $j$. Every unit in either sum precedes $E_{ij}$, so the operator matrix is upper triangular with diagonal entries $\lambda_i-\lambda_j$.
 >
 > Therefore these $n^2$ differences, counted with algebraic multiplicity, are the eigenvalues of $T$.
 
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Rank and Nullity|Rank and Nullity]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA115 - Singularity of the Commutator Operator|Exercise LA115]]
+- [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form|Jordan Canonical Form]]
+- [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|Adjoint Representation and Invariant Trace Forms]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA115 - Singularity of the Commutator Operator|LA115]] — The identity matrix already gives one zero eigenvector.
+- [[06 - Representation Theory/Exercises/Exercise Rep118 - Inner Derivations and the Adjoint Lie Map|Rep118]] — The commutator operator is the adjoint action of $A$.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA468 - Coordinate Differences and Dual Bases on Trace Zero Diagonals|LA468]] — Adjacent diagonal entries give the simple differences among these eigenvalues.
 
 ## Notes
 

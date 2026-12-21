@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the action on the three-cycle from the permutation of the remaining letters and impose even parity on the latter.
+>
+> ### Proof
 > The displayed centralizer description holds because a commuting permutation preserves the support of $q$. All three powers of $q$ are even. Hence the answer is
 >
 > $$

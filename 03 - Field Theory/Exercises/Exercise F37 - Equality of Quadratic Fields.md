@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare square classes by expanding a candidate radical in the other quadratic basis.
+>
+> ### Proof
 > Assume first that neither $d$ nor $d'$ is a square in $\mathbb Q$. Then
 >
 > $$

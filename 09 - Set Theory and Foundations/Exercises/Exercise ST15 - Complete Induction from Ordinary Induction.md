@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Strengthen the ordinary induction statement to cover the entire initial segment so that the complete-induction hypothesis applies at the next step.
+>
+> ### Proof
 > Let $P(n)$ be the assertion that every $m\le n$ belongs to $S$.
 >
 > For $n=1$, there is no natural number $m<1$. The stated complete-induction hypothesis is therefore vacuously satisfied and gives $1\in S$, so $P(1)$ holds.
@@ -38,7 +42,10 @@ created: 2026-08-28
 ## Related Concepts
 
 - [[Mathematical Induction and Peano Arithmetic|Mathematical Induction and Peano Arithmetic]]
-- [[Exercise ST14 - Translation and Trichotomy for the Natural Order|Translation and Trichotomy for the Natural Order]]
+
+## Related Exercises
+
+- [[09 - Set Theory and Foundations/Exercises/Exercise ST14 - Translation and Trichotomy for the Natural Order|ST14]] — Use the description of the predecessors of a successor in the induction step.
 
 ## Notes
 

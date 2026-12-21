@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the triple-angle identity to produce an irreducible cubic for the required coordinate.
+>
+> ### Proof
 > Let $u=2\cos40^\circ$. The identity
 >
 > $$

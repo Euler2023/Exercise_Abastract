@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the quotient by $x-1$ with $\mathbb Z$ and pull back each principal ideal along evaluation.
+>
+> ### Proof
 > Evaluation at $1$ is surjective and has kernel $(x-1)$. Hence
 >
 > $$

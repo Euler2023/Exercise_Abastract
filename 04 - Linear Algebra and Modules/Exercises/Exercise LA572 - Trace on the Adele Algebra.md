@@ -35,6 +35,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute traces in local multiplication matrices and use a product basis to compare the traces across a tower.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > The integral basis at almost all places from the preceding exercise gives, by base change, $\mathbb A_L\cong L\otimes_K\mathbb A_K$, a free $\mathbb A_K$-module of rank $[L:K]$. Thus the trace of a multiplication matrix is well-defined.

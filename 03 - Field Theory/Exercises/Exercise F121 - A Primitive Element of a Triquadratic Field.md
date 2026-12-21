@@ -33,6 +33,10 @@ created: 2026-10-02
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover the individual square roots from a proposed sum to show that it generates the triquadratic field.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Use the positive real square roots and set
@@ -88,8 +92,13 @@ created: 2026-10-02
 - [[03 - Field Theory/Concepts/Minimal Polynomials|Minimal Polynomials]]
 - [[05 - Galois Theory/Concepts/Square Classes and Multiquadratic Extensions|Square Classes and Multiquadratic Extensions]]
 
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F16 - Primitive Elements of a Biquadratic Field|F16]] — Compare the classification of biquadratic generators with recovery of three radicals from one sum.
+- [[05 - Galois Theory/Exercises/Exercise Gal16 - The Galois Group of a Triradical Field|Gal16]] — Compute the degree and the independent sign changes of the same triquadratic field.
+- [[05 - Galois Theory/Exercises/Exercise Gal21 - All Subfields of Q sqrt2 sqrt3 sqrt5|Gal21]] — Check the proposed generator against the list of proper intermediate fields.
+
 ## Notes
 
 - **Source and proof status:** The complete statement was visually checked in Dummit–Foote, third edition, §14.4, Exercise 2, printed p. 595 / PDF p. 608. The recovery calculation is an independent derivation for this vault, not a textbook solution.
 - **Routing and method:** The proof uses field operations and explicit recovery of generators, so Field Theory is primary. It does not require the primitive element theorem, a prior degree calculation, or Galois correspondence.
-- **Related exercises:** [[03 - Field Theory/Exercises/Exercise F16 - Primitive Elements of a Biquadratic Field|Exercise F16]] classifies generators of a biquadratic field. [[05 - Galois Theory/Exercises/Exercise Gal16 - The Galois Group of a Triradical Field|Exercise Gal16]] and [[05 - Galois Theory/Exercises/Exercise Gal21 - All Subfields of Q sqrt2 sqrt3 sqrt5|Exercise Gal21]] study the degree, Galois group, and intermediate fields of the same triquadratic field; their tasks differ from the present construction.

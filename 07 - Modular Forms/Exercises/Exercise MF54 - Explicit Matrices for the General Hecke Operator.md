@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sum over the translation entries of the Hecke matrices before collecting each surviving Fourier index.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > We use Proposition 5.3.1 [S7, printed p. 180 / PDF p. 194] as an imported coefficient formula. Its assigned regrouping details are supplied independently in Exercise 5.3.4. Write $f(\tau)=\sum_{r\geq0}a_rq^r$. For a divisor $d\in S_n$ put $a=n/d$. Since the matrix $\gamma_j=\begin{pmatrix}a&j\\0&d\end{pmatrix}$ has determinant $n$,

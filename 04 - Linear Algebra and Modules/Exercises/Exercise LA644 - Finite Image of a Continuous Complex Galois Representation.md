@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pull back a complex identity neighborhood containing no nontrivial subgroup and place an open normal subgroup of the Galois group inside the kernel.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Exercise 9.2.2 supplies an identity neighborhood $W$ of $\mathrm{GL}_d(\mathbb C)$ containing no nontrivial subgroup. Continuity makes $\rho^{-1}(W)$ an open identity neighborhood of $G_{\mathbb Q}$, so it contains $U(F)$ for a Galois number field $F$. The image $\rho(U(F))$ is a subgroup contained in $W$, hence trivial. Thus $U(F)\subseteq\ker\rho$. The formula $\bar\rho(\sigma|_F)=\rho(\sigma)$ is well-defined and gives the asserted factorization. Its source is finite, so its image is finite. The factor map is continuous because a finite Galois group has the discrete topology.

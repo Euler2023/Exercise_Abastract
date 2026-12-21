@@ -60,6 +60,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose an element into its image in a chosen section and a residual kernel element to relate the two splittings.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > **(a) From a right splitting to a left splitting.** Suppose $\varphi:M''\to M$ satisfies $g\varphi=\operatorname{id}_{M''}$. For $m\in M$,

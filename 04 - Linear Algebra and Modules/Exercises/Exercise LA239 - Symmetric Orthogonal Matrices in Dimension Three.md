@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine the real spectral theorem with preservation of lengths to classify the possible signs on the eigenlines.
+>
+> ### Proof
 > **Proof scope:** Independent application of Artin's **Theorem 8.6.10(b)**, the real symmetric spectral theorem: a real symmetric matrix has a real orthonormal eigenbasis and real eigenvalues. [S1, printed p. 245, PDF p. 257]
 >
 > Since $A$ is real symmetric, this theorem gives a real orthogonal matrix $P$ such that

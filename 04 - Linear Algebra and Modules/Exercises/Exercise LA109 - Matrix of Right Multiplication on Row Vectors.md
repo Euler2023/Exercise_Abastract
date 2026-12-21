@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the rows produced by right multiplication with the columns required in the coordinate matrix.
+>
+> ### Proof
 > The $i$th column of the representing matrix is the coordinate column of $e_i^tA$, namely the transpose of the $i$th row of $A$. These are precisely the columns of $A^t$. Therefore the required matrix is $A^t$.
 
 ## Related Concepts

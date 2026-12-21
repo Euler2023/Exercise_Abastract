@@ -32,12 +32,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the constrained coordinate through the others and extract one vector per free variable.
+>
+> ### Proof
 > Solving for $x_1$ gives $x_1=-\sum_{j=2}^n jx_j$. Hence a basis is
-> 
+>
 > $$
 > \{-je_1+e_j:2\le j\le n\}.
 > $$
-> 
+>
 > These $n-1$ vectors satisfy the equation, are independent because their last $n-1$ coordinates are the standard basis, and span every solution by the expression for $x_1$.
 
 ## Related Concepts

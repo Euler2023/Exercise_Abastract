@@ -33,6 +33,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Prescribe nonzero local residue classes in an ideal simultaneously to obtain a class representative avoiding the specified primes.
+>
+> ### Proof
 > If $\mathfrak b=\mathfrak o$, take $c=1$; then $\mathfrak a+\mathfrak b=\mathfrak o$. Assume henceforth that $\mathfrak b$ is proper.
 >
 > Let $\mathfrak p_1,\ldots,\mathfrak p_n$ be the distinct prime ideals appearing in the factorization of $\mathfrak b$. For each $i$,

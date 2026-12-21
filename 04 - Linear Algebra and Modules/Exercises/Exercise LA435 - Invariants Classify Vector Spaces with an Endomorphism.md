@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Regard the endomorphism as multiplication by $t$ and match the cyclic summands supplied by the invariant factors.
+>
+> ### Proof
 > **Proof scope:** Independent solution using the invariant-factor theorem
 >
 > Give $E$ the $k[t]$-module structure $f(t)v=f(A)v$, and give $E'$ the corresponding structure for $A'$. A $k$-linear map $F$ satisfies $FA=A'F$ if and only if it is $k[t]$-linear: the forward implication follows by taking powers and then linear combinations of the identity $FA=A'F$, and the reverse implication follows by taking $f(t)=t$.

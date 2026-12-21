@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Write out the conjugated matrix and combine integrality with the original congruences to identify the intersection subgroup.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $g=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in\Gamma_1(N)$. It belongs to $\alpha^{-1}\Gamma_1(N)\alpha$ precisely when

@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute both pullbacks in local parameters and use the chain rule to compare their behavior under composition.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** First assume $g\ne0$, so its finite order of vanishing is defined. Put $y=h(x)$ and choose local coordinates with $r(y)=q(x)=0$ and $r\circ h=q^{e_x}$, using the local mapping theorem. Write

@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct the induced surjection of coset sets and determine when it is injective.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Define a map of coset sets

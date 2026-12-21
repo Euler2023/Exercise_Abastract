@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the triangle inequality in both orders and examine when the ultrametric bound forces equality.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > From $|x|_p\le|x-y|_p+|y|_p$ we get $|x|_p-|y|_p\le|x-y|_p$. Interchanging the variables gives its negative as another lower bound. Taking the larger of the two proves the assertion, including $x=y$ and zero arguments.

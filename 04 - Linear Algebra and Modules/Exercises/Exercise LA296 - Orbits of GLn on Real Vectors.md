@@ -34,6 +34,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend nonzero vectors to bases to connect their orbits and recover the stabilizer from the first column.
+>
+> ### Proof
 > **(a)** Every invertible matrix fixes $0$, so $\{0\}$ is one orbit. Given nonzero $v,w$, extend each to a basis and take the change-of-basis matrix sending the first basis to the second. It sends $v$ to $w$. Hence
 >
 > $$

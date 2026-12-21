@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the geometric denominator and rescale each exponential term to the defining gamma integral.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For $t>0$, $f_r(t)=\sum_{n\ge0}e^{-(r+n)t}$. The absolute-integral estimate
@@ -50,9 +54,9 @@ created: 2026-10-28
 
 ## Related Concepts
 
-- [[07 - Modular Forms/Concepts/Eisenstein Series]]
-- [[07 - Modular Forms/Concepts/Modular Forms Definition]]
-- [[07 - Modular Forms/Concepts/L-functions]]
+- [[Eisenstein Series]]
+- [[Modular Forms Definition]]
+- [[L-functions]]
 
 ## Notes
 

@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover primitive characters from their conductors and track parity under the two changes of modulus.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** A triple has $u'=tu$ and $v'=N/(tu)$; since $tuv\mid N$, $v\mid v'$. Thus both indicated lifts exist and their moduli multiply to $N$. Lifting preserves evaluation at $-1$, so parity is preserved. Conversely a pair has conductors $u\mid u'$, $v\mid v'$. With $t=u'/u$, $tuv=u'v\mid u'v'=N$, giving a valid triple with the same parity. Primitive inducing characters and their conductors are unique. Recovering them after the forward map returns $\psi,\varphi,u'/u=t$; applying the forward map after the reverse one returns the same characters at moduli $u',N/u'=v'$. The maps are inverse bijections.

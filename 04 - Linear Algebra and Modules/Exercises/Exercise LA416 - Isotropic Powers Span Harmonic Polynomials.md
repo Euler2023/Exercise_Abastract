@@ -23,7 +23,17 @@ created: 2026-09-26
 > \qquad c\in k^n,\quad \sum_i c_i^2=0.
 > $$
 >
-> **Printed hint.** If $Q\in\operatorname{Har}(n,d)$ is orthogonal to every such $H_c^d$, use Exercise 33(h) to show that $r^2\mid Q$. Exercise 33(j) gives $Q(c)=0$ on the zero set of $r^2$; the Hilbert Nullstellensatz gives $Q^s=r^2F$ for some $s>0$. Since $n\ge3$, $r^2$ is irreducible, so $r^2\mid Q$.
+> **Printed hint (summary).** Take $Q\in\operatorname{Har}(n,d)$ orthogonal to all $H_c^d$ with $c\in k^n$. By Exercise 33(h), it suffices to show that $r^2\mid Q$. For $\sum_i c_i^2=0$, Exercise 33(j) gives $Q(c)=0$. The Hilbert Nullstellensatz gives $Q^s=r^2F$ for some $s>0$. Since $n\ge3$, $r^2$ is irreducible, so $r^2\mid Q$.
+
+> [!info] Facts from Exercise 33
+> Write $\operatorname{Pol}(n,d)$ for the homogeneous polynomials of degree $d$, with negative degrees zero. Let $\Delta=\sum_i\partial_{X_i}^2$, $\operatorname{Har}(n,d)=\ker\Delta$ in degree $d$, and $r^2=\sum_i X_i^2$. The Fischer pairing $\langle P,Q\rangle=(P(\partial)Q)(0)$ is symmetric and nondegenerate. Part (h) gives the orthogonal direct sum
+> $$
+> \operatorname{Pol}(n,d)=\operatorname{Har}(n,d)\oplus r^2\operatorname{Pol}(n,d-2).
+> $$
+> Part (i) makes $H_c^d$ harmonic when $r^2(c)=0$. Part (j) with $m=d>0$ gives $\langle Q,H_c^d\rangle=d!Q(c)$ [S2, Ch. XIII, Ex. 33(b), (d)–(j), printed pp. 550–551, PDF pp. 565–566].
+
+> [!warning] Scope of the printed hint
+> The opening line of the hint writes $c\in k^n$ without repeating $r^2(c)=0$. Read $H_c^d$ there with the restriction from Exercise 33(i). Assuming orthogonality for every $c$ without that restriction would test a potentially larger span. Part (h) explains why divisibility suffices. The Nullstellensatz supplies the divisibility step together with irreducibility.
 
 ## Hints
 
@@ -39,9 +49,15 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Handle constants separately, then use the Nullstellensatz to turn orthogonality into divisibility by $r^2$ and apply the harmonic decomposition.
+>
+> ### Proof
 > **Proof scope:** Independently expanded solution of the printed proof route
 >
-> Put $r^2=\sum_{i=1}^nX_i^2$ and $W=\operatorname{span}_k\{H_c^d:r^2(c)=0\}$. Exercise 33(i), proved in [[04 - Linear Algebra and Modules/Exercises/Exercise LA415 - Fischer Pairing and Harmonic Decomposition|Exercise LA415]], gives $W\subseteq\operatorname{Har}(n,d)$.
+> For $d=0$, every zeroth power is the polynomial $1$, which spans the constants. This handles the case excluded by the positive-$m$ hypothesis in Exercise 33(j).
+>
+> Let $d\ge1$ and put $W=\operatorname{span}_k\{H_c^d:r^2(c)=0\}$. By Exercise 33(i), $W\subseteq\operatorname{Har}(n,d)$.
 >
 > Let $Q\in\operatorname{Har}(n,d)$ be orthogonal to $W$ for the Fischer pairing. For any isotropic $c$, Exercise 33(j) with $m=d$ gives
 >
@@ -52,20 +68,24 @@ created: 2026-09-26
 >
 > Characteristic $0$ makes $d!\ne0$, so $Q(c)=0$ whenever $r^2(c)=0$. By the Hilbert Nullstellensatz, $Q\in\sqrt{(r^2)}$: there are $s\ge1$ and $F\in k[X_1,\ldots,X_n]$ with $Q^s=r^2F$.
 >
-> We justify the irreducibility used in the source hint. A homogeneous quadratic factors nontrivially only as a product of two linear forms. The symmetric matrix of such a product has rank at most $2$, while the matrix of $r^2$ is the identity and has rank $n\ge3$. Thus $r^2$ is irreducible. Since $k[X_1,\ldots,X_n]$ is a unique factorization domain, this irreducible polynomial is prime. From $r^2\mid Q^s$ it follows that $r^2\mid Q$.
+> A nontrivial factorization of $r^2$ would have two degree-one factors. Comparing their highest-degree parts gives $r^2=(u^{\mathsf T}X)(v^{\mathsf T}X)$. The symmetric matrix of this product is $(uv^{\mathsf T}+vu^{\mathsf T})/2$, whose image lies in $\operatorname{span}\{u,v\}$. The symmetric matrix of $r^2$ is the identity of rank $n\ge3$, a contradiction. Thus $r^2$ is irreducible. By unique factorization in polynomial rings over a field, it is prime. From $r^2\mid Q^s$ it follows that $r^2\mid Q$.
 >
 > As $Q$ is homogeneous, the quotient has degree $d-2$ when $d\ge2$. If $d<2$, the divisibility forces $Q=0$. In either case $Q\in\operatorname{Har}(n,d)\cap r^2\operatorname{Pol}(n,d-2)$, which is zero by the direct decomposition in Exercise 33(h). Therefore the orthogonal complement of $W$ inside $\operatorname{Har}(n,d)$ is zero.
 >
-> The Fischer pairing is non-degenerate on $\operatorname{Har}(n,d)$: Exercise 33(h) splits the whole non-degenerate polynomial space as an orthogonal direct sum with $r^2\operatorname{Pol}(n,d-2)$. In a finite-dimensional non-degenerate space, a subspace with zero orthogonal complement is the whole space. Hence $W=\operatorname{Har}(n,d)$.
+> Consequently $Q\mapsto\langle Q,\cdot\rangle|_W$ defines an injection $\operatorname{Har}(n,d)\to W^\vee$. Thus $\dim\operatorname{Har}(n,d)\le\dim W$, and the reverse inequality follows from inclusion. This proves equality of the spaces without assuming positivity of the pairing.
 
 ## Related Concepts
 
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA415 - Fischer Pairing and Harmonic Decomposition|Exercise LA415]]
 - [[02 - Ring Theory/Concepts/Hilbert Nullstellensatz|Hilbert Nullstellensatz]]
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA415 - Fischer Pairing and Harmonic Decomposition|LA415]] — Proves the Fischer decomposition and the evaluation formula used in the divisibility argument.
+- [[06 - Representation Theory/Exercises/Exercise Rep120 - Irreducibility of Spherical Harmonics|Rep120]] — Uses the orthogonal group to prove irreducibility of the complex harmonic space.
+
 ## Notes
 
 - **Source and proof status:** The theorem and full hint were checked on [S2, Ch. XIII, Ex. 34, printed p. 551, PDF p. 566]. The source states the Nullstellensatz route; the divisibility and orthogonal-complement steps are expanded independently here. The Hilbert Nullstellensatz is a named external standard input, not proved in this note.
-- **Scope:** The original page reads $n\ge3$, not $n>3$. Both algebraic closure and characteristic $0$ are used; the former supports the Nullstellensatz step and the latter makes $d!$ invertible.
+- The printed bound $n\ge3$ ensures irreducibility of $r^2$. For $n=2$ the spanning claim still holds over this field. Choose $i^2=-1$. For $d\ge1$ the two harmonic powers $(X_1\pm iX_2)^d$ are independent by their coefficients of $X_1^d$ and $X_1^{d-1}X_2$, and Exercise 33(e) gives dimension two. For $n=1$ the spanning claim fails at $d=1$, since only $c=0$ is isotropic and $X_1$ is harmonic.

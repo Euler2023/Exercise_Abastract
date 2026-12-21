@@ -39,29 +39,37 @@ created: 2026-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Square the series by counting ordered integer pairs. Compare the small coefficients with the divisor counts modulo $4$.
+>
+> ### Proof
 > **(a)** $\theta(\tau) = \sum_{n \in \mathbb{Z}} q^{n^2}$:
 > - $n = 0$: $q^0 = 1$
 > - $n = \pm 1$: $2q^1$
 > - $n = \pm 2$: $2q^4$
 > - $n = \pm 3$: $2q^9$
 >
-> $$\theta(\tau) = 1 + 2q + 2q^4 + 2q^9 + \cdots$$
+> $$
+> \theta(\tau) = 1 + 2q + 2q^4 + 2q^9 + \cdots
+> $$
 >
 > **(b)** Computing $\theta^2 = (1 + 2q + 2q^4 + \cdots)^2$:
 > - $q^0$: $1^2 = 1$
 > - $q^1$: $2 \cdot 1 \cdot 2 = 4$ (from $0^2 + 1^2$ with signs)
-> - $q^2$: $2 \cdot 2 \cdot 2 = 8$... wait, let's be careful.
+> - $q^2$: $(2q)^2$ contributes coefficient $4$.
 >
-> Actually, $\theta^2 = \sum_{a,b \in \mathbb{Z}} q^{a^2 + b^2}$, so coefficient of $q^n$ is $r_2(n)$:
+> The coefficient of $q^n$ in $\sum_{a,b\in\mathbb Z}q^{a^2+b^2}$ counts ordered pairs with signs.
 >
 > - $r_2(0) = 1$: only $(0,0)$
 > - $r_2(1) = 4$: $(\pm 1, 0), (0, \pm 1)$
-> - $r_2(2) = 4$: $(\pm 1, \pm 1)$ with same signs
+> - $r_2(2) = 4$: $(\pm 1, \pm 1)$ with independent signs
 > - $r_2(3) = 0$: no solutions
 > - $r_2(4) = 4$: $(\pm 2, 0), (0, \pm 2)$
 > - $r_2(5) = 8$: $(\pm 1, \pm 2), (\pm 2, \pm 1)$
 >
-> $$\theta^2 = 1 + 4q + 4q^2 + 0 \cdot q^3 + 4q^4 + 8q^5 + \cdots$$
+> $$
+> \theta^2 = 1 + 4q + 4q^2 + 0 \cdot q^3 + 4q^4 + 8q^5 + \cdots
+> $$
 >
 > **(c)** Verifying $r_2(n) = 4(d_1(n) - d_3(n))$:
 >
@@ -85,3 +93,7 @@ created: 2026-01-19
 - [[07 - Modular Forms/Concepts/Theta Functions|Theta Functions]]
 - [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series|Quadratic Forms and Theta Series]]
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
+
+## Notes
+
+- The two signs for a nonzero coordinate contribute separately. A zero coordinate has only one sign choice.

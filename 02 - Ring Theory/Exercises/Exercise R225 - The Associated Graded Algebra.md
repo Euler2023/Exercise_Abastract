@@ -47,6 +47,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Define multiplication on filtration quotients by representatives and track how lower-order changes affect each product.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > For homogeneous classes $a+A_{i-1}\in R_i$ and $b+A_{j-1}\in R_j$, define

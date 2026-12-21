@@ -37,8 +37,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Build the matrix from the permuted coordinate vectors and check its determinant using the cycle sign.
+>
+> ### Proof
 > The map is $1\mapsto3$, $3\mapsto4$, $4\mapsto2$, $2\mapsto1$. Hence
-> 
+>
 > $$
 > P=\begin{bmatrix}
 > 0&1&0&0\\
@@ -47,15 +51,15 @@ created: 2026-08-23
 > 0&0&1&0
 > \end{bmatrix}.
 > $$
-> 
+>
 > One transposition factorization is
-> 
+>
 > $$
 > (1342)=(12)(14)(13).
 > $$
-> 
+>
 > Multiplying the three corresponding swap matrices, in this order, gives the displayed $P$. Since the factorization has three transpositions,
-> 
+>
 > $$
 > \operatorname{sgn}(p)=(-1)^3=-1.
 > $$

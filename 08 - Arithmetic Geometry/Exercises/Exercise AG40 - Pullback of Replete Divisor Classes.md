@@ -37,6 +37,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the local ramification factors when a principal divisor is extended to the larger field.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Retain $\tau:K\hookrightarrow L$ from Exercise 4. At every finite place the ramification index is a positive integer, so the finite coefficients of the pullback remain integers. There are finitely many places above each base-field place, so finite support remains finite; real coefficients are allowed at infinite places. Thus the formula first defines an additive homomorphism between the replete divisor groups.

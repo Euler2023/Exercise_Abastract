@@ -26,6 +26,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use Frobenius in characteristic two and a counting argument for the sets of squares $S$ and $a-S$ otherwise.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Let $K$ have $q$ elements. In characteristic two, the square map is bijective by the injectivity of Frobenius, so every $a$ is $x^2+0^2$.

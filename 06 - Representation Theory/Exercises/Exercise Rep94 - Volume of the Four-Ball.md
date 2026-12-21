@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Integrate the volumes of the three-dimensional cross sections along one coordinate axis.
+>
+> ### Proof
 > The slice volume is $\frac{4\pi}{3}(r^2-t^2)^{3/2}$, so
 >
 > $$

@@ -32,6 +32,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Linearize the Lorentz form equation in spatial and temporal blocks and verify the converse along exponential curves.
+>
+> ### Proof
 > Hall uses the real form with matrix $J=\operatorname{diag}(1,1,1,-1)$ [S10, Ch. 1, §1.6, Ex. 1, printed p. 26, PDF p. 38]. Since $J^2=I$, the criterion in Proposition 3.25 is equivalent to $X^{\mathsf T}J+JX=0$ [S10, printed p. 59, PDF p. 71]. This criterion follows by differentiating $(e^{tX})^{\mathsf T}Je^{tX}=J$ at $t=0$. Conversely, if $X^{\mathsf T}J+JX=0$, the derivative of $(e^{tX})^{\mathsf T}Je^{tX}$ is
 > $$
 > (e^{tX})^{\mathsf T}(X^{\mathsf T}J+JX)e^{tX}=0.

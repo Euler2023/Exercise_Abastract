@@ -49,6 +49,10 @@ whenever it converges. [S10, Ch. 2, §2.3, Definition 2.7, printed p. 37, PDF p.
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Substitute nilpotent matrices into the mutually inverse formal series, using truncation to justify both compositions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation following the printed hint. The local inverse identities of Hall's Theorem 2.8 are named source inputs; the extension to all nilpotent and unipotent matrices is proved below.
 >
 > **A polynomial observation.** If $N^r=0$ and $q$ is any scalar polynomial, then $N$ commutes with $q(N)$ and

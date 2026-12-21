@@ -33,6 +33,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track which primes avoid the denominators and identify their extensions and contractions in the curve's local ring.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Write $A=k[C]$ and $S=A\setminus\mathfrak m$. The intended prime ideals are prime ideals of $A$ contained in $\mathfrak m$, and prime ideals of $S^{-1}A$ contained in $M=S^{-1}\mathfrak m$. The extension–contraction argument works for every affine integral curve. For the subsequent deduction using a DVR, assume that $C$ is nonsingular, as in the surrounding discussion, so the chosen maximal ideal below is a nonsingular point. For a singular integral curve the same maximality conclusion instead follows from its dimension-one property; that more general case does not follow from the DVR step alone.

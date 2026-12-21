@@ -41,6 +41,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Change to the two eigenlines and track the iterated ratio of the eigenvalues on the projective coordinate.
+>
+> ### Proof
 > **Proof scope:** Solution under the non-scalar hypothesis
 >
 > **(a)** A finite fixed point satisfies
@@ -78,7 +82,10 @@ created: 2026-08-28
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
-- [[01 - Group Theory/Exercises/Exercise G324 - Free Matrix Groups from Projective Ping Pong|Exercise G324]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G324 - Free Matrix Groups from Projective Ping Pong|G324]] — Strong contraction toward a fixed point supplies the domains for projective ping-pong.
 
 ## Notes
 

@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the projected coordinates as inner products with the plane basis and read the coefficient vectors as matrix rows.
+>
+> ### Proof
 > Let $(w_1,w_2)$ be the chosen orthonormal basis of $W$. The projection formula gives
 >
 > $$

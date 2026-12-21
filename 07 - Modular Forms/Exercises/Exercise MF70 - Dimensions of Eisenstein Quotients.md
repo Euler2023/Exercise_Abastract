@@ -43,6 +43,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Subtract the cusp dimension from the modular dimension, handling each low weight before the general range.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Since $S_k(\Gamma)\subset M_k(\Gamma)$, $\dim E_k=\dim M_k-\dim S_k$. Use Theorem 3.5.1 for even weight [printed pp.87–88/PDF pp.101–102]. For even $k\ge4$ both dimensions have the same terms $(k-1)(g-1)+\lfloor k/4\rfloor\varepsilon_2+\lfloor k/3\rfloor\varepsilon_3$, while their cusp terms are respectively $k\varepsilon_\infty/2$ and $(k/2-1)\varepsilon_\infty$. Their difference is $\varepsilon_\infty$.

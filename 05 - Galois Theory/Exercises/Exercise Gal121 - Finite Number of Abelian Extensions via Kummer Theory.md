@@ -34,11 +34,15 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Adjoin the necessary roots of unity and use Kummer theory to reduce the possibilities to power classes.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $k$ be a field of characteristic 0, and fix a positive integer $n \ge 1$.
 >
-> ### 1. Adjunction of Roots of Unity
+> #### 1. Adjunction of Roots of Unity
 > Let $\zeta_n$ be a primitive $n$-th root of unity in an algebraic closure $\bar{k}$, and let
 > $$
 > E = k(\zeta_n).
@@ -52,7 +56,7 @@ created: 2026-09-12
 > (E^* : E^{*n}) < \infty.
 > $$
 >
-> ### 2. Lifting Abelian Extensions to $E$
+> #### 2. Lifting Abelian Extensions to $E$
 > Let $K/k$ be an abelian extension of degree $[K : k] = n$.
 > Consider the compositum $L = K E = K(\zeta_n)$ over $E$.
 >
@@ -63,7 +67,7 @@ created: 2026-09-12
 >   $$
 > - **Exponent Bound:** The Galois group $\operatorname{Gal}(K/k)$ is an abelian group of order $n$, so the order of every element in $\operatorname{Gal}(K/k)$ divides $n$. Consequently, the exponent of $\operatorname{Gal}(L/E)$ divides $n$.
 >
-> ### 3. Application of Kummer Theory
+> #### 3. Application of Kummer Theory
 > The field $E$ contains all $n$-th roots of unity $\boldsymbol{\mu}_n$ because $\zeta_n \in E$.
 >
 > By Kummer theory, any abelian extension of $E$ of exponent dividing $n$ is of the form $E(\Delta^{1/n})$ for some subgroup $\Delta \le E^*$ containing $E^{*n}$.
@@ -77,7 +81,7 @@ created: 2026-09-12
 >
 > Moreover, $[L : E] = (\Delta : E^{*n})$. Since $[L : E] \le n$, the subgroup $\Delta / E^{*n}$ must be a finite subgroup of $E^* / E^{*n}$ of order $\le n$.
 >
-> ### 4. Finiteness of Subgroups and the Compositum $M$
+> #### 4. Finiteness of Subgroups and the Compositum $M$
 > By hypothesis, the group
 > $$
 > A = E^* / E^{*n}
@@ -98,7 +102,7 @@ created: 2026-09-12
 > $$
 > That is, $M$ is a **finite** extension of $k$.
 >
-> ### 5. Finiteness of Subfields
+> #### 5. Finiteness of Subfields
 > For every abelian extension $K/k$ of degree $n$, the compositum $L = KE$ is an abelian extension of $E$ of exponent dividing $n$, so $L$ must be one of the fields $L_i$.
 > In particular,
 > $$

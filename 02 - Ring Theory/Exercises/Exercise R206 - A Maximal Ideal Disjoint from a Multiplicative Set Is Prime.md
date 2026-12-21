@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Enlarge the ideal by each factor separately and multiply the two resulting witnesses in the multiplicative set.
+>
+> ### Proof
 > Because $1\in S$ and $\mathfrak p\cap S=\varnothing$, the ideal $\mathfrak p$ is proper. Suppose that $ab\in\mathfrak p$ while $a,b\notin\mathfrak p$. Then both $\mathfrak p+(a)$ and $\mathfrak p+(b)$ strictly contain $\mathfrak p$. By maximality, neither can remain disjoint from $S$. Hence there are
 >
 > $$

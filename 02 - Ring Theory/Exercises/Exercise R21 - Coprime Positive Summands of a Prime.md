@@ -27,8 +27,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the common divisor strictly below the prime sum to exclude its only possible nonunit value.
+>
+> ### Proof
 > Let $d=\gcd(a,b)$. Since $d\mid a$ and $d\mid b$, we have $d\mid(a+b)=p$. As $p$ is prime, $d$ is $1$ or $p$. But $0<a,b<p$, so $p$ divides neither $a$ nor $b$. Therefore $d\ne p$ and
-> 
+>
 > $$
 > \gcd(a,b)=1.
 > $$

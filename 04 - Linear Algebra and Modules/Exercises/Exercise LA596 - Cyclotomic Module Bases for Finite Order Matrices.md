@@ -51,6 +51,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Regard the integer lattice as a module over a quadratic cyclotomic ring and use a module generator to produce an integral conjugating basis.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of both assigned parts. The named algebraic input is the finitely generated torsion-free module theorem over a PID; the Euclidean properties needed to apply it are proved below.
 >
 > **(a) An integer inverse.** Put $P=[u\ v]$. Since the columns generate $L=\mathbb Z^2$, there are integer columns $q_1,q_2$ with $Pq_1=e_1$ and $Pq_2=e_2$. Consequently

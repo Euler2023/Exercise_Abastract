@@ -35,6 +35,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate the eigenvalue condition into a characteristic polynomial identity and apply Cayley-Hamilton to the shifted operator.
+>
+> ### Proof
 > If $E=0$, all three assertions hold with $N=0$. Assume henceforth that $n=\dim_kE>0$.
 >
 > **(a) implies (b).** Choose $m$ with $N^m=0$, and successively extend bases along the filtration $0\subseteq\ker N\subseteq\cdots\subseteq\ker N^m=E$. As shown in LA422, $N$ maps every newly chosen basis vector into the span of earlier vectors. Thus its matrix in that order is strictly upper triangular. Reversing the entire basis order changes it into a strictly lower triangular matrix. In this reversed basis, $A=I+N$ has diagonal entries $1$ and entries above the diagonal $0$.
@@ -55,7 +59,10 @@ created: 2026-09-29
 
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 - [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form|Jordan Canonical Form]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA422 - Nilpotent Endomorphisms Have Zero Trace|Exercise LA422]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA422 - Nilpotent Endomorphisms Have Zero Trace|LA422]] — Apply the nilpotent trace calculation to the difference between the operator and the identity.
 
 ## Notes
 

@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the whole-plane exception, then use irreducible factors of one equation to isolate curve components and finite residual intersections.
+>
+> ### Proof
 > Taken literally, the statement has the counterexample $X=\mathbb C^2$. For the intended proper-variety statement, let $X=V(I)$ with $I\ne0$. Choose $0\ne f\in I$ and factor
 >
 > $$

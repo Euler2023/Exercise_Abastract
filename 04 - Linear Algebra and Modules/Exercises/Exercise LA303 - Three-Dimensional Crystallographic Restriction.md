@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the integral trace in a lattice basis with the trace in terms of the rotation angle.
+>
+> ### Proof
 > Let $L$ be the three-dimensional translation lattice and let $R$ be a rotational point-group element. In a lattice basis, $R$ is an element of $GL_3(\mathbb Z)$, so $\operatorname{tr}R$ is an integer.
 >
 > A real rotation through angle $\theta$ has eigenvalues

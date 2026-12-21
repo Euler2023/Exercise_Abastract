@@ -32,6 +32,10 @@ created: 2026-11-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Triangularize the matrix and perturb its diagonal to distinct entries while keeping the change of basis fixed.
+>
+> ### Proof
 > **Proof scope:** Independent approximation argument using the triangularization assertion in Hall's Theorem A.4 as a named linear algebra input.
 >
 > **Named input.** Every complex square matrix is similar to an upper triangular matrix. This is the first assertion of Theorem A.4, which is stated without proof in the inspected appendix. [S10, Appendix A, Theorem A.4, printed p. 412, PDF p. 416]

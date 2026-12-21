@@ -33,6 +33,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the action on pure tensors and use tensor powers to separate distinct monoid matrices.
+>
+> ### Proof
 > **Proof scope:** Independent proof of the action and corrected separation theorem
 >
 > Write $\rho:G\to\operatorname{End}_k(E)$ for the given injective monoid homomorphism. For $r\ge1$, tensor multilinearity defines
@@ -80,7 +84,10 @@ created: 2026-09-29
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory]]
 - [[06 - Representation Theory/Concepts/Group Algebra|Group Algebra]]
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA491 - Separation of Endomorphisms by Tensor Powers|Tensor-Power Separation]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA491 - Separation of Endomorphisms by Tensor Powers|LA491]] — Separate the distinct matrices of a faithful monoid action using tensor powers.
 
 ## Notes
 

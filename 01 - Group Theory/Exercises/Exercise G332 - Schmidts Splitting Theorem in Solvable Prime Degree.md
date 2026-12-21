@@ -36,6 +36,10 @@ The two prime factors are distinct. A solvable extension is understood in the Ga
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the prime-degree permutation action to identify a regular normal subgroup and examine its point stabilizers.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **1. Prove the group-theoretic assertion in the printed hint.** Let $G\le S_p$ be faithful, solvable, and transitive. Choose a minimal nontrivial normal subgroup $V$ of $G$. Its commutator subgroup is characteristic in $V$, hence normal in $G$. Solvability implies that this commutator subgroup is proper; minimality forces it to be trivial. Thus $V$ is abelian. If $\ell$ divides $|V|$, its subgroup of elements killed by $\ell$ is nontrivial and characteristic, so equals $V$. Consequently $V$ is an elementary abelian $\ell$-group.

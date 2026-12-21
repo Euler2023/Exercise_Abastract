@@ -41,6 +41,10 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate containment of roots of unity in finite fields into divisibility conditions on extension degrees.
+>
+> ### Proof
 >
 > Let $F = \mathbb F_p$. The algebraic closure $\overline{\mathbb F}_p$ is the union of all finite fields:
 > $$
@@ -60,7 +64,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Existence of a Prime $\ell$ with $\operatorname{ord}_\ell(p) = q^r$
+> #### Existence of a Prime $\ell$ with $\operatorname{ord}_\ell(p) = q^r$
 >
 > Let $q$ be a prime and $r \ge 1$ an integer. Set $A = p^{q^{r-1}}$.
 > Since $p \ge 2$ and $q^r \ge 2$, we have $A \ge 2$.
@@ -123,7 +127,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Conclusion
+> #### Conclusion
 >
 > For every prime $q$ and integer $r \ge 1$, there exists a prime $\ell \neq p$ such that
 > $$

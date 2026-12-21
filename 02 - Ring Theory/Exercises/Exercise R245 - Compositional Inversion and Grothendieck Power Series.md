@@ -55,7 +55,10 @@ created: 2026-09-06
 
 - [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]
 - [[02 - Ring Theory/Concepts/Lambda and Gamma Operations|Lambda and Gamma Operations]]
-- [[02 - Ring Theory/Exercises/Exercise R244 - Lambda Operations as a Generating-Series Homomorphism|R244 — Lambda Operations as a Generating-Series Homomorphism]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R244 - Lambda Operations as a Generating-Series Homomorphism|R244]] — Encode the lambda operations in a series before changing its parameter.
 
 ## Notes
 

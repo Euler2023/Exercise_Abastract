@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the powers of a primitive fifth root under multiplication of exponents by units modulo five.
+>
+> ### Proof
 > The roots $1,\zeta,\zeta^2,\zeta^3,\zeta^4$ all lie in $K$. The polynomial $\Phi_5(x+1)$ is Eisenstein at $5$, so $\Phi_5$ is irreducible and $[K:\mathbb Q]=4$.
 >
 > For each $a\in(\mathbb Z/5\mathbb Z)^\times$, the assignment $\zeta\mapsto\zeta^a$ respects $\Phi_5$ and defines a distinct automorphism. There are four, equal to the field degree, so $K/\mathbb Q$ is Galois and

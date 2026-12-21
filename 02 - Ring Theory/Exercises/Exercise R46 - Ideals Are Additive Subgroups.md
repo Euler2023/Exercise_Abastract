@@ -26,6 +26,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use absorption by $-1$ to obtain negatives and combine this with additive closure to apply the subgroup test.
+>
+> ### Proof
 > Let $I$ be an ideal. By definition $0\in I$ and $x+y\in I$ whenever $x,y\in I$. Since $-1\in R$ and an ideal absorbs multiplication by ring elements, $-x=(-1)x\in I$ whenever $x\in I$. Thus $I$ contains the identity of $R^+$ and is closed under its operation and inverses, so $I\le R^+$.
 
 ## Related Concepts

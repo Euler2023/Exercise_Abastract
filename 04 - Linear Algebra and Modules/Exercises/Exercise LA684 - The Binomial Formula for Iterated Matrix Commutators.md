@@ -47,6 +47,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the commutator operator as a sum of commuting left and right multiplications and apply the binomial theorem.
+>
+> ### Proof
 > Set $\operatorname{ad}_X(Z)=[X,Z]=XZ+Z(-X)$ on the matrix space. At $m=0$ the claimed sum equals $Y$. Suppose the formula holds for $m$. Applying $\operatorname{ad}_X$ gives
 > $$
 > \begin{aligned}

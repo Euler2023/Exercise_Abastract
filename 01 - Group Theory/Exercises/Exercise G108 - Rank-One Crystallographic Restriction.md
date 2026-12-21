@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Restrict the possible linear parts by requiring them to preserve the pair of shortest nonzero translation vectors.
+>
+> ### Proof
 > Let $G$ be the discrete isometry group and let $\overline G$ be its point group, the image under the map taking an isometry to its orthogonal part. Because the translation subgroup $L=\mathbb Za$ is normal in $G$, every $q\in\overline G$ satisfies $q(L)=L$. In particular, $q(a)$ must be a generator of the infinite cyclic group $L$, so
 >
 > $$

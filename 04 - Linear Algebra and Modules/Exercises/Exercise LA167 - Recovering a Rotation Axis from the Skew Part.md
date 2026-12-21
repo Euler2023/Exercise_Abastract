@@ -32,6 +32,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Isolate the skew part of the rotation and recover the axis from its action on the perpendicular plane.
+>
+> ### Proof
 > (a) In an orthonormal basis beginning with a pole $u$, the matrices of $A$ and $M$ are
 >
 > $$

@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose the highest occupied chain position and apply powers of the nilpotent part to obtain the entire initial segment.
+>
+> ### Proof
 > Write $T=\lambda I+N$ in a Jordan basis $e_1,\ldots,e_n$ with $Ne_1=0$ and $Ne_j=e_{j-1}$. The spaces
 >
 > $$

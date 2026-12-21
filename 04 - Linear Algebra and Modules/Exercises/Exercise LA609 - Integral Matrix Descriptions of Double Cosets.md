@@ -37,6 +37,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Characterize the larger double coset by integral factorizations and adjust the factors to meet the stronger level conditions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $A=\operatorname{diag}(1,p)$, $L=\mathbb Z^2$, and $L_0=\mathbb Ze_1+N\mathbb Ze_2$. We first prove the more general statement needed for(b):

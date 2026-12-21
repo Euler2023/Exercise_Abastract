@@ -31,6 +31,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Restrict each matrix operation to the eigenline where it acts by a scalar.
+>
+> ### Proof
 > Since $AX=\lambda X$ and $X\ne0$, invertibility of $A$ implies $\lambda\ne0$. Applying $A^{-1}$ gives
 >
 > $$

@@ -23,12 +23,19 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct a nonscalar commuting projection from any nonzero proper invariant subspace and its invariant complement.
+>
+> ### Proof
 > Suppose $0\ne W\ne V$ is invariant. Averaging gives a $G$-invariant Hermitian form, and then $V=W\oplus W^\perp$ with both summands invariant. The orthogonal projection $P:V\to W$ commutes with $G$, but it has eigenvalues $1$ on $W$ and $0$ on $W^\perp$, so it is not scalar. This contradicts the hypothesis. Hence no proper nonzero invariant subspace exists and $\rho$ is irreducible. $\square$
 
 ## Related Concepts
 
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory Definition]]
-- [[06 - Representation Theory/Exercises/Exercise Rep1 - Schurs Lemma|Exercise Rep1: Schur's Lemma]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep1 - Schurs Lemma|Rep1]] — Compare the scalar commutant criterion with the forward implication of Schur's lemma.
 
 ## Notes
 

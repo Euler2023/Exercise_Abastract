@@ -40,6 +40,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Convert the transformation law into an order calculation by removing the local differential factor.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Suppose first $f\ne0$, and put $n=k/2$. At an interior point, changing from $\tau$ to the straightened coordinate $z$ multiplies the coefficient by a holomorphic nonzero derivative factor. Hence the order $m$ of $u(z)=f[\delta_j^{-1}]_{2n}(z)$ at zero equals $\nu_{\tau_j}(f)$.

@@ -34,6 +34,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct a positive invariant inner product by averaging and split subrepresentations by orthogonal projection.
+>
+> ### Proof
 > **(a)** Starting from any positive definite symmetric form $B$, define
 >
 > $$

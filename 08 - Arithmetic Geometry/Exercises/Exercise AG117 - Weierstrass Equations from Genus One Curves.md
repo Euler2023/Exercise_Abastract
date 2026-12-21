@@ -39,6 +39,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Order functions by their pole at the chosen origin and find the first relation by comparing dimensions.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > (a) Use new coordinates $[X,Y,Z]$ with old coordinates $[x,y,z]=[X,Y,Y+Z/3]$. Expansion and cancellation give

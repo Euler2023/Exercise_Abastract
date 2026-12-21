@@ -26,6 +26,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Induct on degree over varying base fields and combine the degree divisibilities by the tower law.
+>
+> ### Proof
 > We prove the assertion simultaneously over every base field by strong induction on $n$, without a separability assumption. Degrees zero and one have splitting field equal to the base field (with $0!=1$ for a nonzero constant polynomial).
 >
 > If $f$ is irreducible of degree $n$, choose a root $\alpha$ and put $E=F(\alpha)$. Then $[E:F]=n$. The polynomial $f(X)/(X-\alpha)\in E[X]$ has degree $n-1$, and $K$ is its splitting field over $E$, because $\alpha$ is already in $E$. Induction gives

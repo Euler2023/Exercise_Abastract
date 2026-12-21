@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass the equivariant torsion maps to the inverse limit and invert the isogeny degree over the rational coefficient field.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $\varphi:E\to E'$ be a $\mathbb Q$-isogeny of degree $m$. On every $\ell^n$-torsion group it induces a Galois-equivariant homomorphism compatible with multiplication by $\ell$, hence an equivariant map of Tate modules and a continuous $\mathbb Q_\ell$-linear map $V_\ell(\varphi):V_\ell(E)\to V_\ell(E')$. The dual isogeny $\widehat\varphi$ is also defined over $\mathbb Q$ and satisfies $\widehat\varphi\varphi=[m]$ and $\varphi\widehat\varphi=[m]$. Therefore $m^{-1}V_\ell(\widehat\varphi)$ is the inverse of $V_\ell(\varphi)$. This is valid even when $\ell\mid m$, since every nonzero integer is invertible in the field $\mathbb Q_\ell$. Finite-dimensional linear maps are continuous, so this is an equivalence in both representation definitions.

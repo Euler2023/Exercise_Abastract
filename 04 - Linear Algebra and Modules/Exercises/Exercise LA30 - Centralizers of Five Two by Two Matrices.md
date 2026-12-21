@@ -33,13 +33,17 @@ created: 2026-08-23
 ## Hints
 
 > [!hint]- Hint 1
-> Write the unknown matrix as $X=\begin{bmatrix}a&b\c&d\end{bmatrix}$ and solve $XT=TX$.
+> Write the unknown matrix as $X=\begin{bmatrix}a&b\\c&d\end{bmatrix}$ and solve $XT=TX$.
 
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Equate the entries of the two multiplication orders to obtain linear constraints on the unknown matrix.
+>
+> ### Proof
 > Equating the four entries of $XT$ and $TX$ gives:
-> 
+>
 > $$
 > \begin{array}{c|c}
 > \text{case}&\text{all commuting matrices }X\\ \hline
@@ -50,7 +54,7 @@ created: 2026-08-23
 > (e)&\begin{bmatrix}a&\frac34(d-a)\\0&d\end{bmatrix}
 > \end{array}
 > $$
-> 
+>
 > where the displayed parameters are arbitrary scalars. For example, in (e) the equations reduce to $c=0$ and $3a+4b-3d=0$.
 
 ## Related Concepts

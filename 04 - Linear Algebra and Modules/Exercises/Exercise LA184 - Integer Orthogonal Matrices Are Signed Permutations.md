@@ -37,9 +37,13 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
-> ### Proof 1: Column Inner Products
+> ### Approach
+> Read the integral unit columns of an orthogonal matrix, or equivalently study its action on the shortest nonzero lattice vectors.
 >
-> ### 1. Read orthogonality through the columns
+> ### Proof
+> #### Proof 1: Column Inner Products
+>
+> ##### 1. Read orthogonality through the columns
 >
 > Let $n\ge1$ and $A=(a_{ij})\in O_n(\mathbb Z)$. Write $c_j$ for column $j$. The $j$th row of $A^{\mathsf T}$ is $c_j^{\mathsf T}$, so
 > $$
@@ -50,7 +54,7 @@ created: 2026-08-24
 > $$
 > Here $\delta_{jk}$ is $1$ for $j=k$ and $0$ otherwise; the last equality uses the [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups#Orthogonal Matrices|orthogonality condition]] $A^{\mathsf T}A=I_n$. Thus every column has squared length $1$, and different columns have inner product $0$.
 >
-> ### 2. Locate the nonzero entries
+> ##### 2. Locate the nonzero entries
 >
 > For each $j$, the integers $a_{ij}$ satisfy $\sum_i a_{ij}^2=1$. Since their squares are nonnegative integers, exactly one entry is $1$ or $-1$ and all others are $0$. Hence
 > $$
@@ -58,7 +62,7 @@ created: 2026-08-24
 > $$
 > If two different columns used the same row, their inner product would be $\eta_j\eta_k=\pm1$, contradicting orthogonality. Therefore $\sigma$ is injective on $\{1,\ldots,n\}$, hence a permutation. So $A$ has exactly one nonzero entry, equal to $\pm1$, in each row and column: it is a **signed permutation matrix**.
 >
-> ### 3. Factor, verify, and count
+> ##### 3. Factor, verify, and count
 >
 > Use the [[01 - Group Theory/Concepts/Symmetric Groups#Permutation Matrices|convention]] $P_\sigma e_j=e_{\sigma(j)}$. Set
 > $$
@@ -88,7 +92,7 @@ created: 2026-08-24
 > \qquad |O_n(\mathbb Z)|=2^n n!.
 > $$
 >
-> ### 4. Identify the group structure
+> ##### 4. Identify the group structure
 >
 > Sign vectors form $(C_2)^n$ under componentwise multiplication, where $C_2=\{1,-1\}$. A permutation acts by moving their coordinates:
 > $$
@@ -110,9 +114,8 @@ created: 2026-08-24
 > O_n(\mathbb Z)\cong(C_2)^n\rtimes S_n,
 > $$
 > the **signed permutation group**, also called the **hyperoctahedral group**.
-
-> [!success]- Solution
-> ### Proof 2: Shortest Lattice Vectors
+>
+> #### Proof 2: Shortest Lattice Vectors
 >
 > Fix $n\ge1$ and $A\in O_n(\mathbb Z)$. Since $A^{-1}=A^{\mathsf T}$ also has integer entries, $A$ is a bijective isometry of the [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|integer lattice]] $\mathbb Z^n$.
 >

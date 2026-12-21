@@ -44,11 +44,15 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine a cocycle from its value on a generator and translate the group relation into a norm condition.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $n = |G|$, so that $G = \{1, \sigma, \sigma^2, \dots, \sigma^{n-1}\}$.
 >
-> ### 1. Cocycle Condition on Powers of $\sigma$
+> #### 1. Cocycle Condition on Powers of $\sigma$
 > A 1-cocycle (or crossed homomorphism) is a function $f: G \to A$ satisfying the relation
 > $$
 > f(\tau \mu) = f(\tau) + \tau f(\mu) \quad \text{for all } \tau, \mu \in G.
@@ -72,7 +76,7 @@ created: 2026-09-12
 > $$
 > Therefore, for every 1-cocycle $f \in Z^1(G, A)$, the element $a = f(\sigma)$ lies in $A_{\operatorname{Tr}} = \ker(\operatorname{Tr})$.
 >
-> ### 2. The Isomorphism $Z^1(G, A) \cong A_{\operatorname{Tr}}$
+> #### 2. The Isomorphism $Z^1(G, A) \cong A_{\operatorname{Tr}}$
 > Consider the evaluation homomorphism
 > $$
 > \Phi: Z^1(G, A) \to A_{\operatorname{Tr}}, \quad \Phi(f) = f(\sigma).
@@ -102,7 +106,7 @@ created: 2026-09-12
 >
 > Hence $\Phi$ is an isomorphism of abelian groups: $Z^1(G, A) \cong A_{\operatorname{Tr}}$.
 >
-> ### 3. Identification of 1-Coboundaries
+> #### 3. Identification of 1-Coboundaries
 > By definition, a 1-coboundary $f \in B^1(G, A)$ is a function of the form
 > $$
 > f(\tau) = \tau y - y \quad \text{for some } y \in A.
@@ -116,7 +120,7 @@ created: 2026-09-12
 > \Phi(B^1(G, A)) = (1 - \sigma)A.
 > $$
 >
-> ### 4. Conclusion
+> #### 4. Conclusion
 > The group isomorphism $\Phi: Z^1(G, A) \to A_{\operatorname{Tr}}$ maps the subgroup $B^1(G, A)$ isomorphically onto $(1 - \sigma)A$. Passing to the quotient yields an isomorphism
 > $$
 > H^1(G, A) = Z^1(G, A) / B^1(G, A) \approx A_{\operatorname{Tr}} / (1 - \sigma)A.

@@ -16,6 +16,18 @@ An Obsidian vault for studying abstract algebra, featuring exercises, concepts, 
 - **Arithmetic Geometry** - Elliptic curves, rational points, schemes, BSD conjecture, Galois representations
 - **Set Theory and Foundations** - Induction, partial orders, Zorn's lemma, cardinality and infinite sets
 
+## Textbook Archive Coverage
+
+Open this vault in Obsidian with Dataview JavaScript queries enabled to see live coverage.
+
+```dataviewjs
+await dv.view("00 - Home/Textbook Archive Coverage")
+```
+
+Each source exercise counts once per book. The chapter count includes appendices with numbered exercises. [Study Progress](00%20-%20Home/Index.md#study-progress) tracks learning separately.
+
+**Archive details** · [Artin](00%20-%20Home/Artin%20Exercise%20Archive.md#chapter-scope-notes) · [Lang](00%20-%20Home/Lang%20Algebra%20Exercise%20Archive.md#chapter-scope-notes) · [Neukirch](00%20-%20Home/Neukirch%20Algebraic%20Number%20Theory%20Exercise%20Archive.md#chapter-scope-notes) · [Diamond & Shurman](00%20-%20Home/Diamond-Shurman%20Modular%20Forms%20Exercise%20Archive.md) · [Hall](00%20-%20Home/Hall%20Lie%20Groups%20Exercise%20Archive.md#chapter-completion-records)
+
 ## Structure
 
 ```
@@ -63,7 +75,7 @@ exercise_abstract/
 ## Getting Started
 
 1. Open the vault in Obsidian
-2. Start at `00 - Home/Index.md`
+2. Start at the [vault index](00%20-%20Home/Index.md)
 3. Follow the study roadmap or explore by topic
 4. Use the Exercise Tracker to monitor progress
 
@@ -72,8 +84,8 @@ exercise_abstract/
 Each exercise includes:
 - Problem statement in callout format
 - Progressive hints (collapsed by default)
-- Full solution (collapsed by default)
-- Related concepts and notes
+- A collapsed solution with a short Approach and a detailed Proof
+- Related concepts, links to related exercises when available, and notes
 - YAML frontmatter for tracking (status, difficulty, topic, source)
 
 ---
@@ -82,20 +94,20 @@ Each exercise includes:
 
 [Full change history](CHANGELOG.md)
 
-### 2026-12-21 (Similarity Invariants)
+### 2026-12-21 (Exercise retrieval, solution templates and corrections)
 
-- Linked trace, characteristic polynomial, and minimal polynomial in `Matrix Representation`. All six invariants now lead to concept pages with direct links back to the list. Added the three section links to the linear algebra hub.
-- Added definitions and independent proofs of similarity invariance for trace and the matrix minimal polynomial in `Matrix Centralizers and Similarity`. Checked Artin and Lang, then removed all three temporary page renders and confirmed their absence.
+- Documented vault-root Exercise Manager keyword, local BGE-M3 and related-file searches in AGENTS.md and CLAUDE.md. Updated the exercise template and the Artin/Lang skill with source checks, restatements of cited passages, independent proof review and annotated cross-links. The project rules also cover concept backlinks and shared DataviewJS progress.
+- Checked all 2,355 exercise notes and updated 2,337. Every collapsed solution now has an Approach and a Proof. Filled 28 missing Notes sections and organized 556 verified exercise links in 364 notes. Preserved all source fields and study statuses, including the two legacy `done` values in LA250 and LA252.
+- Completed MF11 from Sorensen and corrected specific errors found during the template pass. These include the identity convention in G102, the Sylow count in G225, the missing square in G238, the two proofs in G253, the prime over two in R175, the quartic arguments in Gal17, Gal37 and Gal42, and the roots-of-unity proof in Gal126. Repaired notation and calculations in early representation, modular-form and arithmetic-geometry exercises. Only selected solutions received a fresh mathematical and source review.
+- Tested all three search modes, validated the skill and its 15 source hashes, and checked exercise structure, links, math delimiters and selected computations. README and Index both returned 2,304/2,409. Removed the temporary strategy files and verified cleanup. Source page inspections ran in memory.
 
-### 2026-12-21 (Weekly Review Deck 2026-12-14 to 12-20)
+### 2026-12-21 (Artin and Lang — Lie Algebras and Related Exercises)
 
-- Added: `Attachments/daily-exercise-weekly-review-2026-12-14-to-12-20.tex/.pdf` — an 86-page self-contained 16:9 Beamer deck covering all 42 unique exercises from the seven daily lists of 2026-12-14 to 12-20 (Random Review 21: LA157, LA78, R34, LA137, LA100, LA110, LA146, R33, LA122, LA135, LA186, LA150, LA152, G106, LA127, G156, LA185, G184, LA96, LA189, LA76; Systematic Progress 21: Rep17, Rep18, Rep19, Rep20, Rep21, Rep22, Rep26, Rep27, Rep28, Rep29, Rep30, Rep31, Rep32, Rep33, Rep34, Rep35, LA292, Rep36, Rep37, Rep38, Rep39). Every exercise gets its exact printed English statement with printed/PDF locators, a one-line strategy, a step-by-step derivation with displayed intermediate equations, and a concrete verification or counterexample; plus cover, seven-day overview, two 21-row quick-reference tables, five method cards, a three-page pitfall/source-audit section, a ten-question self-test, and per-exercise PDF bookmarks (86 pages; 8 top-level and 77 level-2 bookmarks, 85 total). Rep17 and Rep19 carry inline TikZ sketches; no external image asset is needed, so the `.tex` rebuilds on its own.
-- Clarified: The deck is a derived snapshot. The seven generated lists were re-read at 2026-12-21 13:13 and are cited by date; the 12-16 through 12-20 lists had been backfilled through Exercise Manager before this final read. No exercise note, frontmatter, `status`, daily-list managed block, Exercise Manager state, Base, or Canvas was modified. Random Review and Systematic Progress are presented as separate sections (二 and 三), each ordered by day; the per-day queue order is preserved in the overview table. The scheduled range remains 2026-12-14 to 12-20 even though the lists were completed and snapshotted on 12-21.
-- Corrected visibly (notes unchanged): The printed Artin wording was checked for all 42 statements; the daily-list/note statements are condensed paraphrases in many places (for example LA157, LA78, R34, LA96, LA100, LA122, LA127, LA135, LA137, LA146, LA150, LA189, G106, G156, G184, Rep19, Rep31, Rep39) and were re-transcribed from the book in every 题面. Printed source issues: LA157 M.4 prints “one may or may not able” (missing “be”) and is here preserved with a visible correction; LA100 M.2 prints the final term as `c_0` without `I`, preserved with the matrix-polynomial reading `c_0I`; LA122 Ex. 4.7 equates eigenvectors with equal slopes without the needed `x_1\ne0`, `y_1\ne0` qualifications, so the deck preserves the printed wording and adds counterexamples plus the vertical-line and zero-eigenvalue cases; Rep30 Ex. 6.6(c) prints `O_2\to O_2` (both positions) although the adjoint action naturally gives `O_2\to O_L\cong\{\pm1\}`, `P\mapsto\det P`; the deck keeps the printed statement, flags the source issue, and gives both the corrected target and the literal `O_2`-valued map `P\mapsto(\det P)I_2`. Note defects recorded in the deck/CHANGELOG: Rep30's note falsely claimed it had checked `O_L` in the book; Rep34's note omitted the parameter range for `diag(1,\lambda)` (losing `diag(1,0)`, and `I_2` if `\lambda=1` is excluded); LA122's note omitted the vertical eigendirection and zero-image boundary. No note was edited.
-- Verified: The seven fragment authors' deterministic NumPy scripts passed 2,619 assertions in total (239 / 179 / 403 / 172 / 476 / 483 / 667 for 12-14 through 12-20), and the lead's independent cross-check passed 245 of 245 assertions across all 42 exercises (matrix exponentials and conjugacy, finite-field powers/orders, characteristic polynomials, Jordan/Newton/Cayley–Hamilton, Jacobi and Lie-algebra dimensions, S3 actions and cube rotations, finite-rank integral operators, Hermitian exponentials/polar decomposition). The lead re-ran all seven writer scripts and the cross-check. Built with xelatex (three clean passes): zero errors, zero Overfull/Underfull boxes, zero missing characters, no undefined references/citations, no LaTeX/package warnings, and no `??` in the 138,311 extracted characters; 86 pages at 453.54 × 255.12 pt with UTF-8 PDF title/subject/author. All 86 pages were rendered and inspected in fifteen 6-up contact sheets, with targeted 160 dpi inspection of the cover, overview, dense derivations, both quick tables, method cards, pitfall/source-audit pages and self-test; the changed pages were re-rendered and rechecked. The delivered `.tex` was recompiled separately in a brand-new clean scratch directory to 86 pages with the same zero-warning log.
-- Cleanup: All task-owned scratch work (fragments, verification scripts, page renders, build directories, extracted text and console logs) lived in `%TEMP%\dsh-weekly-2026-12-14-to-12-20`, which was removed after the delivered files were verified; the path is confirmed absent and no temporary artifact remains in the vault. No superseded artifact was removed.
+- Reviewed 73 existing exercises (48 Artin, 25 Lang) against the original pages. Used Exercise Manager keyword searches and BGE-M3 similarity results to find connections. Grouped 206 annotated links under Related Exercises and added that optional section to the exercise template.
+- Restored the target group in Rep30(c) and the conjugation bar in LA222(b). The corrected form is Hermitian with one negative direction for each unordered pair of distinct indices. The November 9–15, 2026 review deck retains the earlier transcription. Expanded the proofs of orbit classification, surjectivity of adjoint maps, Casimir invariance and irreducibility of spherical harmonics. Clarified characteristic restrictions and low-dimensional cases.
+- Verified links, formulas, selected matrix identities and archive coverage (Artin 1,063/1,063 and Lang 529/529). All exercise metadata and study statuses are unchanged. Page renders and validation ran in memory and left no temporary files.
 
-### 2026-12-15 (Borel Subgroups and Complete Flags)
+### 2026-12-21 (Rep34 — Complex Lie Algebras in Low Dimensions)
 
-- Proved the equivalence of maximal connected solvable subgroups, complete flag stabilizers, and conjugates of the invertible upper triangular group over algebraically closed fields of arbitrary characteristic. The note includes a proof of Lie–Kolchin and a disconnected counterexample.
-- Flagged the missing unit diagonal condition in the unipotence criterion on Getz–Hahn p. 14. Checked the invariant subspaces under elementary shears in dimensions 2 through 4 over the fields of two and three elements. Removed the temporary source render and confirmed its absence.
+- Reworked Artin Exercise 6.10 around the derived ideal. Proved the existence of an abelian plane in the nonperfect cases, justified the isomorphism criterion at every rank, and constructed the sl₂ basis in the perfect case. Kept the original problem and learning status.
+- Checked the Artin and Lang pages on brackets, intertwiners and Jordan form. Explained the extra scalar from the quotient action and flagged the repeated-eigenvalue error in Lang XIV §2, Remark 1. Verified Jacobi, the changes of basis and the Heisenberg automorphism symbolically. PDF checks used in-memory renders and left no temporary files.

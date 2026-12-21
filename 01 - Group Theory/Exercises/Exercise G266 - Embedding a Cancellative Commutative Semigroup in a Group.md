@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct a group of formal fractions using cancellation to justify cross multiplication and injectivity of the original semigroup map.
+>
+> ### Proof
 > On $S\times S$, define $(a,b)\sim(c,d)$ when $ad=bc$. Commutativity and cancellation make this an equivalence relation. Define
 >
 > $$

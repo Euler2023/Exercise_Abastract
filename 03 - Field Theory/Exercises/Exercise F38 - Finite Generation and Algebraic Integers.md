@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate monic relations into bounds on generators and recover integrality from the characteristic polynomial of multiplication.
+>
+> ### Proof
 > **(a)** If $\alpha$ satisfies a monic polynomial of degree $n$, every higher power reduces to an integer combination of $1,\alpha,\ldots,\alpha^{n-1}$, so $\mathbb Z[\alpha]$ is finitely generated.
 >
 > Conversely, a finitely generated subgroup of the additive group of $\mathbb C$ is torsion-free and hence free abelian. Multiplication by $\alpha$ is an integer endomorphism of $\mathbb Z[\alpha]$. Its characteristic polynomial is monic with integer coefficients, and Cayley–Hamilton applied to $1$ shows that $\alpha$ satisfies it. Thus $\alpha$ is integral.

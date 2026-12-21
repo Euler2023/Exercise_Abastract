@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Detect nonsquareness by the odd order of vanishing at $u=0$, then check the derivative.
+>
+> ### Proof
 > If $u=(a/b)^2$ with coprime $a,b\in\mathbb F_2[u]$, then $a^2=ub^2$. The $u$-adic valuation of the left side is even and that of the right side is odd, a contradiction. Hence $u\notin F^2$, so the quadratic has no root and is irreducible.
 >
 > In a splitting field choose $\alpha^2=u$. Characteristic $2$ gives

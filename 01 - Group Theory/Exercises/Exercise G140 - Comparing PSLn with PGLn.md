@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test which projective classes admit a determinant-one representative by rescaling a matrix over the given field.
+>
+> ### Proof
 > The natural map $SL_n(F)\to GL_n(F)/Z$ has kernel $Z\cap SL_n(F)$.
 >
 > Over $\mathbb C$, every nonzero determinant has an $n$th root. Given $A\in GL_n(\mathbb C)$, choose $\lambda$ with $\lambda^n=\det A$; then $\lambda^{-1}A\in SL_n(\mathbb C)$ and represents the same projective class. Hence

@@ -39,28 +39,32 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the kernel of the outer-coordinate projection with the elements for which all commutators vanish.
+>
+> ### Proof
 > Write an element as $(a,b,c)$. Multiplication is
-> 
+>
 > $$
 > (a,b,c)(a',b',c')=(a+a',\ b+b'+ac',\ c+c'),
 > $$
-> 
+>
 > and the inverse is $(-a,-b+ac,-c)$, proving $H$ is a subgroup.
-> 
+>
 > The map
-> 
+>
 > $$
 > \pi:H\to\mathbb R^2,\qquad(a,b,c)\mapsto(a,c)
 > $$
-> 
+>
 > is a surjective homomorphism to the additive group, with kernel $K$. Thus
-> 
+>
 > $$
 > H/K\cong(\mathbb R^2,+).
 > $$
-> 
+>
 > Comparing $(a,b,c)(a',b',c')$ with the reverse product shows that a central element must satisfy $ac'=a'c$ for all $a',c'$, hence $a=c=0$. Therefore
-> 
+>
 > $$
 > Z(H)=K.
 > $$

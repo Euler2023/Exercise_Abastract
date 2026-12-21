@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find the primes containing both entries of the relation column to locate the rank drop.
+>
+> ### Proof
 > **Proof scope:** Analysis of the printed statement
 >
 > The quotient map
@@ -75,8 +79,11 @@ created: 2026-08-28
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA330 - Presentation of a Nonprincipal Quadratic Ideal|Presentation of a Nonprincipal Quadratic Ideal]]
 - [[02 - Ring Theory/Concepts/Prime and Maximal Ideals|Prime and Maximal Ideals]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA330 - Presentation of a Nonprincipal Quadratic Ideal|LA330]] — Compare the two entries of the displayed column with the generators of the nonprincipal ideal.
 
 ## Notes
 

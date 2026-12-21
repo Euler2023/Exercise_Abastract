@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift the simple root one binary digit at a time and recover the complementary factor by division.
+>
+> ### Proof
 > Let
 >
 > $$

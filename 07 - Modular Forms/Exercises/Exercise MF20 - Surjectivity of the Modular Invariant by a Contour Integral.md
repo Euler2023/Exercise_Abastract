@@ -43,6 +43,10 @@ Figure 1.1, printed p. 11 / PDF p. 26; direct crop.
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the argument principle to a shifted invariant and pair the edges identified by modular transformations.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use the source facts that $j$ is holomorphic on $\mathcal H$, invariant under $T:\tau\mapsto\tau+1$ and $S:\tau\mapsto-1/\tau$, and has a convergent cusp expansion $j(\tau)=q^{-1}+O(1)$ [S7, printed p. 7, PDF p. 22]. Holomorphy uses Corollary 1.4.2: $\Delta(\tau)\ne0$ for every $\tau\in\mathcal H$ [S7, statement and proof, printed p. 34, PDF p. 49]. Here $\Delta=g_2^3-27g_3^2=(2\pi)^{12}\Delta_{\mathrm{norm}}$ and $j=1728g_2^3/\Delta$, in the source normalization. Let $\rho=(-1+i\sqrt3)/2$.

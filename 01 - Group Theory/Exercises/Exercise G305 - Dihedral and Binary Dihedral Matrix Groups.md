@@ -37,6 +37,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use inversion of a cyclic generator by conjugation to reduce words and distinguish the normal forms in each model.
+>
+> ### Proof
 > **(a)** Label the vertices of a regular $n$-gon cyclically. Let $\sigma$ rotate one step and let $\tau$ reflect across a symmetry axis. Then $\sigma^n=\tau^2=e$ and reflection reverses rotation:
 >
 > $$

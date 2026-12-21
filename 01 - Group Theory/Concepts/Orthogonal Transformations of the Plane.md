@@ -113,7 +113,7 @@ The final classification is **proved in the source** as Artin's Theorem 6.4.1. [
 - [[01 - Group Theory/Concepts/Dihedral Groups|Dihedral Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
-- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Examples|Matrix Representation — Plane Rotation]]
 
 ## Exercises
 

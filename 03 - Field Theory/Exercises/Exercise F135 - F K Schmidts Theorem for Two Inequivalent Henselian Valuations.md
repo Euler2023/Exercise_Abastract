@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use approximation at both valuations to combine a prescribed separable extension with a polynomial having separated roots.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Let $v,w$ be the two nontrivial inequivalent henselian valuations. A henselian valuation here is nonarchimedean, by Definition (6.1), printed p. 143 / PDF p. 162. Let $f\in K[X]$ be monic separable irreducible of degree $n$, with root $\alpha$. If $n=1$ there is nothing to prove. Otherwise choose $\delta>0$ smaller than the distances from $\alpha$ to all its other $K$-conjugates in the unique $v$-valued algebraic closure.

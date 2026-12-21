@@ -7,7 +7,7 @@ tags:
   - representation-theory
   - lie-theory
 created: 2026-01-19
-source: "Brian C. Hall, Lie Groups, Lie Algebras, and Representations, 2nd ed., §4.6, printed pp. 96–104, PDF pp. 107–115; Appendix C"
+source: "Brian C. Hall, Lie Groups, Lie Algebras, and Representations, 2nd ed., Example 4.10, printed p. 82, PDF p. 93; Theorems 4.32 and 4.34, printed pp. 96–100, PDF pp. 107–111; Appendix C"
 source_status: partially-verified
 status: not-started
 ---
@@ -31,10 +31,13 @@ status: not-started
 
 ## Finite-Dimensional Representations
 
+> [!info] Hall's indexing
+> This page indexes $V_n$ by **dimension**. Hall indexes $V_m$ by **polynomial degree** in Example 4.10 [S10, printed p. 82, PDF p. 93]. His space has basis $z_1^{m-k}z_2^k$ for $0\le k\le m$, so his $V_m$ corresponds to $V_{m+1}$ here. In particular, the $V_1$ in [[06 - Representation Theory/Exercises/Exercise Rep186 - Diagonal and Independent Actions on a Tensor Square|Hall's Exercise 12]] has dimension two. In the formulas below $(e,f,h)$ denotes Hall's $(X,Y,H)$.
+
 > [!abstract] Classification Theorem
 > Every finite-dimensional irreducible representation of $\mathfrak{sl}_2(\mathbb{C})$ is uniquely determined by its dimension.
 >
-> For each $n \geq 1$, there exists exactly one irreducible representation $V_n$ of dimension $n$.
+> For each $n \geq 1$, there exists exactly one irreducible complex representation $V_n$ of dimension $n$ up to isomorphism.
 
 ### The Standard Representation ($V_2$)
 
@@ -62,7 +65,7 @@ $$
 
 The irreducible representation $V_n$ has:
 - **Dimension**: $n$
-- **Weights**: $n-1, n-3, n-5, \ldots, -(n-3), -(n-1)$
+- **Weights** $n-1-2k$ for $0\le k<n$
 - **Highest weight**: $n-1$
 - **Basis**: $v_0, v_1, \ldots, v_{n-1}$ where $v_k = f^k \cdot v_0$
 
@@ -100,7 +103,7 @@ $$
 ## Highest Weight Theory
 
 > [!info] Definition
-> A **highest weight vector** is $v \in V$ with:
+> A **highest weight vector** is a nonzero $v \in V$ satisfying
 > 1. $h \cdot v = \lambda v$ for some $\lambda$ (the highest weight)
 > 2. $e \cdot v = 0$
 
@@ -119,9 +122,9 @@ Given highest weight $\lambda \in \mathbb{Z}_{\geq 0}$:
 ## Casimir Operator
 
 > [!info] Definition
-> The **Casimir element** of $\mathfrak{sl}_2$ is:
+> In the universal enveloping algebra, the relation $ef-fe=h$ gives the following equivalent expressions for the **Casimir element** in this normalization.
 > $$
-> \Omega = ef + fe + \frac{h^2}{2} = 2ef + h + \frac{h^2}{2} = 2fe - h + \frac{h^2}{2}
+> \Omega = ef + fe + \frac{h^2}{2} = 2ef - h + \frac{h^2}{2} = 2fe + h + \frac{h^2}{2}.
 > $$
 
 > [!abstract] Property
@@ -129,6 +132,8 @@ Given highest weight $\lambda \in \mathbb{Z}_{\geq 0}$:
 > $$
 > \Omega|_{V_n} = \frac{(n-1)(n+1)}{2} = \frac{n^2 - 1}{2}
 > $$
+
+To check this, use $[a,bc]=[a,b]c+b[a,c]$. Both $ef$ and $fe$ commute with $h$. Also $[e,ef+fe]=eh+he$ and $[f,ef+fe]=-hf-fh$, canceled respectively by $[e,h^2/2]$ and $[f,h^2/2]$. On $v_0$ the term $2fe$ vanishes, leaving the scalar $(n-1)+(n-1)^2/2$. Commutation with $f$ gives the same scalar on each $f^kv_0$.
 
 ## Tensor Products
 
@@ -176,4 +181,4 @@ WHERE contains(file.outlinks, this.file.link)
 
 Ten-source audit: Hall gives the standard basis and commutators and proves the classification of all finite-dimensional irreducible complex $\mathfrak{sl}_2$-representations, including the weight string and explicit raising/lowering coefficients used above. [S10, §4.6, Thm. 4.32 and formula (4.16), printed pp. 96–99, PDF pp. 107–110] Hall's Appendix C develops Clebsch–Gordan theory. The Casimir normalization and eigenvalue above agree with the displayed choice $\Omega=ef+fe+h^2/2$.
 
-The status is `partially-verified`: the classification and tensor-product decomposition are source-supported, but the physics dictionary is contextual, and the precise integration to $SU(2)$ uses Hall's group-integration results and the simple-connectedness hypothesis. [S10, Ch. 5, especially Thm. 5.10, printed pp. 121–124, PDF pp. 131–134]
+The Casimir computation above is an independent check using Hall's bracket convention (4.11) [S10, printed p. 96, PDF p. 107]. The physics dictionary is contextual. To integrate an action to $SU(2)$, restrict it to $\mathfrak{su}(2)$ and use simple connectedness in Hall's Theorem 5.6 [S10, §5.7, printed p. 119, PDF p. 129].

@@ -48,6 +48,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Convert operator identities into tensor relations and separate distinct nonzero endomorphisms by linear functionals, treating zero separately.
+>
+> ### Proof
 > **Proof scope:** Independent derivation with the zero-operator boundary
 >
 > Put $V=\operatorname{End}_k(E)$. For each $r\ge1$, there is a linear map
@@ -82,6 +86,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 - [[04 - Linear Algebra and Modules/Concepts/Vandermonde Matrices and Polynomial Interpolation|Vandermonde Matrices and Polynomial Interpolation]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R307 - Distinct Linear Forms and Power Relations|R307]] — The power relations for distinct linear forms separate the nonzero operators in the tensor identities.
 
 ## Notes
 

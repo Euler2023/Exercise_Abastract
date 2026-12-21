@@ -18,7 +18,9 @@ created: 2025-01-19
 
 > [!question] Exercise
 > Let $\phi: G \to H$ be a [[01 - Group Theory/Concepts/Group Homomorphisms|group homomorphism]]. Prove that:
-> $$G / \ker(\phi) \cong \text{im}(\phi)$$
+> $$
+> G / \ker(\phi) \cong \text{im}(\phi)
+> $$
 
 ## Hints
 
@@ -43,7 +45,9 @@ created: 2025-01-19
 > **Step 1: $K \trianglelefteq G$.**
 >
 > For any $g \in G$ and $k \in K$:
-> $$\phi(gkg^{-1}) = \phi(g)\phi(k)\phi(g^{-1}) = \phi(g) \cdot e_H \cdot \phi(g)^{-1} = e_H$$
+> $$
+> \phi(gkg^{-1}) = \phi(g)\phi(k)\phi(g^{-1}) = \phi(g) \cdot e_H \cdot \phi(g)^{-1} = e_H
+> $$
 > So $gkg^{-1} \in K$, hence $K \trianglelefteq G$.
 >
 > **Step 2: Define $\bar{\phi}: G/K \to H$.**

@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify the discrete translation subgroup first and decide whether a reflection coset is present.
+>
+> ### Proof
 > Every isometry of the line has the form $x\mapsto x+a$ or $x\mapsto -x+a$. Let $H\le N$ be discrete, and let $T$ be its subgroup of translations. The set
 >
 > $$

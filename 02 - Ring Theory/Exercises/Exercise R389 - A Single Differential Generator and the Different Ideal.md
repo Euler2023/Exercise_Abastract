@@ -36,6 +36,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose local generators of the differential module over its finite support and combine them by simultaneous approximation.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use the setting of §2: $L/K$ is finite separable, $\mathfrak o$ is a Dedekind ring, $\mathcal O$ is its integral closure in $L$, and the relevant residue-field extensions are separable. We first establish the local description needed here and then patch globally. We do not use (2.7) as a black box, since its printed proof refers to this exercise.

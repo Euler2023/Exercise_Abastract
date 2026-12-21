@@ -41,6 +41,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand both spaces in the same direct sum of tensor blocks and retain exactly the blocks shared by the two expansions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > By Exercise 5.7.7 choose $V_{i4}$ so that $V_i=\bigoplus_{a=1}^4V_{ia}$. The tensor-product distributive law gives a direct decomposition

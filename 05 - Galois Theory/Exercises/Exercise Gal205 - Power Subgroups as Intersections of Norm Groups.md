@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass through reciprocity to the quotient by powers and use finite quotients to detect its nonidentity elements.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Here "exponent $n$" means exponent dividing $n$, as customary in class field theory. Restricting instead to sufficiently many extensions of exact exponent $n$ would require a separate existence argument; these interpretations should not be mixed.

@@ -30,6 +30,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the two quotient actions by tracking upper translations and diagonal units on the level data.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > For $b\in\mathbb Z/N\mathbb Z$ and $d\in(\mathbb Z/N\mathbb Z)^*$ the answers are

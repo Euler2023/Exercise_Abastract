@@ -46,9 +46,13 @@ In the section's notation, $\mathfrak o$ is a Dedekind domain with fraction fiel
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Examine the integral cubic order modulo two to test whether a single generator can avoid the prescribed conductor prime.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of a counterexample
 >
-> ### 1. Construct the cubic field and an integral order
+> #### 1. Construct the cubic field and an integral order
 > Let
 > $$
 > f(T)=T^3-T^2-2T-8,\qquad L=\mathbb Q(\gamma),\qquad f(\gamma)=0.
@@ -72,7 +76,7 @@ In the section's notation, $\mathfrak o$ is a Dedekind domain with fraction fiel
 > $$
 > is a subring of $\mathcal O_L$. The three displayed elements are a rational basis because $\beta=(\gamma^2-\gamma)/2$ and $1,\gamma,\gamma^2$ are a basis. Thus $R$ is an order.
 >
-> ### 2. Prove that this order is the full integer ring
+> #### 2. Prove that this order is the full integer ring
 > Write $\operatorname{Tr}=\operatorname{Tr}_{L/\mathbb Q}$. Vieta's formulas give $\operatorname{Tr}(1)=3$, $\operatorname{Tr}(\gamma)=1$, and $\operatorname{Tr}(\gamma^2)=5$. Therefore
 > $$
 > \operatorname{Tr}(\beta)=2,\qquad
@@ -99,7 +103,7 @@ In the section's notation, $\mathfrak o$ is a Dedekind domain with fraction fiel
 > \mathcal O_L=\mathbb Z\oplus\mathbb Z\gamma\oplus\mathbb Z\beta.
 > $$
 >
-> ### 3. Compute the quotient modulo $2$
+> #### 3. Compute the quotient modulo $2$
 > Let $x,y$ denote the residues of $\gamma,\beta$. The multiplication formulas reduce to
 > $$
 > x^2=x,\qquad xy=x,\qquad y^2=y.
@@ -114,7 +118,7 @@ In the section's notation, $\mathfrak o$ is a Dedekind domain with fraction fiel
 > \mathcal O_L/2\mathcal O_L\simeq\mathbb F_2^3.
 > $$
 >
-> ### 4. Refute the conductor requirement for every integral element
+> #### 4. Refute the conductor requirement for every integral element
 > Take the nonzero integral ideal $\mathfrak A=2\mathcal O_L$. Suppose an integral element $\theta$ had $\mathfrak F_\theta+\mathfrak A=\mathcal O_L$. Then $1=c+v$ for some $c\in\mathfrak F_\theta$ and $v\in2\mathcal O_L$. For every $z\in\mathcal O_L$,
 > $$
 > cz\in\mathbb Z[\theta],\qquad z-cz=vz\in2\mathcal O_L.

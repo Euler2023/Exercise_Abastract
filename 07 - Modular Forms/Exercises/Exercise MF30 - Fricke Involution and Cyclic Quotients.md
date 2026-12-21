@@ -33,6 +33,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Enlarge the period lattice by the cyclic subgroup and normalize a basis to recover the Fricke transform.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > For $\gamma=\begin{pmatrix}a&b\\Nc&d\end{pmatrix}$,

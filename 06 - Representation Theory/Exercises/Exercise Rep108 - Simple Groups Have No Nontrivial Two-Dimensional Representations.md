@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use simplicity and the determinant to force an embedding into $SL_2(\mathbb C)$, then examine its finite subgroups.
+>
+> ### Proof
 > Let $G$ be finite simple and noncyclic. A nontrivial $\rho:G\to GL_2(\mathbb C)$ has normal kernel, hence is faithful. Its determinant is a one-dimensional character; simplicity and nonabelianness force it to be trivial, so $\rho(G)\le SL_2(\mathbb C)$.
 >
 > The classification of finite subgroups of $SL_2(\mathbb C)$ gives cyclic groups and the binary dihedral, tetrahedral, octahedral, and icosahedral groups. Every noncyclic group in this list has the nontrivial central element $-I$. A faithful image of the centerless nonabelian simple group $G$ cannot be one of them. This contradiction proves that no such two-dimensional representation exists. $\square$

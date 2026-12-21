@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Characterize the valuation ring by a field equation and use the resulting continuity on the dense rational subfield.
+>
+> ### Proof
 > **Proof scope:** Complete independent solution
 >
 > Fix a prime number $p$, and let $\sigma:\mathbb Q_p\longrightarrow\mathbb Q_p$ be an arbitrary field automorphism. We do not assume that $\sigma$ is continuous. We use the description
@@ -195,7 +199,10 @@ created: 2026-10-20
 - [[08 - Arithmetic Geometry/Concepts/p-adic Numbers|p-adic Numbers]]
 - [[08 - Arithmetic Geometry/Concepts/Valuations and Places|Valuations and Places]]
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
-- [[03 - Field Theory/Exercises/Exercise F108 - Automorphisms of p-adic Numbers|Exercise F108: the independently archived Lang version]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F108 - Automorphisms of p-adic Numbers|F108]] — Compare the rigidity argument with the direct calculation of automorphisms of the $p$-adic field.
 
 ## Notes
 

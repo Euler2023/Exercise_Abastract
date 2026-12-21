@@ -30,6 +30,10 @@ created: 2026-11-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the squared norm as a sum over an orthonormal basis and adapt that basis to a unit eigenvector.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Use Hall's convention $\langle z,w\rangle=z^*w$, conjugate linear in the first variable. For every matrix $Z$,

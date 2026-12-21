@@ -33,6 +33,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transport and add the positive witnesses for strict inequalities, then use induction on successors to establish trichotomy.
+>
+> ### Proof
 > **(a)** If $b=a+m$, then associativity and commutativity of addition give
 >
 > $$

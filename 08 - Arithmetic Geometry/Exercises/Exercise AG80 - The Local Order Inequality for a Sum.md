@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor out the smaller power of a local parameter and compare the two leading coefficients.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Set $\nu_x(0)=+\infty$. If either summand is zero the assertion follows immediately. Otherwise, in a coordinate $z$ centered at $x$, write $f_1=z^m u$ and $f_2=z^n v$, where $u,v$ are holomorphic units and $m,n\in\mathbb Z$. Assume $m\le n$. Then

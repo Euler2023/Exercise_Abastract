@@ -32,7 +32,11 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
-> ### The equality $SP_2=SL_2$
+> ### Approach
+> Compute the transformed alternating form in dimension two and test its four-dimensional counterpart on a diagonal scaling.
+>
+> ### Proof
+> #### The equality $SP_2=SL_2$
 > Let
 > $$
 > P=\begin{pmatrix}a&b\\c&d\end{pmatrix},
@@ -58,7 +62,7 @@ created: 2026-08-10
 > $$
 > proving $SP_2=SL_2$.
 >
-> ### The inequality $SP_4\ne SL_4$
+> #### The inequality $SP_4\ne SL_4$
 > Take
 > $$
 > D=\operatorname{diag}\left(2,\frac12,1,1\right).

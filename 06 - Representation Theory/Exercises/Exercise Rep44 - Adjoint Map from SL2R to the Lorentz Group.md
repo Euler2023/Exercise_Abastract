@@ -38,9 +38,16 @@ created: 2026-08-24
 > [!hint]- Hint 1
 > Use cyclicity of trace for invariance and the signs of determinant and the last time coordinate for components.
 
+> [!hint]- Hint 2
+> Lift spatial rotations using half angles. Determine what conjugation by a positive diagonal matrix does to $w_2,w_3$.
+
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Match the image of the time axis by lifting a boost and a rotation, then lift the remaining stabilizer to prove surjectivity onto the identity component.
+>
+> ### Proof
 > **(a)** For
 >
 > $$
@@ -59,7 +66,7 @@ created: 2026-08-24
 > \operatorname{tr}\bigl((PAP^{-1})(PA'P^{-1})\bigr)=\operatorname{tr}(AA'),
 > $$
 >
-> so it defines $\varphi:SL_2(\mathbb R)\to O_{2,1}$. Its kernel consists of matrices commuting with all trace-zero matrices, hence of scalars; determinant one leaves $\{\pm I\}$.
+> so its matrix in the basis $B$ defines $\varphi(P)\in O_{2,1}$. Composing conjugations gives $\varphi(PQ)=\varphi(P)\varphi(Q)$. A kernel element commutes with $w_1$, so it is diagonal. Commuting with $w_2$ makes its diagonal entries equal. Conversely scalars act trivially, and determinant one leaves $\{\pm I\}$.
 >
 > **(c)** For $Q\in O_{2,1}$, both $\det Q\in\{\pm1\}$ and the sign of the third coordinate of $Qe_3$ are locally constant. The latter is defined because
 >
@@ -83,7 +90,20 @@ created: 2026-08-24
 >
 > Left multiplication by $\operatorname{diag}(1,1,-1)$ transports the time-negative sign classes to the time-positive ones, so they too are path connected. All four pairs $(\delta,\varepsilon)$ occur, for example at $\operatorname{diag}(\delta\varepsilon,1,\varepsilon)$. Since the two signs are locally constant, no connected subset can cross between these four classes. They are therefore exactly the four connected components, and also the four path components.
 >
-> The group $SL_2(\mathbb R)$ is connected, so $\operatorname{im}\varphi$ lies in the identity component. The differential is the injective adjoint map between two three-dimensional Lie algebras, so the image contains a neighborhood of the identity and is open in that component. An open subgroup of a connected group is the whole group. Hence $\operatorname{im}\varphi$ is exactly the identity component of $O_{2,1}$.
+> **Identifying the image.** The group $SL_2(\mathbb R)$ is path connected. Applying Gram–Schmidt to its columns writes any element as a rotation times an upper triangular matrix with diagonal $a,a^{-1}$ for $a>0$. Varying the rotation angle, $\log a$, and the remaining entry linearly to zero gives a path to $I$. The continuous image therefore lies in the $(+,+)$ component.
+>
+> Conversely put $R_\theta=\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}$ and $D_t=\operatorname{diag}(e^{t/2},e^{-t/2})$. Multiplying on the given basis gives
+>
+> $$
+> \varphi(R_\theta)=\operatorname{diag}(R_{2\theta},1),\qquad
+> \varphi(D_t)=\begin{pmatrix}
+> 1&0&0\\0&\cosh t&\sinh t\\0&\sinh t&\cosh t
+> \end{pmatrix}.
+> $$
+>
+> Indeed $R_\theta$ fixes $w_3$ by conjugation and sends $w_1$ to $\cos(2\theta)w_1+\sin(2\theta)w_2$. The diagonal matrix multiplies the upper and lower off-diagonal entries by $e^t$ and $e^{-t}$.
+>
+> Given $Q$ in the $(+,+)$ component, write $Qe_3=(u,s)$ as above. Take $\sinh t=\|u\|$ and rotate the spatial vector $(0,\sinh t)$ to $u$ through an angle $2\theta$ (use $0$ when $u=0$). Then $\cosh t=s$, so $C=\varphi(R_\theta D_t)$ has $Ce_3=Qe_3$. The matrix $C^{-1}Q$ fixes $e_3$ and has determinant one, hence is $\operatorname{diag}(R_\beta,1)=\varphi(R_{\beta/2})$ for some $\beta$. This gives a preimage for every $Q$ in the component.
 >
 > $\square$
 
@@ -94,6 +114,13 @@ created: 2026-08-24
 - [[04 - Linear Algebra and Modules/Concepts/Indefinite Bilinear Forms and Lorentz Groups|Indefinite Bilinear Forms and Lorentz Groups]]
 - [[06 - Representation Theory/Concepts/Lie Algebras|Lie Algebras]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep14 - SL2C Action on Hermitian Matrices and Lorentz Space|Rep14]] — Compare the four-dimensional Lorentz action on Hermitian matrices.
+- [[06 - Representation Theory/Exercises/Exercise Rep43 - Topological Structure of SL2R|Rep43]] — An explicit factorization gives the topology of the source group.
+- [[06 - Representation Theory/Exercises/Exercise Rep47 - Complex Spin Isomorphism from the Adjoint Representation|Rep47]] — The analogous complex action reaches the full special orthogonal group.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA294 - Fixed-Trace Quadrics in SL2R|LA294]] — The same Lorentz form describes the quadrics of fixed trace.
 
 ## Notes
 

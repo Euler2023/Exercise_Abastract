@@ -28,6 +28,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the orders in the image by the group order and embed the image in a cyclic group of roots of unity.
+>
+> ### Proof
 > Let $\rho:G\to GL_1(\mathbb C)=\mathbb C^\times$ and put $H=\rho(G)$. Since $G$ is finite, $H$ is finite. If $m$ is the exponent of $H$, every element of $H$ is a root of $X^m-1$. Thus $|H|\le m$. On the other hand, the exponent of a finite group divides its order, so $m\le |H|$. Hence $m=|H|$, and some element of $H$ has order $|H|$. That element generates $H$, so the image is cyclic. $\square$
 
 ## Related Concepts

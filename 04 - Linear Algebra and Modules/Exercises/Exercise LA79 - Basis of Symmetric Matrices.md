@@ -28,16 +28,20 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Treat each diagonal entry and each unordered off-diagonal pair as one independent parameter.
+>
+> ### Proof
 > Let $E_{ij}$ be the matrix unit. A basis is
-> 
+>
 > $$
 > \{E_{ii}:1\le i\le n\}
 > \cup
 > \{E_{ij}+E_{ji}:1\le i<j\le n\}.
 > $$
-> 
+>
 > Every symmetric matrix has a unique expansion in these matrices: its diagonal entries are the coefficients of $E_{ii}$, and its $(i,j)$ entries for $i<j$ are the coefficients of $E_{ij}+E_{ji}$. Hence the dimension is
-> 
+>
 > $$
 > n+\binom n2=\frac{n(n+1)}2.
 > $$

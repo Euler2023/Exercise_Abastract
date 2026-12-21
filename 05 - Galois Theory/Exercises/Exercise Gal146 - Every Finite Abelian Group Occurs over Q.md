@@ -34,6 +34,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Realize cyclic factors as quotients at different cyclotomic primes and combine them using the Chinese remainder theorem.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > If $A$ is trivial, take $L=\mathbb Q$. Otherwise the structure theorem for finite abelian groups gives
@@ -68,6 +72,10 @@ created: 2026-10-20
 - [[05 - Galois Theory/Concepts/Fundamental Theorem|Fundamental Theorem of Galois Theory]]
 - [[01 - Group Theory/Concepts/Abelian Groups|Abelian Groups]]
 - [[02 - Ring Theory/Concepts/Product Rings and the Chinese Remainder Theorem|Chinese Remainder Theorem]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R361 - Infinitely Many Primes Congruent to One Modulo n|R361]] — Choose distinct primes in prescribed congruence classes to realize the cyclic factors by cyclotomic extensions.
 
 ## Notes
 

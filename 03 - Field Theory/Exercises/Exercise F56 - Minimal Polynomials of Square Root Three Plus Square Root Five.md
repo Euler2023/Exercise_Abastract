@@ -29,6 +29,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate both radicals by squaring and check the degree over each proposed base field.
+>
+> ### Proof
 > From $\alpha^2=8+2\sqrt{15}$ we obtain
 >
 > $$

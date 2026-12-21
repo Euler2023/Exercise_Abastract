@@ -34,6 +34,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split the matrix into its symmetric and skew parts and test the residual against every skew matrix.
+>
+> ### Proof
 > Every real square matrix has the orthogonal decomposition
 >
 > $$

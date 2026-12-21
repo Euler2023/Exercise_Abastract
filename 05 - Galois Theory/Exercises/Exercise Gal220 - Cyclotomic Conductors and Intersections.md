@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Work at the least common multiple of the conductors and translate field intersection into generation of subgroups.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Set $L=\operatorname{lcm}(N,N')$. In $A=(\mathbb Z/L\mathbb Z)^*$ let $K_m$ be the kernel of reduction to $(\mathbb Z/m\mathbb Z)^*$ for $m\mid L$. The character on $A$ obtained from $\rho$ is trivial on both $K_N$ and $K_{N'}$, hence on their generated subgroup. Under Chinese remaindering, $A$ is the product of the unit groups for the prime-power divisors $r^c\Vert L$. If $r^a\Vert N$ and $r^b\Vert N'$ (allow exponent zero), the two local kernels are nested congruence subgroups, and their product is the kernel of reduction modulo $r^{\min(a,b)}$. The global product is therefore $K_n$. Reduction of unit groups modulo a divisor is onto, as follows from the same prime-power description. Consequently the character descends to $A/K_n\cong(\mathbb Z/n\mathbb Z)^*$, yielding the required factorization.

@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pull back one point with its ramification multiplicities and push the resulting fiber forward.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $d=\deg h$. By definition, for a finite divisor $D=\sum_y n_y[y]$,

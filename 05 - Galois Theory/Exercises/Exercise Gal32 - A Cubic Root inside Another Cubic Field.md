@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the quadratic subfields of the normal closures using the two cubic discriminants.
+>
+> ### Proof
 > Both cubics are irreducible by the rational-root test. If $g$ had a root $\beta\in K$, then $[\mathbb Q(\beta):\mathbb Q]=3=[K:\mathbb Q]$, so $K=\mathbb Q(\beta)$. Isomorphic cubic fields have isomorphic normal closures and hence the same quadratic resolvent field.
 >
 > The discriminants are

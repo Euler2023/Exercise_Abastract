@@ -54,6 +54,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate torsion subgroups into intermediate lattices and use integral basis changes to reduce the index-prime inclusions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $L_j$ for the full inverse image in $\mathbb C$ of a subgroup $C_j\subset E_\tau$. This distinguishes the lattice from its quotient, which the printed shorthand suppresses.

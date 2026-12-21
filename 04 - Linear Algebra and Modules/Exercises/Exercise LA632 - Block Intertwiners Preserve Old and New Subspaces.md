@@ -46,6 +46,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Verify intertwining on the two degeneracy components and use adjoint stability to pass to the orthogonal newspace.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Use the slash convention $f[\gamma]_k=(\det\gamma)^{k-1}(c\tau+d)^{-k}f(\gamma\tau)$, and write $V_p=[\alpha_p]_k$. Thus $a_m(V_ph)=p^{k-1}a_{m/p}(h)$.

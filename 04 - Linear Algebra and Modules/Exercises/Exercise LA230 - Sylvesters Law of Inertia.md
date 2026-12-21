@@ -32,6 +32,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use trivial intersections of positive and nonpositive subspaces to compare the sign counts in two diagonalizations.
+>
+> ### Proof
 > First suppose the form is positive definite on $W_1$ and negative semidefinite on $W_2$. If $x\in W_1\cap W_2$ were nonzero, then
 >
 > $$

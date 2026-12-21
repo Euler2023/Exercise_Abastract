@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Fill in the linear rows from each abelian quotient and recover the nonlinear rows by orthogonality.
+>
+> ### Proof
 > For $V_4=\{1,a,b,c\}$ the four rows are
 >
 > $$

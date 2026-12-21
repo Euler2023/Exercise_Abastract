@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass to the quotient where the two free generators commute and compare its defining kernel with the smallest subgroup giving an abelian quotient.
+>
+> ### Proof
 > In $F/R$, the images of $x,y$ commute. Hence $x^2y^2x^{-2}y^{-2}$ maps to $1$, proving **(a)**. The quotient $F/R$ is abelian, so the minimality property of the commutator subgroup gives $[F,F]\subseteq R$. Conversely $[F,F]$ is normal and contains the relator $[x,y]$, so minimality of the normal closure gives $R\subseteq[F,F]$. Therefore $R=[F,F]$. $\square$
 
 ## Related Concepts

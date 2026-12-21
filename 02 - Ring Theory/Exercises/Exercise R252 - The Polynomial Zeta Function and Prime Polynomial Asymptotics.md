@@ -38,6 +38,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group monic polynomials by degree and compare the irreducible counts with the dominant term in the degree sum.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > **(a)** Work first in $\mathbb Z[[t]]$. Each coefficient in the Euler product involves only finitely many monic polynomials of bounded degree, so expansion is well defined. Unique factorization gives
@@ -79,6 +83,10 @@ created: 2026-09-06
 - [[02 - Ring Theory/Concepts/Dirichlet Convolution and Mobius Inversion|Dirichlet Convolution and Mobius Inversion]]
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]
 - [[08 - Arithmetic Geometry/Concepts/Zeta Functions of Varieties|Zeta Functions of Varieties]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F82 - Counting Irreducible Polynomials over a Finite Field|F82]] — Use the exact count of monic irreducibles of each degree to estimate the prime polynomial terms.
 
 ## Notes
 

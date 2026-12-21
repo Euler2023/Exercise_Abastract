@@ -44,6 +44,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count motifs in a translation cell and compare its area with the number of symmetry-related fundamental regions.
+>
+> ### Proof
 > **(a)** Choose lattice vectors $a,b$ visible in the repeated pattern and form a half-open translation parallelogram $P$. If $N$ motifs occur in $P$, counting a boundary motif by the fraction lying in $P$, then
 >
 > $$
@@ -74,7 +78,10 @@ created: 2026-08-27
 
 - [[01 - Group Theory/Concepts/Discrete Isometry Groups and Frieze Groups|Discrete Isometry Groups and Frieze Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
-- [[01 - Group Theory/Exercises/Exercise G148 - Point Groups of the Seventeen Wallpaper Patterns|Exercise G148]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G148 - Point Groups of the Seventeen Wallpaper Patterns|G148]] — The order of the point group determines how many fundamental regions fill a translation cell.
 
 ## Notes
 

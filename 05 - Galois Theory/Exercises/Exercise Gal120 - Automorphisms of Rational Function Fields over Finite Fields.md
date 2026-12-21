@@ -52,13 +52,17 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find invariant rational functions for successive subgroups and compare their degrees with subgroup orders.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $k = \mathbb{F}_q$, and let $K = k(X)$ be the rational function field in one variable.
 >
 > ---
 >
-> ### Part (a): Order of $G$
+> #### Part (a): Order of $G$
 > By Exercise 35, the group of automorphisms of $k(X)$ over $k$ is isomorphic to the projective general linear group:
 > $$
 > G = \operatorname{Aut}_k(k(X)) \cong \operatorname{PGL}_2(\mathbb{F}_q) = \operatorname{GL}_2(\mathbb{F}_q) / Z(\operatorname{GL}_2(\mathbb{F}_q)),
@@ -76,7 +80,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (d): Fixed Field of $H_2$
+> #### Part (d): Fixed Field of $H_2$
 > The subgroup $H_2$ consists of translations $\tau_b: X \mapsto X + b$ for $b \in k = \mathbb{F}_q$.
 > Since there are $q$ choices for $b$, we have $|H_2| = q$.
 >
@@ -104,7 +108,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (c): Fixed Field of $H_1$
+> #### Part (c): Fixed Field of $H_1$
 > The subgroup $H_1$ consists of affine transformations $X \mapsto aX + b$ with $a \in \mathbb{F}_q^\times$ and $b \in \mathbb{F}_q$.
 > Its order is $|H_1| = q(q - 1)$.
 >
@@ -134,7 +138,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Part (b): Fixed Field of $G$
+> #### Part (b): Fixed Field of $G$
 > Consider the element
 > $$
 > Y = \frac{(X^{q^2} - X)^{q+1}}{(X^q - X)^{q^2+1}}.

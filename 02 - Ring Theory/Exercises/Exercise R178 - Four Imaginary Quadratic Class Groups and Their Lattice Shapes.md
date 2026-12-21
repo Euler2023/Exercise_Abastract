@@ -32,6 +32,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the small prime ideal classes and explicit element norms to distinguish the possible class groups and lattice shapes.
+>
+> ### Proof
 > Write $R=\mathbb Z[\delta]$, where $\delta^2=d$.
 >
 > **(a) $d=-10$.** Only $2$ and $3$ lie below the class-group bound. The prime $2$ ramifies as $(2)=P^2$, where $P=(2,\delta)$, while $3$ remains prime. The class $[P]$ is nontrivial and has order two. Therefore
@@ -92,7 +96,10 @@ created: 2026-08-28
 
 - [[02 - Ring Theory/Concepts/Ideal Classes and Class Groups|Ideal Classes and Class Groups]]
 - [[02 - Ring Theory/Concepts/Prime Splitting in Quadratic Fields|Prime Splitting in Quadratic Fields]]
-- [[02 - Ring Theory/Exercises/Exercise R156 - Ideal Lattice Shapes in Five Quadratic Orders|Ideal Lattice Shapes in Five Quadratic Orders]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R156 - Ideal Lattice Shapes in Five Quadratic Orders|R156]] — Compare the lattice shapes of ideals under complex scaling.
 
 ## Notes
 

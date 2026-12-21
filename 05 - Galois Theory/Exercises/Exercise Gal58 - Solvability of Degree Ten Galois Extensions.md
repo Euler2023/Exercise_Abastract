@@ -26,6 +26,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find a normal Sylow subgroup of order five and use the resulting cyclic factors.
+>
+> ### Proof
 > Yes. A group $G$ of order $10$ has a unique Sylow $5$-subgroup $P\cong C_5$, since its number divides $2$ and is $1\bmod5$. Thus $P\triangleleft G$, and $G/P\cong C_2$. The normal series
 > $$
 > G\triangleright P\triangleright\{1\}

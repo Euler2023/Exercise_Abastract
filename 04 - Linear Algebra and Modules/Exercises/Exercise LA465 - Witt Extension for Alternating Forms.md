@@ -32,6 +32,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split off the nondegenerate part and complete a basis of the radical to symplectic pairs on each side of the isometry.
+>
+> ### Proof
 > **Proof scope:** Independent constructive proof in every characteristic
 >
 > Put $R=\operatorname{rad}(\omega|_F)$ and choose a vector-space complement $U$ with $F=R\oplus U$. The sum is orthogonal because $R$ pairs to zero with all of $F$. If $u\in U$ is orthogonal to $U$, it is also orthogonal to $R$, hence belongs to $R$; therefore $u=0$. Thus $U$ is nondegenerate. The same holds for $U'=\sigma(U)$, and $R'=\sigma(R)$ is the radical of $F'$, because $\sigma$ is an isometry onto $F'$.

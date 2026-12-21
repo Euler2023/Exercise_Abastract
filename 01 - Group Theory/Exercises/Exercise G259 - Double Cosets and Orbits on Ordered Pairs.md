@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Normalize the first coordinate of an ordered pair and identify the two stabilizer choices that determine the double coset.
+>
+> ### Proof
 > Choose $s_0$ with stabilizer $H$. The orbit of $(s_0,gs_0)$ depends only on $HgH$, and every orbit has such a representative; equality of two such orbits is equivalent to equality of the double cosets. This proves **(a)**.
 >
 > For $D_5$ on vertices, the three orbits are ordered pairs at distances $0,1,2$, hence there are three double cosets. For $T\cong A_4$ on six edges, the stabilizer of one edge fixes that edge and its opposite edge and pairs the remaining four adjacent edges into two orbits. Thus there are four orbits: equal edges, opposite edges, and two oriented adjacency types. $\square$

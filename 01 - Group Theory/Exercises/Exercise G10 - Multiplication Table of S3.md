@@ -23,24 +23,40 @@ created: 2026-08-10
 
 > [!hint]- Hint 1
 > Let $r=(123)$ and $s=(12)$. Then
-> $$S_3=\{e,r,r^2,s,sr,sr^2\}$$
+> $$
+> S_3=\{e,r,r^2,s,sr,sr^2\}
+> $$
 > with $r^3=s^2=e$ and $sr=r^{-1}s$.
 
 > [!hint]- Hint 2
 > Reduce every product using the relations
-> $$r^3=e,\qquad s^2=e,\qquad sr=r^2s.$$
+> $$
+> r^3=e,\qquad s^2=e,\qquad sr=r^2s.
+> $$
 
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce every product to a power of the three-cycle with at most one transposition on the left.
+>
+> ### Proof
 > We compose permutations from right to left. Set
-> $$r=(123),\qquad s=(12).$$
+> $$
+> r=(123),\qquad s=(12).
+> $$
 > Then
-> $$r^2=(132),\qquad sr=(23),\qquad sr^2=(13).$$
+> $$
+> r^2=(132),\qquad sr=(23),\qquad sr^2=(13).
+> $$
 > The relations
-> $$r^3=e,\qquad s^2=e,\qquad sr=r^{-1}s$$
+> $$
+> r^3=e,\qquad s^2=e,\qquad sr=r^{-1}s
+> $$
 > reduce every product to one of the six elements
-> $$e,r,r^2,s,sr,sr^2.$$
+> $$
+> e,r,r^2,s,sr,sr^2.
+> $$
 >
 > In the following table, the entry in row $x$ and column $y$ is the product $xy$:
 >
@@ -54,9 +70,13 @@ created: 2026-08-10
 > | $sr^2$ | $sr^2$ | $s$ | $sr$ | $r$ | $r^2$ | $e$ |
 >
 > For example,
-> $$r(sr)=rsr=s$$
+> $$
+> r(sr)=rsr=s
+> $$
 > and
-> $$(sr)(sr^2)=srsr^2=r^{-1}r^2=r.$$
+> $$
+> (sr)(sr^2)=srsr^2=r^{-1}r^2=r.
+> $$
 > These reductions account for every entry in the table. $\square$
 
 ## Related Concepts

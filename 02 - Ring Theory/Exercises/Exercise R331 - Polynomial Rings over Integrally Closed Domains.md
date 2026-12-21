@@ -35,11 +35,15 @@ created: 2026-10-11
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Isolate each coefficient by averaging over roots of unity and eliminate the resulting integer factors using coprime orders.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $K=\operatorname{Frac}(A)$. The fraction field of $A[t]$ is $K(t)$: it contains $K$ and $t$, and every fraction of polynomials over $A$ belongs to $K(t)$. Let $u\in K(t)$ be integral over $A[t]$. We must prove $u\in A[t]$.
 >
-> ### 1. The element $u$ is a polynomial over $K$
+> #### 1. The element $u$ is a polynomial over $K$
 > The monic equation for $u$ also proves integrality over $K[t]$. Write $u=P/Q$, where $P,Q\in K[t]$, $Q\ne0$, and $\gcd(P,Q)=1$. If
 > $$
 > u^n+b_{n-1}(t)u^{n-1}+\cdots+b_0(t)=0,
@@ -52,7 +56,7 @@ created: 2026-10-11
 > u=f(t)=\sum_{i=0}^d a_it^i,\qquad a_i\in K.
 > $$
 >
-> ### 2. A roots-of-unity sum shows that $Na_j\in A$
+> #### 2. A roots-of-unity sum shows that $Na_j\in A$
 > Fix an integer $N>d$ which is nonzero in $K$. Let $E/K$ be a splitting field of $T^N-1$, and let $\mu_N\subset E$ be its set of roots. The derivative $NT^{N-1}$ has no common root with $T^N-1$, so $\mu_N$ consists of exactly $N$ distinct nonzero roots. Every $\zeta\in\mu_N$ is integral over $A$, because it satisfies $T^N-1\in A[T]$.
 >
 > Substitute $t=\zeta$ in a monic equation for $f$ over $A[t]$. It gives a monic equation for $f(\zeta)$ over $A[\zeta]$. Since $A[\zeta]$ is integral over $A$, transitivity of integrality shows that $f(\zeta)$ is integral over $A$.
@@ -76,7 +80,7 @@ created: 2026-10-11
 > Na_j\in A\qquad(0\le j\le d).
 > $$
 >
-> ### 3. Recover each coefficient in $A$
+> #### 3. Recover each coefficient in $A$
 > Choose relatively prime positive integers $N,M>d$ which are both nonzero in $K$. Such a choice is possible by taking two distinct primes greater than $d$ and, when $K$ has positive characteristic $p$, greater than $p$. Apply Step 2 with both integers to obtain $Na_j,Ma_j\in A$.
 >
 > There exist $r,s\in\mathbb Z$ with $rN+sM=1$. Interpreting these integers in $A$, we get
@@ -93,11 +97,15 @@ created: 2026-10-11
 - [[02 - Ring Theory/Concepts/Euclidean Domains|Euclidean Domains]]
 - [[03 - Field Theory/Concepts/Splitting Fields|Splitting Fields]]
 
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R255 - Polynomial Rings over Integrally Closed Domains Are Integrally Closed|R255]] — Compare the valuation proof of polynomial normality with the roots-of-unity argument here.
+- [[02 - Ring Theory/Exercises/Exercise R265 - Normality of Polynomial Rings over Integrally Closed Domains|R265]] — Use a minimum coefficient valuation to isolate the integral coefficients of a polynomial.
+
 ## Notes
 
 - **Source verification:** The complete exercise statement was visually checked in [S4, Ch. I, §2, Exercise 2, printed p. 15, PDF p. 34]. No source figure is required, and no error was identified in the statement.
 - **Proof status and inputs:** The solution is an independent derivation. The finite-module criterion and closure of integral elements under sums and products were visually checked in [S4, Ch. I, §2, Proposition (2.2) and the following discussion, printed pp. 6–7, PDF pp. 25–26]; transitivity of integrality was checked in [S4, Ch. I, §2, Proposition (2.4), printed p. 7, PDF p. 26]. It also uses existence of a polynomial splitting field and the Euclidean algorithm in $K[t]$, as recorded in the linked concepts. The denominator argument and the averaging identity are proved here. It does not use the polynomial-normality theorem as an input.
 - **Method boundary:** No Noetherian, unique-factorization, characteristic-zero, or infinitude assumption on $A$ is needed. Choosing $N$ and $M$ nonzero in $K$ ensures that $T^N-1$ and $T^M-1$ have distinct roots, including in positive characteristic. Two coprime multipliers avoid assuming that either integer is a unit of $A$.
-- **Related source exercises:** [[02 - Ring Theory/Exercises/Exercise R255 - Polynomial Rings over Integrally Closed Domains Are Integrally Closed|Lang VII, Exercise 2]] and [[02 - Ring Theory/Exercises/Exercise R265 - Normality of Polynomial Rings over Integrally Closed Domains|Lang IX, Exercise 4]] treat the same normality statement with a valuation-based approach. This note supplies a separate roots-of-unity proof.
-- **Routing:** Ring Theory is primary because the conclusion concerns integral closure of a polynomial ring. The splitting field serves only to extract its coefficients.
 
+- **Routing:** Ring Theory is primary because the conclusion concerns integral closure of a polynomial ring. The splitting field serves only to extract its coefficients.

@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Locate the kernel inside the unique maximal ideal and transport maximal ideals through the quotient correspondence.
+>
+> ### Proof
 > Let $\mathfrak m$ be the unique maximal ideal of the local ring $A$. Since $A'\ne0$, the kernel $I=\ker f$ is a proper ideal. Every proper ideal is contained in a maximal ideal, and $A$ has only $\mathfrak m$, so
 >
 > $$

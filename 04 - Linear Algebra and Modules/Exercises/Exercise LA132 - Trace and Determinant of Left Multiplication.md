@@ -28,6 +28,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose the operator into independent copies of the same action on individual columns.
+>
+> ### Proof
 > Left multiplication acts independently by $A$ on each of the $m$ columns. In a basis grouped by columns, its matrix is block diagonal with $m$ copies of $A$. Therefore
 >
 > $$

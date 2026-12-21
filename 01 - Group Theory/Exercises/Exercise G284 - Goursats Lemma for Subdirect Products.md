@@ -42,6 +42,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair the two quotient classes of each element of the subgroup and use the projection kernels to prove uniqueness.
+>
+> ### Proof
 > Identify
 >
 > $$
@@ -68,7 +72,10 @@ created: 2026-08-28
 - [[01 - Group Theory/Concepts/Direct Products|Direct Products]]
 - [[01 - Group Theory/Concepts/Normal Subgroups|Normal Subgroups]]
 - [[01 - Group Theory/Concepts/Quotient Groups|Quotient Groups]]
-- [[01 - Group Theory/Exercises/Exercise G177 - Faithful Five-Point Actions with Orbits Three and Two|Exercise G177]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G177 - Faithful Five-Point Actions with Orbits Three and Two|G177]] — The two orbit actions give a concrete subgroup of a product of permutation groups.
 
 ## Notes
 

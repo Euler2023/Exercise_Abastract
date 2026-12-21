@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Partition four into orbit sizes and identify the possible conjugacy classes of point stabilizers for each orbit.
+>
+> ### Proof
 > Up to equivalence of $S_3$-sets, a transitive action is an action on cosets of a subgroup. The available orbit sizes at most $4$ are $1,2,3$; there is no subgroup of index $4$. Thus the possible orbit-size partitions and actions are:
 >
 > 1. $1+1+1+1$: the trivial action;

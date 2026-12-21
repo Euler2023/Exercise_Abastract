@@ -31,16 +31,20 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Distribute one factor at a time and collect only identical ordered products.
+>
+> ### Proof
 > Expanding the first product gives
-> 
+>
 > $$
 > (A+B)(A-B)=A^2-AB+BA-B^2.
 > $$
-> 
+>
 > It equals $A^2-B^2$ exactly when $AB=BA$.
-> 
+>
 > For the cube, no terms may be combined unless additional commutativity is known:
-> 
+>
 > $$
 > (A+B)^3=A^3+A^2B+ABA+AB^2+BA^2+BAB+B^2A+B^3.
 > $$

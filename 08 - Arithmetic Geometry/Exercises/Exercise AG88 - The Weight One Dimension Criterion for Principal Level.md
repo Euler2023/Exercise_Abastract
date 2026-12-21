@@ -33,6 +33,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rewrite the regular-cusp inequality using the principal covering degree and check the exceptional small level separately.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The section assumes $N>1$. All cusps of $\Gamma(N)$ are regular. For $N>2$, the verified formulas are

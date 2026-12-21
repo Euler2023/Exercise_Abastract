@@ -30,28 +30,44 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the linear part by complex multiplication with an optional conjugation, then add the translation.
+>
+> ### Proof
 > Identify $(x,y)^t\in\mathbb R^2$ with $z=x+iy\in\mathbb C$, and identify the translation vector $(a_1,a_2)^t$ with $a=a_1+ia_2$.
 >
-> ### Translation
+> #### Translation
 > Since $(x,y)^t\mapsto(x+a_1,y+a_2)^t$,
-> $$t_a(z)=z+a.$$
+> $$
+> t_a(z)=z+a.
+> $$
 >
-> ### Rotation about the origin
+> #### Rotation about the origin
 > Euler's formula gives
-> $$e^{i\theta}z
+> $$
+> e^{i\theta}z
 > =\bigl(x\cos\theta-y\sin\theta\bigr)
-> +i\bigl(x\sin\theta+y\cos\theta\bigr).$$
+> +i\bigl(x\sin\theta+y\cos\theta\bigr).
+> $$
 > Hence
-> $$\rho_\theta(z)=e^{i\theta}z.$$
+> $$
+> \rho_\theta(z)=e^{i\theta}z.
+> $$
 >
-> ### Reflection about the horizontal axis
+> #### Reflection about the horizontal axis
 > Reflection sends $(x,y)^t$ to $(x,-y)^t$, so
-> $$r(z)=x-iy=\overline z.$$
+> $$
+> r(z)=x-iy=\overline z.
+> $$
 >
 > Consequently, Artin's two normal forms for arbitrary plane isometries become
-> $$m(z)=a+e^{i\theta}z$$
+> $$
+> m(z)=a+e^{i\theta}z
+> $$
 > in the orientation-preserving case, and
-> $$m(z)=a+e^{i\theta}\overline z$$
+> $$
+> m(z)=a+e^{i\theta}\overline z
+> $$
 > in the orientation-reversing case. $\square$
 
 ## Related Concepts

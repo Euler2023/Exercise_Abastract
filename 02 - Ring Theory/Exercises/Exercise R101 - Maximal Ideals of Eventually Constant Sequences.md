@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test a maximal ideal on the coordinate idempotents before passing to the eventual constant.
+>
+> ### Proof
 > Componentwise operations preserve eventual constancy, and all ring axioms hold coordinatewise; the identity is $(1,1,\ldots)$.
 >
 > For $n\ge1$, evaluation $a\mapsto a_n$ is a surjective homomorphism to $\mathbb R$, so

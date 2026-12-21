@@ -34,6 +34,10 @@ As in the surrounding source discussion, $p$ is an odd prime.
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply quadratic reciprocity to three and distinguish the possible odd residue classes modulo twelve.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Quadratic reciprocity gives

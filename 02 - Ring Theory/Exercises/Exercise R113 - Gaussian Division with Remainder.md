@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Round the real and imaginary parts of the complex quotient and bound the remainder by the rounding error.
+>
+> ### Proof
 > For $\alpha,\beta\in\mathbb Z[i]$ with $\beta\neq0$, compute $z=\alpha/\beta\in\mathbb C$. Choose $q\in\mathbb Z[i]$ by rounding the real and imaginary parts of $z$ to nearest integers, and set
 >
 > $$

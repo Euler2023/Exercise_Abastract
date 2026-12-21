@@ -34,6 +34,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find a logarithmic unit vector along the desired direction using a narrow cylinder, then square the unit to control its signs.
+>
+> ### Proof
 > **Proof scope:** Independent derivation following the Minkowski hint
 >
 > Let $n=[K:\mathbb Q]$ and enumerate the real embeddings as $\tau_1,\ldots,\tau_n$. Since $T$ is nonempty and proper, $n\ge2$. Put $q=|T|$, so $1\le q\le n-1$.

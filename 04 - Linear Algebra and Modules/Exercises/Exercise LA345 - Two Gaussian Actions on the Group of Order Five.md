@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify additive endomorphisms with scalars modulo five and solve the defining quadratic relation for $i$.
+>
+> ### Proof
 > Every additive endomorphism of $\mathbb Z/5\mathbb Z$ is multiplication by a residue $a\in\mathbb F_5$. A $\mathbb Z[i]$-module structure is determined by the image of $i$, and the defining relation $i^2=-1$ requires
 >
 > $$

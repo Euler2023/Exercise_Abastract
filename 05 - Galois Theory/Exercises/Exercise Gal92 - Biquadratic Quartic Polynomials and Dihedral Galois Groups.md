@@ -51,8 +51,12 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the action on two opposite pairs of roots to bound the group and identify which symmetries survive.
 >
-> ### (a) $\operatorname{Gal}(K/\mathbb Q)$ is a Subgroup of $D_8$
+> ### Proof
+>
+> #### (a) $\operatorname{Gal}(K/\mathbb Q)$ is a Subgroup of $D_8$
 >
 > Let the roots of $f(X)$ be labelled as:
 > $$
@@ -82,7 +86,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (b) Conditions for Cases (i), (ii), and (iii)
+> #### (b) Conditions for Cases (i), (ii), and (iii)
 >
 > Notice that $\alpha^2 + \beta^2 = -a \in \mathbb Q$ and $\alpha^2 \beta^2 = b \in \mathbb Q$, so $\alpha\beta = \pm \sqrt{b}$.
 > The discriminant of the quadratic $Y^2 + aY + b$ is
@@ -128,7 +132,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (c) The Polynomial $X^4 - 4X^2 - 1$
+> #### (c) The Polynomial $X^4 - 4X^2 - 1$
 >
 > Setting $Y = X^2$, the resolvent quadratic is $Y^2 - 4Y - 1 = 0$, with roots:
 > $$
@@ -180,7 +184,10 @@ created: 2026-09-12
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
 - [[05 - Galois Theory/Concepts/Fundamental Theorem|Fundamental Theorem of Galois Theory]]
 - [[05 - Galois Theory/Concepts/Quartic Resolvents and Galois Groups|Quartic Resolvents and Galois Groups]]
-- [[05 - Galois Theory/Exercises/Exercise Gal88 - Kummer-Type Criterion for Degree Four Cyclic Extensions|Exercise Gal88]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal88 - Kummer-Type Criterion for Degree Four Cyclic Extensions|Gal88]] — Compare the cyclic quartic case with the larger dihedral splitting field.
 
 ## Notes
 

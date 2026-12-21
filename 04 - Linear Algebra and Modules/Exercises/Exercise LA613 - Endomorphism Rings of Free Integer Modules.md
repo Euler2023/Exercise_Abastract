@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose a basis to represent endomorphisms by integer matrices and bound additive ranks using subgroups of free abelian groups.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Choose an ordered basis $e_1,\ldots,e_r$ of $M$. An endomorphism is determined by the integer coordinates of the $r$ images of the basis vectors, giving an isomorphism of rings

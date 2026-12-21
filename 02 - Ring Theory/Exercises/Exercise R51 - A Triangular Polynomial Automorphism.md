@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reverse the triangular substitution and check both compositions on the ring generators.
+>
+> ### Proof
 > Let $\Phi$ be the stated homomorphism and define $\Psi$ by
 >
 > $$

@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the level-twelve cusps by the divisors of twelve and count the numerator classes for each.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The divisor classification gives

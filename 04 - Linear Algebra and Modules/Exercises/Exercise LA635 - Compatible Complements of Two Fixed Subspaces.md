@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split each fixed space around their common intersection and complete the independent pieces to a direct sum of the ambient space.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Set $A=V_i^{H_i}$ and $B=V_i^{K_i}$. A vector is fixed by $\langle H_i,K_i\rangle$ if and only if it is fixed by both $H_i$ and $K_i$: one direction follows from subgroup inclusion, and the other follows because any element of the generated group is a product of elements of the two subgroups and their inverses. Thus $V_i^{\langle H_i,K_i\rangle}=A\cap B$.

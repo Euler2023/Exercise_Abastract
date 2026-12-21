@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass to the rational span of the lattice and use multiplicative closure to constrain its quadratic generator.
+>
+> ### Proof
 > Under the convention that subrings contain the same identity, the answer is:
 >
 > $$

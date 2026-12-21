@@ -33,18 +33,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply distributivity and additive cancellation to identify the actions of the scalars zero and minus one.
+>
+> ### Proof
 > For any vector $v$,
-> 
+>
 > $$
 > 0v=(0+0)v=0v+0v.
 > $$
-> 
+>
 > Adding the inverse of $0v$ to both sides gives $0v=0$, the zero vector. If $w\in W$, then scalar closure gives $(-1)w\in W$. Since
-> 
+>
 > $$
 > w+(-1)w=(1-1)w=0w=0,
 > $$
-> 
+>
 > we have $(-1)w=-w$, so $-w\in W$.
 
 ## Related Concepts

@@ -36,6 +36,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate one variable to exclude common zeros and verify generation of the unit ideal by expanding a polynomial combination.
+>
+> ### Proof
 > If $(t,x)$ were a common zero, then $tx=1$. Substituting $x=t^{-1}$ into $t^2+x^2=2$ gives
 >
 > $$

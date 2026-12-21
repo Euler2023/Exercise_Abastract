@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the rank after passage to the fraction field with the number of generators required by the ideal.
+>
+> ### Proof
 > Let $K=\mathbb C(x,y)$ be the fraction field of $R$. Since $M$ is a nonzero ideal,
 >
 > $$

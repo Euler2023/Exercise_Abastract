@@ -39,6 +39,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose the tensor product into pairs of primary components and separate each scalar eigenvalue product from a nilpotent correction.
+>
+> ### Proof
 > **Proof scope:** Independent derivation following the source hint
 >
 > Primary decomposition gives $E=\bigoplus_iE_i$ and $F=\bigoplus_jF_j$. Jordan form shows $\dim E_i=n_i$ and $\dim F_j=m_j$: these dimensions count the total block sizes for the corresponding eigenvalues. If either space is zero, both sides of the desired formula are the empty product $1$.
@@ -62,7 +66,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
 - [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form|Jordan Canonical Form]]
 - [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct Sum]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA401 - Triangular Basis for a Nilpotent Map|Exercise LA401]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA401 - Triangular Basis for a Nilpotent Map|LA401]] — Triangular bases for the nilpotent parts give another way to read off the tensor-product eigenvalues.
 
 ## Notes
 

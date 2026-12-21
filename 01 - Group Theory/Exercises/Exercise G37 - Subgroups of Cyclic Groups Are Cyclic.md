@@ -27,18 +27,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Collect the exponents that land in the subgroup and map a generator of this additive subgroup of $\mathbb Z$ back to the cyclic group.
+>
+> ### Proof
 > Let $G=\langle x\rangle$ and $H\le G$. Define
-> 
+>
 > $$
 > S=\{m\in\mathbb Z:x^m\in H\}.
 > $$
-> 
+>
 > The set $S$ is a subgroup of the additive group $\mathbb Z$, so $S=d\mathbb Z$ for some $d\ge0$. Therefore
-> 
+>
 > $$
 > H=\{x^m:m\in S\}=\{x^{dk}:k\in\mathbb Z\}=\langle x^d\rangle.
 > $$
-> 
+>
 > Thus $H$ is cyclic. The same proof covers finite cyclic groups because the exponent map may have a nonzero kernel.
 
 ## Related Concepts

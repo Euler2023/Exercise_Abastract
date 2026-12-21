@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply Eisenstein at three and pass from irreducibility to the field structure of the quotient.
+>
+> ### Proof
 > Write
 >
 > $$

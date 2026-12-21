@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read the residue of the subset count from the coefficient of $X^{p^e}$ in the binomial expansion modulo $p$.
+>
+> ### Proof
 > Since $N=\binom{p^e m}{p^e}$, Lucas's theorem in base $p$ gives
 >
 > $$

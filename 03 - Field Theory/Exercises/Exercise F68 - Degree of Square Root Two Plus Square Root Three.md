@@ -26,6 +26,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover both radicals from the sum and its reciprocal, then count the quadratic steps.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Put $\gamma=\sqrt2+\sqrt3$. Then $\gamma^{-1}=\sqrt3-\sqrt2$, so

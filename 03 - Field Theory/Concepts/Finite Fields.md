@@ -88,6 +88,7 @@ status: not-started
 
 ## Related Concepts
 
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Beyond Finite-Dimensional Vector Spaces|Matrix Representation over Finite Fields]]
 - [[03 - Field Theory/Concepts/Primitive Elements|Primitive Elements]]
 - [[05 - Galois Theory/Concepts/Artin-Schreier Extensions|Artin–Schreier Extensions]]
 - [[03 - Field Theory/Concepts/Field Definition|Field Definition]]

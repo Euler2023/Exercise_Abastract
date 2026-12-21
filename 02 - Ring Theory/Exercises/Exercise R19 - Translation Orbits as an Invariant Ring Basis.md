@@ -51,6 +51,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the invariant $x^p-x$ to reduce degrees and compare the coefficients of a translated polynomial orbit.
+>
+> ### Proof
 > Put
 >
 > $$

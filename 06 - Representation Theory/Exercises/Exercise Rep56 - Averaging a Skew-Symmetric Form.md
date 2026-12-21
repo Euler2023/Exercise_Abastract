@@ -28,6 +28,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check skew-symmetry term by term and test nondegeneracy using an orientation-reversing symmetry.
+>
+> ### Proof
 > Define
 >
 > $$

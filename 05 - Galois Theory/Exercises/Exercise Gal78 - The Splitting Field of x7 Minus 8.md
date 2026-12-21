@@ -62,6 +62,10 @@ created: 2026-08-13
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the radical and cyclotomic degrees and compute the conjugation action on the seventh roots.
+>
+> ### Proof
 > Let
 >
 > $$
@@ -205,7 +209,7 @@ is not normal. Two complementary subgroups give an internal semidirect product w
 
 ## Related Exercises
 
-- [[05 - Galois Theory/Exercises/Exercise Gal72 - Composita and Semidirect Products|Exercise Gal72: Composita and Semidirect Products]]
+- [[05 - Galois Theory/Exercises/Exercise Gal72 - Composita and Semidirect Products|Gal72]] — The compositum criterion explains why only one normal factor is needed for a semidirect product.
 
 ## Notes
 

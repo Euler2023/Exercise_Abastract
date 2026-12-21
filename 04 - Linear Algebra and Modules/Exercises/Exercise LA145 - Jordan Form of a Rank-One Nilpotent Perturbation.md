@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the sizes of the nilpotent blocks from the square and rank of the perturbation.
+>
+> ### Proof
 > Here $N=A-I$ is nonzero of rank $1$ and $N^2=0$. Thus its nilpotent Jordan blocks have sizes at most $2$, and rank one forces exactly one block of size $2$ and one block of size $1$. Therefore
 >
 > $$

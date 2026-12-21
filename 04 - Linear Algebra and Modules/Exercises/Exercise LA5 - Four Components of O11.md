@@ -36,6 +36,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the signs distinguishing the hyperbola branches and parametrize each allowed family by a real hyperbolic angle.
+>
+> ### Proof
 > Let
 > $$
 > P=\begin{pmatrix}a&b\\c&d\end{pmatrix},

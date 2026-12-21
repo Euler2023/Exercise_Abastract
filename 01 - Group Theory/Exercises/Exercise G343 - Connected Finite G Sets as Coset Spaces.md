@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify a transitive finite action with the orbit of a point modulo its open stabilizer.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Let $X$ be a nonempty finite transitive $G$-set and choose $x\in X$. The stabilizer $H=G_x$ is the inverse image of the discrete singleton $\{x\}$ under the continuous map $g\mapsto gx$, so it is open. The orbit-stabilizer map

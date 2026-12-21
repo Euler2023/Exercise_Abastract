@@ -68,6 +68,9 @@ tags:
 
    > [!question] Exercise 5.10
    > Determine the differentiable homomorphisms from the circle group $SO_2$ to $GL_n$.
+   
+   > [!info] Target field and one-parameter groups
+   > Artin's Theorem 9.5.2 treats $GL_n(\mathbb R)$ and $GL_n(\mathbb C)$. A differentiable homomorphism from $(\mathbb R,+)$ into either group is $t\mapsto e^{tA}$ with $A$ its derivative at zero, and every such exponential gives a homomorphism [S1, printed pp. 272–273, PDF pp. 284–285]. We give both versions of the classification.
 
 3. [ ] [[06 - Representation Theory/Exercises/Exercise Rep25 - Jacobi Identity for Matrix Commutators|Exercise Rep25: Jacobi Identity for Matrix Commutators]] <!-- exercise-manager:systematic-unit 71ff626d7f51c6435c8ef8c8ca8b6230af2331a1ed41711ee0c330cfc665c4e6 -->
 
@@ -75,6 +78,9 @@ tags:
 
    > [!question] Exercise 6.1
    > Verify the Jacobi identity for the bracket operation $[A,B]=AB-BA$.
+   
+   > [!info] Jacobi identity
+   > For square matrices of the same size, Artin's identity reads $[A,[B,C]]+[B,[C,A]]+[C,[A,B]]=0$ [S1, §9.6, (9.6.5)–(9.6.6), printed p. 276, PDF p. 288].
 <!-- exercise-manager:systematic:end -->
 
 <!-- Continue the source in order here. This section is preserved on re-export. -->

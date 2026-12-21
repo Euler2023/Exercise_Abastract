@@ -32,6 +32,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test divisibility of representatives modulo units and normalize a sum by a term of smaller value.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > If $x'=xu$ and $y'=yw$ with $u,w\in\mathfrak o^*$, then $x'/y'=(x/y)(u/w)$ belongs to $\mathfrak o$ exactly when $x/y$ does. Thus the relation is well-defined. It is reflexive and transitive because $1\in\mathfrak o$ and the ring is closed under products. If both $x/y$ and its inverse belong to $\mathfrak o$, then $x/y$ is a unit, so the two cosets coincide; this proves antisymmetry. For every nonzero $x/y$ the defining valuation-ring property says that it or its inverse belongs to the ring. Thus the order is total. Multiplying both representatives by $z\in K^*$ leaves their ratio unchanged, proving compatibility with the group law, which becomes translation invariance in additive notation.

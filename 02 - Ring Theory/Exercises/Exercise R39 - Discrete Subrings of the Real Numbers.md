@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the least positive element to describe the additive subgroup and impose the ring conditions on its generator.
+>
+> ### Proof
 > Let $S\subset\mathbb{R}$ be a discrete subring. Its additive group is discrete, so it has a least positive element $d$ and equals $d\mathbb{Z}$: division with remainder by $d$ would otherwise produce a smaller positive element.
 >
 > Because $1\in S$, we have $1=md$ for some positive integer $m$, so $d=1/m$. Closure under multiplication gives $d^2\in d\mathbb{Z}$, hence $d$ is an integer. Thus $1/m$ is an integer, forcing $m=1$ and $d=1$. Therefore

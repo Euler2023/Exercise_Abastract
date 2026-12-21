@@ -62,6 +62,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Impose the point and subgroup stabilizer conditions simultaneously on a change of lattice basis.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > **(a) Classify the subgroup.** In $E_{\tau'}[p]$, a nonzero point is $(u\tau'+v)/p$. If $u\ne0$ modulo $p$, rescale it by $u^{-1}$ to obtain $(\tau'+j)/p$. The sole remaining line is $\langle1/p\rangle$. If $p\mid N$, this is the unique order-$p$ subgroup of $\langle1/N\rangle$ and is forbidden. If $p\nmid N$, every order-$p$ subgroup has trivial intersection with the order-$N$ group, so that line is allowed.

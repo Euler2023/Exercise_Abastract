@@ -38,6 +38,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the linear forms at a separating point and arrange their powers in a Vandermonde system.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of the corrected assertions
 >
 > Let $A=k[t_1,\ldots,t_n]$ and let $\pi:P\to A$ be the homomorphism sending each free variable to its commuting counterpart. In degree one the variables form a basis on both sides, so $\pi|_{P_1}$ is an isomorphism of vector spaces. Put $y_i=\pi(x_i)$. Distinct $x_i$ give distinct $y_i$, and nonzero $x_i$ give nonzero $y_i$.

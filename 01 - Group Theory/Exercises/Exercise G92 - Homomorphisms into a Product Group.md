@@ -28,18 +28,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Show that taking coordinate homomorphisms and pairing their values define mutually inverse constructions.
+>
+> ### Proof
 > Given $\Phi$, define
-> 
+>
 > $$
 > \varphi=\pi_1\circ\Phi,\qquad \varphi'=\pi_2\circ\Phi.
 > $$
-> 
+>
 > Conversely, given $(\varphi,\varphi')$, set
-> 
+>
 > $$
 > \Phi(h)=(\varphi(h),\varphi'(h)).
 > $$
-> 
+>
 > Coordinatewise multiplication shows that this is a homomorphism. The two constructions are inverse to one another, giving the required bijection.
 
 ## Related Concepts

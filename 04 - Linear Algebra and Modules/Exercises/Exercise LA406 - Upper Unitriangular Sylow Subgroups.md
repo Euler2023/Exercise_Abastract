@@ -30,6 +30,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the independent entries above the diagonal and compare the resulting order with the full characteristic-prime part of the group order.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Let $U$ be the upper unitriangular subgroup and write $q=p^f$. There are $n(n-1)/2$ entries strictly above the diagonal, each with $q$ choices, so
@@ -51,9 +55,12 @@ created: 2026-09-26
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA404 - Counting General Linear Groups over Finite Fields|Exercise LA404]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA405 - Orders of Special and Projective Special Linear Groups|Exercise LA405]]
 - [[01 - Group Theory/Concepts/Sylow Theorems|Sylow Theorems]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA404 - Counting General Linear Groups over Finite Fields|LA404]] — Read the characteristic-prime part of the group order from the ordered-basis count.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA405 - Orders of Special and Projective Special Linear Groups|LA405]] — Check how the determinant condition and the central quotient affect the Sylow order.
 
 ## Notes
 

@@ -41,25 +41,29 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Undo each elementary operation starting with the last one performed.
+>
+> ### Proof
 > The swap matrix is its own inverse:
-> 
+>
 > $$
 > P^{-1}=P.
 > $$
-> 
+>
 > Since $\det A=1$,
-> 
+>
 > $$
 > A^{-1}=\begin{bmatrix}2&-5\\-1&3\end{bmatrix}.
 > $$
-> 
+>
 > Let $U=\begin{bmatrix}1&1\\0&1\end{bmatrix}$. Then
-> 
+>
 > $$
 > (UPA)^{-1}=A^{-1}P^{-1}U^{-1}
 > =\begin{bmatrix}-5&7\\3&-4\end{bmatrix}.
 > $$
-> 
+>
 > Indeed $UPA=\begin{bmatrix}4&7\\3&5\end{bmatrix}$, whose displayed inverse has product $I$ on both sides.
 
 ## Related Concepts

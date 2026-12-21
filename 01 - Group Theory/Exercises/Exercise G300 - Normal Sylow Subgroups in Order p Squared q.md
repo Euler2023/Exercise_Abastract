@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce simultaneous nonnormality to order twelve, exclude it by counting elements and use the resulting abelian normal subgroup and quotient.
+>
+> ### Proof
 > Suppose neither Sylow subgroup is normal. Since $n_p\mid q$ and $n_p\equiv1\pmod p$, we must have $n_p=q$, hence $q>p$. Next $n_q\mid p^2$ and $n_q\equiv1\pmod q$. Because $q>p$, the value $n_q=p$ is impossible, so $n_q=p^2$. Therefore $q\mid p^2-1=(p-1)(p+1)$. The prime $q>p$ cannot divide $p-1$, so it divides $p+1$; hence $q=p+1$, forcing $(p,q)=(2,3)$.
 >
 > It remains to exclude simultaneous nonnormality for order $12$. If $n_3=4$, the four Sylow $3$-subgroups contribute eight distinct nonidentity elements. Exactly four elements remain, including the identity. Every Sylow $2$-subgroup has four elements, all among those four, so it is unique and normal. Thus in all cases at least one Sylow subgroup $N$ is normal.
@@ -37,7 +41,10 @@ created: 2026-08-28
 
 - [[01 - Group Theory/Concepts/Sylow Theorems|Sylow Theorems]]
 - [[01 - Group Theory/Concepts/Solvable Groups|Solvable Groups]]
-- [[01 - Group Theory/Exercises/Exercise G297 - Classification of Groups of Order p Squared|Exercise G297]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G297 - Classification of Groups of Order p Squared|G297]] — Groups of order $p^2$ are abelian, which handles one factor in the solvability argument.
 
 ## Notes
 

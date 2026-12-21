@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use elementary shears to force a central matrix to be scalar, then solve the determinant equation over each field.
+>
+> ### Proof
 > Let $P$ be central in $SL_n(F)$, where $F=\mathbb R$ or $\mathbb C$. Commuting with all elementary matrices forces $P$ to preserve every coordinate line and to have equal diagonal entries. Hence $P=\lambda I$. Conversely, every scalar matrix is central. The determinant condition is $\lambda^n=1$, so
 >
 > $$

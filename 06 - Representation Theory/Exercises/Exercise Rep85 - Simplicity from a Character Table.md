@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the possible orders of normal subgroups by adding class sizes and applying Lagrange's theorem.
+>
+> ### Proof
 > **(a)** The column headers give conjugacy-class sizes. List all unions of classes containing $1$ whose cardinality divides $|G|$; if only $\{1\}$ and $G$ qualify, the group is simple. Equivalently, kernels of irreducible characters are read from columns where $\chi(g)=\chi(1)$, and every proper quotient would supply a nontrivial irreducible character with nontrivial kernel.
 >
 > **(b)** The $A_5$ class sizes are $1,15,20,12,12$. Checking the sums obtained by adjoining any proper selection of the four nonidentity classes shows that none except $1$ divides $60$. Therefore no nontrivial proper union can be a subgroup. Hence the icosahedral group $A_5$ is simple. $\square$

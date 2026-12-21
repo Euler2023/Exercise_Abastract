@@ -19,26 +19,39 @@ created: 2026-08-24
 > [!question] Exercise 7.3
 > Using the exponential, find all solutions near $I$ of the equation $P^2=I$.
 
+> [!info] Local exponential coordinates
+> Artin's Lemma 9.7.5 gives neighborhoods $U$ of $0$ in the real matrix space and $V$ of $I$ in $GL_n(\mathbb R)$ on which $\exp\colon U\to V$ is a homeomorphism. Its inverse is the local matrix logarithm [S1, §9.7, printed p. 278, PDF p. 290].
+
 ## Hints
 
 > [!hint]- Hint 1
 > Restrict the exponential to a neighborhood on which it is injective.
 
+> [!hint]- Hint 2
+> Shrink the neighborhood so that $A$ and $2A$ lie in the same injectivity domain.
+
 ## Solution
 
 > [!success]- Solution
-> Choose a neighborhood $U$ of $0$ on which $\exp$ is one-to-one and such that $2U$ remains in a logarithm neighborhood of $I$. If $P$ is sufficiently near $I$, write $P=e^A$ with $A\in U$. Then
+> ### Approach
+> Write the involution as a small exponential so that squaring becomes doubling in a domain where the logarithm is unique.
 >
+> ### Proof
+> Take $U,V$ as in the lemma and set $W=U\cap\frac12 U$. Then $\exp W$ is a neighborhood of $I$. Write any $P\in\exp W$ as $P=e^A$ with $A\in W$. Since $A$ commutes with itself, $P^2=e^{2A}$. Thus
 > $$
-> I=P^2=e^{2A}.
+> P^2=I\quad\Longrightarrow\quad e^{2A}=e^0.
 > $$
->
-> Local injectivity of the exponential gives $2A=0$, so $A=0$ and $P=I$. Thus the identity is the only solution near $I$. $\square$
+> Both $2A$ and $0$ belong to $U$. Injectivity on $U$ gives $2A=0$, so $P=I$. Conversely $I$ satisfies the equation. $\square$
 
 ## Related Concepts
 
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA452 - Operator Norm Exponential and Local Logarithm|LA452]] — Check the domains where the matrix logarithm and exponential are inverses.
+- [[06 - Representation Theory/Exercises/Exercise Rep15 - Self-Intersections of One-Parameter Groups|Rep15]] — A nonzero global period can coexist with local injectivity.
 
 ## Notes
 

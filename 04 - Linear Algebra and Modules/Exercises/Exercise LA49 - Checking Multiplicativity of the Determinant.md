@@ -32,24 +32,28 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the determinant of the explicit matrix product with the product of the separate determinants.
+>
+> ### Proof
 > We have
-> 
+>
 > $$
 > \det A=8-3=5,\qquad \det B=-2-5=-7,
 > $$
-> 
+>
 > so $(\det A)(\det B)=-35$. Also
-> 
+>
 > $$
 > AB=\begin{bmatrix}17&-4\\21&-7\end{bmatrix},
 > $$
-> 
+>
 > and
-> 
+>
 > $$
 > \det(AB)=17(-7)-(-4)(21)=-119+84=-35.
 > $$
-> 
+>
 > Thus the rule holds in this example.
 
 ## Related Concepts

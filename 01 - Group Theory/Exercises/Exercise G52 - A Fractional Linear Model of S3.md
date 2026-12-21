@@ -28,25 +28,29 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce compositions to six possible words and distinguish the resulting fractional linear transformations.
+>
+> ### Proof
 > Direct composition gives
-> 
+>
 > $$
 > f^2=1,\qquad g^2(x)=\frac1{1-x},\qquad g^3=1,
 > $$
-> 
+>
 > and $fgf=g^{-1}$. Hence every word reduces to one of
-> 
+>
 > $$
 > 1,\ f,\ g,\ g^2,\ fg,\ fg^2.
 > $$
-> 
+>
 > These are the six distinct functions
-> 
+>
 > $$
 > x,\quad \frac1x,\quad \frac{x-1}{x},\quad \frac1{1-x},
 > \quad \frac{x}{x-1},\quad1-x.
 > $$
-> 
+>
 > The relations are the standard presentation $\langle f,g\mid f^2=g^3=1,\ fgf=g^{-1}\rangle$ of $S_3$, so the generated group is isomorphic to $S_3$.
 
 ## Related Concepts

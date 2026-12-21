@@ -28,6 +28,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the Sylow congruences at both orders and use the elements left over from the elements of order three in the order-twelve case.
+>
+> ### Proof
 > **(a)** If $|G|=40=2^3\cdot5$, then $n_5\mid8$ and $n_5\equiv1\pmod5$. The only possibility is $n_5=1$, so the Sylow $5$-subgroup is normal.
 >
 > **(b)** If $|G|=12$, then $n_3$ is $1$ or $4$. In the first case the Sylow $3$-subgroup is normal. If $n_3=4$, the four order-$3$ subgroups have pairwise trivial intersections and contribute eight nonidentity elements. The four remaining elements include the identity, and every Sylow $2$-subgroup, having four elements and no element of order $3$, must be exactly this remaining set. It is therefore unique and normal.

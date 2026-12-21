@@ -36,12 +36,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the additive period of the unipotent entry with the multiplicative period of the diagonal entry.
+>
+> ### Proof
 > For the first matrix $U=I+N$ with $N^2=0$, so
-> 
+>
 > $$
 > U^k=I+kN=\begin{pmatrix}1&k\\0&1\end{pmatrix}.
 > $$
-> 
+>
 > This is $I$ first when $k=7$, so $|U|=7$. For $D=\operatorname{diag}(2,1)$, the order is the multiplicative order of $2$ modulo $7$. Since $2^3=8\equiv1$ and neither $2$ nor $2^2$ is $1$, $|D|=3$.
 
 ## Related Concepts

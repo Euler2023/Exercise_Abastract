@@ -30,6 +30,10 @@ created: 2026-11-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the alternating form on the two columns to recover the determinant condition and impose unitarity for the compact case.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ over $\mathbb R$ or $\mathbb C$, direct multiplication gives

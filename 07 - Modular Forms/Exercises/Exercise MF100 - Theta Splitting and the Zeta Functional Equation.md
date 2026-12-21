@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split the theta integral at one and invert the lower portion, integrating the constant terms separately.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For $\operatorname{Re}s>1$, termwise integration of the absolutely convergent theta series gives

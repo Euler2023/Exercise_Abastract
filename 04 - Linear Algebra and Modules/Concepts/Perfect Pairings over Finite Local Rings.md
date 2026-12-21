@@ -95,7 +95,7 @@ and the derivative of $q$ at $x$ in the direction $y$ is $2B(x,y)$. Thus, over $
 - [[04 - Linear Algebra and Modules/Concepts/Module Homomorphisms|Module Homomorphisms]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
-- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Beyond Finite-Dimensional Vector Spaces|Matrix Representation — Beyond Finite-Dimensional Vector Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Submodules|Submodules]]
 - [[02 - Ring Theory/Concepts/Quotient Rings|Quotient Rings]]

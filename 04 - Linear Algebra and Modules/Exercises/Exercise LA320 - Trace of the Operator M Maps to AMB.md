@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the trace in matrix-unit coordinates over the complex numbers and transfer the polynomial identity to the given ring.
+>
+> ### Proof
 > First work over $\mathbb C$. Relative to the matrix-unit basis, vectorization gives
 >
 > $$
@@ -54,7 +58,10 @@ created: 2026-08-28
 
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
-- [[02 - Ring Theory/Exercises/Exercise R188 - A Complex Polynomial Is Determined by Its Values|A Complex Polynomial Is Determined by Its Values]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R188 - A Complex Polynomial Is Determined by Its Values|R188]] — Test the polynomial identity over the complex numbers before specializing its coefficients.
 
 ## Notes
 

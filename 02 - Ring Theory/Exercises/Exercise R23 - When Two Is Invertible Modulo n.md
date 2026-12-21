@@ -27,12 +27,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test whether $2$ shares a prime factor with the modulus and translate the unit criterion into a parity condition.
+>
+> ### Proof
 > The class of $2$ is invertible modulo $n$ exactly when
-> 
+>
 > $$
 > \gcd(2,n)=1.
 > $$
-> 
+>
 > This holds precisely when $n$ is odd.
 
 ## Related Concepts

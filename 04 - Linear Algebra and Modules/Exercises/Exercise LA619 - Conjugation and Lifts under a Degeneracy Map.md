@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate the matrix relating the lifted endpoints and use divisibility of the level to show that the rescaled path closes downstairs.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** Write $\gamma=\begin{pmatrix}a&b\\c&d\end{pmatrix}$. Its conjugate is

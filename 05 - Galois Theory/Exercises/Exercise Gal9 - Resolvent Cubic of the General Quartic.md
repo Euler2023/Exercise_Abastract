@@ -37,6 +37,10 @@ created: 2026-08-11
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the coefficients from the three pairings of four roots by collecting symmetric monomials.
+>
+> ### Proof
 > Let
 > $$
 > f(x)=x^4-a_1x^3+a_2x^2-a_3x+a_4

@@ -38,6 +38,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Define the inverse comparison on simple tensors by choosing representatives and check independence at a common later stage.
+>
+> ### Proof
 > **Proof scope:** Independent derivation from the universal properties
 >
 > Let $I$ be the indexing set, write $L=\varinjlim_iE_i$, and let $\iota_i:E_i\to L$ be the structure maps. Put

@@ -40,6 +40,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract the common divisor of each lattice pair and apply Mobius inversion to isolate primitive terms.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** If the distinct prime divisors of $n>1$ are $p_1,\ldots,p_r$, only squarefree divisors contribute. They correspond to subsets of these primes, with sign $(-1)^{|S|}$. Hence their sum is $\sum_{S}(-1)^{|S|}=(1-1)^r=0$. For $n=1$ the sole divisor is $1$, contributing $1$.

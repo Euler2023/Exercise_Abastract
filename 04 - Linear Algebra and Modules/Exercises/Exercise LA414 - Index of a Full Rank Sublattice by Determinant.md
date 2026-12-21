@@ -29,6 +29,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass to Smith coordinates and compare the number of residue tuples with the absolute product of the diagonal entries.
+>
+> ### Proof
 > The basis $e_1,\ldots,e_n$ identifies $L$ with $\mathbb Z^n$. The coordinate vectors of $u_1,\ldots,u_n$ are the rows of the integer matrix $C=(c_{ij})$, so the image of $M$ is $C^{\mathsf T}\mathbb Z^n$. Since the $u_i$ are linearly independent over $\mathbb Z$ and have the same rank as $L$, $\det C\ne0$.
 >
 > By Smith normal form for integer matrices, there are $U,V\in GL_n(\mathbb Z)$ such that
@@ -51,7 +55,10 @@ created: 2026-09-26
 
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA310 - Determinant Formula for Lattice Index|Exercise LA310]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA310 - Determinant Formula for Lattice Index|LA310]] — Express the basis change as an integer matrix and count cosets by its determinant.
 
 ## Notes
 

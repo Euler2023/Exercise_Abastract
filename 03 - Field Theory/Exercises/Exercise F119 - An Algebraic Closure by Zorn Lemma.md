@@ -28,6 +28,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the underlying sets of algebraic extensions and show a maximal field structure must be algebraically closed.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Put $\kappa=|K|$. By Cantor's theorem choose a set $\Omega\supseteq K$ with $|\Omega|>\kappa$, for example by adjoining a disjoint copy of $\mathcal P(K)$ to $K$.
@@ -56,7 +60,10 @@ created: 2026-09-29
 - [[Partially Ordered Sets and Zorns Lemma]]
 - [[03 - Field Theory/Concepts/Algebraic Closure]]
 - [[03 - Field Theory/Concepts/Algebraic Extensions]]
-- [[03 - Field Theory/Exercises/Exercise F118 - Cardinality of an Algebraic Extension]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F118 - Cardinality of an Algebraic Extension|F118]] — Bound the size of algebraic extensions to place the Zorn argument inside a fixed set.
 
 ## Notes
 

@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use abelianization to count linear characters before distributing the remaining degree squares among the remaining classes.
+>
+> ### Proof
 > The octahedral group is isomorphic to $S_4$, has order $24$ and five conjugacy classes. Its abelianization is $C_2$, giving two one-dimensional representations; the remaining squares total $22$, so the dimensions are $1,1,2,3,3$.
 >
 > Both $Q_8$ and $D_4$ have order $8$, five classes, and abelianization $C_2^2$. Thus each has dimensions $1,1,1,1,2$.

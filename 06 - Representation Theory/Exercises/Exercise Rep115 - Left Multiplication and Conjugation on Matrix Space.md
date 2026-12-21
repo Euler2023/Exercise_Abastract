@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose the column action directly and identify the conjugation action with the tensor product of a representation and its dual.
+>
+> ### Proof
 > **(a)** Left multiplication applies $\rho(g)$ independently to each of the $n$ columns. Hence the matrix space is $n$ copies of the original module:
 >
 > $$
@@ -42,7 +46,10 @@ created: 2026-08-27
 ## Related Concepts
 
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory Definition]]
-- [[06 - Representation Theory/Exercises/Exercise Rep1 - Schurs Lemma|Exercise Rep1: Schur's Lemma]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep1 - Schurs Lemma|Rep1]] — The fixed matrices for conjugation form the commutant of the original representation.
 
 ## Notes
 

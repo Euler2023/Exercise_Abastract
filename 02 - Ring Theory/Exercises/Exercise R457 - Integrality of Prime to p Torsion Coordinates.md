@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Normalize the torsion equation using the prime-to-characteristic assumption and test its roots for integrality.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > The origin has no finite affine coordinates; both assertions concern $E[N]\setminus\{0_E\}$. Put $A=-27c_4$, $B=-54c_6$. The coefficients lie in the local valuation ring $V=\overline{\mathbb Z}_{(\mathfrak p)}$.

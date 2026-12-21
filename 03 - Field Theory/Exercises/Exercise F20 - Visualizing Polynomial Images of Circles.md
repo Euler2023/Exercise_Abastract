@@ -29,6 +29,10 @@ figures:
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Plot the parametrized image at successive radii and track when it crosses the origin.
+>
+> ### Proof
 > The archived program is executed by the Sage Python interpreter in WSL. It draws six images of $f(C_r)$ for
 > $$
 > f(z)=z^3-3z+1
@@ -50,7 +54,10 @@ The image is a computational visualization generated with SageMath 9.0 under WSL
 ## Related Concepts
 
 - [[03 - Field Theory/Concepts/Algebraic Closure|Algebraic Closure]]
-- [[03 - Field Theory/Exercises/Exercise F19 - Loop Changes in Polynomial Images of Circles|Exercise F19]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F19 - Loop Changes in Polynomial Images of Circles|F19]] — Compare the plotted curves with the predicted changes in the image loops.
 
 ## Notes
 

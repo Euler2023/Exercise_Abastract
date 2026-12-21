@@ -64,6 +64,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the two generating series on an eigenbasis and compare coefficients after logarithmic differentiation.
+>
+> ### Proof
 > **Proof scope:** Independent derivation of the corrected formulas
 >
 > All series are formal, with coefficients in the complex class functions on the finite group $G$. No analytic convergence is involved. Put $d=\dim E$, and fix $x\in G$. If $m$ is the order of $x$, then $\rho(x)^m=I$, and $X^m-1$ has distinct roots over $\mathbb C$. Choose an eigenbasis $e_1,\ldots,e_d$ with eigenvalues $\alpha_1,\ldots,\alpha_d$.
@@ -125,7 +129,11 @@ created: 2026-09-29
 - [[06 - Representation Theory/Concepts/Character Rings and Adams Operations|Character Rings and Adams Operations]]
 - [[02 - Ring Theory/Concepts/Symmetric Polynomials and Newton Identities|Symmetric Polynomials and Newton Identities]]
 - [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA440 - Traces of Powers and the Determinant Generating Series|Lang XIV.24: Traces of Powers and Determinants]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA440 - Traces of Powers and the Determinant Generating Series|LA440]] — Translate power traces into coefficients of the determinant series.
+- [[06 - Representation Theory/Exercises/Exercise Rep146 - Coprime Adams Operations Preserve Irreducibility|Rep146]] — Distinguish the integral virtual character given by the recursion from an actual irreducible character.
 
 ## Notes
 

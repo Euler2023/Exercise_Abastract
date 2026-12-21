@@ -33,8 +33,12 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the orders of roots of unity and use cyclotomic degrees to bound the possibilities in a number field.
 >
-> ### (a) Primitive $2n$-th Root of Unity from an Odd $n$-th Root
+> ### Proof
+>
+> #### (a) Primitive $2n$-th Root of Unity from an Odd $n$-th Root
 >
 > Let $n \ge 1$ be an odd integer, and let $k$ be a field with $\operatorname{char}(k) \nmid 2n$.
 > Since $\operatorname{char}(k) \nmid 2$, we have $-1 \neq 1$ in $k$, so $-1$ has multiplicative order 2 in $k^\times$.
@@ -71,7 +75,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (b) Finiteness of Roots of Unity in a Number Field
+> #### (b) Finiteness of Roots of Unity in a Number Field
 >
 > Let $k$ be a number field of finite degree $d = [k : \mathbb Q]$ over $\mathbb Q$.
 > Suppose $\zeta_m \in k$ is a primitive $m$-th root of unity for some positive integer $m$.

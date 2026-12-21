@@ -27,6 +27,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the unitarity equation for the given product and clear the two inverse factors.
+>
+> ### Proof
 > Let $U=A^*A^{-1}$. Then
 >
 > $$

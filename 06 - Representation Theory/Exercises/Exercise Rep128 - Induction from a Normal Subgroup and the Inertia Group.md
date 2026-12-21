@@ -42,6 +42,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose the restriction of the induced module into conjugate summands and isolate those indexed by the inertia group.
+>
+> ### Proof
 > **Proof scope:** Independent proof of the corrected criterion and a counterexample to the printed one
 >
 > Let $U$ be an irreducible $S$-module with character $\psi$, and put $M=\mathbb C[G]\otimes_{\mathbb C[S]}U$. The formula $[g]\psi(s)=\psi(g^{-1}sg)$ defines an action of $G$ on the characters of $S$, because $S$ is normal. Thus $I=I_G(\psi)$ is a subgroup. It contains $S$, since characters are invariant under inner conjugation.

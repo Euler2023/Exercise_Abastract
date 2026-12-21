@@ -31,18 +31,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply by the conjugate to express the inverse of a nonzero element in the same quadratic basis.
+>
+> ### Proof
 > The set contains $0$ and $1$ and is closed under addition, negation, and multiplication because
-> 
+>
 > $$
 > (a+b\sqrt2)(c+d\sqrt2)=(ac+2bd)+(ad+bc)\sqrt2.
 > $$
-> 
+>
 > If $a+b\sqrt2\ne0$, then $a^2-2b^2\ne0$: equality with $b\ne0$ would make $\sqrt2=a/b$ rational, while $b=0$ would force $a=0$. Hence
-> 
+>
 > $$
 > (a+b\sqrt2)^{-1}=\frac{a-b\sqrt2}{a^2-2b^2},
 > $$
-> 
+>
 > which has the same form with rational coefficients. Thus the set is a subfield of $\mathbb C$.
 
 ## Related Concepts

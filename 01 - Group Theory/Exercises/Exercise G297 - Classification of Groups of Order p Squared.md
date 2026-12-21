@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Exclude a center of order $p$ using the cyclic quotient criterion, then distinguish the two abelian possibilities by element orders.
+>
+> ### Proof
 > Let $|G|=p^2$. The center of a nontrivial finite $p$-group is nontrivial, so $|Z(G)|$ is $p$ or $p^2$. In the first case $G/Z(G)$ is cyclic of order $p$, which implies that $G$ is abelian; in the second case this is immediate. Thus every such $G$ is abelian.
 >
 > If $G$ contains an element of order $p^2$, then $G\cong C_{p^2}$. Otherwise every nonidentity element has order $p$; choosing $x\ne1$ and $y\notin\langle x\rangle$ gives $G=\langle x\rangle\times\langle y\rangle\cong C_p\times C_p$. The two groups are not isomorphic because only the first has an element of order $p^2$.

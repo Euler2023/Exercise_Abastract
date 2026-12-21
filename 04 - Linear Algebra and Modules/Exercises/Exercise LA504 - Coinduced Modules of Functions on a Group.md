@@ -37,6 +37,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Restrict functions to the cosets and use translation to identify each component with a function module for the subgroup.
+>
+> ### Proof
 > **Proof scope:** Independent verification
 >
 > Give $M_G(B)$ pointwise addition. The prescribed operators satisfy

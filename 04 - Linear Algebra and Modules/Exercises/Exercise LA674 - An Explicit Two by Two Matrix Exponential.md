@@ -35,6 +35,10 @@ created: 2026-11-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Remove the scalar part, evaluate the exponential of the traceless remainder and restore the scalar factor.
+>
+> ### Proof
 > **Proof scope:** Independent calculation applying the result proved in [[04 - Linear Algebra and Modules/Exercises/Exercise LA673 - A Trace Zero Formula for Two by Two Exponentials|Exercise LA673]].
 >
 > Since $\operatorname{trace}X=6$, write
@@ -101,6 +105,10 @@ created: 2026-11-17
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA673 - A Trace Zero Formula for Two by Two Exponentials|LA673]] — Separate the scalar part before applying the trace-zero exponential formula.
 
 ## Notes
 

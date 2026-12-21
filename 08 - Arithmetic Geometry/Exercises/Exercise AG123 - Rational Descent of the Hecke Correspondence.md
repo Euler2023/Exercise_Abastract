@@ -51,6 +51,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Follow the marked torsion point through the cyclic quotient and test compatibility with Galois conjugation.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Put $m=Np$, $A=\mathbb Q(j,E_j[m])$ and use its Galois group $\mathrm{GL}_2(\mathbb Z/m\mathbb Z)$ from Theorem 7.6.3. The letters $K$ for a field and $\mathcal K$ for its fixing group are distinguished here.

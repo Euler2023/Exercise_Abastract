@@ -53,8 +53,12 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate rational factors before using the discriminant to distinguish the transitive cubic groups.
 >
-> ### (a) $X^3 + X + 1$
+> ### Proof
+>
+> #### (a) $X^3 + X + 1$
 > Testing the possible rational roots $\pm 1$ yields $f(1) = 3$ and $f(-1) = -1$. Neither is zero, so $f(X)$ is irreducible over $\mathbb Q$.
 > With $p = 1$ and $q = 1$, the discriminant is
 > $$
@@ -65,7 +69,7 @@ created: 2026-09-12
 > \operatorname{Gal}(f/\mathbb Q) \cong S_3.
 > $$
 >
-> ### (b) $X^3 - X + 1$
+> #### (b) $X^3 - X + 1$
 > The possible rational roots are $\pm 1$. We have $f(1) = 1 \neq 0$ and $f(-1) = 1 \neq 0$, so $f$ is irreducible over $\mathbb Q$.
 > With $p = -1$ and $q = 1$, the discriminant is
 > $$
@@ -76,7 +80,7 @@ created: 2026-09-12
 > \operatorname{Gal}(f/\mathbb Q) \cong S_3.
 > $$
 >
-> ### (c) $X^3 + 2X + 1$
+> #### (c) $X^3 + 2X + 1$
 > Testing $\pm 1$ gives $f(1) = 4$ and $f(-1) = -2$, so $f$ is irreducible over $\mathbb Q$.
 > With $p = 2$ and $q = 1$, the discriminant is
 > $$
@@ -87,7 +91,7 @@ created: 2026-09-12
 > \operatorname{Gal}(f/\mathbb Q) \cong S_3.
 > $$
 >
-> ### (d) $X^3 - 2X + 1$
+> #### (d) $X^3 - 2X + 1$
 > Notice that $X = 1$ is a root: $1^3 - 2(1) + 1 = 0$. Factoring out $X - 1$ gives
 > $$
 > X^3 - 2X + 1 = (X - 1)(X^2 + X - 1).
@@ -98,7 +102,7 @@ created: 2026-09-12
 > \operatorname{Gal}(f/\mathbb Q) \cong C_2 \cong \mathbb Z/2\mathbb Z.
 > $$
 >
-> ### (e) $X^3 - X - 1$
+> #### (e) $X^3 - X - 1$
 > Testing $\pm 1$ gives $f(1) = -1$ and $f(-1) = -1$, showing $f$ is irreducible over $\mathbb Q$.
 > The discriminant is
 > $$
@@ -109,7 +113,7 @@ created: 2026-09-12
 > \operatorname{Gal}(f/\mathbb Q) \cong S_3.
 > $$
 >
-> ### (f) $X^3 - 12X + 8$
+> #### (f) $X^3 - 12X + 8$
 > The possible rational roots are the divisors of 8: $\pm 1, \pm 2, \pm 4, \pm 8$. Direct evaluation:
 > - $f(1) = -3$, $f(-1) = 19$;
 > - $f(2) = -8$, $f(-2) = 24$;
@@ -130,7 +134,7 @@ created: 2026-09-12
 > \operatorname{Gal}(f/\mathbb Q) \cong A_3 \cong C_3 \cong \mathbb Z/3\mathbb Z.
 > $$
 >
-> ### (g) $X^3 + X^2 - 2X - 1$
+> #### (g) $X^3 + X^2 - 2X - 1$
 > Testing $\pm 1$: $f(1) = -1$ and $f(-1) = 1$, so $f$ has no rational roots and is irreducible over $\mathbb Q$.
 > Using the general cubic discriminant formula with $b = 1, c = -2, d = -1$:
 > $$

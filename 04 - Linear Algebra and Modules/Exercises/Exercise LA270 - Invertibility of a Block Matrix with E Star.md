@@ -36,6 +36,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate one component of a kernel vector and use positivity of the resulting Gram perturbation of the identity.
+>
+> ### Proof
 > The identity blocks have sizes $n$ and $m$. Suppose
 >
 > $$

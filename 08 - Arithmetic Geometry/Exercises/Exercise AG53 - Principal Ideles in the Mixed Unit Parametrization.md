@@ -39,6 +39,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover a candidate principal unit from its finite components and compare its archimedean logarithms.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **Clarification of notation.** If $K$ is totally imaginary, the group of totally positive units contains roots of unity and is not free; “$\mathbb Z$-basis” must mean a choice of lifts of a basis for the free quotient by its finite torsion subgroup. If there is a real embedding, the only totally positive root of unity is $1$.

@@ -38,6 +38,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use a uniformizer as the first coordinate and isolate the factor corresponding to the chosen place.
+>
+> ### Proof
 > **Proof scope:** Complete derivation
 >
 > Since $x\in\mathfrak m$ generates the maximal ideal of a DVR, it has valuation $1$. Any nonzero polynomial in $x$ over $k$ has valuation equal to its smallest nonzero exponent, so $x$ is transcendental over $k$. Thus $K/k(x)$ is finite and, by hypothesis, separable. By the primitive element theorem choose $z_0$ with $K=k(x,z_0)$. Multiplying by a suitable nonzero polynomial in $k[x]$ clears denominators in a monic equation, giving $z\in K$ integral over $k[x]$ and still $K=k(x,z)$. Because the valuation ring $\mathfrak o$ contains $k[x]$ and is integrally closed, $z\in\mathfrak o$.

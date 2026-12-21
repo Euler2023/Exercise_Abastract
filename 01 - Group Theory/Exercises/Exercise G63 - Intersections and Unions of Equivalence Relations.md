@@ -27,8 +27,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check each axiom componentwise for the intersection and build a two-step chain split between the two relations for the union.
+>
+> ### Proof
 > The intersection is an equivalence relation: reflexivity, symmetry, and transitivity hold in each relation and therefore in their intersection.
-> 
+>
 > The union need not be transitive. On $\{1,2,3\}$, let $R$ have classes $\{1,2\},\{3\}$ and let $R'$ have classes $\{1\},\{2,3\}$. Then $1(R\cup R')2$ and $2(R\cup R')3$, but $1$ is not related to $3$ in the union.
 
 ## Related Concepts

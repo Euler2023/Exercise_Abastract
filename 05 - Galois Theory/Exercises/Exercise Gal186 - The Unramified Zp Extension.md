@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the maximal pro-$p$ quotient of the procyclic unramified group and read off the finite layers.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Finite unramified extensions correspond to finite residue-field extensions and are unique of each degree. Since $\widehat{\mathbb Z}$ has a unique quotient isomorphic to $\mathbb Z_p$ (the projection onto its $p$-factor), its fixed-field correspondence gives a unique unramified $\mathbb Z_p$-extension, namely

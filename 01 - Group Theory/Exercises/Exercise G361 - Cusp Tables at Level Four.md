@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sort primitive residue columns modulo four into the equivalence classes for each level subgroup.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > A residue column $(a,c)^t$ modulo four represents a cusp exactly when $\gcd(a,c,4)=1$. For $\Gamma(4)$ identify $(a,c)$ with $(-a,-c)$; for $\Gamma_1(4)$ also identify $(a,c)$ with $(a+jc,c)$. The table is

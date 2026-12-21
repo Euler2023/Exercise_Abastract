@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Substitute a general affine line into the conic and compare the conditions for every coefficient to vanish.
+>
+> ### Proof
 > Suppose $x^2+y^2-1$ were reducible. Since its total degree is $2$, it would be a product of two nonconstant affine-linear polynomials. Its zero locus would therefore contain an affine line.
 >
 > Let a nonconstant line be parametrized by

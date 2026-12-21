@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Split the coprime factors by reduction and use maximal additive orders to test the other proposed isomorphism.
+>
+> ### Proof
 > Since $(2)+(3)=\mathbb Z$, the Chinese remainder map
 >
 > $$

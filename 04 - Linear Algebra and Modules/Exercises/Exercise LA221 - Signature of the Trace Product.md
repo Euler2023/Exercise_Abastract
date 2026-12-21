@@ -38,7 +38,11 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
-> **(a)** In the ordered basis $(E_{11},E_{12},E_{21},E_{22})$, the matrix is
+> ### Approach
+> Diagonalize the trace pairing one off-diagonal pair at a time and add the contributions of the diagonal units.
+>
+> ### Proof
+> **(a)** The identities $E_{ij}E_{kl}=\delta_{jk}E_{il}$ and $\operatorname{tr}(E_{il})=\delta_{il}$ show that each unit pairs only with its transpose, with value $1$. In the ordered basis $(E_{11},E_{12},E_{21},E_{22})$, the matrix is
 >
 > $$
 > G=\begin{pmatrix}
@@ -87,6 +91,12 @@ created: 2026-08-24
 - [[04 - Linear Algebra and Modules/Concepts/Quadratic Forms|Quadratic Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA222 - Trace Forms on Complex Matrices|LA222]] — Entrywise conjugation gives a Hermitian version with the same signature.
+- [[06 - Representation Theory/Exercises/Exercise Rep46 - Signatures of Trace Forms on Classical Lie Algebras|Rep46]] — Removing the scalar direction gives the signature on the trace-zero subspace.
+- [[06 - Representation Theory/Exercises/Exercise Rep44 - Adjoint Map from SL2R to the Lorentz Group|Rep44]] — In size two the trace-zero subspace is a real Lorentz space.
 
 ## Notes
 

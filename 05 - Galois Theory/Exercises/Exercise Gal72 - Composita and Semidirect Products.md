@@ -49,6 +49,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate the two field conditions into intersection and product conditions on subgroups, keeping track of which factor is normal.
+>
+> ### Proof
 > Put $G=\operatorname{Gal}(K/F)$. The lattice rules in the Galois correspondence give
 > $$
 > \operatorname{Gal}(K/L_1L_2)=H_1\cap H_2.
@@ -121,6 +125,10 @@ created: 2026-08-12
 - [[05 - Galois Theory/Concepts/Fundamental Theorem|Galois Correspondence]]
 - [[05 - Galois Theory/Concepts/Normal Subgroups and Extensions|Normal Subgroups and Extensions]]
 - [[01 - Group Theory/Concepts/Direct Products|Direct Products]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal78 - The Splitting Field of x7 Minus 8|Gal78]] — The splitting field of $x^7-8$ illustrates a nontrivial conjugation action in the semidirect product.
 
 ## Notes
 

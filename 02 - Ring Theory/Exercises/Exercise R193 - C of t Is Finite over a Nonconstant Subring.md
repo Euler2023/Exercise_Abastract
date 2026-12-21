@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Normalize a nonconstant polynomial in the subring to reduce all large powers of $t$ to a fixed finite spanning set.
+>
+> ### Proof
 > Choose
 >
 > $$

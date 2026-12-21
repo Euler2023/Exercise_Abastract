@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Contract an ideal to the Noetherian ring and use finite presentation to localize the Hom extension problem.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Set $B=S^{-1}A$. By Baer's criterion it suffices to extend a $B$-linear map $f:\mathfrak b\to S^{-1}I$, where $\mathfrak b$ is an ideal of $B$. Let $J$ be its inverse image in $A$; then $\mathfrak b=S^{-1}J$.

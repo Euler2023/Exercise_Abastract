@@ -33,6 +33,10 @@ created: 2026-10-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate the fixed point through its quadratic equation and express the negative discriminant in terms of the trace.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > The following is an independent derivation. Let

@@ -35,6 +35,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rewrite the relevant tensor functors by associativity and check preservation of exactness and detection of zero modules.
+>
+> ### Proof
 > **Proof scope:** Independent derivation from natural tensor isomorphisms
 >
 > Let $\varphi:A\to B$ denote the given homomorphism.
@@ -83,7 +87,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Flat and Faithfully Flat Modules|Flat and Faithfully Flat Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
 - [[04 - Linear Algebra and Modules/Concepts/Exact Sequences|Exact Sequences]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA478 - Equivalent Criteria for Faithful Flatness|Exercise LA478]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA478 - Equivalent Criteria for Faithful Flatness|LA478]] — Use the detection of zero modules to check faithfulness under composition and base change.
 
 ## Notes
 

@@ -35,6 +35,10 @@ created: 2026-10-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the residue algebra with a quadratic polynomial quotient and test whether the radicand is a square.
+>
+> ### Proof
 > **Proof scope:** Independent derivation for the intended quadratic case
 >
 > Assume $d$ is a squarefree integer with $d\neq1$, let $K=\mathbb Q(\sqrt d)$, and put $\delta=\sqrt d$. The condition that no prime divisor of $2d$ is $p$ in particular excludes $d=0$ and gives $p\neq2$. Thus $K$ is genuinely quadratic and $2$ is invertible in $\mathbb F_p$.
@@ -104,6 +108,10 @@ created: 2026-10-17
 - [[02 - Ring Theory/Concepts/Irreducible Polynomials|Irreducible Polynomials]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Number Fields and Rings of Integers]]
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R333 - Integral Bases and Discriminants of Quadratic Number Fields|R333]] — Choose a generator of the full quadratic integer ring before factoring its polynomial modulo a prime.
 
 ## Notes
 

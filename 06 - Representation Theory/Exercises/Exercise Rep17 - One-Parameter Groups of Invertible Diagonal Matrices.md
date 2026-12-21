@@ -32,7 +32,11 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
-> Every one-parameter group is
+> ### Approach
+> Describe the image in logarithmic coordinates and separate the vertical and constant cases before writing it as a graph.
+>
+> ### Proof
+> By Theorem 9.5.2 [S1, printed pp. 272–273, PDF pp. 284–285], a differentiable homomorphism from $(\mathbb R,+)$ has the form $e^{tA}$ with $A=\varphi'(0)$. The off-diagonal entries vanish for every $t$, so their derivatives at zero vanish as well. Conversely any diagonal $A=\operatorname{diag}(a,b)$ gives such a homomorphism, namely
 >
 > $$
 > \varphi_{a,b}(t)=
@@ -40,7 +44,7 @@ created: 2026-08-24
 > \qquad a,b\in\mathbb R.
 > $$
 >
-> Its image stays in the positive quadrant because it begins at $I$. If $a\ne0$, eliminating $t$ gives
+> Its image stays in the positive quadrant because it begins at $I$. If $a\ne0$, each $x>0$ occurs at $t=(\log x)/a$, so the image is exactly
 >
 > $$
 > y=x^{b/a},
@@ -63,6 +67,11 @@ created: 2026-08-24
 
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep29 - Lie Algebra of the Determinant-One Diagonal Group|Rep29]] — The constraint $xy=1$ singles out the generator with $a+b=0$.
+- [[06 - Representation Theory/Exercises/Exercise Rep21 - One-Parameter Groups of Upper Triangular Matrices|Rep21]] — Upper triangular paths have the same exponential law on the diagonal.
 
 ## Notes
 

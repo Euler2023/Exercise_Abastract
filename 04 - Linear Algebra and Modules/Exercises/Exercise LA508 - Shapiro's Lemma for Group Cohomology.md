@@ -34,6 +34,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply exact coinduction to an injective resolution and identify the invariant complexes through the restriction adjunction.
+>
+> ### Proof
 > **Proof scope:** Independent injective-resolution proof and identification of the prescribed map
 >
 > Use

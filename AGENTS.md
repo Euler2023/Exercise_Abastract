@@ -53,19 +53,21 @@ created: YYYY-MM-DD
 ---
 ```
 
-The body must contain at least:
+Follow `Templates/Exercise Template.md` in this order. Retain useful source, figure and supplementary sections.
 
-1. `Problem Statement`: use a `> [!question]` callout and preserve the exact problem and its multipart structure.
-2. `Hints`: use collapsed `> [!hint]-` callouts, ordered from weaker to stronger.
-3. `Solution`: use the exact collapsed callout header `> [!success]- Solution` and provide a complete derivation. Put proof provenance, corrected hypotheses, proof-status limits, and alternative-method names in the callout body or `Notes`, not in the callout title.
-4. `Related Concepts`: link the main prerequisites and any cross-topic concepts.
-5. `Notes`: record method boundaries, alternative approaches, source status, or source ambiguities.
+1. `Problem Statement` uses a `> [!question]` callout and preserves the exact problem and its multipart structure.
+2. `Hints` uses collapsed `> [!hint]-` callouts, from weaker to stronger. Preserve printed hints, label them separately and add progressive guidance.
+3. `Solution` uses the exact header `> [!success]- Solution`. Inside it write `> ### Approach` with the key move for this problem, then `> ### Proof` with the complete derivation, including all subparts. Keep blank lines quoted with `>`. Nest individual cases or alternative methods under the proof. Put proof provenance, corrected hypotheses and limitations in the body or Notes. Preserve genuine alternative proofs and counterexamples.
+4. `Related Concepts` links the main prerequisites and any cross-topic concepts. Keep exercise lists separate.
+5. When a connection is verified, insert `## Related Exercises` before `## Notes`. Use one bullet per distinct target with a vault-relative Wikilink, the exercise ID as alias and one English sentence explaining the shared argument, prerequisite or difference in hypotheses. Retain citations where they are used in the proof. Omit the optional section if there is no useful match. Exclude self-links, duplicates and unverified suggestions.
+6. `Notes` records concrete method boundaries, alternative approaches, source status or ambiguities. Remove template prompts and unresolved Templater cursors.
 
 Even when a note contains a full solution, keep its learning status as `not-started` by default. Change the status only when the user says the exercise has been started or completed.
 
 ## 5. Concept Notes
 
 - Add only concepts that are genuinely required by the active exercises and are not already present. Search aliases and existing content before creating a note.
+- When reviewing a concept page, check every substantive section, including lists of invariants and canonical forms. Link specific terms to the existing definition or relevant heading. Check the reverse route and add a contextual return link where useful. Verify the target heading as well as the filename.
 - Store concept notes in the existing `Concepts/` directory of the selected topic. Do not create textbook-specific subfolders.
 - Include at least a definition, intuition or explanation, key properties, examples, related concepts, related exercises, and source/proof status.
 - Link concepts and exercises in both directions: exercises link explicitly to their prerequisite concepts, and every new concept note's `Exercises` section must use a Dataview query to list exercise notes whose `file.outlinks` contain `this.file.link`. Do not maintain a manual exercise list in a concept note.
@@ -75,7 +77,7 @@ Even when a note contains a full solution, keep its learning status as `not-star
 ## 6. Textbooks and Mathematical Sources
 
 - When the user names Artin, Lang, or another local mathematics source, use the applicable mathematics skill and resolve the original PDF through that skill's source ledger.
-- Exact exercises, definitions, formulas, theorems, figures, and page citations must be checked against a bounded slice of the original PDF. OCR is a search aid, not an authoritative source. Use TeX Live's `pdftoppm` utility (e.g. `pdftoppm -png -r 200 -f <first> -l <last> <pdf> <scratch_prefix>`) to export high-resolution single-page PNG images to the scratch directory, and inspect them directly with `view_file` to calibrate all mathematical symbols, formulas, subscripts, and line breaks before drafting notes. Never substitute web searches or unverified guesses for rendered page images.
+- Exact exercises, definitions, formulas, theorems, figures, and page citations must be checked against a bounded slice of the original PDF. OCR is a search aid, not an authoritative source. Use TeX Live's `pdftoppm` utility (e.g. `pdftoppm -png -r 200 -f <first> -l <last> <pdf> <scratch_prefix>`) to render high-resolution single-page PNG images in memory or in the scratch directory, and inspect them directly in the image viewer to calibrate all mathematical symbols, formulas, subscripts, and line breaks before drafting notes. Never substitute web searches or unverified guesses for rendered page images.
 - Record both the printed page and the physical PDF page, for example:
   `[S1, Ch. 9, §9.1, printed p. 283, PDF p. 295]`.
 - Distinguish clearly among:
@@ -86,6 +88,9 @@ Even when a note contains a full solution, keep its learning status as `not-star
   - source errors or unresolved ambiguities.
 - Do not describe an exercise as proved in the textbook merely because the textbook states it. Label Codex-written solutions as independent derivations.
 - Never silently repair a source error. Preserve the printed statement, add a visible `Source issue` or equivalent warning, and then state the intended corrected version.
+- When the exercise refers to an earlier result, example, formula, figure or exercise, check that passage too. Before Hints, briefly restate the notation, hypotheses and exact conclusion needed, with printed and PDF locators. Separate this background from the original question and from the independent solution.
+- Enlarge ambiguous bars, stars, signs, indices and map targets on the rendered page. Label a vault copying error as a transcription correction. Reserve a source warning for a defect or ambiguity confirmed in the book. If the source cannot be checked, say what is unresolved.
+- For a solution review, independently reconstruct the critical implications. Check the field, characteristic, dimension, degeneracy, action conventions, exceptional cases and both directions of a classification where relevant. Prove image and surjectivity claims. Trace dependencies to avoid circular proofs, compare hypotheses across books and test delicate identities on exact examples. Distinguish computations from proofs. Flag affected historical deck snapshots without silently rewriting them.
 - State the exact hypotheses of mathematical claims. Do not hide essential steps behind words such as "obvious" or "standard." Name any imported result that is not proved at the note's level.
 
 ## 7. Images and Source Figures
@@ -134,11 +139,32 @@ Even when a note contains a full solution, keep its learning status as `not-star
 - Systematic progress lives in the state file (`completed`/`skipped`), not in note frontmatter; random checkboxes likewise do not change note `status`. Keep the §4 rule: a note's status changes only when the user says so, never because a list box was ticked.
 - Only archived exercise notes with a parseable source are sampled. Preserve the exact `source` string; for new books add structured `source_refs` (for example `- "S2/ch-VI/sec-3/ex-7"`) while keeping `source`. Do not rename or renumber the plugin's S1–S11 source IDs.
 - The plugin root is the junction `.obsidian/plugins/exercise_manager` → `E:\project\tools\exercise_manager`. Do not edit the plugin source or its bundled Python/Node scripts during ordinary vault work unless the user asks; such changes affect multiple vaults and require the plugin's own tests (`node --test` in the plugin root) and its separate repository workflow.
-- CLI/DSH interface (from the plugin root): `tools\lm.cmd info --json`; `tools\lm.cmd search "quotient group" --keyword -k 20 --topic group-theory --tag exercise --json`; `tools\lm.cmd gap --json`; `tools\lm.cmd reading-list --add hits.json`; `python scripts\search_notes.py --related-file "<note>" -k 20 --json`. Keyword mode is the reliable mode for mathematical terms; semantic results are auxiliary.
 - Do not pause, resume, or "fix" automatic generation on the user's behalf by editing state. If the plugin is paused or unavailable, report it and ask before deviating.
+
+## 8B. Exercise Manager and BGE-M3 retrieval
+
+For exercise archival, related-exercise discovery and mathematical review, search across topics and books. For a purely mechanical template pass, read the affected notes directly. Keep retrieval separate from daily selection and learning progress.
+
+Run PowerShell from the **vault root**. The wrapper derives `LIT_VAULT_ROOT` from the current directory. Inspect `info` first and confirm the vault, configured note folders, existing LanceDB table and local model. The file count does not measure index freshness. The wrapper can print a banner before the JSON.
+
+```powershell
+$lm = '.\.obsidian\plugins\exercise_manager\tools\lm.cmd'
+& $lm info --json
+& $lm search "Lie algebra" --keyword --tag exercise -k 30 --json
+& $lm search "classify brackets by the dimension of the derived ideal" --tag exercise -k 20 --json
+& $lm search --related-file "06 - Representation Theory/Exercises/Exercise Rep34 - Complex Lie Algebras of Dimension at Most Three.md" -k 20 --json
+```
+
+1. Search exact terms, synonyms and notation separately. Keyword mode requires all query terms. Avoid limiting discovery to the folder suggested by a book chapter.
+2. Describe the operation or proof idea in a separate semantic query without `--keyword`. Local BGE-M3 ranks by cosine distance in LanceDB. For an existing seed note, also use `--related-file` to combine live concept links, tags and topics with vector similarity. This ranking can reuse stored vectors. Do not count it as a fresh text embedding query.
+3. Deduplicate candidates by resolved path, check the actual `source` and `source_refs`, and open the current notes. Cross-check the full relevant source ranges, headings, aliases and links in Markdown, including files outside the configured folders. A top-k list establishes neither coverage nor correctness. Apply §§4 and 6 before adding a link or accepting a proof.
+4. If the model or index is missing, stale or unavailable, continue with usable searches and direct Markdown inspection. Report which modes worked, what was reviewed and any remaining gap. Do not create, sync or rebuild an index, add reading-list entries, change settings or touch daily state as part of a search.
+
+For a requested coverage check, `& $lm gap --json` reports plugin gaps. Keep the separate `& $lm reading-list --add hits.json` command for an explicit request to modify a reading list.
 
 ## 9. Hubs, README, and Canvas
 
+- README and `00 - Home/Index.md` share the DataviewJS view `00 - Home/Textbook Archive Coverage.js`. Keep counts derived from distinct verified source numbers. Preserve direct archive links for plain Markdown. After archiving, reconcile the relevant book dashboard and both entry points. Change the source ranges only when a source audit warrants it.
 - Add new concepts to the relevant topic hub. Ordinary exercises should appear through Dataview or Bases rather than a manually maintained complete list.
 - After every actual repository modification, prepend a concise consolidated entry to `CHANGELOG.md`, which preserves the complete history. Keep only the latest three entries in the Changelog section of `README.md`, identical to the first three entries in `CHANGELOG.md`, and retain a link to the full history. Remove older entries only from README, never from `CHANGELOG.md`.
 - Do not update global counts in `Academic_Report.md` for an ordinary exercise batch unless the user explicitly requests report maintenance.
@@ -151,10 +177,10 @@ Even when a note contains a full solution, keep its learning status as `not-star
 
 For every full textbook-chapter exercise batch, use the archive dashboard as a two-sided source ledger rather than updating it only after note creation:
 
-1. **Pre-archive source audit:** inspect the bounded exercise pages in the original PDF, record the exact ordered source-label set, the verified total, and the printed/PDF page range in `00 - Home/Artin Exercise Archive.md`. Mark the chapter as source-audited but not complete.
+1. **Pre-archive source audit:** inspect the bounded exercise pages in the original PDF, record the exact ordered source-label set, the verified total, and the printed/PDF page range in the relevant book's `00 - Home/* Exercise Archive.md`. Mark the chapter as source-audited but not complete.
 2. **One-to-one archival pass:** create one note for each numbered source exercise, preserving multipart structure, exact source locators, and visible source issues. Do not infer completeness from the number of files alone.
-3. **Post-archive reconciliation:** compare the expected source-label set with parsed note provenance. Report missing labels, duplicate mappings, unexpected labels, and Artin-based notes whose locators cannot be parsed. Mark a chapter `Complete` only when all four exception sets are empty and the verified total matches the source audit.
-4. **Archive cleanup:** after recording the successful reconciliation in the permanent chapter coverage/status and `CHANGELOG.md` (with the latest-three README excerpt synchronized), remove temporary planning prose, active-batch notices, one-off source manifests, and temporary reconciliation code from `Artin Exercise Archive.md`. Keep only durable totals, source anchors, final status notes, and the next-batch pointer.
+3. **Post-archive reconciliation:** compare the expected source-label set with parsed note provenance. Report missing labels, duplicate mappings, unexpected labels, and notes from that book whose locators cannot be parsed. Mark a chapter `Complete` only when all four exception sets are empty and the verified total matches the source audit.
+4. **Archive cleanup:** after recording the successful reconciliation in the permanent chapter coverage/status and `CHANGELOG.md` (with the latest-three README excerpt synchronized), remove temporary planning prose, active-batch notices, one-off source manifests, and temporary reconciliation code from the book's dashboard. Keep only durable totals, source anchors, final status notes, and the next-batch pointer.
 5. **Final consistency pass:** rerun the ordinary metadata, link, formula-delimiter, tracker, and Git-status checks after that cleanup.
 
 Before writing:
@@ -168,6 +194,8 @@ Before delivery, verify at least:
 
 - file count, filenames, numbering, and destination folders;
 - complete frontmatter and valid enum values;
+- section order, nonempty Approach and Proof inside the solution callout, no placeholders or unquoted proof lines, and separate annotated exercise links where applicable.
+- for template repairs, compare problem statements, proof content, source metadata and study statuses before and after. Report substantive corrections separately from formatting work.
 - all path-qualified Wikilinks resolve;
 - no obsolete paths, old numbers, or pre-move files remain;
 - display-math delimiters such as `$$` are balanced;

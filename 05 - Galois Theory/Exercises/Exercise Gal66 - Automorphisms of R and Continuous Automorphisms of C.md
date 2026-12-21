@@ -26,6 +26,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use rational density with order preservation on the reals and continuity on the complex numbers.
+>
+> ### Proof
 > An automorphism of $\mathbb R$ fixes $\mathbb Q$. Since nonnegative reals are precisely the squares, it preserves positivity and hence order. For any $x\in\mathbb R$, rational sequences $q_n\uparrow x$, $r_n\downarrow x$ give $q_n\le\sigma(x)\le r_n$, so $\sigma(x)=x$.
 >
 > A continuous automorphism $\tau$ of $\mathbb C$ fixes $\mathbb Q$, hence by continuity fixes $\mathbb R$. Since $\tau(i)^2=-1$, $\tau(i)=i$ or $-i$. Therefore $\tau(a+bi)=a+bi$ or $a-bi$: identity or complex conjugation.

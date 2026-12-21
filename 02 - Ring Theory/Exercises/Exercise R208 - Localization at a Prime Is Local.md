@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify fractions by membership of the numerator in the prime ideal and identify the nonunits.
+>
+> ### Proof
 > Put $S=A\setminus\mathfrak p$, so $A_{\mathfrak p}=S^{-1}A$. The extended ideal
 >
 > $$

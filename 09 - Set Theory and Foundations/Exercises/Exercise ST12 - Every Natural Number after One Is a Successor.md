@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Verify that one and the successors together form an inductive set, then apply the Peano induction axiom.
+>
+> ### Proof
 > Let
 >
 > $$

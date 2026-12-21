@@ -33,6 +33,9 @@ created: 2025-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Adjoin $\sqrt 2$ first. Test whether $\sqrt 3$ belongs to that quadratic field by squaring its proposed coordinates.
+>
 > ### Proof
 > **Step 1:** $[\mathbb{Q}(\sqrt{2}) : \mathbb{Q}] = 2$.
 >
@@ -60,7 +63,9 @@ created: 2025-01-19
 >
 > **Step 3:** Apply the tower law.
 >
-> $$[\mathbb{Q}(\sqrt{2}, \sqrt{3}) : \mathbb{Q}] = [\mathbb{Q}(\sqrt{2}, \sqrt{3}) : \mathbb{Q}(\sqrt{2})] \cdot [\mathbb{Q}(\sqrt{2}) : \mathbb{Q}] = 2 \cdot 2 = 4$$
+> $$
+> [\mathbb{Q}(\sqrt{2}, \sqrt{3}) : \mathbb{Q}] = [\mathbb{Q}(\sqrt{2}, \sqrt{3}) : \mathbb{Q}(\sqrt{2})] \cdot [\mathbb{Q}(\sqrt{2}) : \mathbb{Q}] = 2 \cdot 2 = 4
+> $$
 >
 > $\square$
 
@@ -74,3 +79,7 @@ created: 2025-01-19
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
 - [[03 - Field Theory/Concepts/Minimal Polynomials|Minimal Polynomials]]
 - [[03 - Field Theory/Concepts/Degree of Extension|Degree of Extension]]
+
+## Notes
+
+- Both $3$ and $3/2$ have odd exponent of $3$ in their prime factorizations. Any nonzero rational square has even exponent at every prime.

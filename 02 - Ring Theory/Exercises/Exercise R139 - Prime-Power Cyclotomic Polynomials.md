@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate the cyclotomic polynomial by one and use Frobenius to check the nonleading coefficients in Eisenstein's criterion.
+>
+> ### Proof
 > Put
 >
 > $$

@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare spatial symmetries with permutations of the four vertices by using preservation of pairwise distances.
+>
+> ### Proof
 > The action on the four vertices gives a homomorphism
 >
 > $$

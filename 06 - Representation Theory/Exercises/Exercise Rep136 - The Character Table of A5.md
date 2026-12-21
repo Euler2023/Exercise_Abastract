@@ -32,6 +32,10 @@ All characters below are over $\mathbb C$, and $PSL_2(\mathbb F_5)=SL_2(\mathbb 
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the group via the projective line over four elements and specialize the finite linear-group character table.
+>
+> ### Proof
 > **Proof scope:** Independent isomorphism proofs and the complete character table
 >
 > **The isomorphism $SL_2(\mathbb F_4)\cong A_5$.** Put $G_4=SL_2(\mathbb F_4)$. Its natural action on the one-dimensional subspaces of $\mathbb F_4^2$ gives a homomorphism to $S_5$, since there are $4+1=5$ such subspaces. A matrix fixing every line is scalar: the coordinate lines make it diagonal, and the line spanned by $(1,1)$ makes its two diagonal entries equal. A scalar $aI$ in $G_4$ has $a^2=1$. In characteristic two this forces $a=1$. The action is therefore faithful.
@@ -107,6 +111,10 @@ All characters below are over $\mathbb C$, and $PSL_2(\mathbb F_5)=SL_2(\mathbb 
 - [[06 - Representation Theory/Concepts/Induced Representations and Frobenius Reciprocity|Induced Representations and Frobenius Reciprocity]]
 - [[01 - Group Theory/Concepts/Conjugacy Classes Centralizers and the Class Equation|Conjugacy Classes, Centralizers, and the Class Equation]]
 - [[01 - Group Theory/Concepts/Sylow Theorems|Sylow Theorems]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep135 - Character Tables of SL2 over Finite Fields|Rep135]] — Specialize the conjugacy classes and characters of $SL_2$ over a finite field to four elements.
 
 ## Notes
 

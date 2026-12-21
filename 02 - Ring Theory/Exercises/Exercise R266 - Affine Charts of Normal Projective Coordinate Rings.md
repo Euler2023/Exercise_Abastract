@@ -41,6 +41,10 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Localize at a homogeneous coordinate and identify the affine chart with the degree-zero subring.
+>
+> ### Proof
 > Let $R = k[x] = k[x_1, \ldots, x_n] = k[X]/\mathfrak{p}$ be the coordinate ring of the homogeneous affine variety in the statement, where $\mathfrak{p}$ is a homogeneous prime ideal of $k[X] = k[X_1, \ldots, X_n]$.
 > The ring $R$ is an integral domain equipped with its standard $\mathbf{N}$-grading:
 > $$
@@ -51,7 +55,7 @@ created: 2026-09-15
 > The linear combination $z = \sum_{i=1}^n c_i x_i$ with $c_i \in k$ is non-zero, so $z \in R_1 \setminus \{0\}$.
 > We are given that $R = k[x]$ is integrally closed in its field of fractions $k(x)$.
 >
-> ### Step 1: Localization at $z$ is Integrally Closed
+> #### Step 1: Localization at $z$ is Integrally Closed
 >
 > Consider the multiplicative subset $S = \{1, z, z^2, z^3, \ldots\} \subset R$.
 > The localized ring is
@@ -77,7 +81,7 @@ created: 2026-09-15
 > $$
 > Hence, $R_z$ is integrally closed in $k(x)$.
 >
-> ### Step 2: The Degree-Zero Subring is $k[x/z]$
+> #### Step 2: The Degree-Zero Subring is $k[x/z]$
 >
 > The localization $R_z$ carries a natural $\mathbf{Z}$-grading:
 > For a homogeneous element $f \in R_d$, we define the degree of $f/z^m$ to be
@@ -107,7 +111,7 @@ created: 2026-09-15
 > $$
 > Every $u\in K_0$ has a representation $u=a/b$ with $a,b\in(R_z)_0$ and $b\ne0$.
 >
-> ### Step 3: $(R_z)_0 = k[x/z]$ is Integrally Closed in $K_0$
+> #### Step 3: $(R_z)_0 = k[x/z]$ is Integrally Closed in $K_0$
 >
 > Let $u \in K_0$ be an element integral over $k[x/z] = (R_z)_0$.
 > 1. Since $(R_z)_0 \subset R_z$, $u$ is integral over $R_z$.

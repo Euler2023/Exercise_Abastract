@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Eliminate all isometries with fixed points and examine how the remaining glide reflections can combine with translations.
+>
+> ### Proof
 > Let $L$ be the rank-two translation lattice and $\overline G$ the point group. The hypothesis excludes every nonidentity rotation and every reflection, because these have fixed points.
 >
 > If $\overline G$ is trivial, then $G=L\cong\mathbb Z^2$, so a lattice basis gives two translation generators.

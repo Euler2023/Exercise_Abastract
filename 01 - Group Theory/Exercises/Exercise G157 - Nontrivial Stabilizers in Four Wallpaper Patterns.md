@@ -39,6 +39,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Locate the rotation centers and mirrors and identify which of those symmetries can fix the same point.
+>
+> ### Proof
 > For a discrete plane-isometry group, the fixed set of a nonidentity element is either a rotation center or a reflection axis. Thus the answer can be read directly from the visible centers and mirrors.
 >
 > - **Upper-left interlacing ($p4$, point group $C_4$).** The order-four rotation centers have stabilizer $C_4$. The secondary half-turn centers midway between neighboring order-four centers have stabilizer $C_2$. Every other point has trivial stabilizer.
@@ -52,7 +56,10 @@ created: 2026-08-27
 
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 - [[01 - Group Theory/Concepts/Rotations Reflections and Glide Reflections|Rotations, Reflections, and Glide Reflections]]
-- [[01 - Group Theory/Exercises/Exercise G150 - Point Groups of Four Wallpaper Patterns|Exercise G150]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G150 - Point Groups of Four Wallpaper Patterns|G150]] — First list the linear parts, then ask which isometries with those parts fix a point.
 
 ## Notes
 

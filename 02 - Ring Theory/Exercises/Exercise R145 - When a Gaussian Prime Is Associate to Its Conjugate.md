@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare a Gaussian integer with each unit multiple of its conjugate before imposing primality.
+>
+> ### Proof
 > If $\pi$ is associate to an integer prime $p$, then conjugation leaves $p$ fixed and sends units to units, so $\overline\pi$ is also associate to $p$ and hence to $\pi$. If $\overline\pi\pi=2$, then $\pi$ is associate to $1+i$, whose conjugate $1-i=-i(1+i)$ is associate to it.
 >
 > Conversely, suppose $\overline\pi=u\pi$ for a unit $u\in\{\pm1,\pm i\}$, and write $\pi=a+bi$.

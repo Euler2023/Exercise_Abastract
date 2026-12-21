@@ -36,6 +36,10 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Specialize all but one form to products of linear forms and inspect the resulting factors after base change.
+>
+> ### Proof
 > Let $d_1,\ldots,d_n\ge1$ be the prescribed degrees and let
 > $$
 > F_i(W,X)=\sum_{|\alpha|=d_i}W_{i,\alpha}X^\alpha,
@@ -108,7 +112,10 @@ created: 2026-09-15
 - [[02 - Ring Theory/Concepts/Prime and Maximal Ideals|Prime and Maximal Ideals]]
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]
 - [[08 - Arithmetic Geometry/Concepts/Affine and Projective Varieties|Affine and Projective Varieties]]
-- [[02 - Ring Theory/Exercises/Exercise R271 - Consistency of Multivariable and Sylvester Resultants|Exercise R271 (Consistency of Resultants)]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R271 - Consistency of Multivariable and Sylvester Resultants|R271]] — Track the normalization of the universal resultant when the coefficient ring changes.
 
 ## Notes
 

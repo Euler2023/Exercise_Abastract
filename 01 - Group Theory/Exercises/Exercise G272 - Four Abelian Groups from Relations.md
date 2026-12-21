@@ -35,6 +35,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce each relation matrix over $\mathbb Z$ and read the free rank and torsion orders from its Smith diagonal.
+>
+> ### Proof
 > Exact Smith reduction of the four relation matrices gives
 >
 > $$

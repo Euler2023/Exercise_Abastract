@@ -38,6 +38,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the possible linear parts on neighboring steps, allowing a translation before comparing the motifs.
+>
+> ### Proof
 > Let $t$ be the least translation carrying the pattern to itself; its length is the distance between every second step motif. Reflection $s$ in a suitable vertical line between adjacent motifs preserves the pattern. If $u$ denotes the horizontal displacement from one motif to the next, then $g=t_ur$—horizontal reflection followed by that displacement—is a glide reflection preserving the pattern. Its square is $t$.
 >
 > The product $sg$ has orthogonal part $sr=-I$, so it is a half-turn. Consequently the point group contains

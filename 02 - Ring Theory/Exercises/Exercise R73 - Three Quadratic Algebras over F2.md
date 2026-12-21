@@ -27,6 +27,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Distinguish the irreducible, repeated-root and split quadratics by the resulting field, nilpotent or product structure.
+>
+> ### Proof
 > **(a)** $x^2+x+1$ has no root in $\mathbb F_2$, so it is irreducible and the quotient is the field $\mathbb F_4$.
 >
 > **(b)** In characteristic $2$, $x^2+1=(x+1)^2$. With $\varepsilon=\alpha+1$, the quotient is the dual-number ring

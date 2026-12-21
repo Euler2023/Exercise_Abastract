@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the integral basis of each quadratic order to bound the coordinates of the first positive unit.
+>
+> ### Proof
 > **(a)** The first quadrant is closed under coordinatewise multiplication and inversion on the hyperbola $uv=1$, so $U_0$ is a subgroup. It is infinite: squaring all units supplied by Theorem 13.9.9 places them in $U_0$, and a nonzero quadratic polynomial has only finitely many square roots, so infinitely many distinct squares remain.
 >
 > Bounded regions contain only finitely many points of the embedded lattice. Hence among the units with first coordinate $u>1$, there is one, say $\varepsilon$, with least $u$. For any $\alpha\in U_0$ with first coordinate at least $1$, choose $n$ so that

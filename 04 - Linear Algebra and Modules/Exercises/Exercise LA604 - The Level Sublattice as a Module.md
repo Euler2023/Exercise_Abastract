@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the matrix to generators of the level sublattice and check preservation of the required coordinate divisibility.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $\gamma=\begin{pmatrix}r&s\\Nt&u\end{pmatrix}$. For $l=(x,Ny)^t\in L_0(N)$,

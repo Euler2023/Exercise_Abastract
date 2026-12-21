@@ -33,6 +33,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct right inverses by lifting a basis and left inverses by extending the inverse on the image.
+>
+> ### Proof
 > (a) If $AB=I_m$, then every $y$ equals $A(By)$, so $\varphi$ is onto. Surjectivity is equivalent to $\dim\operatorname{im}A=m$. Conversely, if $A$ is onto, choose $b_j\in F^n$ with $Ab_j=e_j$ and use these as the columns of $B$; then $AB=I_m$.
 >
 > (b) If $BA=I_n$, then $Ax=0$ implies $x=BAx=0$, so $A$ is injective. Rank-nullity makes injectivity equivalent to rank $n$. Conversely, if $A$ is injective, define $B$ on $\operatorname{im}A$ by $B(Ax)=x$, extend a basis of $\operatorname{im}A$ to one of $F^m$, and define $B$ arbitrarily (for example, as zero) on the added basis vectors. Then $BA=I_n$.
@@ -40,8 +44,11 @@ created: 2026-08-23
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Rank and Nullity|Rank and Nullity]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA32 - Left Inverses of a Rectangular Matrix|Exercise LA32]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA63 - What One Sided Inverses Prove about Linear Systems|Exercise LA63]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA32 - Left Inverses of a Rectangular Matrix|LA32]] — Construct a left inverse by extending an independent set of columns to a basis.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA63 - What One Sided Inverses Prove about Linear Systems|LA63]] — Interpret one-sided inverses through existence and uniqueness of solutions.
 
 ## Notes
 

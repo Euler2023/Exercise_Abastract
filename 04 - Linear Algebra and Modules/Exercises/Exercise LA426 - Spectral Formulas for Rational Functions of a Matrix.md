@@ -41,6 +41,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Invert the denominator modulo the characteristic polynomial and evaluate the resulting polynomial on the spectral components.
+>
+> ### Proof
 > **Precise rational-function version.** Let $k$ be a field, let $M\in M_n(k)$, and let $\alpha_1,\ldots,\alpha_n$ be its eigenvalues in a splitting field $L$, counted with algebraic multiplicity. Let $f\in k(t)$ have no pole at any $\alpha_i$. Equivalently, write $f=p/q$ in reduced form, with $p,q\in k[t]$, $q\ne0$, and require $q(\alpha_i)\ne0$ for every $i$. Then $f(M)$ is defined, and
 >
 > $$

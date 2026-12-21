@@ -39,6 +39,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Show that compatible homomorphisms from the two summands annihilate the relation subgroup and descend uniquely to the quotient.
+>
+> ### Proof
 > **Proof scope:** Solution for the corrected arrows
 >
 > Let $P=(X\oplus Y)/W$ and define $i_X(x)=[(x,0)]$, $i_Y(y)=[(0,y)]$. Since $(f(z),-g(z))$ vanishes in $P$, one has $i_Xf=i_Yg$. If homomorphisms $u:X\to Q$ and $v:Y\to Q$ satisfy $uf=vg$, then
@@ -56,7 +60,10 @@ created: 2026-08-28
 - [[04 - Linear Algebra and Modules/Concepts/Colimits|Colimits]]
 - [[01 - Group Theory/Concepts/Abelian Groups|Abelian Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct Sum]]
-- [[01 - Group Theory/Exercises/Exercise G319 - Pullbacks of Abelian Groups|Exercise G319]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G319 - Pullbacks of Abelian Groups|G319]] — Reverse the arrows in the pullback universal property to obtain the pushout problem.
 
 ## Notes
 

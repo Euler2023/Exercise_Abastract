@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Exclude multiples of the prime divisors of the level by inclusion-exclusion inside the absolutely convergent series.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > For $\operatorname{Re}s>1$, both Dirichlet series converge absolutely, and $1_N(n)$ is the indicator of $(n,N)=1$. Let $P$ be the finite set of primes dividing $N$. Inclusion–exclusion gives

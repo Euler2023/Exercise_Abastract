@@ -43,6 +43,10 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the binary forms into linear factors and track how the pairwise determinants change when the forms are interchanged.
+>
+> ### Proof
 > Fix positive degrees $d,e,m$. Start with generic binary forms over the fraction field of the polynomial ring over $\mathbf Z$ in all their coefficients, and pass to an algebraic closure. Their leading coefficients are nonzero, so write
 > $$
 > f=a\prod_{i=1}^d(X-r_iY),\qquad
@@ -98,7 +102,10 @@ created: 2026-09-15
 
 - [[02 - Ring Theory/Concepts/Multivariate Resultants and Resultant Systems|Multivariate Resultants and Resultant Systems]]
 - [[04 - Linear Algebra and Modules/Concepts/Polynomial Resultants|Polynomial Resultants]]
-- [[02 - Ring Theory/Exercises/Exercise R271 - Consistency of Multivariable and Sylvester Resultants|Exercise R271 (Consistency of Resultants)]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R271 - Consistency of Multivariable and Sylvester Resultants|R271]] — Compare the general resultant convention with the binary Sylvester determinant.
 
 ## Notes
 

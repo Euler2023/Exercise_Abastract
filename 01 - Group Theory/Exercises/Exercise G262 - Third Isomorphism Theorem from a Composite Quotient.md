@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Send each $N$-coset to its containing $H$-coset and identify the kernel of this surjection.
+>
+> ### Proof
 > For $gN\in\bar G$, $(gN)(H/N)(gN)^{-1}=gHg^{-1}/N=H/N$, so $\bar H$ is normal. The map $G/N\to G/H$ defined by $gN\mapsto gH$ is well defined because $N\subseteq H$, is onto, and has kernel $H/N=\bar H$. The First Isomorphism Theorem yields
 >
 > $$

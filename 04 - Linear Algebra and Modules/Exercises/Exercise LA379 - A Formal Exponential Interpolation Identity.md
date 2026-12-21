@@ -57,6 +57,10 @@ created: 2026-09-06
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract the leading interpolation coefficient before substituting the formal exponentials and track the resulting denominators.
+>
+> ### Proof
 > **Proof scope:** Solution and proof status
 >
 > Use $R=\mathbb Q[[x_1,\ldots,x_d]]$, $\mathfrak m=(x_1,\ldots,x_d)$, and $g(T)=\prod_i(T-x_i)$, with $d\ge1$.

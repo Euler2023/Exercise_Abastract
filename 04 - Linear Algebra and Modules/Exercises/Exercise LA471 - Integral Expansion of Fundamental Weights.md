@@ -18,6 +18,9 @@ created: 2026-09-29
 > [!question] Lang XV.29
 > Show that the elements $n\alpha_i'$ $(i=1,\ldots,n-1)$ can be expressed as linear combinations of $\alpha_1,\ldots,\alpha_{n-1}$ with positive coefficients in $\mathbb Z$.
 
+> [!info] The two bases in Exercise 26
+> Let $H=\operatorname{diag}(h_1,\ldots,h_n)$ be real with $\sum_\ell h_\ell=0$. The functionals $\alpha_j(H)=h_j-h_{j+1}$ form a basis of the dual of this trace-zero space. The basis dual to $H_j=E_{jj}-E_{j+1,j+1}$, where $E_{jj}$ is a diagonal matrix unit, is given by $\alpha_i'(H)=\sum_{\ell=1}^i h_\ell$ [S2, Ch. XV, Ex. 26, printed p. 600, PDF p. 615].
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -29,9 +32,13 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Telescope the consecutive differences and eliminate the common offset by trace zero to expose the positive integral coefficients.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
-> Recall from [[04 - Linear Algebra and Modules/Exercises/Exercise LA468 - Coordinate Differences and Dual Bases on Trace Zero Diagonals|Exercise LA468]] that $\alpha_j(H)=h_j-h_{j+1}$ and $\alpha_i'(H)=\sum_{\ell=1}^i h_\ell$ on the trace-zero diagonal space. Telescoping gives
+> For any trace-zero diagonal $H$, telescoping the consecutive differences gives
 > $$
 > h_\ell=h_n+\sum_{j=\ell}^{n-1}\alpha_j(H).
 > $$
@@ -55,6 +62,11 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor|Hom Functor]]
 - [[06 - Representation Theory/Concepts/Weights and Weight Spaces|Weights and Weight Spaces]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA468 - Coordinate Differences and Dual Bases on Trace Zero Diagonals|LA468]] — Derives both bases and identifies the primed functionals with partial sums.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA470 - Positive Chambers and Trace Dual Cones|LA470]] — Its explicit matrices $W_j$ give the same coefficients by evaluating $n\alpha_i'(W_j)$.
 
 ## Notes
 

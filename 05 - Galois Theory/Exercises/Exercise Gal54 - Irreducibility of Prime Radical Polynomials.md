@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the constant term of a hypothetical proper factor to exhibit a $p$th root in the base field.
+>
+> ### Proof
 > If $F$ contains a primitive $p$-th root $\zeta$ and $\beta^p=a$, every root is $\zeta^j\beta$. A monic factor of degree $r$, $0<r<p$, has constant term $(-1)^r\zeta^m\beta^r\in F$. Raising to the $p$-th power shows $a^r$ is a $p$-th power in $F$. Choose integers $u,v$ with $ur+vp=1$; then $a=(a^r)^u(a^p)^v$ is a $p$-th power, so the polynomial has a root and then splits.
 >
 > For arbitrary $F$, extend to $F(\zeta)$, whose degree divides $p-1$. Reducibility supplies a root over an extension whose degree divides both a proper factor degree $<p$ and $p$; the same constant-term/Bezout descent shows the $p$-th root is already in $F$. Thus reducibility implies a root in $F$.

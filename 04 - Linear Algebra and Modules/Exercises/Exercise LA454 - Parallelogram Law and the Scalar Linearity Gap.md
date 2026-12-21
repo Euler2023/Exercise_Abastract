@@ -40,6 +40,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Polarize the parallelogram identity to recover biadditivity and test scalar compatibility separately over the base ring.
+>
+> ### Proof
 > **Proof scope:** Independent proof of the corrected statement and counterexample to the printed converse
 >
 > **Necessity.** If $f(x)=B(x,x)$ for a symmetric $R$-bilinear map $B$, expand $B(x+y,x+y)$ and $B(x-y,x-y)$. The mixed terms cancel and give the parallelogram identity. The same argument works for any symmetric biadditive $B$.

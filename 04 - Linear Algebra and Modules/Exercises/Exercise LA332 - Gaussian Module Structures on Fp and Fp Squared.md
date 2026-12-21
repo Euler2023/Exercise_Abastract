@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test whether the negative identity has a square root among the linear maps in each dimension.
+>
+> ### Proof
 > On the one-dimensional $\mathbb F_p$-space, every additive endomorphism commuting with the integer action is multiplication by some $a\in\mathbb F_p$. The required condition is
 >
 > $$

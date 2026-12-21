@@ -59,6 +59,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Parametrize the prime-level cosets by projective bottom rows and count cells after the prescribed side identifications.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** Two determinant-one matrices have the same left $\Gamma_0(p)$ coset exactly when their bottom rows modulo $p$ are proportional: the lower-left entry of their quotient is the determinant of those rows. The rows $(j,1)$ and $(1,0)$ are the $p+1$ points of $\mathbb P^1(\mathbb F_p)$, proving disjointness and completeness.

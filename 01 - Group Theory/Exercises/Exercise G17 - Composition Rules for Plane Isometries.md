@@ -30,39 +30,63 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the images of an arbitrary point after carrying the translation vectors through the linear parts.
+>
+> ### Proof
 > Write
-> $$t_v(x)=x+v,$$
+> $$
+> t_v(x)=x+v,
+> $$
 > and let $\rho_\theta$ and $r$ denote the indicated linear maps.
 >
-> ### Moving a translation past a rotation
+> #### Moving a translation past a rotation
 > For every $x$,
-> $$\rho_\theta t_v(x)=\rho_\theta(x+v)
+> $$
+> \rho_\theta t_v(x)=\rho_\theta(x+v)
 > =\rho_\theta(x)+\rho_\theta(v)
-> =t_{\rho_\theta(v)}\rho_\theta(x).$$
+> =t_{\rho_\theta(v)}\rho_\theta(x).
+> $$
 > Therefore
-> $$\rho_\theta t_v=t_{\rho_\theta(v)}\rho_\theta.$$
+> $$
+> \rho_\theta t_v=t_{\rho_\theta(v)}\rho_\theta.
+> $$
 >
-> ### Moving a translation past a reflection
+> #### Moving a translation past a reflection
 > Linearity of $r$ gives
-> $$rt_v(x)=r(x+v)=r(x)+r(v)=t_{r(v)}r(x),$$
+> $$
+> rt_v(x)=r(x+v)=r(x)+r(v)=t_{r(v)}r(x),
+> $$
 > so
-> $$rt_v=t_{r(v)}r.$$
+> $$
+> rt_v=t_{r(v)}r.
+> $$
 >
-> ### Moving a rotation past the standard reflection
+> #### Moving a rotation past the standard reflection
 > In complex coordinates $z=x+iy$,
-> $$r\rho_\theta(z)=\overline{e^{i\theta}z}
+> $$
+> r\rho_\theta(z)=\overline{e^{i\theta}z}
 > =e^{-i\theta}\overline z
-> =\rho_{-\theta}r(z).$$
+> =\rho_{-\theta}r(z).
+> $$
 > Hence
-> $$r\rho_\theta=\rho_{-\theta}r.$$
+> $$
+> r\rho_\theta=\rho_{-\theta}r.
+> $$
 >
-> ### Products of transformations of the same type
+> #### Products of transformations of the same type
 > Directly,
-> $$t_vt_w(x)=x+w+v=t_{v+w}(x),$$
+> $$
+> t_vt_w(x)=x+w+v=t_{v+w}(x),
+> $$
 > and
-> $$\rho_\theta\rho_\eta=\rho_{\theta+\eta}.$$
+> $$
+> \rho_\theta\rho_\eta=\rho_{\theta+\eta}.
+> $$
 > Finally, reflecting twice restores every point, so
-> $$r^2=1.$$
+> $$
+> r^2=1.
+> $$
 >
 > These are precisely the rules in (6.3.3). $\square$
 

@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Choose Smith coordinates for the subgroup and verify the tensor and quotient comparison separately on cyclic factors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > All tensor products are over $\mathbb Z$. By the structure theorem for finitely generated abelian groups, $G\cong\mathbb Z^r\oplus\bigoplus_i\mathbb Z/n_i\mathbb Z$. Tensor products commute with finite direct sums directly from their defining additive relations. A torsion element $x$ of order $n$ satisfies $x\otimes c=nx\otimes(c/n)=0$ in characteristic zero, whereas $\mathbb Z\otimes k\to k$, $m\otimes c\mapsto mc$, has inverse $c\mapsto1\otimes c$. This proves (a).

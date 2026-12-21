@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use rational linear combinations of one and a nonreal element to approximate both real coordinates.
+>
+> ### Proof
 > A subfield $K\subseteq\mathbb C$ is dense in $\mathbb C$ exactly when it is not contained in $\mathbb R$.
 >
 > If $K\subseteq\mathbb R$, then its closure in $\mathbb C$ is contained in the closed set $\mathbb R$, so $K$ cannot be dense in $\mathbb C$.

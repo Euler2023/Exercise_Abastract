@@ -38,7 +38,11 @@ created: 2025-01-19
 ## Solution
 
 > [!success]- Solution
-> ### Step 1: Conjugacy Classes
+> ### Approach
+> Group permutations by cycle type and remove the constant line from the permutation representation to obtain the two-dimensional constituent.
+>
+> ### Proof
+> ##### Step 1: Conjugacy Classes
 > $S_3 = \{e, (12), (13), (23), (123), (132)\}$
 >
 > Conjugacy classes (by cycle type):
@@ -48,14 +52,14 @@ created: 2025-01-19
 >
 > Number of conjugacy classes = 3 = number of irreducibles.
 >
-> ### Step 2: Dimensions
+> ##### Step 2: Dimensions
 > Need $d_1^2 + d_2^2 + d_3^2 = 6$.
 >
 > Only solution with positive integers: $1^2 + 1^2 + 2^2 = 6$.
 >
 > So we have two 1-dimensional and one 2-dimensional irreducibles.
 >
-> ### Step 3: Finding Representations
+> ##### Step 3: Finding Representations
 > **Trivial representation $\chi_1$:** $\rho_1(g) = 1$ for all $g$.
 >
 > **Sign representation $\chi_2$:** $\rho_2(\sigma) = \text{sgn}(\sigma)$.
@@ -71,7 +75,7 @@ created: 2025-01-19
 > - $\chi_3((12)) = 1 - 1 = 0$
 > - $\chi_3((123)) = 0 - 1 = -1$
 >
-> ### Step 4: Character Table
+> ##### Step 4: Character Table
 >
 > |  | $e$ | $(12)$ | $(123)$ |
 > |--|:---:|:------:|:-------:|
@@ -79,7 +83,7 @@ created: 2025-01-19
 > | $\chi_2$ | $1$ | $-1$ | $1$ |
 > | $\chi_3$ | $2$ | $0$ | $-1$ |
 >
-> ### Step 5: Verify Orthogonality
+> ##### Step 5: Verify Orthogonality
 > $\langle \chi_1, \chi_2 \rangle = \frac{1}{6}(1 \cdot 1 + 3 \cdot 1 \cdot (-1) + 2 \cdot 1 \cdot 1) = \frac{1}{6}(1 - 3 + 2) = 0$ ✓
 >
 > $\langle \chi_1, \chi_3 \rangle = \frac{1}{6}(1 \cdot 2 + 3 \cdot 1 \cdot 0 + 2 \cdot 1 \cdot (-1)) = \frac{1}{6}(2 + 0 - 2) = 0$ ✓
@@ -88,6 +92,8 @@ created: 2025-01-19
 >
 > $\langle \chi_1, \chi_1 \rangle = \frac{1}{6}(1 + 3 + 2) = 1$ ✓
 >
+> The other two squared norms are $(1+3+2)/6=1$ and $(4+0+2)/6=1$. In particular the standard representation is irreducible by the character norm criterion. The three columns have pairwise dot products $1-1+0$, $1+1-2$, and $1-1+0$. Their squared norms $6,2,3$ are the centralizer orders.
+>
 > $\square$
 
 ## Related Concepts
@@ -95,3 +101,11 @@ created: 2025-01-19
 - [[06 - Representation Theory/Concepts/Characters|Characters]]
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory]]
 - [[01 - Group Theory/Concepts/Group Definition|Group Definition]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep3 - Regular Representation|Rep3]] — The regular character gives the sum of the squares of the irreducible dimensions.
+
+## Notes
+
+- The row inner product uses class sizes $1,3,2$. Omitting those weights would give the wrong orthogonality test.

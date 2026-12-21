@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the characters of each cyclic factor through the possible images of a generator.
+>
+> ### Proof
 > Pointwise multiplication preserves homomorphisms $G\to\mathbb C^\times$; the identity is the trivial character and the inverse is $\chi^{-1}(g)=\chi(g)^{-1}$. Thus they form $\widehat G$.
 >
 > If $G\cong C_{n_1}\times\cdots\times C_{n_r}$, a character is determined independently on the generators, with $n_j$ choices on the $j$th factor. Hence

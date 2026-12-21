@@ -26,6 +26,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the two candidate radicands from their sum and product, then check the signs.
+>
+> ### Proof
 > If $\sqrt{4+\sqrt7}=\sqrt a+\sqrt b$, then
 > $$
 > a+b=4,\qquad 2\sqrt{ab}=\sqrt7,

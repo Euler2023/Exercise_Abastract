@@ -39,8 +39,12 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read the norm condition in the quadratic intermediate field from the square of a lifted involution.
 >
-> ### (a) Direct Direction: From $C_4$ Extension to $z \in E$
+> ### Proof
+>
+> #### (a) Direct Direction: From $C_4$ Extension to $z \in E$
 >
 > Since $K/k$ is cyclic of degree 4 with Galois group $G_{K/k} = \langle \sigma \rangle$, the unique subgroup of order 2 is $\langle \sigma^2 \rangle$. Under the Galois correspondence, its fixed field is the unique quadratic subfield $E = K^{\langle \sigma^2 \rangle}$.
 >
@@ -80,7 +84,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### (b) Converse Direction: Constructing the $C_4$ Extension
+> #### (b) Converse Direction: Constructing the $C_4$ Extension
 >
 > Let $E/k$ be a quadratic extension with $\operatorname{Gal}(E/k) = \langle \tau \rangle$, and let $z \in E$ satisfy $z \tau z = -1$.
 >

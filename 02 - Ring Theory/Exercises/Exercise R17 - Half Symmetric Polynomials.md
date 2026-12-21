@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Resolve the transposition action into symmetric and alternating parts when two is invertible, then factor the Vandermonde from the latter.
+>
+> ### Proof
 > A transposition negates $\delta$; transpositions generate $S_n$, so $\sigma(\delta)=\operatorname{sgn}(\sigma)\delta$.
 >
 > Assume $2$ is invertible. For half-symmetric $h$, choose an odd transposition $\tau$ and put

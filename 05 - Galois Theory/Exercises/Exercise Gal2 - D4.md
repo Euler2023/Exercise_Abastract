@@ -39,6 +39,10 @@ created: 2026-05-01
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Work in the quartic fixed field of a reflection and use the central involution to isolate the quadratic steps.
+>
+> ### Proof
 > Let $K/F$ be Galois with
 > $$
 > G=\operatorname{Gal}(K/F)\cong

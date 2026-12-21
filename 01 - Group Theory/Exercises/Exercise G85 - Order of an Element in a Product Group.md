@@ -27,8 +27,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find the smallest positive exponent divisible by both component orders.
+>
+> ### Proof
 > We have $(x,y)^n=(x^n,y^n)$. This equals $(1,1)$ exactly when both $r\mid n$ and $s\mid n$. The least positive such $n$ is
-> 
+>
 > $$
 > |(x,y)|=\operatorname{lcm}(r,s).
 > $$

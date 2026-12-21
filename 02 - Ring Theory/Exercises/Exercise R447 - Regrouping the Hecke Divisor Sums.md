@@ -42,6 +42,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reindex the two divisor variables by their product and use coprimality to recover the original pair uniquely.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **Prime powers.** For $r\geq2$, put $u=pd$ in the nonleading sum. Its indexing conditions become $p\mid u$, $u\mid m$, and $u\mid p^r$. Its summand becomes

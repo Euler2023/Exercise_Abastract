@@ -31,6 +31,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extend a kernel vector of the minor by zeros and use the row basis followed by independence of the chosen columns.
+>
+> ### Proof
 > Suppose $Mx=0$ and extend $x\in F^r$ to $y\in F^n$ by putting its entries in positions $J$ and zeros elsewhere. The coordinates of $Ay$ indexed by $I$ are exactly $Mx$, hence vanish. Since the $r$ independent rows indexed by $I$ form a basis of the row space, every other row of $A$ is their linear combination; all remaining coordinates of $Ay$ also vanish. Thus $Ay=0$.
 >
 > But $Ay$ is the linear combination, with coefficients $x$, of the columns indexed by $J$. Those columns are independent, so $x=0$. Therefore $\ker M=0$, and the square matrix $M$ is invertible.

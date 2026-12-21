@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the transformed characters with the original character to test equivalence.
+>
+> ### Proof
 > In all three cases the defining rule respects multiplication, so $\rho'$ is a representation. In (a),
 >
 > $$

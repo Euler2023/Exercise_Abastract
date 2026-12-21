@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the prescribed eigenvectors as a basis on which every image is determined.
+>
+> ### Proof
 > The $n$ vectors $v_i$ are independent and hence form a basis. If $Aw=\lambda w$ and $w=\sum c_iv_i$, then $0=(A-\lambda I)w=\sum c_i(\lambda_i-\lambda)v_i$. Thus nonzero coefficients can occur only where $\lambda_i=\lambda$, proving (a).
 >
 > For (b), let $P=(v_1\ \cdots\ v_n)$ and $D=\operatorname{diag}(\lambda_1,\ldots,\lambda_n)$. Then

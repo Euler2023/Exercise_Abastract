@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Locate the critical radii by differentiating the parametrization and examining the image near a vanishing tangent.
+>
+> ### Proof
 > Put
 > $$
 > w_r(\theta)=f(re^{i\theta}),\qquad 0\le\theta\le2\pi.

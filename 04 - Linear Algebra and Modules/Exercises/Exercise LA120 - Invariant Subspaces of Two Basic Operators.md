@@ -34,6 +34,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Classify eigenlines in dimension two and use polynomial projections to isolate components for a simple spectrum.
+>
+> ### Proof
 > (a) The only eigenline is $\mathbb Re_1$. Thus the invariant subspaces are $0$, $\mathbb Re_1$, and $\mathbb R^2$.
 >
 > (b) The eigenvalues are distinct. If $W$ is invariant, applying the Lagrange interpolation polynomials in $T$ shows that every coordinate component of each $w\in W$ also lies in $W$. Hence $W$ is spanned by a subset of $e_1,e_2,e_3$. The eight invariant subspaces are therefore $0$, the three coordinate lines, the three coordinate planes, and $\mathbb R^3$.

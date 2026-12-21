@@ -32,6 +32,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Send a group element to its difference from unity modulo the squared augmentation ideal and construct the inverse additively.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Here $G^c=[G,G]$ and the right side is an additive abelian group. The augmentation is additive and multiplicative, since multiplying two finite sums multiplies their coefficient sums. Thus its kernel is a two-sided ideal.

@@ -51,6 +51,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Bound the possible lower rows on compact sets and compare matrices with a fixed lower row by an integral translation.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivations of (a), (b) and (c), followed by the neighborhood-shrinking step in Proposition 2.1.1. The topological inputs are compactness of closed bounded subsets of finite-dimensional real space, compactness of finite products, and preservation of compactness by continuous maps.
 >
 > **(a) A uniform estimate.** Put $K_j=\overline{U_j'}\subset\mathcal H$. Compactness and positivity of the imaginary part give numbers

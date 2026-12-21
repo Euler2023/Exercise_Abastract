@@ -39,6 +39,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the pairing on monomials and use adjointness of multiplication and differentiation to identify the harmonic summand.
+>
+> ### Proof
 > **(a)** For monomials,
 >
 > $$

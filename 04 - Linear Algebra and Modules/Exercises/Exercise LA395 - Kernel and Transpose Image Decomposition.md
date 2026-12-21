@@ -45,6 +45,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the kernel by orthogonality to the transpose image and use the dimension count to obtain the decomposition.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **(a)** Suppose $\,{}^tLw=0$. For every $v\in V$,

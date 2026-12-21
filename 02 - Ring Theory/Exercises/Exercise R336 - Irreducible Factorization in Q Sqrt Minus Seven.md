@@ -32,6 +32,10 @@ created: 2026-10-17
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express products in the integral quadratic basis and use norms to distinguish irreducibles and associates.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put $s=\sqrt{-7}$, $K=\mathbb Q(s)$, and $\omega=(1+s)/2$. The quadratic integer-ring calculation in [[02 - Ring Theory/Exercises/Exercise R333 - Integral Bases and Discriminants of Quadratic Number Fields|Exercise R333, Step 3]] gives
@@ -98,6 +102,10 @@ created: 2026-10-17
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Number Fields and Rings of Integers]]
 - [[02 - Ring Theory/Concepts/Integral Ring Extensions and Integrally Closed Domains|Integral Ring Extensions and Integrally Closed Domains]]
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R333 - Integral Bases and Discriminants of Quadratic Number Fields|R333]] — Express factors of the given element in the full half-integral basis of the quadratic integer ring.
 
 ## Notes
 

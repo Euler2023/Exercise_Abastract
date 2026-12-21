@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check continuity at each finite torsion level and use the inverse-limit topology.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The image of $\rho_{E,\ell}$ lies in $\mathrm{GL}_2(\mathbb Z_\ell)$. A basis of identity neighborhoods there consists of $U(n)=\ker(\mathrm{GL}_2(\mathbb Z_\ell)\to\mathrm{GL}_2(\mathbb Z/\ell^n\mathbb Z))$. The inverse image of $U(n)$ is exactly the automorphisms fixing every point of $E[\ell^n]$. Put $F_n=\mathbb Q(E[\ell^n])$. The torsion set is finite and its coordinates algebraic, so this field is finite. It is Galois because every absolute automorphism permutes the torsion points, hence preserves their coordinate field; characteristic zero gives separability. Thus $\rho_{E,\ell}^{-1}(U(n))=U(F_n)$ is open. The identity-neighborhood criterion proves continuity into $\mathrm{GL}_2(\mathbb Z_\ell)$, and the continuous inclusion into $\mathrm{GL}_2(\mathbb Q_\ell)$ finishes the assertion.

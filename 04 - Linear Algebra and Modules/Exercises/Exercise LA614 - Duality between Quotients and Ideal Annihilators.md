@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Identify the annihilator of the ideal multiple by dualizing the quotient and compute the kernel of restriction by double annihilation.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Assume $A$ is a commutative unital ring acting $k$-linearly on a finite-dimensional $k$-vector space $M$, and $J\subseteq A$ is an ideal. Give $M^\vee=\operatorname{Hom}_k(M,k)$ the action $(a\phi)(m)=\phi(am)$.

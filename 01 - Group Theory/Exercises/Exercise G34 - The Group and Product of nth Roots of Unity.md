@@ -32,20 +32,24 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> List the powers of a primitive root and compare their product with the constant coefficient of the defining polynomial.
+>
+> ### Proof
 > Every $n$th root of unity is
-> 
+>
 > $$
 > \zeta^k=e^{2\pi ik/n},\qquad0\le k<n,
 > $$
-> 
+>
 > where $\zeta=e^{2\pi i/n}$. These $n$ values are distinct and form $\langle\zeta\rangle$, so the subgroup is cyclic of order $n$.
-> 
+>
 > Since $x^n-1=\prod_{k=0}^{n-1}(x-\zeta^k)$, comparison of constant terms gives
-> 
+>
 > $$
 > \prod_{k=0}^{n-1}\zeta^k=(-1)^{n+1}.
 > $$
-> 
+>
 > Thus the product is $1$ for odd $n$ and $-1$ for even $n$.
 
 ## Related Concepts

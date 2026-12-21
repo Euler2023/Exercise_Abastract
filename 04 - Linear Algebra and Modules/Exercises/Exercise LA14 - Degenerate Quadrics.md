@@ -30,6 +30,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Diagonalize the quadratic part and test whether the linear term survives along its null directions.
+>
+> ### Proof
 > Let
 >
 > $$
@@ -38,7 +42,7 @@ created: 2026-08-12
 >
 > be a genuine quadratic polynomial on $\mathbb R^3$, so $A\ne0$. After an orthogonal change of coordinates, $A$ is diagonal. Translating the coordinates completes all available squares. The resulting geometry is determined by $\operatorname{rank}A$ and by whether the remaining linear term has a component in $\ker A$.
 >
-> ### Rank three
+> #### Rank three
 >
 > There is a center and the equation becomes $q(X)=d$ with $q$ nondegenerate. The cases not appearing among Artin's five nondegenerate quadrics are:
 >
@@ -46,14 +50,14 @@ created: 2026-08-12
 > - $q$ definite with the incompatible sign of $d$: the empty set;
 > - $q$ indefinite and $d=0$: an elliptic double cone.
 >
-> ### Rank two
+> #### Rank two
 >
 > Choose the third coordinate along $\ker A$.
 >
 > - If its linear coefficient is nonzero, the equation is an elliptic or hyperbolic paraboloid; these are among the nondegenerate quadrics in Artin's classification.
 > - If that coefficient is zero, the third variable is free. The locus is a cylinder over a plane conic: an elliptic cylinder, a hyperbolic cylinder, a line, a pair of intersecting planes, or the empty set.
 >
-> ### Rank one
+> #### Rank one
 >
 > After completing one square, the equation has the form
 >

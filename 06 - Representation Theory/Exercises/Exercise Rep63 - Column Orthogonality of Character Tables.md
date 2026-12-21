@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Rescale the columns by the square roots of their class weights to turn row orthogonality into unitarity.
+>
+> ### Proof
 > Let $C_1,\ldots,C_r$ be the conjugacy classes and $\chi_1,\ldots,\chi_r$ the irreducible characters. Define
 >
 > $$

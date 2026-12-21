@@ -27,14 +27,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the Gram matrix of the permuted basis to identify the transpose as the inverse.
+>
+> ### Proof
 > Every row and every column of $P$ contains exactly one $1$. Therefore distinct columns are orthogonal and each column has squared length $1$. Thus
-> 
+>
 > $$
 > P^{\mathsf T}P=I.
 > $$
-> 
+>
 > The same argument with rows gives $PP^{\mathsf T}=I$. Hence
-> 
+>
 > $$
 > P^{-1}=P^{\mathsf T}.
 > $$

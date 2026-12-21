@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Analyze the kernel and image of the action on the $n$ cosets and compare its stabilizer with a natural point stabilizer.
+>
+> ### Proof
 > Let $\rho:A_n\to\operatorname{Sym}(A_n/H)\cong S_n$ be the coset action. Its kernel is the core $K=\bigcap_{g\in A_n}gHg^{-1}$. For $n\ge5$, simplicity of $A_n$ and nontriviality of the action give $K=1$. For $n=4$, the only possible nontrivial proper normal subgroup is the Klein four group, which cannot lie in $H$ because $|H|=3$; hence again $K=1$. For $n=3$, $H=1$ directly. Thus $\rho$ is injective. Its image has order $n!/2$, so it is the unique index-$2$ subgroup of $S_n$, namely the alternating group on $A_n/H$. This proves (a).
 >
 > Choose a bijection $b:A_n/H\to\{1,\ldots,n\}$ carrying the base coset $H$ to $1$. Transporting the action in (a) through $b$ gives an automorphism $\alpha$ of $A_n$. The stabilizer of $1$ is $H_1$, while the stabilizer of the base coset before transport is $H$, so, after replacing $\alpha$ by its inverse if necessary, $\alpha(H_1)=H$.

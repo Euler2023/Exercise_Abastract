@@ -30,6 +30,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the stabilizers obtained by retaining a point and by retaining only the cyclic group it generates.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > The maps are

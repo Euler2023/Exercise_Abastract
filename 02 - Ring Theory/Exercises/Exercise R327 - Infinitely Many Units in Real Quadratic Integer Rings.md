@@ -29,6 +29,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct infinitely many elements of bounded nonzero norm and compare two generating the same ideal.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put $\theta=\sqrt d$ and $R=\mathbb Z[\theta]$. Since $d>1$ is squarefree, $\theta$ is irrational. Conjugation sends $a+b\theta$ to $a-b\theta$, and the norm is

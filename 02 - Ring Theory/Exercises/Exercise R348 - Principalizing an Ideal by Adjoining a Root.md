@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Adjoin a root of a generator of a principal ideal power and compare equal powers of fractional ideals.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 >

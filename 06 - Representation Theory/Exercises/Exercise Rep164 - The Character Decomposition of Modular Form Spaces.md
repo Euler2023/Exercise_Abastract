@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose the diamond action into the character spaces of the finite abelian quotient.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $A=(\mathbb Z/N\mathbb Z)^*$ and $V=M_k(\Gamma_1(N))$. The bottom-right-entry map gives $\Gamma_0(N)/\Gamma_1(N)\simeq A$; it acts on $V$ by the diamond slash operators $D_d=\langle d\rangle$, with $D_dD_e=D_{de}$. Normality of $\Gamma_1(N)$ in $\Gamma_0(N)$ makes the action well defined. For a character $\chi$ set

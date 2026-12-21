@@ -74,6 +74,7 @@ status: not-started
 
 ## Related Concepts
 
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Beyond Finite-Dimensional Vector Spaces|Matrix Conventions for Left and Right Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Submodules|Submodules]]
 - [[04 - Linear Algebra and Modules/Concepts/Module Homomorphisms|Module Homomorphisms]]
 - [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]

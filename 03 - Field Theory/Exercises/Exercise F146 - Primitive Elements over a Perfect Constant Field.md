@@ -33,6 +33,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the separable part from the purely inseparable part and use the perfect constants to control Frobenius powers.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Set $F=k(t)$. If the characteristic is zero, every finite extension is separable, and the separable primitive-element theorem finishes the proof. Suppose it is $p>0$. A finite normal closure exists by adjoining every root of finitely many defining polynomials. If this normal closure has only finitely many intermediate fields, so does the original extension; the Steinitz Criterion therefore permits the reduction.

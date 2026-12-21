@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the weighted invariant formulas for the two good models, isolating the residue characteristics with nonunit denominators.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Put the coefficients and the four change parameters in a finite number field $K$, and choose the prime below $\mathfrak p$. Let $v$ be its valuation, with $v(0)=+\infty$. Good reduction makes both discriminants units. The relation $\Delta=u^{12}\Delta'$ gives $v(u)=0$. Thus every weighted primed coefficient in the transformation formulas is integral.

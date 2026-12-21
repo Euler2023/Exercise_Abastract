@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the differences involving a zero fourth root and express the remaining factor through the cubic discriminant.
+>
+> ### Proof
 > Set $u_4=0$. Then $s_4=0$, and
 > $$
 > \Delta_4(u_1,u_2,u_3,0)=(u_1u_2u_3)^2\Delta_3=s_3^2\Delta_3.

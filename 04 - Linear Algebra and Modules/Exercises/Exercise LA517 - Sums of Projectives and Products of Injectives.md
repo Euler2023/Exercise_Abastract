@@ -31,6 +31,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift maps on each direct summand and extend maps into each product coordinate before assembling them.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **(a)** Let $P=\bigoplus_iP_i$, with every $P_i$ projective. Given a surjection $v:M\to N$ and $f:P\to N$, projectivity supplies $g_i:P_i\to M$ with $vg_i=f|_{P_i}$. The map $g:P\to M$ obtained by summing $g_i$ on the finitely supported components satisfies $vg=f$. Thus $P$ is projective.

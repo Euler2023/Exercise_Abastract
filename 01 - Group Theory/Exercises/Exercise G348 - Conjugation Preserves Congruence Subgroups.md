@@ -30,6 +30,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Conjugate a principal congruence subgroup contained in the given group and use normality of the reduction kernel.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > Choose a positive integer $N$ such that $\Gamma(N)\subseteq\Gamma$. Reduction modulo $N$ is a group homomorphism

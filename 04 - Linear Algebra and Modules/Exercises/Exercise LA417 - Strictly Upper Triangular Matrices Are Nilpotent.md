@@ -32,6 +32,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the minimum superdiagonal reached by each successive power until no matrix positions remain.
+>
+> ### Proof
 > Let $T=(t_{ij})$ have size $n\geq1$, with $t_{ij}=0$ for $i\geq j$. Matrix multiplication gives
 >
 > $$

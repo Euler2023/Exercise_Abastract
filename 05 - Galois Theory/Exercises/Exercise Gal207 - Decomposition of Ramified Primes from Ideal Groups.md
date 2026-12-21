@@ -36,6 +36,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express decomposition and inertia through ideal classes at a modulus that also records the ramified prime.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > First clarify the ideal-group convention for different moduli. The index $(H_\mathfrak p:H^\mathfrak f)$ must be computed after restriction to a common modulus. In contrast, $\mathfrak p^f\in H_\mathfrak p$ uses representatives for its smaller conductor coprime to $\mathfrak p$. Otherwise, simply adjoining $\mathfrak p$ to the allowed ideal generators and taking a literal index gives an incorrect infinite index.

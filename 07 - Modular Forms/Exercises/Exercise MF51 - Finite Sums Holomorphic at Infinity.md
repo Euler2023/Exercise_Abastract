@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pass to a common multiple of the translation periods and rewrite every expansion in the same cusp variable.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > There is a function $G_j$ holomorphic at zero with $g_j(z)=G_j(e^{2\pi iz/h_j})$. Let $H=\operatorname{lcm}(h_1,\ldots,h_d)$ and $m_j=H/h_j\in\mathbb Z_{>0}$. In the common parameter $q=e^{2\pi iz/H}$,

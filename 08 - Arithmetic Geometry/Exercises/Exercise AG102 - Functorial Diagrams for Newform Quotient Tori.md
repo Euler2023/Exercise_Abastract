@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Insert an isogeny in the reverse direction and compare the resulting multiplication maps in each diagram.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $B=\prod_{f,n}A_f$ and let $F:J_1(N)\to B$ be the isogeny constructed in Theorem 6.6.6. Here $f$ runs through representatives of Galois conjugacy classes of newforms of levels $M_f\mid N$, and $n\mid N/M_f$. Let $A_p=\prod_{f,n}a_p(f)$, where each $a_p(f)$ acts by the coefficient-ring endomorphism on $A_f$, not by an arbitrarily chosen complex scalar.

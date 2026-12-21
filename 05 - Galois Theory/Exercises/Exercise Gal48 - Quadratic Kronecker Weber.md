@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct the required square roots from quadratic periods and combine the prime contributions.
+>
+> ### Proof
 > Let $p$ be odd and split $(\mathbb Z/p)^\times$ into quadratic residues and nonresidues. The two period sums have sum $-1$; counting differences shows their product is $(1-p)/4$ for $p\equiv1\pmod4$ and $(1+p)/4$ for $p\equiv3\pmod4$. Their difference therefore squares to $p$ or $-p$. Hence the unique quadratic subfield of $\mathbb Q(\zeta_p)$ is
 > $$
 > \mathbb Q\!\left(\sqrt{(-1)^{(p-1)/2}p}\right).

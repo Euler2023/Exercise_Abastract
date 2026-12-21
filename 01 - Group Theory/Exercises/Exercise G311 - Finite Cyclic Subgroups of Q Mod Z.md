@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Describe the elements killed by $n$ as residue classes of multiples of $1/n$ and use this to locate each finite cyclic subgroup.
+>
+> ### Proof
 > If $q=a/b\in\mathbb Q$, then $b(q+\mathbb Z)=0$, so every element of $\mathbb Q/\mathbb Z$ has finite order. For $n\ge1$, set
 >
 > $$

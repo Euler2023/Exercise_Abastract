@@ -26,6 +26,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Square a generator of a proper intermediate field in the biquadratic basis to limit the possible radical terms.
+>
+> ### Proof
 > Assume $\operatorname{char}F\ne2$ and that $a,b,ab$ are nonsquares, so the extension has degree $4$. The three evident quadratic fields are
 > $$
 > F(\sqrt a),\quad F(\sqrt b),\quad F(\sqrt{ab}).

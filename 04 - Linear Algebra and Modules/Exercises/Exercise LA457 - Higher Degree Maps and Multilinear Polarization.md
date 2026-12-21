@@ -42,6 +42,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply inclusion-exclusion to the diagonal polynomial and isolate the terms in which every argument occurs.
+>
+> ### Proof
 > **Proof scope:** Independent definition and proof with explicit torsion assumptions
 >
 > **Definition.** Let $R$ be a commutative ring, let $E,F$ be $R$-modules, and let $d\ge1$. Call a map $f:E\to F$ a normalized polynomial map of degree at most $d$ in the symmetric-multilinear sense if
@@ -95,7 +99,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Quadratic Maps and Polarization|Quadratic Maps and Polarization]]
 - [[04 - Linear Algebra and Modules/Concepts/Module Definition|Module Definition]]
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA454 - Parallelogram Law and the Scalar Linearity Gap|Exercise LA454]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA454 - Parallelogram Law and the Scalar Linearity Gap|LA454]] — The quadratic case shows why polarization requires attention to scalar linearity.
 
 ## Notes
 

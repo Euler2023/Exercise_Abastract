@@ -39,6 +39,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Read the rotation centers and orientation-reversing symmetries from each pattern before discarding the translations.
+>
+> ### Proof
 > Inspection of the rotational centers and axes gives:
 >
 > | pattern | largest rotation | orientation-reversing symmetry | point group | matching type in Fig. 6.6.2 |
@@ -54,7 +58,10 @@ created: 2026-08-27
 
 - [[01 - Group Theory/Concepts/Discrete Isometry Groups and Frieze Groups|Discrete Isometry Groups and Frieze Groups]]
 - [[01 - Group Theory/Concepts/Orthogonal Transformations of the Plane|Orthogonal Transformations of the Plane]]
-- [[01 - Group Theory/Exercises/Exercise G148 - Point Groups of the Seventeen Wallpaper Patterns|Exercise G148]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G148 - Point Groups of the Seventeen Wallpaper Patterns|G148]] — Compare the four patterns with the full list of possible linear parts.
 
 ## Notes
 

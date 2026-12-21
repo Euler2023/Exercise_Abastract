@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Adjust the determinant of the eigenbasis by scaling one column without changing its eigenvalue.
+>
+> ### Proof
 > Yes. If $P^{-1}AP=D$ and $\delta=\det P\ne0$, replace $P$ by $P'=PC$, where $C=\operatorname{diag}(\delta^{-1},1,\ldots,1)$. Then $\det P'=1$, while $C$ commutes with the diagonal matrix $D$, so
 >
 > $$

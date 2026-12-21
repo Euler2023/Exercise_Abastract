@@ -30,6 +30,10 @@ created: 2026-09-22
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Fix a factor outside the prime ideal and apply primality individually to all elements of the other ideal.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Work in the commutative ring $A$ of the chapter. If $\mathfrak a\subseteq\mathfrak p$, the first alternative already holds. Otherwise choose $a\in\mathfrak a\setminus\mathfrak p$.

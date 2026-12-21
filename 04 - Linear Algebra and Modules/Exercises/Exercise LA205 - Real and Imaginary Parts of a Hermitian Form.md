@@ -36,6 +36,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Restrict scalars to the reals and use conjugate symmetry to determine the symmetry type of each component.
+>
+> ### Proof
 > Because the Hermitian form is additive in each variable and complex-conjugate-linear in the first variable, its real and imaginary parts are additive in each variable. For real scalars $a,b$,
 >
 > $$

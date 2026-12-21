@@ -32,6 +32,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Take a convergent sequence of representatives from distinct components and connect nearby terms using a local exponential chart.
+>
+> ### Proof
 > Suppose there are infinitely many path components, and choose a sequence $A_j$ whose elements lie in distinct components. Since $G$ is a compact metrizable space, some subsequence $B_k=A_{j_k}$ converges to a point $B\in G$. Inversion and multiplication are continuous on the ambient general linear group. Therefore
 > $$
 > B_k^{-1}B_{k+1}\longrightarrow B^{-1}B=I.

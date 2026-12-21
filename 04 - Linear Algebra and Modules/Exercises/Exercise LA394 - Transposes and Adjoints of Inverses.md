@@ -33,6 +33,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transform the two inverse identities and use reversal of products to identify the new inverse.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **(a)** For square matrices over a commutative ring, $\,{}^t(BC)={}^tC\,{}^tB$. Hence

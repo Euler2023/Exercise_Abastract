@@ -31,6 +31,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Complete the square over the odd residue field and translate factorization of the defining polynomial into a test on $d$.
+>
+> ### Proof
 > Let
 >
 > $$

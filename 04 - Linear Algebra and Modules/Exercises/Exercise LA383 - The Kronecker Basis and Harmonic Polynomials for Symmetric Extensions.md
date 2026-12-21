@@ -49,6 +49,10 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce powers by successively removing roots from the generic polynomial and compare the monomial count with the degree of the splitting field.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $F$ be a field of characteristic 0. Let $t_1,\ldots,t_n$ be algebraically independent variables over $F$, and let $s_1,\ldots,s_n$ be the elementary symmetric polynomials:
@@ -56,11 +60,11 @@ created: 2026-09-15
 > s_k = \sum_{1\le j_1 < \cdots < j_k \le n} t_{j_1}\cdots t_{j_k}.
 > $$
 > Let $R = F[t_1,\ldots,t_n]$, $S = F[s_1,\ldots,s_n]$, and let $W = S_n$ be the symmetric group of permutations of the variables.
-> 
+>
 > ---
-> 
-> ### Part (a): The Fixed Subring $S = R^W$
-> 
+>
+> #### Part (a): The Fixed Subring $S = R^W$
+>
 > 1. **Containment $S \subseteq R^W$:**
 >    Each elementary symmetric polynomial $s_k$ is, by definition, invariant under every permutation $\sigma\in W$:
 >    $$
@@ -70,7 +74,7 @@ created: 2026-09-15
 >    $$
 >    S \subseteq R^W.
 >    $$
-> 
+>
 > 2. **Containment $R^W \subseteq S$:**
 >    Let $P(t_1,\ldots,t_n)\in R^W$. Then $P$ is a symmetric polynomial in $t_1,\ldots,t_n$ with coefficients in $F$.
 >    By the **Fundamental Theorem of Symmetric Polynomials** (Chapter IV §2 / Chapter V §2), every symmetric polynomial can be written uniquely as a polynomial in the elementary symmetric polynomials:
@@ -78,105 +82,105 @@ created: 2026-09-15
 >    P(t_1,\ldots,t_n) = g(s_1,\ldots,s_n)\qquad\text{for some }g\in F[X_1,\ldots,X_n].
 >    $$
 >    Therefore, $P\in F[s_1,\ldots,s_n] = S$.
-> 
+>
 > Combining both inclusions:
 > $$
 > R^W = S.
 > $$
-> 
+>
 > ---
-> 
-> ### Part (b): The Kronecker Basis for $R$ over $S$
-> 
+>
+> #### Part (b): The Kronecker Basis for $R$ over $S$
+>
 > Consider the set of monomials:
 > $$
 > \mathcal B = \left\{ t_1^{r_1} t_2^{r_2} \cdots t_n^{r_n} : 0 \le r_i \le n - i\text{ for each }i=1,\ldots,n \right\}.
 > $$
-> 
+>
 > Notice the range of each exponent:
 > - For $i=1$: $0 \le r_1 \le n-1$ ($n$ choices);
 > - For $i=2$: $0 \le r_2 \le n-2$ ($n-1$ choices);
 > - $\cdots$
 > - For $i=n-1$: $0 \le r_{n-1} \le 1$ ($2$ choices);
 > - For $i=n$: $0 \le r_n \le 0$, so $r_n = 0$ ($1$ choice).
-> 
+>
 > The total number of monomials in $\mathcal B$ is:
 > $$
 > |\mathcal B| = n \cdot (n-1) \cdot (n-2) \cdots 2 \cdot 1 = n!.
 > $$
-> 
-> #### Step 1: $\mathcal B$ spans $R$ as an $S$-module
+>
+> ##### Step 1: $\mathcal B$ spans $R$ as an $S$-module
 > Consider the generic polynomial whose roots are $t_1,\ldots,t_n$:
 > $$
 > f(X) = \prod_{j=1}^n (X - t_j) = X^n - s_1 X^{n-1} + s_2 X^{n-2} - \cdots + (-1)^n s_n \in S[X].
 > $$
-> 
+>
 > Each $t_j$ is a root of $f(X)$.
 > In particular, for $t_n$, $f(t_n) = 0$, so $t_n^n \in \sum_{k=0}^{n-1} S t_n^k$.
-> 
+>
 > Now divide $f(X)$ by $X - t_n$ in $S[t_n][X]$:
 > $$
 > f_1(X) = \frac{f(X)}{X - t_n} = \prod_{j=1}^{n-1} (X - t_j) = X^{n-1} + u_{n-2} X^{n-2} + \cdots + u_0,
 > $$
 > where each coefficient $u_k$ is an elementary symmetric polynomial in $t_1,\ldots,t_{n-1}$, which belongs to $S[t_n]$ by polynomial division with remainder.
-> 
+>
 > Since $t_{n-1}$ is a root of $f_1(X)$:
 > $$
 > t_{n-1}^{n-1} = -u_{n-2} t_{n-1}^{n-2} - \cdots - u_0 \in \sum_{r_{n-1}=0}^{n-2} S[t_n] t_{n-1}^{r_{n-1}}.
 > $$
 > Thus any power $t_{n-1}^k$ ($k \ge n-1$) can be rewritten as a linear combination of $1, t_{n-1}, \ldots, t_{n-1}^{n-2}$ with coefficients in $S[t_n]$.
-> 
+>
 > Iterating this division process: at each step $i \in \{1,\ldots,n\}$, dividing by $(X - t_i)\cdots(X - t_n)$ yields a monic polynomial in $X$ of degree $n - i$ with coefficients in $S[t_{i+1},\ldots,t_n]$, of which $t_i$ is a root:
 > $$
 > t_i^{n-i+1} + \sum_{k=0}^{n-i} v_k(t_{i+1},\ldots,t_n) t_i^k = 0,\qquad v_k\in S[t_{i+1},\ldots,t_n].
 > $$
-> 
+>
 > By successive reduction from $i=1$ to $i=n$, any monomial $t_1^{m_1}\cdots t_n^{m_n}$ can be reduced modulo these relations to an $S$-linear combination of monomials with $r_i \le n - i$.
-> 
+>
 > Therefore:
 > $$
 > R = \sum_{b\in\mathcal B} S b.
 > $$
-> 
-> #### Step 2: Linear independence of $\mathcal B$ over $S$
+>
+> ##### Step 2: Linear independence of $\mathcal B$ over $S$
 > Pass to the fraction fields $K = F(s_1,\ldots,s_n)$ and $L = F(t_1,\ldots,t_n)$.
-> 
+>
 > The field extension $L/K$ is the splitting field of $f(X)\in K[X]$, hence is a Galois extension with Galois group $W = S_n$.
 > The degree of the extension is:
 > $$
 > [L : K] = |W| = n!.
 > $$
-> 
+>
 > Since $\mathcal B$ spans $R$ over $S$, it also spans the quotient field $L = R \otimes_S K$ as a $K$-vector space:
 > $$
 > L = \sum_{b\in\mathcal B} K b.
 > $$
-> 
+>
 > The number of elements in $\mathcal B$ is $|\mathcal B| = n! = \dim_K L$.
 > In any $K$-vector space of dimension $n!$, any spanning set of $n!$ elements is automatically a **basis**!
-> 
+>
 > Thus $\mathcal B$ is linearly independent over $K$.
 > A fortiori, $\mathcal B$ is linearly independent over $S \subset K$.
-> 
+>
 > Therefore, $\mathcal B = \{t_1^{r_1}\cdots t_n^{r_n} : 0\le r_i\le n-i\}$ is a free basis of $R$ over $S$.
 > In particular, $R$ is a **free $S$-module of rank $n!$**.
-> 
+>
 > ---
-> 
-> ### Notes on Chevalley's Theorem and $W$-Harmonic Polynomials
-> 
+>
+> #### Notes on Chevalley's Theorem and $W$-Harmonic Polynomials
+>
 > Let $S_+ = \{P\in S : P(0)=0\}$ be the ideal of symmetric polynomials without constant term, generated by $s_1,\ldots,s_n$.
-> 
+>
 > 1. **The Differential Operator Representation:**
 >    The polynomial differential operator $P(\partial)$ assigns to $P = \sum c_\alpha t^\alpha$ the operator $\sum c_\alpha \frac{\partial^{|\alpha|}}{\partial t_1^{\alpha_1}\cdots\partial t_n^{\alpha_n}}$.
-> 
+>
 > 2. **Fischer Inner Product:**
 >    On the space of polynomials, define the non-degenerate pairing:
 >    $$
 >    \langle P, Q \rangle = (P(\partial)Q)(0).
 >    $$
 >    Under this pairing, the differential operator $\partial_i$ is adjoint to multiplication by $t_i$.
-> 
+>
 > 3. **The Space of $W$-Harmonic Polynomials:**
 >    $$
 >    \mathcal H_W = \{Q\in R : P(\partial)Q = 0\text{ for all }P\in S_+\}.
@@ -185,7 +189,7 @@ created: 2026-09-15
 >    $$
 >    R = \mathcal H_W \oplus (s_1,\ldots,s_n)R.
 >    $$
-> 
+>
 > 4. **Chevalley's Theorem:**
 >    By Chevalley's theorem for finite reflection groups (specialized to the Weyl group $W=S_n$ of type $A_{n-1}$):
 >    - The coinvariant algebra $R / (s_1,\ldots,s_n)R$ is finite-dimensional over $F$, with dimension equal to $|W| = n!$;
@@ -195,7 +199,7 @@ created: 2026-09-15
 >      \mathcal H_W \otimes_F S \longrightarrow R,\qquad H \otimes P \longmapsto H \cdot P
 >      $$
 >      is an isomorphism of $S$-modules.
-> 
+>
 > Consequently, if $\{H_1,\ldots,H_{n!}\}$ is an $F$-basis for the space of $W$-harmonic polynomials, then $\{H_1,\ldots,H_{n!}\}$ is also a free basis for $R$ over $S$.
 
 ## Related Concepts
@@ -204,7 +208,10 @@ created: 2026-09-15
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 - [[02 - Ring Theory/Concepts/Symmetric Polynomials and Newton Identities|Symmetric Polynomials and Newton Identities]]
 - [[02 - Ring Theory/Concepts/Integral Ring Extensions and Integrally Closed Domains|Integral Ring Extensions and Integrally Closed Domains]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA375 - A Free Basis over the Symmetric Polynomial Ring|Exercise LA375: A Free Basis over the Symmetric Polynomial Ring]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA375 - A Free Basis over the Symmetric Polynomial Ring|LA375]] — Compare the bounded-exponent monomial bases over the ring of symmetric polynomials.
 
 ## Notes
 

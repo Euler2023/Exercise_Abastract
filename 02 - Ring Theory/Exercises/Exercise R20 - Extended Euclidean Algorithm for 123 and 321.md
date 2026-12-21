@@ -27,22 +27,26 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the last nonzero remainder as a linear combination of the original integers by reversing the sequence of divisions.
+>
+> ### Proof
 > The Euclidean algorithm is
-> 
+>
 > $$
 > 321=2\cdot123+75,\quad123=75+48,\quad75=48+27,
 > $$
-> 
+>
 > $$
 > 48=27+21,\quad27=21+6,\quad21=3\cdot6+3.
 > $$
-> 
+>
 > Thus $d=3$. Back-substitution gives
-> 
+>
 > $$
 > 3=47\cdot123-18\cdot321.
 > $$
-> 
+>
 > Hence one choice is $r=47$, $s=-18$.
 
 ## Related Concepts

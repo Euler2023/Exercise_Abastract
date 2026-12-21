@@ -45,6 +45,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate each leg of the correspondence on a marked torus and compare the quotient lattice with the original one.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > The inclusion $\Gamma_3\subseteq\Gamma_2=\Gamma_1(N)$ makes $\pi_2$ the forgetting map on orbit classes, so $\pi_2(\Gamma_3\tau)=\Gamma_1(N)\tau$. The intermediate isomorphism takes $\Gamma_3\tau$ to $\Gamma_3'\alpha\tau$, and projection to $X_1(N)$ then gives $\Gamma_1(N)\alpha\tau=\Gamma_1(N)(\tau/p)$. Conjugation $\alpha\Gamma_3\alpha^{-1}\subseteq\Gamma_1(N)$ ensures the second formula is well defined.

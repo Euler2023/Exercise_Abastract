@@ -27,12 +27,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the product with the reversed product obtained by transposing both symmetric factors.
+>
+> ### Proof
 > Since $A^{\mathsf T}=A$ and $B^{\mathsf T}=B$,
-> 
+>
 > $$
 > (AB)^{\mathsf T}=B^{\mathsf T}A^{\mathsf T}=BA.
 > $$
-> 
+>
 > Therefore $AB$ is symmetric precisely when $(AB)^{\mathsf T}=AB$, which is precisely the condition $BA=AB$.
 
 ## Related Concepts

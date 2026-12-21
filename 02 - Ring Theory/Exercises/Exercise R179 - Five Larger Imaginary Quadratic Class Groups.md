@@ -32,6 +32,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Enumerate reduced quadratic forms and pair each class with the form obtained by reversing the middle coefficient.
+>
+> ### Proof
 > We use the classical bijection between ideal classes of the quadratic order of discriminant $D$ and proper equivalence classes of primitive positive-definite binary quadratic forms of discriminant $D$. Every class has a unique reduced representative satisfying
 >
 > $$

@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the eigenvalue formulas along primes in a fixed residue class to separate the two character contributions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Write $F_{\psi,\varphi}$ for the normalized basic Eisenstein eigenform. The Eisenstein basis theorem gives a direct sum $E_k(N,\chi)=\bigoplus_{(\psi,\varphi)}E_k(N,\psi,\varphi)$, over primitive pairs with product lifting to $\chi$. We use this basis theorem from Theorem 4.5.2 and the coefficient eigenvalue identity from Proposition 5.2.3, with

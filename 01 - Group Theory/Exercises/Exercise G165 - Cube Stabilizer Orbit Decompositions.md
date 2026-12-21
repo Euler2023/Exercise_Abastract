@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Sort vertices, edges and faces by their positions relative to each stabilizer's rotation axis.
+>
+> ### Proof
 > Write only orbit sizes; the incidence description identifies each orbit uniquely.
 >
 > **Vertex stabilizer $G_v\cong C_3$.** Let $v'$ be opposite $v$.
@@ -59,7 +63,10 @@ created: 2026-08-27
 ## Related Concepts
 
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
-- [[01 - Group Theory/Exercises/Exercise G164 - Rotation Groups of the Cube and Tetrahedron|Exercise G164]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G164 - Rotation Groups of the Cube and Tetrahedron|G164]] — Use the cube rotation group to identify the subgroups fixing a face, edge or vertex.
 
 ## Notes
 

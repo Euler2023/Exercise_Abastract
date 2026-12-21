@@ -42,6 +42,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compose the two-dimensional Clifford shifts and simplify the intervening real tensor factors.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use the conventions of R318: generators of $C_n$ square to $-1$, those of $C'_n$ square to $1$, and distinct orthonormal generators anticommute. Put $C_0=C'_0=\mathbb R$. Tensor products here are ordinary real algebra tensor products.

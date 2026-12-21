@@ -28,6 +28,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the order of the conjugation image with the odd group order and the order of $\operatorname{Aut}(C_5)$.
+>
+> ### Proof
 > Since $N$ has prime order, $N\cong C_5$ and $|\operatorname{Aut}(N)|=4$. Normality lets $G$ act on $N$ by conjugation, giving a homomorphism
 >
 > $$

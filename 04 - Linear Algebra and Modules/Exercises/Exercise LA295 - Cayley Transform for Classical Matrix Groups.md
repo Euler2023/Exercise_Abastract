@@ -38,6 +38,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Establish the domain of the involution and clear its invertible denominators to turn form preservation into a linear constraint.
+>
+> ### Proof
 > **(a)** Since
 >
 > $$
@@ -47,15 +51,17 @@ created: 2026-08-24
 >
 > the first matrix is invertible and a second application gives $(A')'=A$.
 >
-> **(b)** If $A^{\mathsf T}=-A$, then direct expansion gives
+> **(b)** For $A^{\mathsf T}=-A$, a solution of $(I+A)v=0$ satisfies $0=v^{\mathsf T}(I+A)v=\|v\|^2$. Thus $I+A$ is invertible on the entire skew-symmetric space. Write $X=A'$. The identity
 >
 > $$
-> (A')^{\mathsf T}A'=I.
+> (I+A)^{\mathsf T}(X^{\mathsf T}X-I)(I+A)
+> =(I-A)^{\mathsf T}(I-A)-(I+A)^{\mathsf T}(I+A)
+> =-2(A^{\mathsf T}+A)
 > $$
 >
-> Near $A=0$, the determinant is continuously equal to $1$, so $A'\in SO_n$. Conversely, applying the same involution to an orthogonal matrix near $I$ gives a skew-symmetric matrix. The rational formulas are continuous wherever the displayed inverses exist, so they define inverse homeomorphisms. In fact this is a global homeomorphism between skew-symmetric matrices and orthogonal matrices without eigenvalue $-1$.
+> gives the equivalence of skew-symmetry of $A$ and orthogonality of $X$. The path $(tA)'$ starts at $I$ and stays orthogonal, so its determinant is always one. By (a) the inverse is the same rational formula. It follows that the transform is a homeomorphism onto $\{X\in SO_n:\det(I+X)\ne0\}$, an open neighborhood of $I$.
 >
-> **(c)** Yes. Replacing transpose by conjugate transpose gives a homeomorphism between skew-Hermitian matrices and unitary matrices without eigenvalue $-1$, and hence between neighborhoods of $0$ and $I$.
+> **(c)** For $A^*=-A$, take the real part of $v^*(I+A)v$ to obtain $\|v\|^2$, again proving invertibility. The same identity with conjugate transpose yields a homeomorphism from skew-Hermitian matrices onto the unitary matrices without eigenvalue $-1$.
 >
 > **(d)** Put $X=A'$, so $A=(I-X)(I+X)^{-1}$. Multiplying $A^{\mathsf T}SA=S$ on the left by $(I+X)^{\mathsf T}$ and on the right by $I+X$ gives
 >
@@ -78,6 +84,12 @@ created: 2026-08-24
 - [[06 - Representation Theory/Concepts/Lie Algebras|Lie Algebras]]
 - [[04 - Linear Algebra and Modules/Concepts/Symplectic Groups|Symplectic Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep31 - Lie Algebras of Four Classical Groups|Rep31]] — Identify the tangent equations of the orthogonal and unitary groups.
+- [[06 - Representation Theory/Exercises/Exercise Rep32 - Lie Algebra of the Symplectic Group|Rep32]] — Compare the symplectic equation in part (d) with its block form.
+- [[06 - Representation Theory/Exercises/Exercise Rep36 - Dimensions of Five Classical Groups|Rep36]] — Use the skew-matrix spaces as local coordinates for dimension counts.
 
 ## Notes
 

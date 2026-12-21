@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Equate the edge lengths within and between the coordinate families and test the resulting parameter against the vertex configuration.
+>
+> ### Proof
 > All twelve points lie on the sphere of radius $\sqrt{1+a^2}$. Within one coordinate family, a candidate edge has length $2$. Requiring the cross-family pair $(1,a,0)$ and $(0,1,a)$ also to be an edge gives
 >
 > $$

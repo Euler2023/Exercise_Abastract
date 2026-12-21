@@ -35,6 +35,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the algebraic invariant to choose a model and control the scaling parameter through its fourth or sixth power.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Here the algebraic objects have coefficients and marked points in $\overline{\mathbb Q}$; equivalence there is by an origin-preserving isomorphism over $\overline{\mathbb Q}$ carrying the marked point to the marked point. The complex version permits isomorphisms over $\mathbb C$. A complex equivalence class has an algebraic representative only if its invariant is algebraic. Accordingly the precise assertion is about a nonempty intersection, or about the class of an algebraic representative.

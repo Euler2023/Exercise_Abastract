@@ -33,35 +33,39 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Reduce the coefficient matrix once and apply the resulting compatibility test to each right-hand side.
+>
+> ### Proof
 > For a general $B=(b_1,b_2,b_3)^{\mathsf T}$, consistency is equivalent to
-> 
+>
 > $$
 > b_2=2b_1+b_3.
 > $$
-> 
+>
 > When this holds, taking $x_3=s$ and $x_4=t$ gives
-> 
+>
 > $$
 > x_1=\frac{b_2-4t}{3},\qquad
 > x_2=\frac{3b_1-b_2-3s+t}{6}.
 > $$
-> 
+>
 > Therefore:
-> 
+>
 > **(a)** For $B=0$,
-> 
+>
 > $$
 > X=\begin{bmatrix}-\frac43t\\-\frac12s+\frac16t\\s\\t\end{bmatrix}.
 > $$
-> 
+>
 > **(b)** For $B=(1,1,0)^{\mathsf T}$, the consistency equation fails, so there is no solution.
-> 
+>
 > **(c)** For $B=(0,2,2)^{\mathsf T}$,
-> 
+>
 > $$
 > X=\begin{bmatrix}\frac23-\frac43t\\-\frac13-\frac12s+\frac16t\\s\\t\end{bmatrix}.
 > $$
-> 
+>
 > Here $s,t$ are arbitrary scalars.
 
 ## Related Concepts

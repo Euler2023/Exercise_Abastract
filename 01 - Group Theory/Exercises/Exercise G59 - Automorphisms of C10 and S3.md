@@ -31,16 +31,20 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the choices of a cyclic generator and the possible permutations of the transpositions.
+>
+> ### Proof
 > If $C_{10}=\langle x\rangle$, an automorphism is determined by
-> 
+>
 > $$
 > x\longmapsto x^k,qquad k\in\{1,3,7,9\},
 > $$
-> 
+>
 > the residue classes coprime to $10$. Thus $\operatorname{Aut}(C_{10})\cong(\mathbb Z/10\mathbb Z)^\times\cong C_2\times C_2$.
-> 
+>
 > In $S_3$, the three transpositions are exactly the elements of order $2$, so every automorphism permutes them. Because they generate $S_3$, this action is faithful, giving $\operatorname{Aut}(S_3)\hookrightarrow S_3$. Conjugation by elements of $S_3$ realizes all six permutations of the three transpositions, and $Z(S_3)=1$, so these inner automorphisms are distinct. Hence
-> 
+>
 > $$
 > \operatorname{Aut}(S_3)=\operatorname{Inn}(S_3)\cong S_3.
 > $$

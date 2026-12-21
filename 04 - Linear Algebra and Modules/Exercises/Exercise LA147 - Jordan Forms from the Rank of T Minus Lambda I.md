@@ -27,6 +27,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Determine the number of blocks from nullity, then enumerate partitions of five of that length.
+>
+> ### Proof
 > Rank two means that $T-\lambda I$ has $5-2=3$ Jordan blocks. The partitions of $5$ into exactly three positive parts are $3+1+1$ and $2+2+1$. Hence the possibilities are
 >
 > $$

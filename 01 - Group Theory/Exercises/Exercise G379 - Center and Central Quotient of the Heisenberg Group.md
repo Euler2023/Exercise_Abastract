@@ -43,6 +43,10 @@ $$
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the off-diagonal cross terms in both product orders and project away the central coordinate.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Matrix multiplication gives

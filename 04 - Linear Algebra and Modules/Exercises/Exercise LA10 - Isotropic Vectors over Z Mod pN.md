@@ -53,6 +53,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count primitive solutions by lifting through prime powers and reduce imprimitive solutions by removing a common factor of $p$.
+>
+> ### Proof
 > Set
 >
 > $$
@@ -72,7 +76,7 @@ created: 2026-08-12
 >
 > This formula is also valid for $m=0$; then the sum vanishes and the answer is $p^{\lfloor N/2\rfloor}$.
 >
-> ### 1. Zeros modulo $p$
+> #### 1. Zeros modulo $p$
 >
 > Reduction modulo $p$ gives a nondegenerate quadratic form $\bar q$ on the $n$-dimensional space $A/pA$. We first count its zeros.
 >
@@ -104,7 +108,7 @@ created: 2026-08-12
 >
 > Therefore the number of nonzero isotropic vectors modulo $p$ is $p^{2m}-1$.
 >
-> ### 2. Primitive lifts
+> #### 2. Primitive lifts
 >
 > Call a vector modulo $p^r$ *primitive* if it is not divisible by $p$. Let $P_r$ be the number of primitive solutions of $q(x)=0$ modulo $p^r$.
 >
@@ -128,7 +132,7 @@ created: 2026-08-12
 > P_r=(p^{2m}-1)p^{2m(r-1)}.
 > $$
 >
-> ### 3. Stratification by divisibility
+> #### 3. Stratification by divisibility
 >
 > If $0\leq k<\lceil N/2\rceil$, consider solutions whose exact $p$-adic order is $k$. Write
 >

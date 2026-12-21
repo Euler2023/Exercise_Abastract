@@ -42,6 +42,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Isolate a cusp neighborhood and bound the remaining portion of the fundamental region in the plane.
+>
+> ### Proof
 > **Proof scope:** Independent solution. The imported real-analysis input is the Heine–Borel theorem in $\mathbb R^2$.
 >
 > First, the sets $\mathcal N_M\cup\{\infty\}$ form a neighborhood basis at $\infty$. Indeed, a displayed cusp-basic set contains $\infty$ only if $\alpha(\infty)=\infty$. Such an integer determinant-one matrix is $\pm\begin{pmatrix}1&n\\0&1\end{pmatrix}$ for some $n\in\mathbb Z$, so its action translates horizontally and preserves every $\mathcal N_M$.

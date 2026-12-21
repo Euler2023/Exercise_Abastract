@@ -46,6 +46,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair opposite indices in the cyclotomic product and track the sign of the Galois action on the chosen square root.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** Let $m=(q-1)/2$ and $s=1+\cdots+m=m(m+1)/2$. The factor pairing gives

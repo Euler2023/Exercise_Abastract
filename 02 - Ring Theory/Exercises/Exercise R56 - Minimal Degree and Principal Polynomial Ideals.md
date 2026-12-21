@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Divide by a monic element of least degree and test the converse with a nonunit leading coefficient.
+>
+> ### Proof
 > One implication is true. If $f\in I$ is monic of minimal degree $n$, divide any $g\in I$ by $f$:
 >
 > $$

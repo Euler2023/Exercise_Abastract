@@ -31,27 +31,43 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Transport both the mirror and the parallel translation vector under the conjugating isometry.
+>
+> ### Proof
 > Let
-> $$m=t_vr_\ell$$
+> $$
+> m=t_vr_\ell
+> $$
 > be a glide reflection, where $r_\ell$ is reflection about the line $\ell$ and the nonzero glide vector $v$ is parallel to $\ell$.
 >
 > Write an arbitrary $g\in M$ as
-> $$g=t_aq,$$
+> $$
+> g=t_aq,
+> $$
 > where $q\in O_2$ is its orthogonal linear part. Conjugation distributes over a product, so
-> $$gmg^{-1}=(gt_vg^{-1})(gr_\ell g^{-1}).$$
+> $$
+> gmg^{-1}=(gt_vg^{-1})(gr_\ell g^{-1}).
+> $$
 >
 > For the translation factor, direct calculation gives
-> $$gt_vg^{-1}=t_{q(v)}.$$
+> $$
+> gt_vg^{-1}=t_{q(v)}.
+> $$
 > Indeed, the translations in $g$ and $g^{-1}$ cancel, while the orthogonal part changes the translation vector from $v$ to $q(v)$.
 >
 > The map $gr_\ell g^{-1}$ is reflection about the image line $g(\ell)$. This follows because it fixes every point of $g(\ell)$ and exchanges the two perpendicular sides of that line.
 >
 > Since $v$ is parallel to $\ell$, the vector $q(v)$ is parallel to $g(\ell)$. It is nonzero because $q$ is invertible. Therefore
-> $$gmg^{-1}=t_{q(v)}r_{g(\ell)}$$
+> $$
+> gmg^{-1}=t_{q(v)}r_{g(\ell)}
+> $$
 > is a glide reflection with glide vector $q(v)$.
 >
 > Finally, orthogonal operators preserve length, so
-> $$\lVert q(v)\rVert=\lVert v\rVert.$$
+> $$
+> \lVert q(v)\rVert=\lVert v\rVert.
+> $$
 > Thus conjugate glide reflections have glide vectors of the same length. $\square$
 
 ## Related Concepts

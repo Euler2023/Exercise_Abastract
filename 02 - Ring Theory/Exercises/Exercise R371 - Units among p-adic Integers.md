@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test the first digit and construct an inverse from the compatible inverses modulo successive prime powers.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use the ring identification
@@ -63,10 +67,14 @@ created: 2026-10-20
 - [[02 - Ring Theory/Concepts/Ring Homomorphisms|Ring Homomorphisms]]
 - [[04 - Linear Algebra and Modules/Concepts/Direct and Inverse Limits|Direct and Inverse Limits]]
 
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R224 - The p-Adic Integers as an Inverse Limit|R224]] — Lang's inverse-limit construction explains compatibility of the residue inverses in Neukirch's unit test.
+
 ## Notes
 
 - **Source verification:** The entire numbered exercise was visually checked at [S4, Ch. II, §1, Exercise 2, printed p. 106, PDF p. 125]. The §2 body heading below the sixth exercise confirms the end of this group. No source figure is required.
 - **Proof inputs:** Proposition (1.3) and the following ring construction are in [S4, Ch. II, §1, printed pp. 103–104, PDF pp. 122–123]. The finite-ring inverses follow directly from Bézout's identity. The unit criterion, compatibility argument and first-digit factorization above are independent derivations.
-- **Related exercise:** [[02 - Ring Theory/Exercises/Exercise R224 - The p-Adic Integers as an Inverse Limit|R224]] treats the inverse-limit construction from Lang. This note independently retains Neukirch's numbered Exercise II.1.2; the two source exercises are not merged.
+- **Source scope.** This note retains Neukirch's Exercise II.1.2 separately from Lang's inverse-limit exercise.
 - **Boundary:** The criterion includes $a=0$ as a nonunit. It holds for every prime $p$, including $2$; no assumption that the unit is rational is needed.
 - **Routing:** Ring Theory is primary because reduction maps, units and the local ring determine the proof.

@@ -43,15 +43,19 @@ created: 2026-09-15
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine bases from successive extensions and verify independence and algebraicity in turn.
+>
+> ### Proof
 > Let $X = \{x_i\}_{i \in I}$ be a transcendence base of $E/k$, and let $Y = \{y_j\}_{j \in J}$ be a transcendence base of $K/E$.
 > We must prove that:
 > 1. $X \cap Y = \emptyset$;
 > 2. $X \cup Y$ is algebraically independent over $k$;
 > 3. $K$ is algebraic over $k(X \cup Y)$;
 > 4. $\operatorname{tr.deg}(K/k) = \operatorname{tr.deg}(K/E) + \operatorname{tr.deg}(E/k)$.
-> 
-> ### Step 1: Algebraic independence of $X \cup Y$ over $k$
-> 
+>
+> #### Step 1: Algebraic independence of $X \cup Y$ over $k$
+>
 > Let $x_1, \ldots, x_m \in X$ and $y_1, \ldots, y_n \in Y$ be distinct elements.
 > Suppose there is a polynomial $F \in k[X_1, \ldots, X_m, Y_1, \ldots, Y_n]$ such that
 > $$
@@ -62,7 +66,7 @@ created: 2026-09-15
 > F(X_1, \ldots, X_m, Y_1, \ldots, Y_n) = \sum_\alpha P_\alpha(X_1, \ldots, X_m) Y^\alpha,
 > $$
 > where $\alpha = (\alpha_1, \ldots, \alpha_n)$ ranges over multi-indices, and each $P_\alpha \in k[X_1, \ldots, X_m]$.
-> 
+>
 > Evaluating at $X_i = x_i$ gives:
 > $$
 > \sum_\alpha P_\alpha(x_1, \ldots, x_m) y_1^{\alpha_1} \cdots y_n^{\alpha_n} = 0.
@@ -80,12 +84,12 @@ created: 2026-09-15
 > Now, each $P_\alpha \in k[X_1, \ldots, X_m]$.
 > Since $X = \{x_i\}$ is algebraically independent over $k$, $P_\alpha(x_1, \ldots, x_m) = 0$ implies that $P_\alpha$ is the zero polynomial in $k[X_1, \ldots, X_m]$.
 > Since this holds for every $\alpha$, the polynomial $F(X, Y)$ is identically zero.
-> 
+>
 > This proves that $X \cup Y$ is algebraically independent over $k$.
 > In particular, no element of $Y$ can belong to $X$ (as that would immediately yield a relation $y_j - x_i = 0$), so $X \cap Y = \emptyset$.
-> 
-> ### Step 2: $K$ is algebraic over $k(X \cup Y)$
-> 
+>
+> #### Step 2: $K$ is algebraic over $k(X \cup Y)$
+>
 > We examine the tower of fields:
 > $$
 > k(X \cup Y) = k(X)(Y) \subset E(Y) \subset K.
@@ -94,11 +98,11 @@ created: 2026-09-15
 > 2. By definition of $X$ as a transcendence base of $E/k$, the extension $E / k(X)$ is algebraic.
 > 3. Adjoining $Y$ to both fields, $E(Y)$ is an algebraic extension of $k(X)(Y) = k(X \cup Y)$ (since every element of $E$ is algebraic over $k(X)$, so every generator of $E(Y)$ over $k(X)(Y)$ is algebraic).
 > 4. By the transitivity of algebraic extensions (if $M/L$ is algebraic and $L/F$ is algebraic, then $M/F$ is algebraic), $K$ is an algebraic extension of $k(X \cup Y)$.
-> 
-> ### Step 3: Conclusion
-> 
+>
+> #### Step 3: Conclusion
+>
 > Since $X \cup Y$ is algebraically independent over $k$ and $K$ is algebraic over $k(X \cup Y)$, $X \cup Y$ is a transcendence base of $K/k$.
-> 
+>
 > Since $X$ and $Y$ are disjoint, the cardinality of $X \cup Y$ is:
 > $$
 > |X \cup Y| = |X| + |Y|.

@@ -30,6 +30,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find the fixed slopes of the induced fractional linear map and distinguish them by sign.
+>
+> ### Proof
 > (a) Equality of slopes gives
 >
 > $$

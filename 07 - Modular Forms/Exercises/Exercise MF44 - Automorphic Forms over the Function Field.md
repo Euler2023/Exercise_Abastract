@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Divide forms of equal weight and test the resulting invariant function in a common cusp parameter.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Let $g\in\mathcal A_k(\Gamma)$. The quotient $u=g/f$ is meromorphic on $\mathcal H$, allowing poles at zeros of $f$. For $\gamma\in\Gamma$ the weight factors cancel:

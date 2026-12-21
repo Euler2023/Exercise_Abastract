@@ -32,6 +32,10 @@ created: 2026-10-20
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the two universal mapping properties and check whether the product denominators can include zero.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > We use commutative rings with identity, $1\in S,T$, and the fraction construction of localization. To cover all printed multiplicative subsets, we also allow a multiplicative set containing $0$: its localization is the zero ring. The visible convention below explains why this boundary is needed.
@@ -57,6 +61,10 @@ created: 2026-10-20
 
 - [[02 - Ring Theory/Concepts/Localization and Laurent Polynomials|Localization and Laurent Polynomials]]
 - [[02 - Ring Theory/Concepts/Product Rings and the Chinese Remainder Theorem|Product Rings and the Chinese Remainder Theorem]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R364 - The Universal Mapping Property of Localization|R364]] — The universal property determines the comparison maps between the two localizations.
 
 ## Notes
 

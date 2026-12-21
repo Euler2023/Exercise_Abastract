@@ -46,6 +46,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate the singular lattice row and rewrite the remaining rows using the differentiated cotangent expansion.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > We take $N>1$, so the order-$N$ vector gives $z=(a\tau+b)/N$ outside the lattice; here $a=c_v\in[0,N)$ and $b=d_v$. The Weierstrass definition is

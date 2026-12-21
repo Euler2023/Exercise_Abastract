@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Construct permutation subgroups of the required prime-power orders and count their distinct conjugates.
+>
+> ### Proof
 > The Sylow subgroups, up to conjugacy, are:
 >
 > | Group | $p$ | Representative | Order | Number |

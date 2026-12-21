@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the quotient rule away from the pole and collect the constant numerator as the determinant.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > At a finite point where $c\tau+d\ne0$, the quotient rule gives

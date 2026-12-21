@@ -27,8 +27,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Interpret each axiom as a geometric test on the locus of ordered pairs relative to the line $y=x$.
+>
+> ### Proof
 > Reflexivity means that every point $(x,x)$ lies in the relation, so the entire diagonal line $y=x$ is contained in the locus.
-> 
+>
 > Symmetry means that whenever $(x,y)$ is in the locus, so is $(y,x)$. Geometrically, the locus is invariant under reflection across the line $y=x$.
 
 ## Related Concepts

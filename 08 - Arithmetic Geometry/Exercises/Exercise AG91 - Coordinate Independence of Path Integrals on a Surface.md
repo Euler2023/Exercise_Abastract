@@ -34,6 +34,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Refine two chart subdivisions simultaneously and compare primitives on the connected overlap pieces.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** Each $U_j$ is open, so continuity gives open preimages, and every point of $[0,1]$ lies in a preimage because its image belongs to some $U_j$. Refining to relatively open intervals and taking a finite subcover, the Lebesgue number lemma gives a finite partition whose closed intervals each map into a coordinate neighborhood. If $z_j:U_j\to V_j\subset\mathbb C$ is its coordinate, write $\omega=f_j(z_j)dz_j$ there and define the contribution using the continuous-path integral of the coordinate path $z_j\circ\gamma$ established in Exercise 6.1.1. Adding the finitely many contributions defines a candidate integral.

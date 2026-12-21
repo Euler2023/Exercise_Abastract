@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track how relabeling the roots changes each difference and use the squares to eliminate any orientation signs.
+>
+> ### Proof
 > For roots $u_1,\ldots,u_n$,
 > $$
 > D(u)=\prod_{i<j}(u_i-u_j)^2.

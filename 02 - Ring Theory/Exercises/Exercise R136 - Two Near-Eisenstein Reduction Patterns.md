@@ -34,6 +34,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Constrain the reductions of possible factors modulo the prime and then inspect their constant terms before reduction.
+>
+> ### Proof
 > Let $f=a_nx^n+\cdots+a_0\in\mathbb Z[x]$ be primitive, and let the bar denote reduction modulo a prime $p$.
 >
 > **(a)** Suppose $\overline f=\overline{a_0}\neq0$ is constant. Then $p$ divides $a_1,\ldots,a_n$ but not $a_0$. The reciprocal polynomial

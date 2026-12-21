@@ -36,6 +36,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the determinant of cyclotomic multiplication and compare integral transition matrices before and after rescaling the second basis vector.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** On $A\otimes\mathbb Q=\mathbb Q(\mu_6)$, multiplication by $\mu_6$ has minimal and characteristic polynomial $X^2-X+1$: it is not rational and the vector-space dimension is two. Its determinant is the constant term one. The matrix in an integral basis has integer entries, so $\gamma_J\in\operatorname{SL}_2(\mathbb Z)$. Also it has order six. If $\gamma_J=\begin{pmatrix}a&b\\c&d\end{pmatrix}$, then $\mu_6u=au+cv\in J$, forcing $N\mid c$; thus it actually belongs to $\Gamma_0(N)$.

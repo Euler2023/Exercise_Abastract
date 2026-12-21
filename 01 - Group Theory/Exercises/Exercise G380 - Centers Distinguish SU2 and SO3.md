@@ -35,6 +35,10 @@ created: 2026-11-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Test commutation with all rotations and compare the resulting center with the central scalar matrices of the double cover.
+>
+> ### Proof
 > **Distinguish the groups.** The scalar matrix $-I_2$ is unitary with determinant $1$, so it is a nonidentity central element of $\operatorname{SU}(2)$. More precisely, a central $A\in\operatorname{SU}(2)$ commutes with $\operatorname{diag}(i,-i)$, whose diagonal entries are distinct. Thus $A$ is diagonal. It also commutes with $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$, so its diagonal entries are equal. The determinant condition gives $A=\pm I_2$.
 >
 > Now let $R$ be central in $\operatorname{SO}(3)$. It commutes with
@@ -71,6 +75,10 @@ created: 2026-11-25
 - [[01 - Group Theory/Concepts/Normal Subgroups|Normal Subgroups]]
 - [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover|SU(2), Quaternions, and the Spin Cover]]
 - [[06 - Representation Theory/Concepts/Lie Algebras|Lie Algebras]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep172 - The Cross Product Model of su2|Rep172]] — Compare the cross-product model of the Lie algebra with the distinction between the two group centers.
 
 ## Notes
 

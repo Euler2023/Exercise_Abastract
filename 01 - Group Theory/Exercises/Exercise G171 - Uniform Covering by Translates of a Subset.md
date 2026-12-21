@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the group elements carrying a chosen subset element to the target and sum over the subset.
+>
+> ### Proof
 > Fix $s\in S$. The number of translates $gU$ containing $s$, counted with $g\in G$, equals the number of pairs $(g,u)\in G\times U$ satisfying $gu=s$.
 >
 > For each fixed $u\in U$, transitivity gives some $g_0$ with $g_0u=s$, and all solutions are the coset $g_0G_u$. Thus there are $|G_u|$ solutions. Since the action is transitive, the stabilizers $G_u$ are conjugate and all have the same order $c$. Hence the total number is

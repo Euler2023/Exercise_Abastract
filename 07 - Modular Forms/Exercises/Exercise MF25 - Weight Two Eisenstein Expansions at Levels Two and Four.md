@@ -44,6 +44,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate divisor sums according to divisibility by the level before comparing Fourier coefficients.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > Define $\sigma(n/N)=0$ when $N\nmid n$. Since $2\zeta(2)=\pi^2/3$, subtraction gives

@@ -38,6 +38,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate one entry into a Kummer character and the other into a Galois element using local reciprocity.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Write $B=K^*/K^{*n}$. The structure $K^*\cong\pi^{\mathbb Z}\times\mu_{q-1}\times U_K^{(1)}$, with $U_K^{(1)}$ a finite torsion group times a free $\mathbb Z_p$-module of finite rank, shows that $B$ is finite. Kummer theory gives $H^1(K,\mu_n)=B$. Local reciprocity and its existence theorem identify continuous $\mathbb Z/n\mathbb Z$-valued characters of $G_K$ with $\operatorname{Hom}(B,\mathbb Z/n\mathbb Z)$: the character is composed with $\operatorname{rec}_K$; conversely every character of the finite quotient $B$ defines a finite abelian extension by the existence theorem.

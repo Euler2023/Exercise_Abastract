@@ -34,6 +34,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the number of distinct external tensor products with the number of conjugacy classes in the product.
+>
+> ### Proof
 > **Proof scope:** Independent derivation by a complete character basis
 >
 > Let $\chi_1,\ldots,\chi_r$ be all irreducible characters of $G_1$, and let $\psi_1,\ldots,\psi_s$ be all irreducible characters of $G_2$. The character-basis theorem says that $r,s$ are the respective numbers of conjugacy classes.
@@ -59,7 +63,10 @@ created: 2026-09-29
 
 - [[06 - Representation Theory/Concepts/Characters|Characters]]
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
-- [[06 - Representation Theory/Exercises/Exercise Rep140 - External Tensor Products of Irreducible Representations|External Tensor Products of Irreducible Representations]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep140 - External Tensor Products of Irreducible Representations|Rep140]] — First verify irreducibility of an external tensor product, then prove these products exhaust the irreducibles.
 
 ## Notes
 

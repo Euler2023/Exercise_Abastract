@@ -28,8 +28,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Multiply the three subgroup elements on each side by successive representatives until each list covers $A_4$.
+>
+> ### Proof
 > Here $H=\{1,(123),(132)\}$. The left cosets are
-> 
+>
 > $$
 > \begin{aligned}
 > H&=\{1,(123),(132)\},\\
@@ -38,9 +42,9 @@ created: 2026-08-23
 > (124)H&=\{(124),(14)(23),(134)\}.
 > \end{aligned}
 > $$
-> 
+>
 > The right cosets are
-> 
+>
 > $$
 > \begin{aligned}
 > H&=\{1,(123),(132)\},\\
@@ -49,7 +53,7 @@ created: 2026-08-23
 > H(143)&=\{(143),(14)(23),(142)\}.
 > \end{aligned}
 > $$
-> 
+>
 > They differ because $H$ is not normal in $A_4$.
 
 ## Related Concepts

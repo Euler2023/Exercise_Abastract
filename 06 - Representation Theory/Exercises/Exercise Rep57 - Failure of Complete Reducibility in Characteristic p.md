@@ -34,6 +34,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Examine the invariant lines of the unipotent action to rule out an equivariant splitting.
+>
+> ### Proof
 > Put $U=\begin{pmatrix}1&1\\0&1\end{pmatrix}$. In characteristic $p$,
 >
 > $$

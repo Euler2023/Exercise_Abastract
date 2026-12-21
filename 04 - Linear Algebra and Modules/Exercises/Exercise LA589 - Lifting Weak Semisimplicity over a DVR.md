@@ -67,6 +67,10 @@ created: 2026-10-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare the reduction of the kernel and cokernel map with the map on the residue field and lift the resulting splitting.
+>
+> ### Proof
 > **Proof provenance:** Independent algebraic derivation of the lifting statement in Lemma 2.1.5. Imported module-theoretic inputs are the structure theorem for finite modules over a PID and Nakayama's lemma, stated at the point of use. LA588 supplies the proved Noetherian comparison criterion.
 >
 > **(a) Saturation and reduction.** If $\pi m\in K$, then
@@ -139,6 +143,10 @@ created: 2026-10-26
 - [[02 - Ring Theory/Concepts/Principal Ideal Domains|Principal Ideal Domains]]
 - [[08 - Arithmetic Geometry/Concepts/Valuations and Places|Valuations and Places]]
 - [[08 - Arithmetic Geometry/Concepts/p-adic Numbers|p-adic Numbers]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA588 - Invariants and Coinvariants of an Automorphism|LA588]] — Express the comparison of invariants and coinvariants in terms of the kernel and image of the difference operator.
 
 ## Notes
 

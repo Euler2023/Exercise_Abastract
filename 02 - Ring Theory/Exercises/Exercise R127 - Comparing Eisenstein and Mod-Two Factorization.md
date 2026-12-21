@@ -30,6 +30,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply Eisenstein in characteristic zero and factor the reduction by testing the small irreducibles over the binary field.
+>
+> ### Proof
 > In $\mathbb Q[x]$, the prime $5$ divides every nonleading coefficient of
 >
 > $$

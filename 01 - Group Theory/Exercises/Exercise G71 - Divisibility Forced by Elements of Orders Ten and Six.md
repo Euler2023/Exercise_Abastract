@@ -28,12 +28,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Combine the two divisibility conditions from Lagrange's theorem by taking their least common multiple.
+>
+> ### Proof
 > Lagrange's theorem implies that both $10$ and $6$ divide $|G|$. Therefore their least common multiple divides $|G|$:
-> 
+>
 > $$
 > \operatorname{lcm}(10,6)=30\mid |G|.
 > $$
-> 
+>
 > Thus the group order is a multiple of $30$.
 
 ## Related Concepts

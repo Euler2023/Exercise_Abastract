@@ -23,12 +23,19 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Represent one Hermitian form relative to the other and show that the comparison operator lies in the scalar commutant.
+>
+> ### Proof
 > Fix one invariant form $B$. Any other Hermitian form $B'$ has a unique $B$-self-adjoint operator $T$ with $B'(v,w)=B(Tv,w)$. Invariance of both forms implies $T\rho(g)=\rho(g)T$. By Schur's lemma, $T=cI$. Positive definiteness forces $c>0$. Thus every positive definite invariant Hermitian form is a unique positive real scalar multiple of any fixed one. $\square$
 
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
-- [[06 - Representation Theory/Exercises/Exercise Rep1 - Schurs Lemma|Exercise Rep1: Schur's Lemma]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep1 - Schurs Lemma|Rep1]] — Apply the scalar commutant criterion to the operator comparing two invariant forms.
 
 ## Notes
 

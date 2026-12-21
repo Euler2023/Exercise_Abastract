@@ -28,6 +28,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate the rotation character by angle and compute its squared norm over the tetrahedral group.
+>
+> ### Proof
 > The rotational tetrahedral group has conjugacy-class sizes $1,3,4,4$: the identity, the three half-turns, and the two classes of third-turns. In the standard representation, a rotation through angle $\theta$ has trace $1+2\cos\theta$. Hence its character is
 >
 > $$

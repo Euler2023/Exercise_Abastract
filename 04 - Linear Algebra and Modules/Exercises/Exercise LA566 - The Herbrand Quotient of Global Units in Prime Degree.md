@@ -33,6 +33,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the prime-order Herbrand formula to units and compute the relevant ranks by counting archimedean places.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Interpret $\mathcal O_L$ as rings of integers of number fields. Set $p=[L:K]$ and $U_F=\mathcal O_F^\times$, and let $m_F=r_F+s_F$ denote the numbers of infinite places. Dirichlet's unit theorem gives $U_F\simeq\mu(F)\times\mathbb Z^{m_F-1}$. The book's unit lattice statement is in [Jürgen Neukirch, Algebraic Number Theory, English ed., 1999, Ch. III, §1, (1.11), printed p. 191, PDF p. 210].

@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Generate the fixed field by one element so that fixing that element forces pointwise fixation of the field.
+>
+> ### Proof
 > Put $L=K^H$. Since $K/F$ is finite Galois, $L/F$ is finite separable, so the primitive element theorem gives $L=F(\beta)$ for some $\beta\in L$. Every element of $H$ fixes $\beta$. Conversely, if $g(\beta)=\beta$, then $g$ fixes $F(\beta)=L$ pointwise, hence $g\in\operatorname{Gal}(K/L)=H$. Thus $\operatorname{Stab}_G(\beta)=H$.
 
 ## Related Concepts

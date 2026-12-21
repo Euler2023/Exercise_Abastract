@@ -23,6 +23,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Evaluate each icosahedral character on the tetrahedral classes and decompose the resulting row.
+>
+> ### Proof
 > Write the $A_4$ irreducibles as $1,\lambda,\lambda^2,\tau_3$. Restricting the $A_5$ rows to $A_4$ gives
 >
 > $$

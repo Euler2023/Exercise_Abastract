@@ -32,6 +32,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express left multiplication in quaternion coordinates and check preservation of the real inner product using the trace.
+>
+> ### Proof
 > **(a)** For $P=(p_0,p_1,p_2,p_3)$, quaternion multiplication shows that left multiplication has matrix
 >
 > $$

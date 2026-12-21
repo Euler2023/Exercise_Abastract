@@ -40,6 +40,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Deduce the unramified case from the unit and value sequences before comparing reciprocity for finite extensions.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Use the source's field-like notation: connected objects are denoted by $K,L,E$, $N$ is the covariant map, and restriction is pullback. Every inclusion $A(E)\subset A(M)$ below is along an unramified map; general descent is not assumed. Write modules multiplicatively.

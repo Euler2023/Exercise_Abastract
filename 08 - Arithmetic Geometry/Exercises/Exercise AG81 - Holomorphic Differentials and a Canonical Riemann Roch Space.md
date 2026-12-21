@@ -33,6 +33,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Divide each differential by a fixed meromorphic differential and translate regularity into a divisor bound.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Put $X=X(\Gamma)$ and $K=\operatorname{div}(\lambda)$. The quotient of two meromorphic one-differentials is a globally defined meromorphic function: in a coordinate $z$, the quotient $(a(z)\,dz)/(b(z)\,dz)=a(z)/b(z)$ is unchanged on overlaps. Thus every differential has a unique representation $f_0\lambda$, including the zero differential with $f_0=0$. The quotient map is complex-linear with inverse $f_0\mapsto f_0\lambda$.

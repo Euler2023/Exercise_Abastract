@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find the kernels of surjections onto $C_2$ and apply the subgroup-field correspondence.
+>
+> ### Proof
 > Index-two subgroups are kernels of nontrivial homomorphisms to $C_2$. The abelianization of $A_4$ is $C_3$, so there is no such homomorphism and the answer is $0$.
 >
 > For Artin's order-eight $D_4=\langle r,s\rangle$, the abelianization is $C_2\times C_2$. It has three nonzero homomorphisms to $C_2$, hence three index-two subgroups and three quadratic intermediate fields.

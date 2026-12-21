@@ -26,10 +26,24 @@ created: 2026-08-24
 > [!hint]- Hint 1
 > Apply transpose or adjoint and remember that the order of a product reverses.
 
+> [!hint]- Hint 2
+> Encode symmetry by a sign for each input and multiply the two signs.
+
 ## Solution
 
 > [!success]- Solution
-> Direct calculation gives the following table.
+> ### Approach
+> Track how reversing a product affects its symmetric and antisymmetric combinations under either choice of adjoint.
+>
+> ### Proof
+> Let $\dagger$ denote transpose or conjugate transpose, as appropriate. If $A^\dagger=\epsilon A$ and $B^\dagger=\eta B$ with signs $\epsilon,\eta$, then
+>
+> $$
+> (AB+BA)^\dagger=\epsilon\eta(AB+BA),\qquad
+> (AB-BA)^\dagger=-\epsilon\eta(AB-BA).
+> $$
+>
+> These signs give all four cases.
 >
 > | Assumptions | $AB+BA$ | $AB-BA$ |
 > |---|---|---|
@@ -50,14 +64,18 @@ created: 2026-08-24
 > (AB-BA)^{\mathsf T}=-BA+AB=AB-BA.
 > $$
 >
-> The other rows follow identically.
->
 > $\square$
 
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Skew-Symmetric Bilinear Forms|Skew-Symmetric Bilinear Forms]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep25 - Jacobi Identity for Matrix Commutators|Rep25]] — Check the Jacobi identity for the same commutator.
+- [[06 - Representation Theory/Exercises/Exercise Rep31 - Lie Algebras of Four Classical Groups|Rep31]] — Skew-symmetric matrices are closed under the Lie bracket.
+- [[06 - Representation Theory/Exercises/Exercise Rep46 - Signatures of Trace Forms on Classical Lie Algebras|Rep46]] — The symmetric and skew-symmetric parts have opposite trace signs.
 
 ## Notes
 

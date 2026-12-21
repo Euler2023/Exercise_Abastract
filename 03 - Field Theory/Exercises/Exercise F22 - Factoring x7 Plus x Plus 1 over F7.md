@@ -30,6 +30,10 @@ created: 2026-08-10
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Remove the linear root using Frobenius and test the remaining quadratic factors by their discriminants.
+>
+> ### Proof
 > Since $3^7=3$ in $\mathbb F_7$,
 > $$
 > 3^7+3+1=7=0,

@@ -35,7 +35,11 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
-> ### (a) The unipotent matrix over $\mathbb F_3$
+> ### Approach
+> Solve the commutation equations over each finite field and divide the group order by the number of invertible solutions.
+>
+> ### Proof
+> #### (a) The unipotent matrix over $\mathbb F_3$
 > Let $A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$. The equation $PA=AP$ gives $c=0$ and $d=a$. Invertibility requires $a\ne0$, so
 >
 > $$
@@ -49,7 +53,7 @@ created: 2026-08-24
 > |C(A)|=48/6=8.
 > $$
 >
-> ### (b) Distinct eigenvalues over $\mathbb F_5$
+> #### (b) Distinct eigenvalues over $\mathbb F_5$
 > Let $B=\operatorname{diag}(1,2)$. A commuting matrix must preserve the two distinct eigenspaces, so it is diagonal:
 >
 > $$

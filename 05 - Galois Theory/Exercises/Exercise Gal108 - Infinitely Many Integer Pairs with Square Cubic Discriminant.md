@@ -38,6 +38,10 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Start with one square discriminant and rescale the coefficients according to their weights.
+>
+> ### Proof
 >
 > We seek to prove that there exist infinitely many pairs of non-zero integers $(a, b) \in (\mathbb Z \setminus \{0\})^2$ such that
 > $$
@@ -45,7 +49,7 @@ created: 2026-09-12
 > $$
 > The quantity $\Delta(a, b)$ is the classical discriminant of the depressed cubic polynomial $f(X) = X^3 + aX + b$.
 >
-> ### Method 1: A Homogeneous Polynomial Family
+> #### Method 1: A Homogeneous Polynomial Family
 >
 > Notice that for the specific values $a_0 = -3$ and $b_0 = 1$:
 > $$
@@ -73,7 +77,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Method 2: Primitive Solutions ($\gcd(a, b) = 1$)
+> #### Method 2: Primitive Solutions ($\gcd(a, b) = 1$)
 >
 > To show that solutions exist even with $\gcd(a, b) = 1$, consider the roots of the cyclic cubic polynomial from the maximal real subfield of the 7-th cyclotomic field $\mathbb Q(\zeta_7)^+$:
 > $$
@@ -101,8 +105,11 @@ created: 2026-09-12
 ## Related Concepts
 
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
-- [[05 - Galois Theory/Exercises/Exercise Gal86 - Galois Groups of Seven Rational Cubics|Exercise Gal86]]
 - [[05 - Galois Theory/Concepts/Cyclotomic Extensions|Cyclotomic Extensions]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal86 - Galois Groups of Seven Rational Cubics|Gal86]] — Use the square-discriminant test to interpret the resulting irreducible cubics.
 
 ## Notes
 

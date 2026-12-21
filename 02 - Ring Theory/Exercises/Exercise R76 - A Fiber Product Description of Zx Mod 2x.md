@@ -31,6 +31,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the polynomial modulo two together with its integral constant term and identify the compatibility condition.
+>
+> ### Proof
 > If $g\in(2)\cap(x)$, then $g=xh$ and all coefficients of $g$ are even. Hence all coefficients of $h$ are even, so $g\in(2x)$. The reverse inclusion is immediate; thus $(2)\cap(x)=(2x)$.
 >
 > Define

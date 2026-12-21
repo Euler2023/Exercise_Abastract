@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Translate a subgroup chain in the Galois group into successive real quadratic adjunctions.
+>
+> ### Proof
 > Let $G=\operatorname{Gal}(K/\mathbb Q)$. A composition series of the finite 2-group $G$ has quotients $C_2$. Reversing it under Galois correspondence yields
 > $$
 > \mathbb Q=K_0\subset K_1\subset\cdots\subset K_m=K,\qquad [K_i:K_{i-1}]=2.

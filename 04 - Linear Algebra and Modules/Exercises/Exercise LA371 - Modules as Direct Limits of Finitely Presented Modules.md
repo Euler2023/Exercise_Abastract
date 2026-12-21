@@ -40,6 +40,10 @@ created: 2026-08-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Approximate a free presentation by finite lists of generators and relations and kill each remaining kernel element at a later stage.
+>
+> ### Proof
 > **Proof scope:** Independently derived solution
 >
 > Let $R$ be the base ring and form the free module
@@ -108,7 +112,10 @@ created: 2026-08-29
 - [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Direct and Inverse Limits|Direct and Inverse Limits]]
 - [[04 - Linear Algebra and Modules/Concepts/Exact Sequences|Exact Sequences]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA365 - Vanishing in a Direct Limit|Exercise LA365]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA365 - Vanishing in a Direct Limit|LA365]] — Track each finite relation at a stage where its image vanishes.
 
 ## Notes
 

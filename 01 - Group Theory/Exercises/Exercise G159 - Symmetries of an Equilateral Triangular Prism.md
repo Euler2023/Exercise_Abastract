@@ -30,6 +30,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the images of a rectangular face and the symmetries left after fixing that face.
+>
+> ### Proof
 > Fix a rectangular side face $F$. There are three rectangular faces and the prism symmetries act transitively on them.
 >
 > The setwise stabilizer of $F$ contains the identity, reflection in the plane halfway between and parallel to the two triangular bases, reflection in the longitudinal plane bisecting $F$ and the opposite edge, and the product of these two reflections. The two reflections commute, so

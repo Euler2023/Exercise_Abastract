@@ -30,6 +30,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Restrict positivity to each coordinate plane and compare the mixed entry with the two diagonal entries.
+>
+> ### Proof
 > Let $A=(a_{ij})$ be positive definite and symmetric. For every $i$, evaluating the quadratic form on $e_i$ gives
 >
 > $$

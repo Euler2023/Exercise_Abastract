@@ -30,6 +30,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Find a common finite-index subgroup by taking a principal level divisible by both given levels.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > Choose positive integers $N_i$ with $\Gamma(N_i)\subseteq G_i$, and put $L=\operatorname{lcm}(N_1,N_2)$. Then

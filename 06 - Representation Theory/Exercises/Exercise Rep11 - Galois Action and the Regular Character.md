@@ -23,6 +23,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> In a normal basis, compute the trace by counting basis vectors fixed by left translation.
+>
+> ### Proof
 > By the normal basis theorem there is $\alpha\in K$ such that $\{g(\alpha):g\in G\}$ is an $F$-basis of $K$. Relative to this basis, $h\in G$ acts by
 > $$
 > h:g(\alpha)\longmapsto(hg)(\alpha),

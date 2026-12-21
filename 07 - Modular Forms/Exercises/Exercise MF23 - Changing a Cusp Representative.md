@@ -32,6 +32,10 @@ created: 2026-10-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the change of representative through the stabilizer of infinity and track its translation and sign.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > Write $\varepsilon=\pm1$. The matrices $\varepsilon\alpha\beta$ and $\alpha\beta$ induce the same fractional linear map. If $j(\alpha,z)$ denotes the automorphy factor, the bottom row of $\alpha\beta$ shows directly that

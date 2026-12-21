@@ -43,6 +43,10 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pair automorphisms with classes of Witt vectors by taking differences of solutions of the Frobenius equation.
+>
+> ### Proof
 > **Proof scope:** Complete Derivation
 >
 > Let $k$ be a field of characteristic $p > 0$, and let $W_n(k)$ be the additive group of truncated Witt vectors of length $n$ with entries in $k$.
@@ -50,7 +54,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 1. Construction of the Extension $K_B$ from a Subgroup $B$
+> #### 1. Construction of the Extension $K_B$ from a Subgroup $B$
 > Let $B$ be a subgroup of $W_n(k)$ containing $\wp W_n(k)$.
 > Define:
 > $$
@@ -124,7 +128,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. Recovering the Subgroup from the Extension
+> #### 2. Recovering the Subgroup from the Extension
 > Given any abelian extension $K/k$ of exponent dividing $p^n$, define:
 > $$
 > B_K = \wp(W_n(K)) \cap W_n(k).
@@ -140,7 +144,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. Surjectivity: Every Abelian Extension of Exponent $p^n$ is of Form $K_B$
+> #### 3. Surjectivity: Every Abelian Extension of Exponent $p^n$ is of Form $K_B$
 > Let $K/k$ be an arbitrary finite abelian extension of exponent dividing $p^n$, with Galois group $G = \operatorname{Gal}(K/k)$.
 > Consider the exact sequence of $G$-modules:
 > $$
@@ -173,7 +177,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 4. Conclusion: The Bijection
+> #### 4. Conclusion: The Bijection
 > The mappings
 > $$
 > B \longmapsto K_B = k(\wp^{-1} B) \quad \text{and} \quad K \longmapsto B_K = \wp(W_n(K)) \cap W_n(k)

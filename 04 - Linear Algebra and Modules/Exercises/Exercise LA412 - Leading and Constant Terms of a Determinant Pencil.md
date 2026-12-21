@@ -29,6 +29,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand by multilinearity in the columns and group terms by the number of columns chosen from the second matrix.
+>
+> ### Proof
 > Write the columns as $A=(a_1,\ldots,a_n)$ and $B=(b_1,\ldots,b_n)$. Multilinearity of the determinant over $k[t]$ gives
 >
 > $$

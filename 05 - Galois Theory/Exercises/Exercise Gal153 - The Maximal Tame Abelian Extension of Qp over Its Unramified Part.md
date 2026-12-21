@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Impose commutativity on the Frobenius action to determine how much tame inertia survives over the unramified part.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > The maximal unramified extension $T/\mathbb Q_p$ is abelian, with Galois group $\widehat{\mathbb Z}$ generated topologically by residue Frobenius. In the maximal tame Galois group, tame inertia is the pro-prime-to-$p$ cyclic group $\prod_{\ell\ne p}\mathbb Z_\ell(1)$: its character description is $\operatorname{Hom}(\mathbb Z_{(p)}/\mathbb Z,\overline{\mathbb F}_p^*)$, where $\mathbb Z_{(p)}$ here denotes rational numbers with denominator prime to $p$. A lift of Frobenius acts on this inertia by multiplication by $p$, by the residue action in II.9.1.

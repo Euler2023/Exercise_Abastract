@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count the cosets contributed by each diagonal entry after unimodular changes of basis.
+>
+> ### Proof
 > Choose unimodular $P,Q$ such that
 >
 > $$

@@ -39,6 +39,10 @@ created: 2026-10-11
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use trace and norm to constrain integral coordinates and evaluate the embedding determinant for each candidate basis.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > **1. Reduce integrality to integer trace and norm.**

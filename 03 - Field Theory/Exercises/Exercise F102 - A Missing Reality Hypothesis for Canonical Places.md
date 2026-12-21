@@ -38,6 +38,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Check formal reality before identifying the positive cone from square classes and constructing the canonical place.
+>
+> ### Proof
 > **The order and real closure.** Because $K$ is real, $-1$ is not a sum of squares, so $a$ and $-a$ cannot both be squares for $a\ne0$. Quadratic closure says one of them is a square. Therefore the positive cone of every ordering must be exactly $K^{\times2}$; the ordering is unique. Lang's real-closure uniqueness theorem (Theorem 2.9, printed pp. 455–456 / PDF pp. 470–471) then makes the real closure unique up to an isomorphism over this ordered $K$.
 >
 > **Counterexample to the place assertion as printed.** Let $F=\mathbb R$, order $F(t)$ by $t>c$ for every $c\in F$, and let $K$ be its order-preserving real closure. Then $K$ is real closed, hence quadratically closed. The canonical place of $F(t)$ over $F$ is the place at infinity. Its residue field is $F$: a rational function finite at infinity has a real leading-coefficient ratio as residue. Moreover, $F$ is maximal archimedean in $F(t)$: if a finite rational function $x$ is not constant, subtracting its residue $c\in F$ gives a nonzero infinitesimal, whose reciprocal is infinitely large in $F(x)$. Exercise 7 carries the same canonical residue field $F$ to the real closure $K$, and the same reciprocal argument shows that $F$ remains maximal archimedean in $K$.

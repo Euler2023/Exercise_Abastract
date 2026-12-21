@@ -25,6 +25,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Interpret adjacent reflection products as rotations and cancel the paired reflections to verify the triangle relations.
+>
+> ### Proof
 > Each of $x,y,z$ is a rotation through $120^\circ$, so $x^3=y^3=z^3=1$. Also
 >
 > $$

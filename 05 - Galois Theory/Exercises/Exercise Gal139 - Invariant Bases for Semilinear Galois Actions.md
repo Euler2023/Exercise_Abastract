@@ -29,6 +29,10 @@ created: 2026-09-26
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express the semilinear action in coordinates and use matrix Hilbert 90 to choose a fixed basis.
+>
+> ### Proof
 > Choose any $K$-basis $v_1,\ldots,v_n$ and identify $V$ with $K^n$ by coordinates. For each $\sigma\in G$, semilinearity gives a unique matrix $A(\sigma)\in GL_n(K)$ such that the coordinate column of $\sigma(v)$ is $A(\sigma)\sigma(x)$ when the coordinate column of $v$ is $x$. The group-action law implies
 >
 > $$
@@ -45,9 +49,12 @@ created: 2026-09-26
 
 ## Related Concepts
 
-- [[05 - Galois Theory/Exercises/Exercise Gal138 - Noncommutative Hilbert Ninety for General Linear Groups|Exercise Gal138]]
 - [[05 - Galois Theory/Concepts/Hilbert's Theorem 90|Hilbert's Theorem 90]]
 - [[05 - Galois Theory/Concepts/Galois Extensions|Galois Extensions]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal138 - Noncommutative Hilbert Ninety for General Linear Groups|Gal138]] — Interpret the change to an invariant basis as the trivialization of a matrix cocycle.
 
 ## Notes
 

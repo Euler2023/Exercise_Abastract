@@ -52,6 +52,10 @@ created: 2026-01-19
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compute the Hecke action coefficient by coefficient, treating primes dividing the level separately.
+>
+> ### Proof
 > **Proof scope:** Independent solution
 >
 > This is an independent derivation. The proved source inputs are Proposition 5.3.1 and formula (5.14) (printed pp. 180–181 / PDF pp. 194–195), together with the operator definitions and coprime multiplication relation in §5.3 (printed p. 179 / PDF p. 193). The forward direction of Proposition 5.8.5, which is the claim to be proved, is not used as an input.
@@ -97,8 +101,11 @@ created: 2026-01-19
 
 - [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
-- [[07 - Modular Forms/Exercises/Exercise MF13 - Hecke Eigenvalues of Generalized Eisenstein Series|Exercise MF13 - Hecke Eigenvalues of Generalized Eisenstein Series]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA581 - Three Eigenforms in a Four Dimensional Oldspace|Exercise LA581 - Three Eigenforms in a Four Dimensional Oldspace]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF13 - Hecke Eigenvalues of Generalized Eisenstein Series|MF13]] — Test the prime-power recurrence on the generalized divisor sums for Eisenstein series.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA581 - Three Eigenforms in a Four Dimensional Oldspace|LA581]] — Compare the coefficient criterion with the simultaneous eigenvectors of the oldspace.
 
 ## Notes
 

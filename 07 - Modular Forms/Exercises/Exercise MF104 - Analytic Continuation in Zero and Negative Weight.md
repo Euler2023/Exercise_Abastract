@@ -39,6 +39,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Extract the constant terms in weight zero and transfer the positive-degree Fourier calculation by conjugation for negative weight.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a)** Put $\Theta(t)=\Theta_0^a(\gamma\sqrt t)$ for fixed $\gamma\in\operatorname{SL}_2(\mathbb R)$. Gaussian Poisson summation gives $\Theta(t)=t^{-1}\Theta(1/t)$. Its constant at infinity is $C=a(0)+\widehat a(0)$, since only the zero shifted lattice contains the zero vector. The remaining terms decay exponentially. Initially for $\operatorname{Re}s>1$ define $H(s)=\int_0^\infty(\Theta(t)-C)t^sdt/t$. Splitting at one and applying the theta relation gives

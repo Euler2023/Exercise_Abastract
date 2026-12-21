@@ -41,6 +41,10 @@ The preceding differential equation has real $t$ and $\mathbf v_0\in\mathbb R^2$
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Factor the spiral flow into dilation and rotation and resolve the saddle flow into expanding and contracting eigendirections.
+>
+> ### Proof
 > **Proof scope:** Independent exponential calculations and forward-time asymptotics. The power-series method is the one proved in [[04 - Linear Algebra and Modules/Exercises/Exercise LA673 - A Trace Zero Formula for Two by Two Exponentials|Exercise LA673]], with the commuting scalar part separated as in [[04 - Linear Algebra and Modules/Exercises/Exercise LA674 - An Explicit Two by Two Matrix Exponential|Exercise LA674]].
 >
 > **The spiral matrix.** Write
@@ -132,6 +136,11 @@ The preceding differential equation has real $t$ and $\mathbf v_0\in\mathbb R^2$
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA673 - A Trace Zero Formula for Two by Two Exponentials|LA673]] — Use the trace-zero square relation to distinguish oscillatory and hyperbolic exponentials.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA674 - An Explicit Two by Two Matrix Exponential|LA674]] — Compare the scalar exponential factor with the explicit two-dimensional computation.
 
 ## Notes
 

@@ -27,6 +27,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Recover a group element from the regular action and use naturality along the orbit maps to determine every component.
+>
+> ### Proof
 > For $g\in G$ and every left $G$-set $X$, define $\eta^g_X:X\to X$ by $\eta^g_X(x)=gx$. Every equivariant map commutes with these maps, so $\eta^g$ is a natural automorphism of $F$, with inverse $\eta^{g^{-1}}$. Also $\eta^g\eta^h=\eta^{gh}$, giving a homomorphism $G\to\operatorname{Aut}(F)$.
 >
 > Conversely, let $\eta\in\operatorname{Aut}(F)$ and evaluate it on the regular left $G$-set $G$. Put $g=\eta_G(e)$. For a $G$-set $X$ and $x\in X$, the map

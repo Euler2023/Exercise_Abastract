@@ -32,6 +32,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the point-count recurrence over successive extensions and detect geometric torsion through divisibility of the counts.
+>
+> ### Proof
 > **Proof provenance:** Independent derivation. Imported results are named at their point of use.
 >
 > Let $a=a_p(E)$ and $t_e=p^e+1-\#\widetilde E(\mathbb F_{p^e})$. The section gives $t_0=2$, $t_1=a$, and $t_e=at_{e-1}-pt_{e-2}$. Reduction modulo $p$ yields $t_e\equiv a^e\pmod p$ for every $e\ge1$, by induction, hence

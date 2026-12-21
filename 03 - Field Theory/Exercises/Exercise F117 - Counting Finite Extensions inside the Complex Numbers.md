@@ -28,6 +28,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Count possible algebraic basis elements and then finite lists of such elements inside the complex numbers.
+>
+> ### Proof
 > **Proof scope:** Complete independent derivation
 >
 > Put $\kappa=|K|$. Since $K\subseteq\mathbb C$ contains $\mathbb Q$, it is infinite. There are $\kappa$ monic polynomials over $K$ of degrees from $1$ to $n$: a degree-$d$ monic polynomial is determined by $d$ coefficients, so its set has cardinality $\kappa^d=\kappa$, and a nonempty finite union still has size $\kappa$.

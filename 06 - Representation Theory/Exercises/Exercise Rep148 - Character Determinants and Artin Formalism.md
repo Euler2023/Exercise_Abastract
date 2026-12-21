@@ -109,6 +109,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Separate simple factors from multiplicity spaces before taking determinants and comparing invariant subspaces.
+>
+> ### Proof
 > **Proof scope:** Independent derivation, with the printed and corrected functions distinguished
 >
 > **1. Quotients under the stated sufficient hypotheses.** Use the categorical quotient property: any $H$-invariant map from $U$ to an object with trivial $H$-action factors uniquely through $\pi_H:U\to U/H$. If $H\triangleleft G$, the map $\pi_H\circ g$ is $H$-invariant, since

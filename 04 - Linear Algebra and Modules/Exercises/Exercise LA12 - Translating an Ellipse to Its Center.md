@@ -30,6 +30,10 @@ created: 2026-08-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Expand the quadratic after a translation and solve the linear system that makes the new linear term vanish.
+>
+> ### Proof
 > Write Artin's equation as
 >
 > $$

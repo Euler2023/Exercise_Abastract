@@ -28,18 +28,22 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Pad the two factors with zeros to turn a proposed left inverse into an inverse for a singular square matrix.
+>
+> ### Proof
 > Suppose that an $n\times m$ matrix $L$ satisfied $LA=I_n$. Form
-> 
+>
 > $$
 > \widetilde A=\begin{bmatrix}A\\0\end{bmatrix},
 > $$
-> 
+>
 > an $n\times n$ matrix, and let $\widetilde L=[L\ 0]$. Then
-> 
+>
 > $$
 > \widetilde L\widetilde A=LA=I_n.
 > $$
-> 
+>
 > Thus $\widetilde A$ would have a left inverse and hence, being square, would be invertible. But $\widetilde A$ has $n-m>0$ zero rows and cannot be invertible. This contradiction proves that $A$ has no left inverse.
 
 ## Related Concepts

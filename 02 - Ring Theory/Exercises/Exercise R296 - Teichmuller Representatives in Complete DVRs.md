@@ -36,6 +36,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Compare successive lifts of inverse Frobenius iterates and use the improving congruence to obtain a multiplicative limit.
+>
+> ### Proof
 > **Proof scope:** Complete derivation under the corrected hypotheses
 >
 > Assume that $k$ is perfect of characteristic $p>0$. For $\alpha\in k$ and each integer $\nu\ge0$, choose $a_\nu\in\mathfrak o$ reducing to $\alpha^{p^{-\nu}}$. Set $s_\nu=a_\nu^{p^\nu}$. The reductions of $a_{\nu+1}^p$ and $a_\nu$ are both $\alpha^{p^{-\nu}}$, so Exercise 15, applied with initial exponent $r=1$, gives
@@ -60,10 +64,13 @@ created: 2026-09-25
 
 ## Related Concepts
 
-- [[02 - Ring Theory/Exercises/Exercise R295 - Frobenius Improves DVR Congruences|Exercise R295]]
 - [[08 - Arithmetic Geometry/Concepts/Valuations and Places|Valuations and Places]]
 - [[05 - Galois Theory/Concepts/Witt Vectors and Artin-Schreier-Witt Theory|Witt Vectors and Artin-Schreier-Witt Theory]]
 - [[02 - Ring Theory/Concepts/Local Rings|Local Rings]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R295 - Frobenius Improves DVR Congruences|R295]] — Repeated $p$th powers improve congruences and make the lifted representatives converge.
 
 ## Notes
 

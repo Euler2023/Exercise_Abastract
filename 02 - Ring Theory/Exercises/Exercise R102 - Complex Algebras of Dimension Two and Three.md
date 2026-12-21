@@ -29,6 +29,10 @@ created: 2026-08-27
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose by local factors and classify the remaining three-dimensional local algebras by the square of the maximal ideal.
+>
+> ### Proof
 > We classify unital commutative $\mathbb C$-algebras up to $\mathbb C$-algebra isomorphism.
 >
 > **(a)** If $R=\mathbb C[\alpha]$, the quadratic relation of $\alpha$ either has two distinct roots or one double root. Thus the two possibilities are

@@ -35,6 +35,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift a cocycle to a function on the group and compute the connecting map using the augmentation sequence.
+>
+> ### Proof
 > **Proof scope:** Independent construction and connecting-sign calculation
 >
 > All Hom groups in the short exact sequence are over $\mathbb Z$, with the action

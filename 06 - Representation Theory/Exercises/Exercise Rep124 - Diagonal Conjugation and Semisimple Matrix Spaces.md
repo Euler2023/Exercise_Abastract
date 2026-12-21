@@ -30,7 +30,7 @@ created: 2026-09-29
 > (c) Show that $\operatorname{Mat}_n(F)$ is semisimple, and in fact is equal to $\mathfrak d\oplus\mathfrak n\oplus{}^t\mathfrak n$, where $\mathfrak d$ is the space of diagonal matrices.
 
 > [!info] Notation from the preceding exercise
-> Here $F$ is an arbitrary field, $n\ge1$, and $\mathfrak n=\mathfrak n(F)$ is the space of strictly upper triangular $n\times n$ matrices, as in [[04 - Linear Algebra and Modules/Exercises/Exercise LA490 - Strictly Upper Triangular Nilpotent Algebra|Lang XVII.14]]. The notation ${}^t\mathfrak n$ means its transpose subspace, namely the strictly lower triangular matrices. Semisimplicity means being a direct sum of simple modules for the group action, or equivalently for the group algebra $F[A]$.
+> For a field $F$ and $n\ge1$, Lang takes $\mathfrak n=\mathfrak n(F)$ to be the strictly upper triangular $n\times n$ matrices and asks the reader to prove closure under multiplication and nilpotence of every element [S2, Ch. XVII, Ex. 14, printed p. 662, PDF p. 677]. Here ${}^t\mathfrak n$ denotes the strictly lower triangular matrices. Semisimplicity concerns the $F[A]$-module structure, meaning that the space is a direct sum of simple submodules for the group action.
 
 ## Hints
 
@@ -43,6 +43,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Decompose conjugation into matrix-unit lines and group the lines by position, allowing several lines to carry the same character.
+>
+> ### Proof
 > **Proof scope:** Independent derivation over an arbitrary field
 >
 > The group action is well-defined: $c(1)$ is the identity and
@@ -101,6 +105,11 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct Sum]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA490 - Strictly Upper Triangular Nilpotent Algebra|LA490]] — Defines $\mathfrak n$ and studies products of its matrix units.
+- [[06 - Representation Theory/Exercises/Exercise Rep121 - Irreducibility of the Adjoint SLn Representation|Rep121]] — Restricts the diagonal action to determinant one, then examines conjugation by all of $SL_n(F)$.
 
 ## Notes
 

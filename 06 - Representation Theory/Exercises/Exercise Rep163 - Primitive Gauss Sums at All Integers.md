@@ -40,6 +40,10 @@ created: 2026-10-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Treat invertible arguments by substitution and use primitivity to force vanishing at nonunits.
+>
+> ### Proof
 > **Proof scope:** Independent derivation.
 >
 > **(a).** Multiplication by the unit $m$ permutes residues modulo $N$. With $r=mn$ and the character extended by zero to nonunits,

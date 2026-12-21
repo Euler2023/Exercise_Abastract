@@ -38,6 +38,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Group the powers in each exponential series according to nilpotence or the recurrence for successive powers.
+>
+> ### Proof
 > **(a)** Multiplying gives $A^2=aA$, so $A^k=a^{k-1}A$ for $k\ge 1$ by induction. The power series therefore gives
 >
 > $$

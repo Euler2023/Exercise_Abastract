@@ -31,12 +31,16 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Convert equality of the double and ordinary cosets into both inclusions for conjugates of the subgroup.
+>
+> ### Proof
 > If $H\trianglelefteq G$, then $Hg=gH$, and hence
-> 
+>
 > $$
 > HgH=gHH=gH.
 > $$
-> 
+>
 > Conversely, suppose $HgH=gH$ for every $g\in G$. Then $Hg\subseteq gH$, so $g^{-1}Hg\subseteq H$. Applying the same inclusion to $g^{-1}$ gives $gHg^{-1}\subseteq H$, which is equivalent to $H\subseteq g^{-1}Hg$. Therefore $g^{-1}Hg=H$ for every $g$, and $H$ is normal.
 
 ## Related Concepts

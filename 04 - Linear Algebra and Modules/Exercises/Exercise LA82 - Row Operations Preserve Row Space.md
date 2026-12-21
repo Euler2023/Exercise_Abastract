@@ -31,8 +31,12 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Express both the original and transformed rows as linear combinations of one another.
+>
+> ### Proof
 > After one elementary row operation, each new row is a linear combination of the old rows, so $\operatorname{Row}(A')\subseteq\operatorname{Row}(A)$. Every elementary row operation is invertible, and its inverse is again elementary. Applying the same argument to the inverse operation gives the reverse inclusion. Induction over a finite sequence of operations yields
-> 
+>
 > $$
 > \operatorname{Row}(A')=\operatorname{Row}(A).
 > $$

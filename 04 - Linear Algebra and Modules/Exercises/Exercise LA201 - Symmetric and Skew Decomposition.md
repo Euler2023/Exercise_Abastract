@@ -29,6 +29,10 @@ created: 2026-08-24
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Interchange the arguments and project the bilinear form onto the symmetric and skew-symmetric summands.
+>
+> ### Proof
 > Let $B(v,w)=(v,w)$. Define
 >
 > $$

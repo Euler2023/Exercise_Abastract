@@ -37,6 +37,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use the functional relation between the logarithm and its $q$th-power substitution to control coefficients degree by degree.
+>
+> ### Proof
 > **Proof scope:** Independent derivation
 >
 > Put $\mathfrak o=\mathfrak o_K$, with residue field $\mathbb F_q$. All series substitutions are formal and have zero constant term. The linear coefficient of $f$ is $1$, so $f^{-1}\in K[[X]]$ exists. Over $K$, conjugation immediately gives a commutative associative formal group and scalar maps. We prove the missing integral assertions.

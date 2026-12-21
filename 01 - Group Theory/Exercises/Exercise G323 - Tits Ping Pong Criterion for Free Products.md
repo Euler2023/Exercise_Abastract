@@ -36,6 +36,10 @@ created: 2026-08-28
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Track the base point through each successive factor of a reduced word to prove that the word cannot act as the identity.
+>
+> ### Proof
 > Since the $G_i$ generate $G$, the canonical homomorphism
 >
 > $$
@@ -60,8 +64,11 @@ created: 2026-08-28
 
 - [[04 - Linear Algebra and Modules/Concepts/Colimits|Colimits]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
-- [[01 - Group Theory/Exercises/Exercise G322 - Amalgamated Free Products as Group Pushouts|Exercise G322]]
-- [[01 - Group Theory/Exercises/Exercise G324 - Free Matrix Groups from Projective Ping Pong|Exercise G324]]
+
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G322 - Amalgamated Free Products as Group Pushouts|G322]] — The free product corresponds to amalgamation over the trivial group.
+- [[01 - Group Theory/Exercises/Exercise G324 - Free Matrix Groups from Projective Ping Pong|G324]] — Projective transformations furnish explicit ping-pong domains.
 
 ## Notes
 

@@ -35,6 +35,10 @@ created: 2026-09-12
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the maximality condition to intermediate fields of a finite normal closure and translate back to subgroups.
+>
+> ### Proof
 >
 > Let $\alpha \in \mathbb Q^a \setminus \mathbb Q$ (for instance, $\alpha = \sqrt{2}$).
 > Consider the family of subfields of $\mathbb Q^a$:
@@ -47,7 +51,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 1. The Unique Minimal Extension of $E$
+> #### 1. The Unique Minimal Extension of $E$
 >
 > By the maximality of $E$ in $\mathcal F$, any subfield $F \subseteq \mathbb Q^a$ that strictly contains $E$ cannot belong to $\mathcal F$, which means
 > $$
@@ -64,7 +68,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 2. Galois Closures and Maximal Subgroups
+> #### 2. Galois Closures and Maximal Subgroups
 >
 > Let $K/E$ be any non-trivial finite extension in $\mathbb Q^a$.
 > Since characteristic is 0, $K/E$ is separable. Let $N/E$ be the Galois closure of $K/E$ in $\mathbb Q^a$.
@@ -86,7 +90,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### 3. A Finite Group with a Unique Maximal Subgroup is Cyclic
+> #### 3. A Finite Group with a Unique Maximal Subgroup is Cyclic
 >
 > Let $G$ be a finite group having a unique maximal subgroup $M < G$.
 > Since $M$ is a proper subgroup, the set $G \setminus M$ is non-empty.
@@ -107,7 +111,7 @@ created: 2026-09-12
 >
 > ---
 >
-> ### Conclusion
+> #### Conclusion
 >
 > The Galois closure $N/E$ has a cyclic Galois group:
 > $$
@@ -127,8 +131,11 @@ created: 2026-09-12
 - [[05 - Galois Theory/Concepts/Cyclic Extensions|Cyclic Extensions]]
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
 - [[05 - Galois Theory/Concepts/Fundamental Theorem|Fundamental Theorem of Galois Theory]]
-- [[05 - Galois Theory/Exercises/Exercise Gal109 - Cyclic Absolute Galois Group and Topological Generation|Exercise Gal109]]
 - [[01 - Group Theory/Concepts/Cyclic Groups|Cyclic Groups]]
+
+## Related Exercises
+
+- [[05 - Galois Theory/Exercises/Exercise Gal109 - Cyclic Absolute Galois Group and Topological Generation|Gal109]] — Compare cyclicity of every finite extension with generation of the absolute Galois group by one element in the profinite topology.
 
 ## Notes
 

@@ -30,6 +30,10 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Use divided powers to turn differentiation into a backward shift and examine a polynomial of maximal degree.
+>
+> ### Proof
 > (a) Differentiating more than $n$ times gives zero, so $D^{n+1}=0$.
 >
 > (b) For $e_k=x^k/k!$, $De_0=0$ and $De_k=e_{k-1}$. Thus the matrix has ones immediately above the diagonal and zeros elsewhere.

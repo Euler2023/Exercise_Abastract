@@ -30,6 +30,10 @@ created: '2026-10-23'
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Lift generators of the multiplicative residue fields to roots of unity and compare unramified degrees.
+>
+> ### Proof
 > **Proof scope:** Independent derivation and stated source corrections
 >
 > Let $T$ be the union of the fields $\mathbb Q_p(\mu_m)$ for $(m,p)=1$. These are finite unramified extensions by (7.12), printed p. 158 / PDF p. 177; their composites are unramified by (7.3), so $T$ is contained in the maximal unramified extension $K_{\rm nr}$.

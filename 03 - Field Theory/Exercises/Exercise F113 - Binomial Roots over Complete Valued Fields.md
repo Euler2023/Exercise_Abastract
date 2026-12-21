@@ -33,6 +33,10 @@ created: 2026-09-25
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Estimate the binomial coefficients separately according to whether the residue characteristic divides the root index.
+>
+> ### Proof
 > Fix $n>0$ and write
 >
 > $$
@@ -97,7 +101,10 @@ created: 2026-09-25
 - [[08 - Arithmetic Geometry/Concepts/Valuations and Places|Valuations and Places]]
 - [[08 - Arithmetic Geometry/Concepts/p-adic Numbers|p-adic Numbers]]
 - [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]
-- [[03 - Field Theory/Exercises/Exercise F112 - Local Exponential and Logarithm|Exercise F112]]
+
+## Related Exercises
+
+- [[03 - Field Theory/Exercises/Exercise F112 - Local Exponential and Logarithm|F112]] — Compare the convergence domains of the binomial series and the local logarithm.
 
 ## Notes
 

@@ -46,6 +46,10 @@ created: 2026-09-29
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Shift degrees along the augmentation and rational coefficient sequences to reduce the computations to norms and characters.
+>
+> ### Proof
 > **Proof scope:** Independent norm computation and dimension shifting
 >
 > Put $n=|G|$ and $N_G=\sum_{g\in G}g$. The invariants of $\mathbb Z[G]$ are $\mathbb ZN_G$: invariance under every left translation makes all coefficients equal. Since $\varepsilon(mN_G)=mn$, we get
@@ -101,7 +105,10 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Exact Sequences|Exact sequences]]
 - [[04 - Linear Algebra and Modules/Concepts/Projective Modules and Grothendieck Groups|Projective modules]]
 - [[06 - Representation Theory/Concepts/Group Algebra|Augmentation ideal]]
-- [[04 - Linear Algebra and Modules/Exercises/Exercise LA513 - Nonnegative Tate Cohomology and Regular Modules|The corrected special cohomology functor]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA513 - Nonnegative Tate Cohomology and Regular Modules|LA513]] — Use vanishing for the regular module in the augmentation exact sequence.
 
 ## Notes
 

@@ -28,14 +28,18 @@ created: 2026-08-23
 ## Solution
 
 > [!success]- Solution
+> ### Approach
+> Apply the homomorphism to powers of a generator and to commuting pairs, using surjectivity to cover the target.
+>
+> ### Proof
 > If $G=\langle g\rangle$, every $y\in G'$ is $\varphi(g^k)=\varphi(g)^k$, so $G'=\langle\varphi(g)\rangle$.
-> 
+>
 > If $G$ is abelian and $x'=\varphi(x)$, $y'=\varphi(y)$, then
-> 
+>
 > $$
 > x'y'=\varphi(xy)=\varphi(yx)=y'x'.
 > $$
-> 
+>
 > Surjectivity ensures that this covers all pairs in $G'$.
 
 ## Related Concepts
