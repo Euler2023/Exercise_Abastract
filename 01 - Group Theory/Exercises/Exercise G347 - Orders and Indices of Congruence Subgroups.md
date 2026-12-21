@@ -88,6 +88,12 @@ created: 2026-10-24
 - [[01 - Group Theory/Concepts/Isomorphism Theorems|Isomorphism Theorems]]
 - [[01 - Group Theory/Concepts/Cosets and Lagrange Theorem|Cosets and Lagrange Theorem]]
 
+## Related Exercises
+- [[01 - Group Theory/Exercises/Exercise G329 - Lifting Full SL2 Modulo Prime Powers|G329]] — The prime-power order count measures the successive kernels that a subgroup surjecting modulo $p\ge5$ must contain.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA408 - Order of SL2 Modulo an Integer|LA408]] — The order of the group modulo $N$ is the index of the principal congruence subgroup.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA90 - Orders of GL2 and SL2 over Fp|LA90]] — At prime level counting determinant-one matrices and lines recovers the indices directly.
+- [[06 - Representation Theory/Exercises/Exercise Rep134 - Irreducibility of Principal Series for SL2 over a Finite Field|Rep134]] — Reduction of the lower right entry identifies the character quotient $\Gamma_0(p)/\Gamma_1(p)$.
+
 ## Notes
 
 The problem and Appendix A hint (printed p. 413 / PDF p. 424) were visually checked. The proof is an independent finite-group count, using reduction surjectivity from Exercise 1.2.2, the Chinese Remainder Theorem, the first isomorphism theorem and multiplication of finite indices. These quotient and index arguments determine the group-theory routing.

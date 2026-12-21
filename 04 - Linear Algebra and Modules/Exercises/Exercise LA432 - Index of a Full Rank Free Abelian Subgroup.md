@@ -78,12 +78,20 @@ created: 2026-09-29
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[01 - Group Theory/Concepts/Abelian Groups|Abelian Groups]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
 
 ## Related Exercises
 
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA414 - Index of a Full Rank Sublattice by Determinant|LA414]] — Write the subgroup basis in ambient coordinates and take the absolute determinant.
+- [[07 - Modular Forms/Exercises/Exercise MF54 - Explicit Matrices for the General Hecke Operator|MF54]] — At composite index the general Hecke sum includes a scalar matrix, whose quotient has two nontrivial invariant factors.
 
 ## Notes
+
+> [!example] Equal index can hide different kernels
+> Take $\Gamma=\mathbb Z\tau+\mathbb Z$ with $\operatorname{Im}\tau>0$. For a prime $p$, both $\Gamma'_1=\mathbb Z p^2\tau+\mathbb Z$ and $\Gamma'_2=p\Gamma$ have index $p^2$. The induced [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|isogenies]] $\mathbb C/\Gamma'_i\to\mathbb C/\Gamma$ have kernels $\Gamma/\Gamma'_i$, respectively $\mathbb Z/p^2\mathbb Z$ and $(\mathbb Z/p\mathbb Z)^2$. Both diagonal matrices occur in the level-one [[07 - Modular Forms/Concepts/Hecke Operators|Hecke operator]] $T_{p^2}$. Only the first kernel is cyclic, so a fixed determinant alone does not specify a cyclic isogeny.
+>
+> Independent application of [S7, Diamond–Shurman, §1.3, printed pp. 27–28, PDF pp. 42–43. Ex. 5.3.1, printed p. 181, PDF p. 195].
 
 - **Source and proof status:** The complete statement and row-index convention were checked against [S2, Ch. XIV, Ex. 16, printed p. 569, PDF p. 584]. The derivation here is independent. Smith normal form is a named external structural input; its application and the quotient count are given explicitly, while the theorem itself is not reproved.
 - **Terminology and routing:** The source's “dimension” means the rank of a free abelian group. The proof primarily uses integer matrices, basis changes, and determinants, so this note belongs in Linear Algebra and Modules.

@@ -122,6 +122,9 @@ created: 2026-09-29
 - [[06 - Representation Theory/Concepts/Group Algebra|Group Algebra]]
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
 
+## Related Exercises
+- [[06 - Representation Theory/Exercises/Exercise Rep134 - Irreducibility of Principal Series for SL2 over a Finite Field|Rep134]] — The principal series intertwining problem reduces to kernels on Borel double cosets.
+
 ## Notes
 
 - **Source and proof status:** The printed Hom subscript, subgroup order, and absence of inverses were visually checked at [S2, Ch. XVIII, Exercise 15, printed p. 725, PDF p. 740]. Lang's function convention $u(hg)=hu(g)$ and $(xu)(g)=u(gx)$ was independently checked at Ch. XVIII, §7, printed p. 690, PDF p. 705. The two counterexamples and corrected isomorphism are independently derived here.

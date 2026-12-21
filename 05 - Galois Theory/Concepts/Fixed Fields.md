@@ -17,7 +17,9 @@ status: not-started
 
 > [!info] Definition (Fixed Field)
 > Let $K$ be a field and $H$ a group of automorphisms of $K$. The **fixed field** of $H$ is:
-> $$K^H = \{x \in K : \sigma(x) = x \text{ for all } \sigma \in H\}$$
+> $$
+> K^H = \{x \in K : \sigma(x) = x \text{ for all } \sigma \in H\}
+> $$
 >
 > This is the set of all elements of $K$ that are fixed by every automorphism in $H$.
 
@@ -38,7 +40,9 @@ status: not-started
 
 > [!abstract] Fixed Field in Galois Extensions
 > Let $K/F$ be a finite Galois extension with $G = \text{Gal}(K/F)$. For any subgroup $H \leq G$:
-> $$[K:K^H] = |H| \quad \text{and} \quad [K^H:F] = [G:H]$$
+> $$
+> [K:K^H] = |H| \quad \text{and} \quad [K^H:F] = [G:H]
+> $$
 
 ## Connection to Galois Correspondence
 
@@ -82,7 +86,9 @@ status: not-started
 > $G = \text{Gal}(K/\mathbb{Q}) \cong (\mathbb{Z}/5\mathbb{Z})^* \cong \mathbb{Z}/4\mathbb{Z}$
 >
 > The unique subgroup of order 2 corresponds to $\mathbb{Q}(\sqrt{5})$:
-> $$\mathbb{Q}(\zeta_5)^{H_2} = \mathbb{Q}(\sqrt{5})$$
+> $$
+> \mathbb{Q}(\zeta_5)^{H_2} = \mathbb{Q}(\sqrt{5})
+> $$
 > where $H_2 = \{\sigma_1, \sigma_4\}$ (elements of order dividing 2).
 
 > [!example] Example 4: Computing a Fixed Field
@@ -105,7 +111,9 @@ status: not-started
 > 1. **Find fixed elements**: Look for elements $\alpha$ where $\sigma(\alpha) = \alpha$ for all $\sigma \in H$
 >
 > 2. **Use trace/averaging**: For $\alpha \in K$, the element
->    $$\text{Tr}_H(\alpha) = \sum_{\sigma \in H} \sigma(\alpha)$$
+>    $$
+>    \text{Tr}_H(\alpha) = \sum_{\sigma \in H} \sigma(\alpha)
+>    $$
 >    is always fixed by $H$
 >
 > 3. **Check the degree**: Verify $[K:K^H] = |H|$
@@ -123,7 +131,9 @@ status: not-started
 
 > [!abstract] Conjugate Subgroups and Fixed Fields
 > For $H \leq G$ and $g \in G$:
-> $$K^{gHg^{-1}} = g(K^H)$$
+> $$
+> K^{gHg^{-1}} = g(K^H)
+> $$
 >
 > Conjugate subgroups correspond to conjugate (isomorphic) fixed fields.
 
@@ -132,6 +142,7 @@ status: not-started
 - [[05 - Galois Theory/Concepts/Galois Group|Galois Group]]
 - [[05 - Galois Theory/Concepts/Automorphisms|Automorphisms]]
 - [[05 - Galois Theory/Concepts/Fundamental Theorem|Fundamental Theorem]]
+- [[07 - Modular Forms/Concepts/j-Invariant#The Legendre parameter and level two|The fixed field of the level-two action]]
 
 ## Exercises
 

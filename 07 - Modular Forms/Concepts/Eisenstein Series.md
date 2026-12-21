@@ -111,6 +111,7 @@ For [[07 - Modular Forms/Concepts/Congruence Subgroups|congruence subgroups]] $\
 - [[07 - Modular Forms/Concepts/Discriminant Function|Discriminant Function]]
 - [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
 - [[07 - Modular Forms/Concepts/L-functions|L-functions]]
+- [[07 - Modular Forms/Concepts/Modular Functions#Construction from Modular Forms|Modular functions from equal weights]]
 
 ## Exercises
 

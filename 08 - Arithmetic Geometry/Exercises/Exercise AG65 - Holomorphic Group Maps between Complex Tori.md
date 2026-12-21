@@ -89,6 +89,12 @@ created: 2026-10-24
 - [[08 - Arithmetic Geometry/Concepts/Elliptic Curves Arithmetic|Elliptic Curves Arithmetic]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 
+## Related Exercises
+- [[02 - Ring Theory/Exercises/Exercise R153 - When a Half-Shifted Lattice Is an Ideal|R153]] — Multiplying both periods by the same nonzero scalar produces an isomorphic complex torus.
+- [[02 - Ring Theory/Exercises/Exercise R154 - Testing Three Lattices for Ideal Closure|R154]] — Closure of the lattice under an order means that its elements descend to torus endomorphisms.
+- [[02 - Ring Theory/Exercises/Exercise R171 - A Common Principalizing Ideal Characterizes Similarity|R171]] — A scalar identifying ideal lattices gives the corresponding isomorphism of complex tori.
+- [[02 - Ring Theory/Exercises/Exercise R185 - Lattice Subrings of the Complex Numbers|R185]] — The endomorphisms of a torus with lattice an order are obtained from the multiplier ring of that order.
+
 ## Notes
 
 - **Source status:** The complete exercise and corollary were visually checked at [Diamond–Shurman, Ch. 1, §1.3, printed pp. 26, 31, PDF pp. 41, 46]; the appendix hint was checked at [Appendix A, printed p. 414, PDF p. 425]. The source assigns the corollary's proof to this exercise.

@@ -103,13 +103,20 @@ created: 2026-09-26
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[01 - Group Theory/Concepts/Normal Subgroups|Normal Subgroups]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
 
 ## Related Exercises
 
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA408 - Order of SL2 Modulo an Integer|LA408]] — Counts the $p^3$ elements in each congruence layer by expanding the determinant.
 - [[06 - Representation Theory/Exercises/Exercise Rep121 - Irreducibility of the Adjoint SLn Representation|Rep121]] — Studies conjugation on trace-zero matrices in characteristic zero. Here the orbit of $E$ is computed directly over $\mathbb F_p$.
+- [[01 - Group Theory/Exercises/Exercise G347 - Orders and Indices of Congruence Subgroups|G347]] — Count the successive prime-power quotients whose full image is forced by reduction modulo $p$.
 
 ## Notes
+
+> [!example] When a prime-power level subgroup must be the full group
+> For $p\ge5$ prime and $n\ge1$, let $H\le SL_2(\mathbb Z)$ contain the [[07 - Modular Forms/Concepts/Congruence Subgroups|principal congruence subgroup]] $\Gamma(p^n)$, the kernel of reduction modulo $p^n$ [Diamond–Shurman, S7, §1.2, printed p. 13, PDF p. 28].
+>
+> Suppose $H$ maps onto $SL_2(\mathbb F_p)$. Apply this exercise to its image modulo $p^n$. For any $A\in SL_2(\mathbb Z)$ there is then an $h\in H$ congruent to $A$ modulo $p^n$. Since $h^{-1}A\in\Gamma(p^n)\subseteq H$, we get $H=SL_2(\mathbb Z)$. This last step uses the containment of the kernel.
 
 - **Routing:** The main argument controls the normal congruence filtration and conjugation action inside a group, so this note belongs to Group Theory.
 - **Source and proof status:** The printed hypotheses are $p\ge5$ and $n\ge1$, visually checked at [S2, Ch. XIII, Ex. 22, printed p. 547, PDF p. 562]. The proof here is independent of the cited Serre and Shimura works; their results are not imported.

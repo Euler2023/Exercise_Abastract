@@ -117,8 +117,20 @@ created: 2026-08-28
 - [[01 - Group Theory/Concepts/Direct Products|Direct Products]]
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]
 - [[02 - Ring Theory/Concepts/Dirichlet Convolution and Mobius Inversion|Dirichlet Convolution and Möbius Inversion]]
+- [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
+- [[07 - Modular Forms/Concepts/Riemann Zeta Function|Riemann Zeta Function]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R449 - The L Function of an Eisenstein Series|R449]] — The character-weighted divisor sum factors by the same Dirichlet convolution.
+- [[02 - Ring Theory/Exercises/Exercise R251 - Mobius Inversion with Abelian Group Values|R251]] — Compare inversion for an arbitrary abelian group with multiplication of ring-valued arithmetic functions.
 
 ## Notes
+
+> [!example] Modular forms and multiplicative coefficients
+> The normalized [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein series]] $E_4$ has constant term $1$ and coefficient $240\sigma_3(n)$ at $q^n$ for $n\ge1$, where $q=e^{2\pi i\tau}$ and $\operatorname{Im}\tau>0$ [S7, Ex. 1.1.7, printed pp. 9–10, PDF pp. 24–25]. Its coefficients divided by $240$ at positive indices are the [[02 - Ring Theory/Concepts/Dirichlet Convolution and Mobius Inversion|Dirichlet convolution]] $\sigma_3=\varphi_1*g$ with $g(n)=n^3$. Part (b) therefore gives multiplicativity for $\sigma_3$.
+>
+> Taking the [[07 - Modular Forms/Concepts/Riemann Zeta Function#Generalizations|Dirichlet series of the positive coefficients]] after this division and writing $n=ab$ gives $\sum_{n\ge1}\sigma_3(n)n^{-s}=\zeta(s)\zeta(s-3)$ for $\Re s>4$, where both [[07 - Modular Forms/Concepts/Riemann Zeta Function|zeta series]] converge absolutely. This specializes [S7, (5.27), printed p. 203, PDF p. 217] to two trivial characters of conductor one.
 
 - **Routing:** The principal construction is a new commutative ring structure on arithmetic functions, so Ring Theory is primary despite the number-theoretic examples.
 - **Finite-sum boundary:** Each convolution value is a finite sum because a positive integer has finitely many divisors; no convergence hypothesis is involved.

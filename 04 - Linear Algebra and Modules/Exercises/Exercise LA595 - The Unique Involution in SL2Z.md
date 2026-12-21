@@ -61,6 +61,9 @@ created: 2026-10-28
 - [[01 - Group Theory/Concepts/Cyclic Groups|Cyclic Groups]]
 - [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
 
+## Related Exercises
+- [[01 - Group Theory/Exercises/Exercise G278 - Finite Order Elements of GL2Z|G278]] — The sole involution in the determinant-one group is precisely the scalar lost in its projective action.
+
 ## Notes
 
 - **Source status:** The statement was checked on the rendered original, printed p. 56 / PDF p. 71. The preceding discussion on printed p. 54 / PDF p. 69 uses the exercise to exclude matrix orders $1$ and $2$ as nontrivial fixing transformations.

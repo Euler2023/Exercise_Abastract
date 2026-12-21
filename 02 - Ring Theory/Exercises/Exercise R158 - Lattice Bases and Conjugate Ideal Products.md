@@ -111,8 +111,22 @@ created: 2026-08-28
 - [[02 - Ring Theory/Concepts/Ideals|Ideals]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Number Fields and Rings of Integers]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
+
+## Related Exercises
+- [[02 - Ring Theory/Exercises/Exercise R154 - Testing Three Lattices for Ideal Closure|R154]] — Multiplication by the quadratic generator tests whether an integer span already equals the ideal.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA310 - Determinant Formula for Lattice Index|LA310]] — A determinant computes the index of the given integer span, which can exceed the index of the generated ideal.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA618 - Invertible Lattice Maps and Isogenies of Complex Tori|LA618]] — The two lattice inclusions in part (a) give two successive isogenies of degree two.
 
 ## Notes
+
+> [!example] Which lattice defines the isogeny?
+> Use the embedding $\delta=i\sqrt5$ and put $L=\mathbb Z x+\mathbb Z y$ for the two displayed generators. Both $L\subseteq A$ and $A\subseteq R$ give maps of [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|complex tori]]
+> $$
+> \mathbb C/L\longrightarrow\mathbb C/A\longrightarrow\mathbb C/R.
+> $$
+> In (a), $[R:L]=4$ and $[R:A]=2$, so the two degrees are $2,2$. In (b), $L=A$ and $[R:A]=7$, so they are $1,7$. Thus the prime-degree [[07 - Modular Forms/Concepts/Hecke Operators|Hecke correspondence]] for the ideal inclusion uses $A$ itself. Treating the two ideal generators in (a) as a lattice basis would incorrectly give degree four for the last arrow. This applies the lattice quotient description in Diamond–Shurman [S7, printed pp. 27–28, 174–175, PDF pp. 42–43, 188–189].
 
 - **Routing:** Ring Theory is primary because ideal generation, conjugation, and product ideals determine both answers; determinants only measure the additive lattices.
 - **Independent computation:** All determinant, closure, minor-gcd, and conjugate-product calculations were checked exactly.

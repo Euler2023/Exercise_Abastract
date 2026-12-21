@@ -132,6 +132,9 @@ created: 2026-10-24
 
 - [[08 - Arithmetic Geometry/Exercises/Exercise AG66 - Zeros Poles and Residues of Elliptic Functions|AG66]] — The equality of total zero and pole orders counts the two zeros of the Weierstrass function with multiplicity.
 - [[08 - Arithmetic Geometry/Exercises/Exercise AG67 - Periodicity of the Weierstrass Function|AG67]] — Evenness and periodicity identify the relevant half-period values on the two lattices.
+- [[01 - Group Theory/Exercises/Exercise G149 - Symmetries of the Equilateral Triangular Lattice|G149]] — The triangular lattice rotation acts on both the Weierstrass function and its half-period values.
+- [[02 - Ring Theory/Exercises/Exercise R213 - The Gaussian Integers Form a Principal Ring|R213]] — The Gaussian unit $i$ preserves the square lattice and acts on its Weierstrass function.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA348 - Real Matrices That Stabilize a Lattice|LA348]] — The square and hexagonal lattices realize the exceptional complex-linear symmetries.
 
 ## Notes
 

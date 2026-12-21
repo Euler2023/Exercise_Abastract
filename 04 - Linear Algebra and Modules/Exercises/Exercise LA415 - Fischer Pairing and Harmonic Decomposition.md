@@ -147,14 +147,21 @@ created: 2026-09-26
 - [[04 - Linear Algebra and Modules/Concepts/Rank and Nullity|Rank and Nullity]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 - [[06 - Representation Theory/Concepts/Representations of Lie Algebras|Representations of Lie Algebras]]
+- [[07 - Modular Forms/Concepts/Theta Functions|Theta Functions]]
 
 ## Related Exercises
 
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA281 - Fischer Inner Product and Harmonic Polynomials|LA281]] — Proves the real two-variable version of Fischer adjointness and harmonic orthogonality.
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA416 - Isotropic Powers Span Harmonic Polynomials|LA416]] — Uses (h)–(j) to show that powers of isotropic linear forms span the harmonic space.
 - [[06 - Representation Theory/Exercises/Exercise Rep120 - Irreducibility of Spherical Harmonics|Rep120]] — Studies the orthogonal group action on each homogeneous harmonic space.
+- [[07 - Modular Forms/Exercises/Exercise MF102 - Fourier Eigenfunctions from Harmonic Gaussian Polynomials|MF102]] — The factor in the Fourier eigenfunction is the isotropic power from part (i), up to the scalar $(-i)^d$.
 
 ## Notes
+
+> [!example] Modular forms and an isotropic linear factor
+> In part (i), take $n=2$, ground field $\mathbb C$, $c=(1,i)$ and $d\ge1$. Under the [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|symmetric bilinear form]] $c\cdot c=1+i^2=0$, so $H_c^d=(X_1+iX_2)^d$ is harmonic. The squared Hermitian norm of $c$ is $2$, so the distinction between the two forms matters.
+>
+> Multiplying by $(-i)^d$ gives exactly the polynomial $h_d$ in the [[07 - Modular Forms/Concepts/Theta Functions|theta function]] construction of [S7, (4.42), printed p. 151, PDF p. 165]. Multiplication by $e^{-\pi(X_1^2+X_2^2)}$ then gives a Fourier eigenfunction with eigenvalue $(-i)^d$, the analytic input in the transformation of the corresponding lattice sum.
 
 - **Source and proof status:** All ten subparts were checked directly against [S2, Ch. XIII, Ex. 33, printed pp. 550-551, PDF pp. 565-566]. The arguments here are independent. The page's Whittaker and Whittaker–Watson references are background attribution, not proof inputs used here.
 - **Source boundaries:** The printed low-degree and low-$n$ expressions are retained in the question callout and interpreted explicitly in (d), (e), and (j). The complex-field direct sum in (h) is proved by rational base change; positivity alone over $k$ would be invalid.

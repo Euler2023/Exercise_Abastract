@@ -58,6 +58,10 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 - [[07 - Modular Forms/Concepts/L-functions|L-functions]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA281 - Fischer Inner Product and Harmonic Polynomials|LA281]] — The real and imaginary parts of a harmonic power give the real polynomial components of the Fourier eigenfunction.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA415 - Fischer Pairing and Harmonic Decomposition|LA415]] — Part (i) produces the harmonic factor from the isotropic vector $(1,i)$.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 154 / PDF 168. The solution above is independently derived.

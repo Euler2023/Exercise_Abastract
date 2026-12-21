@@ -52,6 +52,7 @@ A parameter $\tau$ records a lattice shape. Integral basis changes produce isomo
 - [[08 - Arithmetic Geometry/Concepts/Weierstrass Elliptic Functions|Weierstrass Elliptic Functions]]
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 - [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[07 - Modular Forms/Concepts/Modular Functions|Modular Functions]]
 
 ## Source and Proof Status
 

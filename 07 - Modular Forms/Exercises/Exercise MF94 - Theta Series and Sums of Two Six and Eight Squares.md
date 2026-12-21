@@ -92,6 +92,10 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 - [[07 - Modular Forms/Concepts/L-functions|L-functions]]
 
+## Related Exercises
+- [[02 - Ring Theory/Exercises/Exercise R145 - When a Gaussian Prime Is Associate to Its Conjugate|R145]] — The Gaussian prime factorization distinguishes the three possible prime-index coefficients of the two-square series.
+- [[02 - Ring Theory/Exercises/Exercise R186 - Which Norm Ellipse Represents a Split Prime|R186]] — Counting lattice points on each ellipse gives the coefficients by the same method as counting sums of two squares.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 142–143 / PDF 156–157. The solution above is independently derived.

@@ -54,6 +54,10 @@ created: 2026-10-28
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA327 - Unimodular Reduction of an Integer Column|LA327]] — A primitive column can be completed to a unimodular matrix, which sends infinity to the corresponding cusp.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA72 - Free Semigroup of Nonnegative Unimodular Matrices|LA72]] — Adding adjacent primitive columns produces the mediant cusp while preserving determinant one.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 106 / PDF 120. The solution above is independently derived.

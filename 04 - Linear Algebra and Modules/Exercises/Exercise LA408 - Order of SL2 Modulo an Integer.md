@@ -67,13 +67,22 @@ created: 2026-09-26
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[02 - Ring Theory/Concepts/Quotient Rings|Quotient Rings]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
 
 ## Related Exercises
 
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA405 - Orders of Special and Projective Special Linear Groups|LA405]] — Counts $SL_n$ over a finite field, including the first level $SL_2(\mathbb F_p)$.
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA407 - Reduction of SL2 Integers Is Surjective|LA407]] — Proves surjectivity of reduction from $SL_2(\mathbb Z)$ for arbitrary positive $N$.
 - [[01 - Group Theory/Exercises/Exercise G329 - Lifting Full SL2 Modulo Prime Powers|G329]] — Uses the conjugation action on the traceless congruence layers to lift a full subgroup.
+- [[01 - Group Theory/Exercises/Exercise G347 - Orders and Indices of Congruence Subgroups|G347]] — Recover the order formula and interpret it as the index of the principal congruence subgroup.
+- [[01 - Group Theory/Exercises/Exercise G358 - Degree of a Modular Curve Projection|G358]] — Track the central sign when converting the index to the degree of a modular curve projection.
 
 ## Notes
+
+> [!example] Why level four gives degree twenty-four
+> This count gives the index of the [[07 - Modular Forms/Concepts/Congruence Subgroups|principal congruence subgroup]] $\Gamma(N)$ in $SL_2(\mathbb Z)$. For the [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curves]] $X(N)\to X(1)$, the degree instead counts cosets of $\{\pm I\}\Gamma(N)$ [Diamond–Shurman, S7, §1.2, printed p. 13, PDF p. 28 and §3.1, printed p. 66, PDF p. 80].
+>
+> Consequently the count is halved precisely when $N>2$, since $-I\equiv I\pmod N$ exactly when $N$ divides $2$. At $N=4$ this gives $4^3(1-2^{-2})/2=24$. The entries lie in $\mathbb Z/4\mathbb Z$, where $2$ is a nonzero zero divisor, so the order formula over the field $\mathbb F_4$ would give the wrong group.
 
 - **Source and proof status:** The formula, including the factor $1-p^{-2}$, was checked against [S2, Ch. XIII, Ex. 19, printed p. 547, PDF p. 562]. The proof is independently derived; the Chinese remainder theorem is the named external standard input.

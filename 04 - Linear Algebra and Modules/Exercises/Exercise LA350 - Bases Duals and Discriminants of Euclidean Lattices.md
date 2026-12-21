@@ -94,8 +94,23 @@ created: 2026-08-28
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Gram Determinants|Gram Determinants]]
+- [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series|Quadratic Forms and Theta Series]]
+- [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
+
+## Related Exercises
+- [[07 - Modular Forms/Exercises/Exercise MF96 - Normal Convergence of the Lattice Theta Series|MF96]] — Gaussian decay ensures normal convergence of the lattice sums on the two sides of theta inversion.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA329 - Lattice Index Equals the Covolume Ratio|LA329]] — The reciprocal covolume of the dual lattice determines the factor in Poisson summation.
 
 ## Notes
+
+> [!example] The dual lattice in the theta transformation
+> Write $L=B\mathbb Z^k$ with basis columns and let $v=|\det B|$. Part (b) gives $L^*=B^{-t}\mathbb Z^k$. For the [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series#Theta Series of Quadratic Forms|theta series]] $\Theta_L(\tau)=\sum_{x\in L}e^{\pi i\tau\|x\|^2}$, Poisson summation and the Gaussian Fourier transform give, for $y>0$,
+> $$
+> \Theta_L(iy)=v^{-1}y^{-k/2}\Theta_{L^*}(i/y).
+> $$
+> Indeed the transform of $e^{-\pi y\|x\|^2}$ with kernel $e^{-2\pi i x\cdot\xi}$ is $y^{-k/2}e^{-\pi\|\xi\|^2/y}$. These two analytic facts are external inputs. The lattice computation supplies both the frequency lattice and the factor $v^{-1}$.
+>
+> For an integral [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|lattice]], part (d) gives $[L^*:L]=v^2$. If this index is one, inversion uses the original lattice. Invariance under the other [[07 - Modular Forms/Concepts/Modular Group|modular generator]] $\tau\mapsto\tau+1$ follows when all squared lengths are even. Self-duality alone does not imply evenness, as $\mathbb Z$ shows.
 
 - **Routing:** Linear Algebra is primary because basis matrices, Gram matrices, and covolumes determine the dual and its index.
 - **Source status:** [S1, Ch. 14, Misc. M.9, printed p. 441, PDF p. 453]. The induction and matrix formulas are independent.

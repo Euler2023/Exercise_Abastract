@@ -90,6 +90,9 @@ created: 2026-10-24
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 - [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA193 - Changes of Lattice Basis|LA193]] — Reindexing an absolutely convergent sum over a lattice gives the weight factor under a basis change.
+
 ## Notes
 
 - **Analytic inputs:** The Weierstrass $M$-test, locally uniform limit theorem and removable singularity theorem are imported elementary complex-analysis results.

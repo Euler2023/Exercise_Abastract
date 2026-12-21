@@ -25,6 +25,9 @@ created: 2026-09-06
 > g(n)=\sum_{d\mid n}\mu(n/d)f(d).
 > $$
 
+> [!info] The function in Lang II.12(c)
+> The [[02 - Ring Theory/Concepts/Dirichlet Convolution and Mobius Inversion|Möbius function]] has $\mu(1)=1$, takes the value $(-1)^r$ on a product of $r$ distinct primes and is zero on multiples of a prime square. Under Dirichlet convolution it is the inverse of the constant function $1$, so $\sum_{d\mid n}\mu(d)$ is $1$ for $n=1$ and $0$ otherwise [S2, Ch. II, Ex. 12(c), printed p. 116, PDF p. 131].
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -60,12 +63,22 @@ created: 2026-09-06
 
 - [[02 - Ring Theory/Concepts/Dirichlet Convolution and Mobius Inversion|Dirichlet Convolution and Mobius Inversion]]
 - [[01 - Group Theory/Concepts/Group Definition|Group Definition]]
+- [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 
 ## Related Exercises
 
 - [[02 - Ring Theory/Exercises/Exercise R216 - Dirichlet Convolution and Mobius Inversion|R216]] — Compare ring-valued Dirichlet convolution with inversion for functions taking values in an arbitrary abelian group.
+- [[07 - Modular Forms/Exercises/Exercise MF18 - Bernoulli Numbers Zeta Values and Eisenstein Coefficients|MF18]] — Its weight-four Fourier expansion supplies the divisor sum inverted here.
+- [[03 - Field Theory/Exercises/Exercise F82 - Counting Irreducible Polynomials over a Finite Field|F82]] — Apply inversion to the degree-weighted sum counting all roots of $X^{q^n}-X$.
 
 ## Notes
+
+> [!example] Modular forms and inversion of a divisor sum
+> Let $a_n$ be the coefficient of $q^n$ in the normalized [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein series]] $E_4$, where $q=e^{2\pi i\tau}$ and $\operatorname{Im}\tau>0$. For $n\ge1$, [S7, Ex. 1.1.7(a),(b), printed pp. 9–10, PDF pp. 24–25] gives $a_n=240\sum_{d\mid n}d^3$. Applying [[02 - Ring Theory/Concepts/Dirichlet Convolution and Mobius Inversion|Möbius inversion]] in the additive group of integers yields
+> $$
+> \sum_{d\mid n}\mu(n/d)a_d=240n^3.
+> $$
+> At $n=2$ this reads $2160-240=240\cdot8$. The constant coefficient $a_0=1$ never enters the inversion.
 
 - **Routing:** Divisor convolution and the Möbius identity provide the entire calculation, so this note is in Ring Theory with the existing Möbius material. Only an additive abelian group of values is required.
 

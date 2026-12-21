@@ -48,6 +48,9 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Modular Forms Definition]]
 - [[07 - Modular Forms/Concepts/L-functions]]
 
+## Related Exercises
+- [[06 - Representation Theory/Exercises/Exercise Rep134 - Irreducibility of Principal Series for SL2 over a Finite Field|Rep134]] — The inducing character on the first diagonal entry becomes the inverse character on the second, with the same parity at $-1$.
+
 ## Notes
 
 - **Source status:** The complete original problem was checked on the rendered 200 dpi source pages [S7, Exercise 4.3.3, printed p. 120 / PDF p. 134]. The solution is independently supplied; statements assigned as exercises are not treated as proofs printed in the textbook.

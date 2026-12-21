@@ -40,7 +40,7 @@ created: 2026-08-28
 > \qquad \delta^2=-6.
 > $$
 >
-> The difference $3\delta-2\delta=delta$ shows that
+> The difference $3\delta-2\delta=\delta$ shows that
 >
 > $$
 > AB=(6,\delta).
@@ -67,8 +67,21 @@ created: 2026-08-28
 - [[02 - Ring Theory/Concepts/Ideals|Ideals]]
 - [[02 - Ring Theory/Concepts/Principal Ideal Domains|Principal Ideal Domains]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Number Fields and Rings of Integers]]
+- [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA618 - Invertible Lattice Maps and Isogenies of Complex Tori|LA618]] — Each inclusion in the chain of ideal lattices defines an isogeny with kernel the corresponding lattice quotient.
 
 ## Notes
+
+> [!example] Factoring a degree-six endomorphism
+> The equality $AB=\delta R$ gives a chain of [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|lattices]] $\delta R\subseteq A\subseteq R$. Their indices are $[A:\delta R]=3$ and $[R:A]=2$ by the displayed bases. Thus the identity induces successive [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|isogenies]] $\mathbb C/\delta R\to\mathbb C/A\to\mathbb C/R$ of degrees three and two. Identify the first torus with $\mathbb C/R$ via $z+R\mapsto\delta z+\delta R$. The composite is multiplication by $\delta$, a [[07 - Modular Forms/Concepts/j-Invariant#Complex multiplication|complex multiplication]] endomorphism of degree six. These two steps occur in the level-one [[07 - Modular Forms/Concepts/Hecke Operators|Hecke correspondences]] at three and two. Using $B$ as the intermediate lattice reverses the two degrees.
+>
+> Independent application of [S7, Diamond–Shurman, §1.3, printed pp. 27–28, PDF pp. 42–43. §1.3, printed p. 30, PDF p. 45. §5.2, printed pp. 174–175, PDF pp. 188–189].
 
 - **Routing:** Ring Theory is primary because multiplication of finitely generated ideals produces the lattice basis.
 - **Source status:** The problem is from [S1, Ch. 13, §13.4, Ex. 4.1, printed p. 409, PDF p. 421]. The product-generator reduction is independent.

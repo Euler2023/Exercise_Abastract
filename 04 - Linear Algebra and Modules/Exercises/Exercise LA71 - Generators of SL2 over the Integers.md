@@ -60,7 +60,19 @@ created: 2026-08-23
 
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[02 - Ring Theory/Concepts/Euclidean Domains|Euclidean Domains]]
+- [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA582 - Euclidean Reduction and Generators of SL2Z|LA582]] — Derive the translation and inversion generators by Euclidean reduction of the bottom row.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA410 - Two Generators of SL2 Integers|LA410]] — Compare the two integral generating pairs using the identities for $S$ and $E'$.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA72 - Free Semigroup of Nonnegative Unimodular Matrices|LA72]] — The nonnegative generators give the full integral determinant-one group once their inverses are allowed.
 
 ## Notes
+
+> [!example] From row additions to the modular group
+> The [[07 - Modular Forms/Concepts/Modular Group|modular group]] acts on the [[07 - Modular Forms/Concepts/Modular Group#Action on Upper Half-Plane|upper half-plane]] by fractional linear transformations. Its usual generators translate $\tau$ to $\tau+1$ and send $\tau$ to $-1/\tau$ [Diamond–Shurman, S7, §1.1, printed p. 2, PDF p. 17].
+>
+> In the notation of this exercise, the two matrices are $T=E$ and $S=E^{-1}E'E^{-1}=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$. Conversely $E'=ST^{-1}S^{-1}$. Thus both pairs generate the same group even before we identify matrices differing by the sign $-I$.
 
 - **Source status:** The problem statement is transcribed from [S1, Ch. 2, Misc. Problems, Ex. M.14, printed pp. 76–77, PDF pp. 88–89]. The solution is an independent derivation for this vault, not a solution printed in Artin.

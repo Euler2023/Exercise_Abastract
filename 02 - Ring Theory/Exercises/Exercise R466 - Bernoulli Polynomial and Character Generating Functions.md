@@ -64,6 +64,10 @@ created: 2026-10-28
 - [[02 - Ring Theory/Concepts/Euclidean Domains]]
 - [[02 - Ring Theory/Concepts/Product Rings and the Chinese Remainder Theorem]]
 
+## Related Exercises
+- [[02 - Ring Theory/Exercises/Exercise R249 - Bernoulli Polynomial Distribution and Difference Formulas|R249]] — Weighting the ordinary distribution identity by residue classes gives the character version.
+- [[02 - Ring Theory/Exercises/Exercise R250 - Generalized Bernoulli Polynomials for Periodic Functions|R250]] — Evaluate the periodic generating series at zero to obtain generalized Bernoulli numbers.
+
 ## Notes
 
 - **Source status:** The complete original problem was checked on the rendered 200 dpi source pages [S7, Exercise 4.7.2, printed p. 137 / PDF p. 151]. The solution is independently supplied; statements assigned as exercises are not treated as proofs printed in the textbook.

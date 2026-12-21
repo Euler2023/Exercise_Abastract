@@ -82,12 +82,21 @@ created: 2026-08-28
 
 - [[02 - Ring Theory/Concepts/Ideal Classes and Class Groups|Ideal Classes and Class Groups]]
 - [[02 - Ring Theory/Concepts/Prime Splitting in Quadratic Fields|Prime Splitting in Quadratic Fields]]
+- [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
 
 ## Related Exercises
 
 - [[02 - Ring Theory/Exercises/Exercise R156 - Ideal Lattice Shapes in Five Quadratic Orders|R156]] — Compare the ideal lattices with those representing the classes of this quadratic order.
+- [[02 - Ring Theory/Exercises/Exercise R171 - A Common Principalizing Ideal Characterizes Similarity|R171]] — Similarity of the two ramified prime ideals is exactly the equality detected here by the modular invariant.
 
 ## Notes
+
+> [!example] Two different periods of the same nonprincipal class
+> Set $\delta=i\sqrt6$. Dividing $P$ by $2$ and $Q$ by $3$ gives the period ratios $\tau_P=\delta/2$ and $\tau_Q=\delta/3$. The [[07 - Modular Forms/Concepts/Modular Group|modular substitution]] $S(\tau)=-1/\tau$ sends $\tau_P$ to $\tau_Q$, so their [[07 - Modular Forms/Concepts/j-Invariant|modular invariant]] satisfies $j(\delta/2)=j(\delta/3)$. This value differs from $j(\delta)$, since equality would identify the [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|complex tori]] of $P$ and $R$ by a complex scaling and make $P$ principal. The two distinct values therefore label the two [[02 - Ring Theory/Concepts/Ideal Classes and Class Groups|ideal classes]].
+>
+> Independent application of [S7, Diamond–Shurman, §1.3, printed pp. 26–27, PDF pp. 41–42. §3.2, printed pp. 72–73, PDF pp. 86–87].
 
 - **Routing:** Ring Theory is primary because residue fields, prime-ideal products, and ideal similarity determine the class group.
 - **Source status:** The problem is from [S1, Ch. 13, §13.7, Ex. 7.4, printed p. 410, PDF p. 422]. The quotient, product, and class-group computations are independent.

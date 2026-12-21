@@ -69,6 +69,10 @@ created: 2026-10-28
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
 
+## Related Exercises
+- [[05 - Galois Theory/Exercises/Exercise Gal13 - A4 Mobius Group and Its Fixed Field|Gal13]] — The genus calculation for $p=3$ permits a rational coordinate for the tetrahedral action.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA405 - Orders of Special and Projective Special Linear Groups|LA405]] — The order of the projective group supplies the covering degree in the genus formula for $X(p)$.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 71 / PDF 85. The solution above is independently derived.

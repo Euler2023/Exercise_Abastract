@@ -78,6 +78,9 @@ created: 2026-10-28
 - [[08 - Arithmetic Geometry/Concepts/Elliptic Curves Arithmetic|Elliptic Curves Arithmetic]]
 - [[08 - Arithmetic Geometry/Concepts/Algebraic Varieties|Algebraic Varieties]]
 
+## Related Exercises
+- [[05 - Galois Theory/Exercises/Exercise Gal119 - Degree of Rational Functions and Automorphisms of Rational Function Fields|Gal119]] — The three roots of the Weierstrass cubic are the coordinates used to normalize the level-two parameter.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise and its subparts were checked against the original PDF rendered at 200 dpi, printed p. 261 / PDF p. 274. The source assigns this exercise; its appearance there is not a source proof.

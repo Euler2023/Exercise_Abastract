@@ -76,6 +76,9 @@ created: 2026-10-28
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
 
+## Related Exercises
+- [[03 - Field Theory/Exercises/Exercise F95 - Differentials of Rational Functions and the Logarithmic Differential|F95]] — In a cusp coordinate the logarithmic differential of a simple pole has residue $-1$.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 83 / PDF 97. The solution above is independently derived.

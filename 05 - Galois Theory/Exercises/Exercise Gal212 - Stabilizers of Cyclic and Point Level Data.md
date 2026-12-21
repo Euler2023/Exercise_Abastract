@@ -65,6 +65,9 @@ created: 2026-10-28
 - [[05 - Galois Theory/Concepts/Fundamental Theorem|Fundamental Theorem]]
 - [[03 - Field Theory/Concepts/Function Fields|Function Fields]]
 
+## Related Exercises
+- [[05 - Galois Theory/Exercises/Exercise Gal120 - Automorphisms of Rational Function Fields over Finite Fields|Gal120]] — Fixing a line models a cyclic subgroup, while fixing a vector retains a generator.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise and its subparts were checked against the original PDF rendered at 200 dpi, printed p. 298 / PDF p. 311. The source assigns this exercise; its appearance there is not a source proof.

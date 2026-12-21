@@ -57,12 +57,24 @@ created: 2026-09-06
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
 - [[03 - Field Theory/Concepts/Degree of Extension|Degree of Extension]]
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+- [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+- [[07 - Modular Forms/Concepts/Modular Functions|Modular Functions]]
+- [[07 - Modular Forms/Concepts/Fundamental Domain|Fundamental Domain]]
 
 ## Related Exercises
 
 - [[03 - Field Theory/Exercises/Exercise F61 - Automorphisms of the Rational Function Field|F61]] — Compare the fractional linear description with the special case of complex coefficients.
+- [[07 - Modular Forms/Exercises/Exercise MF19 - Special Values of the Modular Invariant at Elliptic Points|MF19]] — Fixing the two elliptic values and the cusp removes the freedom to change the modular coordinate.
+- [[03 - Field Theory/Exercises/Exercise F81 - Degrees of Rational Function Subfields|F81]] — A generator must give a subextension of degree one, which forces a fractional linear function.
 
 ## Notes
+
+> [!example] Three marked values on the modular curve
+> Over $\mathbb C$, use the [[07 - Modular Forms/Concepts/j-Invariant|classical modular invariant]] $j$ as the variable $X$. It identifies the compact [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curve]] $X(1)$ with the sphere. The [[07 - Modular Forms/Concepts/Fundamental Domain#Special Points|elliptic points]] represented by $\rho=e^{2\pi i/3}$ and $i$ have coordinates $0$ and $1728$, and the [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|cusp]] has coordinate $\infty$ [Diamond–Shurman, S7, printed pp. 7, 73, PDF pp. 22, 87].
+>
+> The exercise gives every change of [[07 - Modular Forms/Concepts/Modular Functions#Hauptmodul|Hauptmodul]] over $\mathbb C$. Requiring the cusp to stay at infinity leaves $j\mapsto aj+b$. Preserving the two labelled elliptic values in turn forces $b=0$ and $a=1$. Thus the three marked points uniquely normalize the generator.
 
 - **Routing:** Field Theory is primary because the generator and extension-degree calculation controls the classification. No analytic or complex-geometric argument is needed.
 - **Imported input:** Gauss’s lemma for a polynomial over a UFD is used in the degree lemma [S2, Ch. IV, §2, printed pp. 181-182, PDF pp. 196-197].

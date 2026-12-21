@@ -2,6 +2,18 @@
 
 Complete change history for the Abstract Algebra Exercises vault, newest first. The [README](README.md#changelog) displays only the latest three entries.
 
+### 2026-12-21 (Modular forms in Artin and Lang)
+
+- Used Exercise Manager keyword and related-file searches, local BGE-M3 retrieval and a source-filtered Markdown review. Added modular applications to 86 exercises (57 Artin, 29 Lang), including F61. Linked definitions in the text and added or completed 166 reciprocal exercise pairs. Concept pages retain dynamic exercise lists.
+- Explained the elliptic invariant, discriminant normalizations, cusp and generator changes in F61. Corrected the normalization and elliptic orders in Modular Functions. Added the Legendre parameter and complex multiplication to j-Invariant.
+- Restated cited material, flagged the printed exponent in Lang IV.27(d) and clarified the source references in R156 and LA255. Completed the normal-subgroup argument in G135, corrected the denominator degree in Gal13 and repaired math formatting in four solutions and Fixed Fields.
+- Checked selected original pages, exact rational identities, group and theta counts, links, formulas and archive queries. Sources and learning statuses are unchanged, including the existing nonstandard status in LA250 and LA252. Page rendering and validation ran in memory and left no temporary files.
+
+### 2026-12-21 (F61 and the modular function field)
+
+- Added a level-one application to F61 and linked MF7 and MF42. The example distinguishes the modular action on the upper half-plane from changes of the generator on the quotient and explains how the Laurent expansion fixes the coordinate.
+- Checked Artin M.6 and Diamond–Shurman §3.2 on rendered pages. The problem, proof, classification and study status are unchanged. All page checks ran in memory and left no temporary files.
+
 ### 2026-12-21 (Exercise retrieval, solution templates and corrections)
 
 - Documented vault-root Exercise Manager keyword, local BGE-M3 and related-file searches in AGENTS.md and CLAUDE.md. Updated the exercise template and the Artin/Lang skill with source checks, restatements of cited passages, independent proof review and annotated cross-links. The project rules also cover concept backlinks and shared DataviewJS progress.

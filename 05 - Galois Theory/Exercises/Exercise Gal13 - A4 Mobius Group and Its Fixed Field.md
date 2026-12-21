@@ -39,13 +39,29 @@ created: 2026-08-12
 > \frac{2(t^4+1)(t^2-2t-1)(t^2+2t-1)(t^4+6t^2+1)}
 > {t^2(t-1)^2(t+1)^2(t-i)^2(t+i)^2}.
 > $$
-> It is $G$-invariant. Its numerator and denominator have degree $12$, and a generic value has twelve preimages, so $[\mathbb C(t):\mathbb C(J)]=12=|G|$. Therefore $\mathbb C(t)^G=\mathbb C(J)$.
+> It is $G$-invariant. Its numerator has degree $12$ and its denominator has degree $10$. None of $0,\pm1,\pm i$ is a numerator root, so the fraction is reduced. Its degree as a rational map is $12$, hence $[\mathbb C(t):\mathbb C(J)]=12=|G|$. Therefore $\mathbb C(t)^G=\mathbb C(J)$.
 
 ## Related Concepts
 
 - [[05 - Galois Theory/Concepts/Fixed Fields|Fixed Fields]]
 - [[01 - Group Theory/Concepts/Symmetric Groups|Symmetric and Alternating Groups]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+- [[03 - Field Theory/Concepts/Function Fields|Function Fields]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+
+## Related Exercises
+- [[01 - Group Theory/Exercises/Exercise G136 - Small Projective Linear Groups|G136]] — At level three the projective quotient acts as $A_4$, giving a degree-twelve invariant.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG73 - Genus of the Principal Prime Level Curve|AG73]] — The genus calculation for $p=3$ permits a rational coordinate for the tetrahedral action.
+- [[03 - Field Theory/Exercises/Exercise F61 - Automorphisms of the Rational Function Field|F61]] — Two generators of the invariant field on the quotient sphere differ by a fractional linear map.
 
 ## Notes
+
+> [!example] An order-twelve quotient at level three
+> The [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curve]] $X(3)$ has genus zero, as computed in [[08 - Arithmetic Geometry/Exercises/Exercise AG73 - Genus of the Principal Prime Level Curve|AG73]]. The [[03 - Field Theory/Concepts/Function Fields|function field]] extension over $\mathbb C(j)$ has group $\mathrm{PSL}_2(\mathbb F_3)\cong A_4$ by reduction modulo three [Diamond–Shurman, S7, §7.5, printed p. 284, PDF p. 297]. In a coordinate on $X(3)$ this gives an $A_4$ of fractional linear transformations.
+>
+> Here is why the comparison works up to a change of coordinate. Conjugate a nonidentity element of the normal Klein four group to $t\mapsto-t$. Another commuting involution must exchange $0$ and $\infty$, hence is $t\mapsto c/t$. Rescaling $t$ makes $c=1$. The centralizer of both involutions consists of $t\mapsto\pm t,\pm1/t$. Thus the normalizer modulo this four-group embeds in $S_3$ by permutation of its three involutions. There is only one subgroup of order three in $S_3$, so the normalized $A_4$ is unique.
+>
+> Consequently, after identifying the actions, the orbit sum $J(t)$ and the [[07 - Modular Forms/Concepts/j-Invariant|classical modular invariant]] $j$ generate the same fixed field. They differ by a fractional linear change of the target coordinate. The orbit sum alone imposes no normalization at the [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|cusp]].
 
 The finite matrix enumeration is an exact computational verification of the displayed orbit; invariance and the degree argument prove the fixed-field claim.

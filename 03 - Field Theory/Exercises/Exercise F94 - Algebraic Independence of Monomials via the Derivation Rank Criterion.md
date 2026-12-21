@@ -155,6 +155,9 @@ created: 2026-09-15
 - [[04 - Linear Algebra and Modules/Concepts/Rank and Nullity|Rank and Nullity]]
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor|Dual spaces as Hom spaces]]
 
+## Related Exercises
+- [[03 - Field Theory/Exercises/Exercise F95 - Differentials of Rational Functions and the Logarithmic Differential|F95]] — The logarithmic differential of a monomial recovers its row of exponents.
+
 ## Notes
 
 - **Source and proof status**: [S2, Ch. VIII, Exercise 9, printed p. 375, PDF p. 390]. The original subscript in $z_r$ is retained; it is not an identified source error. In the hint, $K$ means $k(z_1,\ldots,z_r)$.

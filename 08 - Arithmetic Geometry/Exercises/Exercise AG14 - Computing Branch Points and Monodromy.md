@@ -125,7 +125,23 @@ created: 2026-08-10
 - [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
 - [[08 - Arithmetic Geometry/Concepts/Algebraic Varieties|Algebraic Varieties]]
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+
+## Related Exercises
+- [[05 - Galois Theory/Exercises/Exercise Gal119 - Degree of Rational Functions and Automorphisms of Rational Function Fields|Gal119]] — The degree-six fraction for $j$ gives a polynomial whose branch cycles can be checked exactly.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG13 - Riemann Existence for Quadratic Extensions|AG13]] — Taking the signs of the three branch permutations detects exactly the two branch values of the quadratic quotient.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG71 - Riemann Hurwitz and the Modular Genus Formula|AG71]] — The three cycle types contribute $4+3+3=10$ to ramification in a degree-six map of spheres.
 
 ## Notes
+
+> [!example] An exact test for a monodromy program
+> For the map of [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curves]] $X(2)\to X(1)$, use the [[07 - Modular Forms/Concepts/j-Invariant#The Legendre parameter and level two|Legendre parameter]] $x$ and the [[07 - Modular Forms/Concepts/j-Invariant|modular invariant]] $t=j$. Clearing denominators gives
+> $$
+> P(t,x)=256(1-x+x^2)^3-tx^2(1-x)^2.
+> $$
+> At $t=0$ the two roots are triple. At $t=1728$ the polynomial factors as $64(x+1)^2(2x-1)^2(x-2)^2$. The derivative $P_t$ is nonzero at all these roots. At infinity the rational map has double poles at $x=0,1,\infty$. Thus the expected [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|cycle types]] are $(3,3)$, $(2,2,2)$ and $(2,2,2)$ in that order. A search restricted to finite discriminant roots misses the last fibre.
+>
+> This is an independent test case for the level-two action [Diamond–Shurman, S7, §7.5, printed p. 284, PDF p. 297]. Exact elimination gives $\operatorname{disc}_x P=2^{30}t^4(t-1728)^3$.
 
 This implements the continuation procedure described in S1 on printed p. 468, PDF p. 480. The resultant gives exact candidates; numerical root tracking gives computational verification of permutations, not a symbolic proof for every input. Multiple roots, singular curves, near-colliding branch values, and nonpolynomial coefficients require higher precision or certified continuation.

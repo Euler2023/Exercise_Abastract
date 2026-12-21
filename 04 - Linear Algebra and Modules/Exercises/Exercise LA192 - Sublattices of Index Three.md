@@ -59,8 +59,19 @@ created: 2026-08-24
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[04 - Linear Algebra and Modules/Concepts/Quotient Modules|Quotient Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Vector Spaces|Vector Spaces]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA628 - Torsion Lattices in the Prime Hecke Correspondence|LA628]] — The prime Hecke correspondence labels these same lines by their generators in the torsion subgroup.
 
 ## Notes
+
+> [!example] The four quotients in the Hecke correspondence at 3
+> After scaling, choose $L=\mathbb Z\tau+\mathbb Z$ with $\operatorname{Im}\tau>0$ and form the [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|complex torus]] $E_\tau=\mathbb C/L$. For each index-three [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|sublattice]] $H$, division by $3$ identifies $H/3L$ with $(\tfrac13H)/L$, a subgroup of order $3$ in $E_\tau$. The generators $(\tau+r)/3$ for $r=0,1,2$ and $1/3$, taken modulo $L$, give the four lines. Quotienting by them gives $E_{(\tau+r)/3}$ and $E_{3\tau}$, respectively, after scaling the last quotient lattice by $3$. The level-one [[07 - Modular Forms/Concepts/Hecke Operators|Hecke operator]] $T_3$ counts each kernel once, even when two quotient tori are isomorphic.
+>
+> Independent application of [S7, Diamond–Shurman, §5.2, printed pp. 174–175, PDF pp. 188–189].
 
 - More generally, a rank-two lattice has $p+1$ sublattices of index $p$ for every prime $p$.
 - **Source status:** The problem is from [S1, Ch. 6, §5, Ex. 5.3, printed p. 188, PDF p. 200]. The quotient-space count is an independent solution.

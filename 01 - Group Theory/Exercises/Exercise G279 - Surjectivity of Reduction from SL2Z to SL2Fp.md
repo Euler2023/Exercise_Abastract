@@ -70,8 +70,21 @@ created: 2026-08-28
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+- [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA584 - Lifting Unimodular Matrices Modulo N|LA584]] — Lift determinant-one matrices for arbitrary modulus by first making the bottom row primitive.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA407 - Reduction of SL2 Integers Is Surjective|LA407]] — Generalize the elementary matrix argument from a field to a residue ring.
+- [[05 - Galois Theory/Exercises/Exercise Gal120 - Automorphisms of Rational Function Fields over Finite Fields|Gal120]] — Reduction onto the special linear group accounts for the projective group acting on the lines of $E[p]$.
 
 ## Notes
+
+> [!example] A line stabilizer at prime level
+> The [[07 - Modular Forms/Concepts/Congruence Subgroups|principal congruence subgroup]] $\Gamma(p)$ is the kernel of reduction, and [[07 - Modular Forms/Concepts/Congruence Subgroups#Important Congruence Subgroups|the congruence subgroup]] $\Gamma_0(p)$ consists of matrices with lower left entry divisible by $p$ [Diamond–Shurman, S7, §1.2, printed p. 13, PDF p. 28].
+>
+> By this exercise, the [[07 - Modular Forms/Concepts/Modular Group|modular group]] acts transitively on the lines in $\mathbb F_p^2$. Indeed any nonzero vector can be completed to a determinant-one basis modulo $p$, and that matrix lifts to $SL_2(\mathbb Z)$. The signs act identically on lines. The stabilizer of $\mathbb F_p(1,0)^{\mathsf T}$ in $SL_2(\mathbb Z)$ is $\Gamma_0(p)$, so its index is $(p^2-1)/(p-1)=p+1$.
 
 - **Routing:** Group Theory is primary because the proof is a generation argument for special linear groups.
 - **Source status:** [S1, Ch. 15, Misc. *M.7, printed p. 476, PDF p. 488]. The elementary-matrix proof is independent.

@@ -160,6 +160,9 @@ created: 2026-01-19
 - [[01 - Group Theory/Concepts/Cyclic Groups|Cyclic Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 
+## Related Exercises
+- [[07 - Modular Forms/Exercises/Exercise MF37 - Homeomorphism of the Elliptic Quotient Chart|MF37]] — The stabilizers in the fundamental domain determine the exponents of the local power maps.
+
 ## Notes
 
 - **Source status:** Both parts (a) and (b) were transcribed from Fred Diamond and Jerry Shurman, *A First Course in Modular Forms*, corrected fourth printing 2016, Exercise 2.3.5, printed p. 56 / PDF p. 71. All four conclusions of the referenced Corollary 2.3.4 are included, printed p. 55 / PDF p. 70. The appendix hint for (a) was checked on printed p. 415 / PDF p. 426.

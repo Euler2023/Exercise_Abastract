@@ -93,6 +93,8 @@ created: 2026-10-24
 ## Related Exercises
 
 - [[08 - Arithmetic Geometry/Exercises/Exercise AG68 - Square and Hexagonal Weierstrass Lattices|AG68]] — The special Weierstrass invariants determine the rescalings to the square and hexagonal cubic models.
+- [[02 - Ring Theory/Exercises/Exercise R161 - Failure of the Main Lemma in a Nonmaximal Order|R161]] — The larger multiplier ring produces the hexagonal lattice whose Weierstrass equation has no linear term.
+- [[02 - Ring Theory/Exercises/Exercise R214 - Units and Irreducibles in Imaginary Quadratic Orders|R214]] — Extra units in the order of discriminant $-3$ give a cubic with vanishing linear term.
 
 ## Notes
 

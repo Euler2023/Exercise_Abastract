@@ -82,8 +82,22 @@ created: 2026-08-28
 - [[02 - Ring Theory/Concepts/Quotient Rings|Quotient Rings]]
 - [[02 - Ring Theory/Concepts/Product Rings and the Chinese Remainder Theorem|Product Rings and the Chinese Remainder Theorem]]
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]
+- [[02 - Ring Theory/Concepts/Subrings|Subrings]]
+- [[02 - Ring Theory/Concepts/Ideals|Ideals]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+- [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+
+## Related Exercises
+
+- [[02 - Ring Theory/Exercises/Exercise R431 - Gaussian Ideals and Period Two Elliptic Points|R431]] — For prime level the Gaussian residue ring counts the ideals in the correspondence with period-two elliptic points.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA345 - Two Gaussian Actions on the Group of Order Five|LA345]] — At five the two Gaussian actions arise by projection onto the two factors of the residue ring.
 
 ## Notes
+
+> [!example] Counting elliptic points of prime level
+> For the [[02 - Ring Theory/Concepts/Subrings|Gaussian integers]] $R=\mathbb Z[i]$, the [[02 - Ring Theory/Concepts/Ideals|ideals]] $J$ with $R/J$ of order $p$ all contain $pR$. Thus they correspond to ideals of index $p$ in the [[02 - Ring Theory/Concepts/Quotient Rings|residue ring]] computed here. The product $\mathbb F_p\times\mathbb F_p$ has two such ideals, the [[03 - Field Theory/Concepts/Finite Fields|finite field]] $\mathbb F_{p^2}$ has none, and $\mathbb F_2[t]/(t^2)$ has just $(t)$. By the Gaussian ideal correspondence, the [[07 - Modular Forms/Concepts/Congruence Subgroups|congruence subgroup]] $\Gamma_0(p)$ therefore has two period-two [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|elliptic points]] if $p\equiv1\pmod4$, none if $p\equiv3\pmod4$, and one at $p=2$. Period means the order of the stabilizer modulo $\{\pm I\}$.
+>
+> Independent application of [S7, Diamond–Shurman, §3.7, Proposition 3.7.1, printed p. 95, PDF p. 109].
 
 - **Routing:** Ring Theory is primary because quotient presentations and the Chinese remainder theorem classify the residue rings.
 - **Structure boundary:** Only the third case is a field; the split case is reduced but not a domain, and the ramified case has nilpotents.

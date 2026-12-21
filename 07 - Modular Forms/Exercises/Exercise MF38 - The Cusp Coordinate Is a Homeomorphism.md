@@ -107,6 +107,9 @@ created: 2026-10-28
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 
+## Related Exercises
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG25 - Discrete Valuations of Meromorphic Function Fields|AG25]] — A local parameter at the added cusp defines a valuation on functions meromorphic there.
+
 ## Notes
 
 - **Source status:** The problem and chart construction were checked on original rendered pages [S7, Exercise 2.4.5, printed p. 62 / PDF p. 77; construction, printed pp. 59–61 / PDF pp. 74–76]. The full topological argument above is independently supplied.

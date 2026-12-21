@@ -63,6 +63,10 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 - [[07 - Modular Forms/Concepts/L-functions|L-functions]]
 
+## Related Exercises
+- [[02 - Ring Theory/Exercises/Exercise R149 - Splitting of Rational Primes in the Eisenstein Integers|R149]] — Changing the sign of one coordinate converts the Eisenstein norm into the quadratic form in the theta series.
+- [[02 - Ring Theory/Exercises/Exercise R186 - Which Norm Ellipse Represents a Split Prime|R186]] — Compare the principal Eisenstein form with a nonprincipal ideal class for which the represented integer changes from $p$ to $2p$.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 162 / PDF 176. The solution above is independently derived.

@@ -77,6 +77,9 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Hecke Operators]]
 - [[07 - Modular Forms/Concepts/Cusp Forms]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA325 - When Three Complex Generators Form a Lattice|LA325]] — Adding a fractional period realizes the quotient by the cyclic group it generates.
+
 ## Notes
 
 - **Source status:** The complete original problem was checked on the rendered 200 dpi source pages [S7, Exercise 5.2.10, printed pp. 178–179 / PDF pp. 192–193]. The solution is independently supplied; statements assigned as exercises are not treated as proofs printed in the textbook.

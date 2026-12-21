@@ -71,12 +71,22 @@ created: 2026-09-26
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[01 - Group Theory/Concepts/Quotient Groups|Quotient Groups]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
 
 ## Related Exercises
 
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA404 - Counting General Linear Groups over Finite Fields|LA404]] — Divide the general linear group order first by the determinant image and then by the scalar center.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG73 - Genus of the Principal Prime Level Curve|AG73]] — Use this projective group order as the degree in the genus calculation at prime level.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA406 - Upper Unitriangular Sylow Subgroups|LA406]] — The determinant image and the scalar centre have order prime to the characteristic, so the Sylow order is unchanged.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA408 - Order of SL2 Modulo an Integer|LA408]] — Compare the prime-power count with the finite-field order at the first level.
 
 ## Notes
+
+> [!example] A geometric check on the missing factor
+> For a prime $p$, reduction onto $SL_2(\mathbb F_p)$ has kernel the [[07 - Modular Forms/Concepts/Congruence Subgroups|principal congruence subgroup]] $\Gamma(p)$. The projection of [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curves]] $X(p)\to X(1)$ has degree $[SL_2(\mathbb Z):\{\pm I\}\Gamma(p)]$ because the two signs act identically [Diamond–Shurman, S7, §1.2, printed p. 13, PDF p. 28 and §3.1, printed p. 66, PDF p. 80].
+>
+> This is exactly the corrected order $|PSL_2(\mathbb F_p)|=p(p^2-1)/\gcd(2,p-1)$ from this exercise. At $p=5$ the degree is $60$. Omitting the factor $p^2-1$ would give the impossible degree $5/2$.
 
 - **Source and proof status:** Both displayed source formulas and $d$ were checked against [S2, Ch. XIII, Ex. 16, printed p. 546, PDF p. 561]. The corrected $PSL_n$ formula and proof are independent.
 - **External standard input:** The multiplicative group of a finite field is cyclic. Equivalently, its number of $n$-th roots of unity is $\gcd(n,q-1)$.

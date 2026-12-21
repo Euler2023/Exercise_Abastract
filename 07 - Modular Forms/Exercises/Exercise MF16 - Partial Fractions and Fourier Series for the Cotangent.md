@@ -79,6 +79,9 @@ created: 2026-10-24
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 
+## Related Exercises
+- [[07 - Modular Forms/Exercises/Exercise MF17 - Fourier Coefficients by Residues and Poisson Summation|MF17]] — The Fourier series for the cotangent permits an independent check on the unfolded residue calculation.
+
 ## Notes
 
 - **Domain:** The partial-fraction identity extends to every $\tau\in\mathbb C\setminus\mathbb Z$. The displayed Fourier series uses $\operatorname{Im}\tau>0$.

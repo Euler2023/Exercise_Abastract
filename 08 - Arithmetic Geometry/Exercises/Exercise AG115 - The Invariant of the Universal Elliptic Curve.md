@@ -64,6 +64,9 @@ created: 2026-10-28
 - [[08 - Arithmetic Geometry/Concepts/Elliptic Curves Arithmetic|Elliptic Curves Arithmetic]]
 - [[08 - Arithmetic Geometry/Concepts/Algebraic Varieties|Algebraic Varieties]]
 
+## Related Exercises
+- [[03 - Field Theory/Exercises/Exercise F61 - Automorphisms of the Rational Function Field|F61]] — The universal equation realizes the coordinate $j$ itself as an elliptic curve invariant.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise and its subparts were checked against the original PDF rendered at 200 dpi, printed p. 290 / PDF p. 303. The source assigns this exercise; its appearance there is not a source proof.

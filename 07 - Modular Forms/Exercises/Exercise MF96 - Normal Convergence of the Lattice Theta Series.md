@@ -68,6 +68,9 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 - [[07 - Modular Forms/Concepts/L-functions|L-functions]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA350 - Bases Duals and Discriminants of Euclidean Lattices|LA350]] — Gaussian decay ensures normal convergence of the lattice sums on the two sides of theta inversion.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 146–147 / PDF 160–161. The solution above is independently derived.

@@ -64,7 +64,20 @@ created: 2026-09-26
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[02 - Ring Theory/Concepts/Quotient Rings|Quotient Rings]]
 - [[02 - Ring Theory/Concepts/Principal Ideal Domains|Principal Ideal Domains]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA584 - Lifting Unimodular Matrices Modulo N|LA584]] — Compare the elementary factorization with a construction that lifts a primitive bottom row.
+- [[01 - Group Theory/Exercises/Exercise G279 - Surjectivity of Reduction from SL2Z to SL2Fp|G279]] — Specialize the reduction map to a prime modulus, where every nonzero entry is a unit.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA408 - Order of SL2 Modulo an Integer|LA408]] — Surjectivity of reduction turns the order modulo $N$ into the index of its kernel.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA410 - Two Generators of SL2 Integers|LA410]] — Reduce the integral generators to compare the two proofs of generation modulo $N$.
 
 ## Notes
+
+> [!example] Congruence subgroups from finite matrix groups
+> The [[07 - Modular Forms/Concepts/Congruence Subgroups|principal congruence subgroup]] $\Gamma(N)$ is the kernel of reduction $\rho_N$ modulo $N$ [Diamond–Shurman, S7, §1.2, printed p. 13, PDF p. 28]. Surjectivity in this exercise therefore identifies $SL_2(\mathbb Z)/\Gamma(N)$ with $SL_2(\mathbb Z/N\mathbb Z)$.
+>
+> For example, let $B$ be the upper triangular subgroup of this finite group. Its inverse image is the [[07 - Modular Forms/Concepts/Congruence Subgroups#Important Congruence Subgroups|congruence subgroup]] $\Gamma_0(N)$, since the lower left entry must vanish modulo $N$. Every element of $B$ lifts, giving $\Gamma_0(N)/\Gamma(N)\cong B$ even for composite $N$.
 
 - **Source and proof status:** The map, positive-$N$ hypothesis, and printed hint were checked against [S2, Ch. XIII, Ex. 18, printed p. 547, PDF p. 562]. The proof is independently derived; it uses the Chinese remainder theorem as a named external standard input.

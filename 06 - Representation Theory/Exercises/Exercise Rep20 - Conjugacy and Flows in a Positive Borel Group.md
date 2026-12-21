@@ -98,6 +98,7 @@ created: 2026-08-24
 
 - [[06 - Representation Theory/Exercises/Exercise Rep19 - One-Parameter Groups of the Positive Affine Group|Rep19]] — The action on projective coordinates gives the positive affine group via $(x,y)\mapsto(x^2,xy)$.
 - [[06 - Representation Theory/Exercises/Exercise Rep21 - One-Parameter Groups of Upper Triangular Matrices|Rep21]] — Dropping the determinant constraint allows arbitrary triangular generators.
+- [[06 - Representation Theory/Exercises/Exercise Rep43 - Topological Structure of SL2R|Rep43]] — The ray stabilizer in the decomposition of $\mathrm{SL}_2(\mathbb R)$ is the positive triangular group studied here.
 
 ## Notes
 

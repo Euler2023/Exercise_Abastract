@@ -60,8 +60,22 @@ created: 2026-08-24
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 - [[01 - Group Theory/Concepts/Symmetric Groups|Symmetric Groups]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA199 - Class Equation of SL2 over F3|LA199]] — See how the conjugacy classes of $SL_2(\mathbb F_3)$ combine when passing to $A_4$.
+- [[01 - Group Theory/Exercises/Exercise G358 - Degree of a Modular Curve Projection|G358]] — Prove the degree formula accounting for whether the negative identity survives reduction.
+- [[01 - Group Theory/Exercises/Exercise G52 - A Fractional Linear Model of S3|G52]] — The six changes of a level-two basis permute the three nonzero points of order two.
+- [[05 - Galois Theory/Exercises/Exercise Gal13 - A4 Mobius Group and Its Fixed Field|Gal13]] — At level three the projective quotient acts as $A_4$, giving a degree-twelve invariant.
 
 ## Notes
+
+> [!example] The first two nontrivial levels
+> For a prime $p$, the kernel of reduction onto $SL_2(\mathbb F_p)$ is the [[07 - Modular Forms/Concepts/Congruence Subgroups|principal congruence subgroup]] $\Gamma(p)$. The projection of [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curves]] $X(p)\to X(1)$ has degree $[SL_2(\mathbb Z):\{\pm I\}\Gamma(p)]$ [Diamond–Shurman, S7, §1.2, printed p. 13, PDF p. 28 and §3.1, printed p. 66, PDF p. 80].
+>
+> Thus the quotient controlling the degree is $PSL_2(\mathbb F_p)$. The actions in this exercise identify it with $S_3$ at level two and $A_4$ at level three. The corresponding degrees are $6$ and $12$. The sign already disappears modulo $2$, whereas modulo $3$ it identifies pairs among the $24$ matrices.
 
 - The kernel calculation explains why the projective, rather than special linear, group acts faithfully.
 - **Source status:** The small nonsimple cases are discussed at [S1, Ch. 9, §9.8, printed p. 281, PDF p. 293], and Ex. 8.2 was visually checked at [S1, printed p. 287, PDF p. 299]. The permutation descriptions are independent.

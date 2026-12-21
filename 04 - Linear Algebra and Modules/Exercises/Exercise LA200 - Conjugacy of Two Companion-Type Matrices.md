@@ -84,8 +84,19 @@ created: 2026-08-24
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Quadratic Forms|Quadratic Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
+- [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
+- [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA351 - Fixed Points and Dynamics of Mobius Transformations|LA351]] — Opposite elliptic rotations can be distinguished by their multipliers at a fixed point.
+- [[07 - Modular Forms/Exercises/Exercise MF37 - Homeomorphism of the Elliptic Quotient Chart|MF37]] — Both generators of a stabilizer of order three yield the same local quotient by rotations.
 
 ## Notes
+
+> [!example] Opposite rotations at an elliptic point
+> For $d=1$, $B_1$ acts as $ST:z\mapsto-1/(z+1)$ in the [[07 - Modular Forms/Concepts/Modular Group|modular group]]. It fixes $\rho=e^{2\pi i/3}$. The matrix $A_1$ acts as $z\mapsto1/(1-z)$ and fixes $\rho+1$. Conjugating $A_1$ by the translation $T^{-1}$ gives $T^{-1}A_1T=B_1^{-1}$.
+>
+> The two derivatives at $\rho$ after this alignment are inverse primitive cube roots. Holomorphic conjugacy preserves the multiplier, so the two rotations cannot be conjugate by a real determinant-one matrix preserving the [[07 - Modular Forms/Concepts/Modular Group#Action on Upper Half-Plane|upper half-plane]]. They generate the same order-three stabilizer after alignment and give the same [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|elliptic quotient chart]].
 
 - This note does not silently repair the ambient dimension; it records the source mismatch before applying the intended $n=2$ interpretation.
 - **Source status:** The mismatch was visually verified at [S1, Ch. 7, §2, Ex. 2.18, printed p. 222, PDF p. 234]. The $GL_2/SL_2$ classification is independent.

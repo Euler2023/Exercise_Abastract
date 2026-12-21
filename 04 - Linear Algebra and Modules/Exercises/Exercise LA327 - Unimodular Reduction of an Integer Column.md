@@ -59,8 +59,21 @@ created: 2026-08-28
 
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 - [[02 - Ring Theory/Concepts/Euclidean Domains|Euclidean Domains]]
+- [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
+- [[07 - Modular Forms/Concepts/Fundamental Domain|Fundamental Domain]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA607 - Primitive Columns and the Action on Cusps|LA607]] — Track primitive integer columns under the fractional linear action on cusps.
+- [[01 - Group Theory/Exercises/Exercise G356 - Finiteness of Cusps from Coset Representatives|G356]] — Start from transitivity at level one and use coset representatives to prove finiteness at higher level.
 
 ## Notes
+
+> [!example] A single cusp at level one
+> For the [[07 - Modular Forms/Concepts/Modular Group|modular group]], a [[07 - Modular Forms/Concepts/Fundamental Domain#Cusps|cusp]] is an orbit in $\mathbb Q\cup\{\infty\}$ under fractional linear transformations [Diamond–Shurman, S7, §2.4, printed p. 57, PDF p. 72].
+>
+> Apply this exercise to $A=(a,c)^{\mathsf T}$ for a reduced fraction $a/c$. Then $PA=(1,0)^{\mathsf T}$. If $\det P=-1$, multiply $P$ on the left by $\operatorname{diag}(1,-1)$ to keep this identity and obtain determinant $1$. Now $P^{-1}$ has first column $A$, so $P^{-1}(\infty)=a/c$. This proves that the [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curve]] $X(1)$ has only one cusp.
 
 - **Routing:** Linear Algebra is primary because the extended Euclidean algorithm is encoded as unimodular row operations.
 - **Source status:** [S1, Ch. 14, §14.4, Ex. 4.7, printed p. 438, PDF p. 450]. The construction is independent.

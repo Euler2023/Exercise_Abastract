@@ -83,6 +83,11 @@ created: 2026-10-24
 - [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
 - [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
 
+## Related Exercises
+- [[02 - Ring Theory/Exercises/Exercise R155 - An Ideal Basis Containing a Positive Integer|R155]] — An oriented ideal basis containing a positive integer gives a period ratio in the same modular orbit.
+- [[02 - Ring Theory/Exercises/Exercise R156 - Ideal Lattice Shapes in Five Quadratic Orders|R156]] — A change between oriented bases preserves the modular orbit of the period ratio.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA193 - Changes of Lattice Basis|LA193]] — A basis change preserves the upper half-plane convention precisely when its determinant is positive.
+
 ## Notes
 
 - **Source status:** The exercise and the complete lemma were checked against rendered original pages at [Diamond–Shurman, Ch. 1, §1.3, printed pp. 25, 31, PDF pp. 40, 46]. The source assigns the lemma's proof to this exercise; the proof above is an independent derivation.

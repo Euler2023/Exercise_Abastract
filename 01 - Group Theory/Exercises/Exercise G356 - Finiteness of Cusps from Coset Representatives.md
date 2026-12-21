@@ -66,6 +66,9 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
 - [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA327 - Unimodular Reduction of an Integer Column|LA327]] — Unimodular column reduction proves transitivity on the rational cusps before passing to a subgroup of finite index.
+
 ## Notes
 
 - **Source status:** The exercise and its referenced lemma were checked against the original rendered pages: [S7, Exercise 2.4.1, printed p. 62 / PDF p. 77; Lemma 2.4.1, printed p. 58 / PDF p. 73]. The source assigns the lemma's proof to this exercise; the derivation above is independent.

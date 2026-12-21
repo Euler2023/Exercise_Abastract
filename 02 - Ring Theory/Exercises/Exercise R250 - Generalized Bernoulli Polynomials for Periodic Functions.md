@@ -33,11 +33,13 @@ created: 2026-09-06
 > $$
 > (d)
 > $$
-> B_{k,f}(X)=\sum_{i=0}^k\binom ki B_{i,f}X^{k-i}
+> B_{k,f}(X)=\sum_{i=0}^k\binom ki B_{i,f}X^{n-i}
 > =B_{k,f}+kB_{k-1,f}X+\cdots+kB_{1,f}X^{k-1}+B_{0,f}X^k.
 > $$
 
 > [!warning] Source issue / scope clarification
+> The first sum in (d) preserves the printed $X^{n-i}$. The expansion immediately below it and coefficient extraction both require $X^{k-i}$. The solution uses this correction.
+>
 > The printed statement does not specify the value ring of $f$. Its factorial and $N$ denominators are interpreted here in a commutative $\mathbb Q$-algebra, for example $\mathbb C$. Part (c) requires $k\ge1$ because it divides by $k$. These are the explicit scope conventions used below.
 
 ## Hints
@@ -81,12 +83,30 @@ created: 2026-09-06
 
 - [[02 - Ring Theory/Concepts/Bernoulli Numbers and Polynomials|Bernoulli Numbers and Polynomials]]
 - [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]
+- [[06 - Representation Theory/Concepts/Characters|Characters]]
+- [[07 - Modular Forms/Concepts/Riemann Zeta Function|Riemann Zeta Function]]
+- [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 
 ## Related Exercises
 
 - [[02 - Ring Theory/Exercises/Exercise R249 - Bernoulli Polynomial Distribution and Difference Formulas|R249]] — Weight the ordinary distribution identity by the values of a periodic function.
+- [[02 - Ring Theory/Exercises/Exercise R466 - Bernoulli Polynomial and Character Generating Functions|R466]] — Setting $X=0$ recovers the generating function for a periodic weight in (4.29).
+- [[07 - Modular Forms/Exercises/Exercise MF83 - Constant Terms from Dirichlet L Values|MF83]] — The constant term involves precisely the Dirichlet special value computed from these generalized numbers.
 
 ## Notes
+
+> [!example] Modular forms and the constant term of a character Eisenstein series
+> Specialize $f$ to a primitive Dirichlet character $\chi$ of conductor $N>1$, a one-dimensional [[06 - Representation Theory/Concepts/Characters|character]] of the units modulo $N$ extended by zero to nonunits. Let $k\ge3$ satisfy $\chi(-1)=(-1)^k$. The [[02 - Ring Theory/Concepts/Bernoulli Numbers and Polynomials|generalized Bernoulli number]] at $X=0$ determines the special value $L(1-k,\chi)=-B_{k,\chi}/k$ of the [[07 - Modular Forms/Concepts/Riemann Zeta Function#Generalizations|Dirichlet L-function]] by analytic continuation [S7, (4.29) and §4.7, printed pp. 135, 137, PDF pp. 149, 151].
+>
+> Substituting into [S7, Thm. 4.5.1, printed p. 129, PDF p. 143] gives the [[07 - Modular Forms/Concepts/Eisenstein Series#Eisenstein Series for Congruence Subgroups|Eisenstein series]] with first character trivial of conductor one. For $q=e^{2\pi i\tau}$ and $\operatorname{Im}\tau>0$,
+> $$
+> E_k^{1,\chi}(\tau)=-\frac{B_{k,\chi}}{k}
+> +2\sum_{n\ge1}\left(\sum_{d\mid n}\chi(d)d^{k-1}\right)q^n.
+> $$
+> The formal identities in Lang hold for arbitrary periodic weights. The modular assertion here uses the stated character and parity hypotheses.
+
+> [!warning] Source issue in part (d)
+> Lang prints $X^{n-i}$ in the first sum [S2, Ch. IV, Ex. 27(d), printed p. 219, PDF p. 234]. The expanded expression on the next line and the coefficient of $t^k$ in $e^{Xt}F_f(t,0)$ both require $X^{k-i}$, as used in the solution.
 
 - **Source context:** The closing note connects the generating-series examples to Riemann-Roch and number theory [S2, Ch. IV, printed pp. 219-220, PDF pp. 234-235]. These applications are context; they are not proof inputs for the four identities.
 

@@ -109,9 +109,20 @@ created: 2026-08-12
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[05 - Galois Theory/Concepts/Kummer Extensions|Kummer Extensions]]
 - [[05 - Galois Theory/Concepts/Cyclic Extensions|Cyclic Extensions]]
-- [[Cyclotomic Extensions]]
+- [[05 - Galois Theory/Concepts/Cyclotomic Extensions|Cyclotomic Extensions]]
+- [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep163 - Primitive Gauss Sums at All Integers|Rep163]] — This extends the nonvanishing argument to primitive characters and treats frequencies that are nonunits.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA62 - Vandermonde Determinants and Polynomial Interpolation|LA62]] — A Vandermonde determinant proves that the vector of Fourier coefficients cannot vanish.
 
 ## Notes
+
+> [!example] Modular forms and nonvanishing of a Gauss sum
+> Apply the same invertible Fourier matrix to a different vector. For odd $p$ take $\alpha_{r+1}=\chi(r)$, $0\le r<p$, with $\chi$ the [[05 - Galois Theory/Concepts/Cyclotomic Extensions#The Quadratic Case of Kronecker-Weber|quadratic character]] modulo $p$, equal to $1$ on nonzero squares, $-1$ on nonsquares and $0$ at zero. These entries need not form a Galois orbit.
+>
+> The zeroth component vanishes because the nonzero squares and nonsquares are equally numerous. For $i\ne0\bmod p$, changing variables $r\mapsto ir$ gives $\gamma_i=\chi(i)g(\chi)$, where $g(\chi)=\sum_r\chi(r)\zeta^r$ sums over all residues. Invertibility now forces $g(\chi)\ne0$. This is the quadratic case of [S7, (4.11)–(4.13), printed p. 118, PDF p. 132], used to normalize [[07 - Modular Forms/Concepts/Eisenstein Series#Eisenstein Series for Congruence Subgroups|character Eisenstein series]] [S7, Thm. 4.5.1, printed p. 129, PDF p. 143].
 
 > [!note] Source notation and cross-reference
 > 1. **Original printing & marking:** Artin, *Algebra* (2nd ed.), Ch. 16, Section 10, Exercise 10.10, printed p. 510, PDF p. 522. In the source printing, this exercise does **not** carry an asterisk `*` (which Artin uses to mark harder problems, e.g. `*9.14`, `*9.15`, `*11.3`).

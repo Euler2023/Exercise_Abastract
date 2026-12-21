@@ -124,6 +124,8 @@ Both formulas are holomorphic at $q_1=0$. The full independent proof is archived
 - [[01 - Group Theory/Concepts/Cyclic Groups|Cyclic Groups]]
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
+- [[07 - Modular Forms/Concepts/Modular Functions#Zeros and Poles|Orders of modular functions]]
+- [[07 - Modular Forms/Concepts/j-Invariant#Special Values|Elliptic values of the modular invariant]]
 
 ## Exercises
 

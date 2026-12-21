@@ -63,6 +63,9 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Hecke Operators]]
 - [[07 - Modular Forms/Concepts/Eisenstein Series]]
 
+## Related Exercises
+- [[02 - Ring Theory/Exercises/Exercise R216 - Dirichlet Convolution and Mobius Inversion|R216]] — Dirichlet convolution separates the two character factors in the Eisenstein coefficients.
+
 ## Notes
 
 - **Source status:** The complete original problem was checked on the rendered 200 dpi source pages [S7, Exercise 5.9.3, printed p. 207 / PDF p. 221]. The solution is independently supplied; statements assigned as exercises are not treated as proofs printed in the textbook.

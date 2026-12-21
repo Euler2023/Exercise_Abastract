@@ -69,13 +69,21 @@ created: 2026-08-28
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
+- [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
 
 ## Related Exercises
 
 - [[01 - Group Theory/Exercises/Exercise G323 - Tits Ping Pong Criterion for Free Products|G323]] — Apply the ping-pong criterion to the action on projective space.
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA351 - Fixed Points and Dynamics of Mobius Transformations|LA351]] — Use attracting and repelling fixed points to choose disjoint domains.
+- [[05 - Galois Theory/Exercises/Exercise Gal118 - Degree Two Extensions over Subfields Not Algebraic over Intersection|Gal118]] — A product of two modular involutions gives a concrete matrix with attracting and repelling fixed points.
 
 ## Notes
+
+> [!example] A free subgroup of the modular group
+> Take $A=\begin{pmatrix}2&1\\1&1\end{pmatrix}$ and $B=T^3AT^{-3}$ with $T(z)=z+1$ in the [[07 - Modular Forms/Concepts/Modular Group|modular group]]. Both matrices have eigenvalues $(3\pm\sqrt5)/2$. The two fixed points of $A$ are the roots of $z^2-z-1=0$, while those of $B$ are their translates by $3$. All four are distinct, so the exercise gives a common $k$ for which $A^k,B^k$ generate a free group. Projection to $\mathrm{PSL}_2(\mathbb Z)$ is injective on this subgroup because a free group has no element of order two.
+>
+> These fixed points lie on the real boundary of the [[07 - Modular Forms/Concepts/Modular Group#Action on Upper Half-Plane|upper half-plane]]. Their irrationality distinguishes them from the rational [[07 - Modular Forms/Concepts/Congruence Subgroups#Cusps|cusps]]. This is an explicit application of the exercise to the modular action.
 
 - **Source status:** The statement, hint, and source diagram were visually checked at [S2, Ch. I, Ex. 56, printed p. 82, PDF p. 97]. The projective-dynamics and ping-pong proof is independent.
 

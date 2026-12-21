@@ -69,8 +69,18 @@ created: 2026-08-28
 
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+- [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF54 - Explicit Matrices for the General Hecke Operator|MF54]] — Transposing the column normal forms gives the upper triangular representatives of the full-level Hecke sum.
 
 ## Notes
+
+> [!example] Why the Hecke representatives are upper triangular
+> Fix index $n>0$. In the ordered period pair $(\tau,1)$ with $\operatorname{Im}\tau>0$, the full-rank column representatives are $B=\begin{pmatrix}a&0\\b&d\end{pmatrix}$ with $ad=n$, $a,d>0$ and $0\le b<d$. Their [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|sublattices]] have bases $(a\tau+b,d)$ and ratios $(a\tau+b)/d$. Thus the level-one [[07 - Modular Forms/Concepts/Hecke Operators|Hecke operator]] $T_n$ uses $B^t$ in its action on $\tau$. Each $d\mid n$ supplies $d$ choices, for a total of $\sum_{d\mid n}d$ terms. This counts representatives before applying the weight factors.
+>
+> Independent application of [S7, Diamond–Shurman, Ex. 5.3.1, printed p. 181, PDF p. 195].
 
 - **Routing:** Linear Algebra is primary because integer column operations classify generating bases of sublattices.
 - **Source issue status:** The printed terminology is preserved above and corrected explicitly; the displayed inequalities and matrix shape match [S1, Ch. 14, Misc. M.6, printed p. 441, PDF p. 453].

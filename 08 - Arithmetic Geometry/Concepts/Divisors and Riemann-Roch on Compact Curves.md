@@ -58,6 +58,7 @@ A positive coefficient of $D$ permits a pole of a specified maximum order. A neg
 - [[03 - Field Theory/Concepts/Function Fields|Function Fields]]
 - [[08 - Arithmetic Geometry/Concepts/Weierstrass Elliptic Functions|Weierstrass Elliptic Functions]]
 - [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+- [[07 - Modular Forms/Concepts/Modular Functions#Zeros and Poles|Divisors of modular functions]]
 
 ## Exercises
 

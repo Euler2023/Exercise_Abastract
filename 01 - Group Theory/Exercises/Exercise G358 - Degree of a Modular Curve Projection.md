@@ -69,6 +69,11 @@ created: 2026-10-28
 - [[01 - Group Theory/Concepts/Cosets and Lagrange Theorem|Cosets and Lagrange Theorem]]
 - [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
 
+## Related Exercises
+- [[01 - Group Theory/Exercises/Exercise G136 - Small Projective Linear Groups|G136]] — The sign contributes differently to the degrees at levels two and three.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA408 - Order of SL2 Modulo an Integer|LA408]] — The count modulo $N$ must account for the central sign to give the degree of $X(N)\to X(1)$.
+- [[06 - Representation Theory/Exercises/Exercise Rep87 - Character Theory of PSL2 over F7|Rep87]] — The eight lines over $\mathbb F_7$ explain the degree of $X_0(7)\to X(1)$.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 69 / PDF 83. The solution above is independently derived.

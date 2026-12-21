@@ -142,6 +142,10 @@ created: 2026-10-24
 - [[07 - Modular Forms/Concepts/Riemann Zeta Function|Riemann Zeta Function]]
 - [[07 - Modular Forms/Concepts/Discriminant Function|Discriminant Function]]
 
+## Related Exercises
+- [[02 - Ring Theory/Exercises/Exercise R248 - Bernoulli Numbers and Odd-Index Vanishing|R248]] — The Bernoulli generating series supplies the numbers that normalize the Eisenstein coefficients.
+- [[02 - Ring Theory/Exercises/Exercise R251 - Mobius Inversion with Abelian Group Values|R251]] — Recover the function $n\mapsto n^3$ from the weight-four divisor sums by inversion.
+
 ## Notes
 
 - **Normalization:** Diamond–Shurman's $\Delta$ is $(2\pi)^{12}$ times the normalized cusp form $q\prod_{n\geq1}(1-q^n)^{24}$ used elsewhere in the vault. In the source normalization the first coefficient is $(2\pi)^{12}$, not $1$.

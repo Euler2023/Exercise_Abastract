@@ -90,6 +90,7 @@ created: 2026-08-28
 ## Related Exercises
 
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA310 - Determinant Formula for Lattice Index|LA310]] — Interpret the determinant of two independent lattice vectors as a sublattice index.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA329 - Lattice Index Equals the Covolume Ratio|LA329]] — The planar area formula is the rank-two case of the covolume ratio.
 
 ## Notes
 

@@ -185,8 +185,35 @@ created: 2026-09-12
 - [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[05 - Galois Theory/Concepts/Fixed Fields|Fixed Fields]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+
+## Related Exercises
+- [[03 - Field Theory/Exercises/Exercise F61 - Automorphisms of the Rational Function Field|F61]] — Compare rational map degree with the degree of the induced extension of function fields.
+- [[03 - Field Theory/Exercises/Exercise F21 - A Transcendental Generator Is Algebraic over F Beta|F21]] — The degree of the reduced rational function gives the exact degree of the equation obtained by clearing denominators.
+- [[01 - Group Theory/Exercises/Exercise G52 - A Fractional Linear Model of S3|G52]] — The six fractional transformations preserve the degree-six rational function giving $j$.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG14 - Computing Branch Points and Monodromy|AG14]] — The degree-six fraction for $j$ gives a polynomial whose branch cycles can be checked exactly.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG107 - Explicit Two and Three Torsion|AG107]] — The three roots of the Weierstrass cubic are the coordinates used to normalize the level-two parameter.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG13 - Riemann Existence for Quadratic Extensions|AG13]] — Factoring $j-1728$ on the Legendre line exhibits the quadratic subfield fixed by the even permutations.
+- [[03 - Field Theory/Exercises/Exercise F81 - Degrees of Rational Function Subfields|F81]] — Both degree computations work over an arbitrary field and require cancelling common factors first.
+- [[05 - Galois Theory/Exercises/Exercise Gal126 - Rational Functions Preserving Roots of Unity|Gal126]] — The degree of the rational function bounds each fibre when testing special values at roots of unity.
 
 ## Notes
+
+> [!example] The degree of the map that forgets level two
+> For the [[07 - Modular Forms/Concepts/j-Invariant#The Legendre parameter and level two|Legendre family]] $y^2=x(x-1)(x-\lambda)$, translating $x=u+(1+\lambda)/3$ gives $y^2=u^3+Au+B$ with
+> $$
+> A=-\frac{1-\lambda+\lambda^2}{3},\qquad
+> B=-\frac{(\lambda-2)(\lambda+1)(2\lambda-1)}{27}.
+> $$
+> Thus $4A^3+27B^2=-\lambda^2(1-\lambda)^2$. Substitution in the [[07 - Modular Forms/Concepts/j-Invariant|elliptic curve invariant]] gives
+> $$
+> j=1728\,\frac{4A^3}{4A^3+27B^2}
+> =256\,\frac{(1-\lambda+\lambda^2)^3}{\lambda^2(1-\lambda)^2}.
+> $$
+> The numerator is nonzero at $0$ and $1$. Part (a) therefore gives $[\mathbb C(\lambda):\mathbb C(j)]=6$. The six changes of ordering of the nonzero [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|two-torsion points]] fix $j$, so their [[05 - Galois Theory/Concepts/Fixed Fields|fixed field]] is exactly $\mathbb C(j)$. This computes the degree of the map of [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curves]] $X(2)\to X(1)$ independently from the level and Weierstrass descriptions [Diamond–Shurman, S7, printed pp. 38–39, 285, PDF pp. 53–54, 298].
 
 - This result establishes the isomorphism $\operatorname{Aut}_k(k(X)) \cong \operatorname{PGL}_2(k) = \operatorname{GL}_2(k) / k^\times$, with a matrix class mapped to its inverse fractional substitution. Direct substitutions reverse composition; the corrected products in part (c) use field-automorphism composition. See [[03 - Field Theory/Concepts/Function Fields#Rational-Function Degree and Automorphisms|Function Fields]] for the convention.
 - Lüroth's theorem asserts that every intermediate field $k \subsetneq L \subseteq k(X)$ is of the form $L = k(Y)$ for some rational function $Y = \varphi(X)$, and by part (a), $[k(X) : L] = \deg \varphi$.

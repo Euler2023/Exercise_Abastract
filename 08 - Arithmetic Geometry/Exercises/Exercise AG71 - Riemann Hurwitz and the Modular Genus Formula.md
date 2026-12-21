@@ -93,6 +93,9 @@ created: 2026-10-28
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
 
+## Related Exercises
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG14 - Computing Branch Points and Monodromy|AG14]] — The three cycle types contribute $4+3+3=10$ to ramification in a degree-six map of spheres.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 69 / PDF 83. The solution above is independently derived.

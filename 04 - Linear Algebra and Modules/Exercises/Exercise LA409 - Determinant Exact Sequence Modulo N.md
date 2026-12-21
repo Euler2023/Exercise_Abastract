@@ -65,7 +65,19 @@ created: 2026-09-26
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Exact Sequences|Exact Sequences]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+- [[08 - Arithmetic Geometry/Concepts/Elliptic Curves Arithmetic|Elliptic Curves Arithmetic]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA587 - Determinant Formula for the Weil Pairing|LA587]] — Prove the basis independence and bilinearity of the determinant formula for the Weil pairing.
 
 ## Notes
+
+> [!example] Which basis changes preserve a full level structure?
+> For a [[08 - Arithmetic Geometry/Concepts/Elliptic Curves Arithmetic|complex elliptic curve]] $E$, a [[07 - Modular Forms/Concepts/Modular Curves and Moduli|full level structure]] in the convention of Diamond and Shurman is an ordered basis $(P,Q)$ of $E[N]$ with [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies#Key Properties|Weil pairing]] $e_N(P,Q)=\zeta_N=e^{2\pi i/N}$. Their determinant formula gives $e_N(aP+bQ,cP+dQ)=\zeta_N^{ad-bc}$ [Diamond–Shurman, S7, §1.3, printed p. 30, PDF p. 45 and §1.5, printed p. 38, PDF p. 53].
+>
+> Thus the kernel in this exercise is exactly the group of basis changes preserving the specified value. For each unit $d$ modulo $N$, the matrix $\operatorname{diag}(1,d)\in G_N$ sends $(P,Q)$ to $(P,dQ)$ and changes the value to $\zeta_N^d$. These are all primitive $N$th roots.
 
 - **Source and proof status:** The determinant arrow, exact sequence, and $G_N$ factorization were checked against [S2, Ch. XIII, Ex. 20, printed p. 547, PDF p. 562]. The solution is independently derived.

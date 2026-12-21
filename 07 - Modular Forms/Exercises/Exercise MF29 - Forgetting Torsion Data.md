@@ -53,6 +53,11 @@ created: 2026-10-24
 - [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies]]
 - [[07 - Modular Forms/Concepts/Congruence Subgroups]]
 
+## Related Exercises
+- [[05 - Galois Theory/Exercises/Exercise Gal12 - Fixed Fields of Elementary Mobius Groups|Gal12]] — Forgetting all but one of the nonzero two-torsion points leaves the involution exchanging the other two.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG11 - Branch Points and Gluing Data|AG11]] — Keeping only a cyclic subgroup of order two gives the three sheets of the cubic in (d).
+- [[03 - Field Theory/Exercises/Exercise F81 - Degrees of Rational Function Subfields|F81]] — The two stages of forgetting level-two data give the extension degrees two and three.
+
 ## Notes
 
 Independent derivation of the exercise. Theorem 1.5.1 is on printed pp. 38–40 / PDF pp. 53–55; the original appendix hint for this exercise is on printed p. 415 / PDF p. 426. Forgetting data is a map of isomorphism classes, not a change to the underlying elliptic curve.

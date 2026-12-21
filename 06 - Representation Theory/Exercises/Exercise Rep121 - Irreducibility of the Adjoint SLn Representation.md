@@ -119,6 +119,7 @@ created: 2026-09-26
 - [[06 - Representation Theory/Exercises/Exercise Rep124 - Diagonal Conjugation and Semisimple Matrix Spaces|Rep124]] — Describes the weights of the full diagonal group on every matrix unit.
 - [[06 - Representation Theory/Exercises/Exercise Rep41 - Conjugation Representation and PSL2 as an Algebraic Group|Rep41]] — Computes the conjugation representation on the full matrix space for $SL_2(\mathbb C)$.
 - [[06 - Representation Theory/Exercises/Exercise Rep122 - Invariant Trace Forms and Casimir Elements|Rep122]] — Examines the same conjugation action and why the scalar line matters when the characteristic divides $n$.
+- [[01 - Group Theory/Exercises/Exercise G329 - Lifting Full SL2 Modulo Prime Powers|G329]] — Compare the adjoint action in characteristic zero with the explicit orbit of a trace-zero matrix over $\mathbb F_p$.
 
 ## Notes
 

@@ -213,8 +213,20 @@ created: 2026-09-12
 - [[05 - Galois Theory/Concepts/Automorphisms|Automorphisms]]
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+
+## Related Exercises
+- [[05 - Galois Theory/Exercises/Exercise Gal212 - Stabilizers of Cyclic and Point Level Data|Gal212]] — Fixing a line models a cyclic subgroup, while fixing a vector retains a generator.
+- [[01 - Group Theory/Exercises/Exercise G279 - Surjectivity of Reduction from SL2Z to SL2Fp|G279]] — Reduction onto the special linear group accounts for the projective group acting on the lines of $E[p]$.
 
 ## Notes
+
+> [!example] The line stabilizer at prime level
+> Put $q=p$ prime. The subgroup $H_1$ in (c) fixes $\infty$ in $\mathbb P^1(\mathbb F_p)$, so it has index $p+1$. For a [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|complex elliptic curve]] $E$, the $p+1$ lines of $E[p]\cong\mathbb F_p^2$ are precisely its cyclic subgroups of order $p$. They give the generic fibre of the map of [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curves]] $X_0(p)\to X(1)$.
+>
+> In the complex modular problem the group acting on those lines is $\mathrm{PSL}_2(\mathbb F_p)$. The preimage of the line stabilizer under reduction from $\mathrm{SL}_2(\mathbb Z)$ is the [[07 - Modular Forms/Concepts/Congruence Subgroups|congruence subgroup]] $\Gamma_0(p)$ for the line spanned by the first basis vector [Diamond–Shurman, S7, §7.5, printed pp. 284–285, PDF pp. 297–298]. For odd $p$ this projective group has index two in the $\mathrm{PGL}_2(\mathbb F_p)$ of part (a), by determinant modulo squares. The line count transfers to characteristic zero. The explicit invariant $Y$ in (b) belongs to the finite-field problem.
 
 - The fixed field $k(Y)$ is rational, which is a particular manifestation of Lüroth's theorem.
 - The polynomials $X^q - X$ and $X^{q^2} - X$ play a fundamental role in the theory of Drinfeld modules and Carlitz modules, where $Y$ appears as a modular invariant (analogous to the $j$-invariant for elliptic curves).

@@ -102,8 +102,20 @@ created: 2026-08-24
 
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
+- [[07 - Modular Forms/Concepts/Theta Functions|Theta Functions]]
+- [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF102 - Fourier Eigenfunctions from Harmonic Gaussian Polynomials|MF102]] — The Gaussian Fourier calculation uses exactly this complex combination of two real harmonic polynomials.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA415 - Fischer Pairing and Harmonic Decomposition|LA415]] — The Fischer adjointness calculation gives the two-variable setting for the general harmonic decomposition.
 
 ## Notes
+
+> [!example] Modular forms and harmonic Gaussian weights
+> For an integer $k\ge1$, the real and imaginary parts of $(x+iy)^k$ are harmonic because $\partial_x^2$ and $\partial_y^2$ give opposite contributions. Part (c) places both in the orthogonal complement of $(x^2+y^2)V$ for the Fischer [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|inner product]].
+>
+> In the [[07 - Modular Forms/Concepts/Theta Functions|theta function]] construction for nonholomorphic [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein series]], [S7, (4.42), printed p. 151, PDF p. 165] sums translates of $f_k(x,y)=(-i)^k(x+iy)^k e^{-\pi(x^2+y^2)}$ over a lattice. The extra analytic input is $\widehat f_k=(-i)^kf_k$ for the Fourier kernel $e^{-2\pi i u\cdot v}$. This keeps the same harmonic factor after Poisson summation.
 
 - The pairing is often called the Fischer inner product on polynomials.
 - The orthogonal decomposition is understood degree by degree; every polynomial has only finitely many homogeneous components.

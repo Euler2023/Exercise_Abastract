@@ -51,6 +51,9 @@ created: 2026-10-28
 - [[06 - Representation Theory/Concepts/Characters|Characters]]
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA276 - Fourier Interpolation and Fourier Eigenvalues|LA276]] — Compare inversion for the cyclic Fourier matrix with the cancellation of two characters for an alternating pairing.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 154 / PDF 168. The solution above is independently derived.

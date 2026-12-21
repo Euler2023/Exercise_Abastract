@@ -27,6 +27,9 @@ created: 2026-09-15
 > d\log(PQ) = d\log P + d\log Q.
 > $$
 
+> [!info] The notation in Lang VIII.9
+> The field $k$ has characteristic zero, $z_1,\ldots,z_r$ are algebraically independent over $k$, and $k(z)$ means $k(z_1,\ldots,z_r)$ [S2, Ch. VIII, Ex. 9, printed p. 375, PDF p. 390]. Use $D_i=\partial/\partial z_i$. Both factors in the logarithmic identity must be nonzero.
+
 ## Hints
 
 > [!hint]- Hint 1: Universal property of Kähler differentials
@@ -138,8 +141,25 @@ created: 2026-09-15
 - [[03 - Field Theory/Concepts/Derivations and Differentials on Fields|Derivations and Differentials on Fields]]
 - [[03 - Field Theory/Concepts/Transcendence Bases and Transcendence Degree|Transcendence Bases and Transcendence Degree]]
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor|Dual spaces as Hom spaces]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+
+## Related Exercises
+- [[03 - Field Theory/Exercises/Exercise F94 - Algebraic Independence of Monomials via the Derivation Rank Criterion|F94]] — The logarithmic differential of a monomial recovers its row of exponents.
+- [[07 - Modular Forms/Exercises/Exercise MF43 - Derivatives and Nonzero Even Weight Automorphic Forms|MF43]] — Differentiating the invariance of $j$ supplies the weight-two numerator of the logarithmic derivative.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG77 - Orders of Differentials at Elliptic Points and Cusps|AG77]] — In a cusp coordinate the logarithmic differential of a simple pole has residue $-1$.
 
 ## Notes
+
+> [!example] The logarithmic differential of the modular invariant
+> On the [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curve]] $X(1)$ take $z=j$, the [[07 - Modular Forms/Concepts/j-Invariant|classical modular invariant]], and $k=\mathbb C$ [Diamond–Shurman, S7, §3.2, printed p. 73, PDF p. 87]. Pulling the [[03 - Field Theory/Concepts/Derivations and Differentials on Fields|differential]] $dj/j$ back to $\mathbb H$ gives $(j'(\tau)/j(\tau))\,d\tau$. Differentiating $j(\gamma\tau)=j(\tau)$ shows that $j'/j$ transforms with weight two. It is meromorphic, with a pole at the zero of $j$.
+>
+> At the [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|cusp]] write $j=q^{-1}u(q)$ with $u(0)=1$ and $q=e^{2\pi i\tau}$. The product rule gives
+> $$
+> \frac{dj}{j}=-\frac{dq}{q}+\frac{du}{u}.
+> $$
+> The residue there is $-1$, balancing the residue $1$ at $j=0$ on the curve. No choice of a logarithm enters this computation.
 
 - **Source and proof status**: [S2, Ch. VIII, Exercise 10, printed p. 375, PDF p. 390]. The monomial, polynomial, quotient, and logarithmic-differential calculations are independently derived. The basis of differentials for the rational function field is the pure transcendental case of Lang VIII, Proposition 5.5, printed p. 372, PDF p. 387.
 - **Domain of the logarithmic differential**: The notation $d\log P$ means $P^{-1}dP$ for $P\ne0$; it does not require a logarithm to exist in the field. In the product identity both $P$ and $Q$ must be nonzero.

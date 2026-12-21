@@ -121,6 +121,9 @@ created: 2026-10-28
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 - [[01 - Group Theory/Concepts/Cosets and Lagrange Theorem|Cosets and Lagrange Theorem]]
 
+## Related Exercises
+- [[01 - Group Theory/Exercises/Exercise G140 - Comparing PSLn with PGLn|G140]] — The sign in the imaginary-part formula explains the positive determinant hypothesis for maps of modular curves.
+
 ## Notes
 
 - **Source status:** The original exercise and chart summary were checked on rendered source pages [S7, Exercise 2.4.7, printed p. 63 / PDF p. 78; Figure 2.7 coordinate formulas, printed p. 62 / PDF p. 77]. The detailed proof is an independent derivation; the source exercise itself does not contain this solution.

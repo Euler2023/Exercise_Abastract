@@ -65,6 +65,10 @@ created: 2026-10-28
 - [[06 - Representation Theory/Concepts/Characters]]
 - [[06 - Representation Theory/Concepts/Representation Theory]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA252 - Unitarity of the Fourier Matrix|LA252]] — Taking norms in the primitive-character transform uses the unitarity of the normalized Fourier matrix.
+- [[05 - Galois Theory/Exercises/Exercise Gal52 - A Nonzero Fourier Eigenvector|Gal52]] — Fourier invertibility forces a nonzero coefficient, while primitivity controls all unit and nonunit frequencies.
+
 ## Notes
 
 - **Source status:** The complete original problem was checked on the rendered 200 dpi source pages [S7, Exercise 4.3.2, printed p. 119 / PDF p. 133]. The solution is independently supplied; statements assigned as exercises are not treated as proofs printed in the textbook.

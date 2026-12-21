@@ -55,6 +55,9 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Hecke Operators]]
 - [[07 - Modular Forms/Concepts/Cusp Forms]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA255 - Diagonalization of the Cyclic Shift|LA255]] — In a shift eigenbasis the translation average projects onto the frequencies divisible by $d$.
+
 ## Notes
 
 - **Source status:** The complete original problem was checked on the rendered 200 dpi source pages [S7, Exercise 5.7.3, printed p. 195 / PDF p. 209]. The solution is independently supplied; statements assigned as exercises are not treated as proofs printed in the textbook.

@@ -76,12 +76,25 @@ created: 2026-08-28
 - [[02 - Ring Theory/Concepts/Euclidean Domains|Euclidean Domains]]
 - [[02 - Ring Theory/Concepts/Principal Ideal Domains|Principal Ideal Domains]]
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]
+- [[02 - Ring Theory/Concepts/Ideals|Ideals]]
+- [[02 - Ring Theory/Concepts/Subrings|Subrings]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[01 - Group Theory/Concepts/Semigroups Monoids and Units|Semigroups Monoids and Units]]
+- [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
 
 ## Related Exercises
 
 - [[02 - Ring Theory/Exercises/Exercise R113 - Gaussian Division with Remainder|R113]] — Division with decreasing norm gives a generator of each nonzero ideal.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG68 - Square and Hexagonal Weierstrass Lattices|AG68]] — The unit $i$ acts on the square lattice and forces the corresponding symmetry of the Weierstrass function.
+- [[07 - Modular Forms/Exercises/Exercise MF19 - Special Values of the Modular Invariant at Elliptic Points|MF19]] — The same rotation forces the weight-six series to vanish at $i$.
 
 ## Notes
+
+> [!example] All Gaussian ideals give the square torus
+> Every nonzero [[02 - Ring Theory/Concepts/Ideals|ideal]] of the [[02 - Ring Theory/Concepts/Subrings|Gaussian integers]] $R=\mathbb Z[i]$ has the form $\alpha R$, so division by $\alpha$ identifies its [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|complex torus]] with $\mathbb C/R$. Its holomorphic group automorphisms are the four [[01 - Group Theory/Concepts/Semigroups Monoids and Units|units]] of $R$. Since $iR=R$, the [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein series]] $G_6(R)=\sum_{0\ne w\in R}w^{-6}$ satisfies $G_6(R)=i^{-6}G_6(R)=-G_6(R)$. Thus $g_3=140G_6$ vanishes there, giving the [[07 - Modular Forms/Concepts/j-Invariant|modular invariant]] $j(i)=1728$ from $j=1728g_2^3/(g_2^3-27g_3^2)$ with $g_2=60G_4\ne0$.
+>
+> Independent application of [S7, Diamond–Shurman, Ex. 1.1.8, printed p. 10, PDF p. 25. §1.3, printed pp. 26–27, PDF pp. 41–42. §1.4, printed p. 32, PDF p. 47. §3.2, printed pp. 72–73, PDF pp. 86–87].
 
 - **Cross-source boundary:** Artin Exercise R113 constructs the same Euclidean division algorithm for a numerical example; Lang II.9 asks for the structural PID and unit conclusions, so the two numbered tasks remain separate notes.
 - **Source status:** The statement was visually checked at [S2, Ch. II, Ex. 9, printed p. 115, PDF p. 130]. The proof is independent.

@@ -55,6 +55,9 @@ created: 2026-08-23
 
 - [[01 - Group Theory/Concepts/Semigroups Monoids and Units|Semigroups, Monoids, and Units]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA72 - Free Semigroup of Nonnegative Unimodular Matrices|LA72]] — The identity in Artin's semigroup convention corresponds to the empty word in the two generators.
+
 ## Notes
 
 - **Source status:** The problem statement is transcribed from [S1, Ch. 2, Misc. Problems, Ex. M.4, printed p. 75, PDF p. 87]. The solution is an independent derivation for this vault, not a solution printed in Artin.

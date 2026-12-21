@@ -94,6 +94,9 @@ created: 2026-01-19
 - [[07 - Modular Forms/Concepts/Cusp Forms|Cusp Forms]]
 - [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
 
+## Related Exercises
+- [[07 - Modular Forms/Exercises/Exercise MF7 - j-Invariant|MF7]] — The normalized discriminant has leading term $q$, fixing the leading coefficient of $j$.
+
 ## Notes
 
 - Part (c) verifies a single coprime pair. General multiplicativity requires a further argument, for example Hecke eigenform theory.

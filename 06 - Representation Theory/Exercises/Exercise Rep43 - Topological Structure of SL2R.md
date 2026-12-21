@@ -72,13 +72,25 @@ created: 2026-08-24
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
+- [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
 
 ## Related Exercises
 
 - [[06 - Representation Theory/Exercises/Exercise Rep44 - Adjoint Map from SL2R to the Lorentz Group|Rep44]] — Path connectedness of the source controls the image in the Lorentz group.
 - [[06 - Representation Theory/Exercises/Exercise Rep20 - Conjugacy and Flows in a Positive Borel Group|Rep20]] — Study conjugacy and one-parameter subgroups in this same ray stabilizer.
+- [[01 - Group Theory/Exercises/Exercise G140 - Comparing PSLn with PGLn|G140]] — The positive determinant action identifies the upper half-plane with the orbit of $i$ under $\mathrm{SL}_2(\mathbb R)$.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA351 - Fixed Points and Dynamics of Mobius Transformations|LA351]] — Solving a fractional fixed-point equation identifies the stabilizer of $i$.
 
 ## Notes
+
+> [!example] The upper half-plane as a homogeneous space
+> Act by fractional linear transformations as in the [[07 - Modular Forms/Concepts/Modular Group|modular group]] action [Diamond–Shurman, S7, §1.1, printed p. 2, PDF p. 17]. Solving $Mi=i$ in $\mathrm{SL}_2(\mathbb R)$ gives $a=d$, $b=-c$ and $a^2+b^2=1$, so the stabilizer of $i$ is $K=\mathrm{SO}_2$. For the ray stabilizer $H$ of (a),
+> $$
+> P=\begin{pmatrix}a&b\\0&a^{-1}\end{pmatrix},\quad a>0,
+> \qquad Pi=ab+ia^2.
+> $$
+> Every $x+iy$ in the [[07 - Modular Forms/Concepts/Modular Group#Action on Upper Half-Plane|upper half-plane]] occurs once, with $a=\sqrt y$ and $b=x/\sqrt y$. Thus part (b) identifies $G/K$ with $\mathbb H$. Taking the left quotient by $\mathrm{SL}_2(\mathbb Z)$ now gives the open [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curve]] $Y(1)$. The centre $\{\pm I\}$ already acts trivially.
 
 - This product is topological, not a direct-product decomposition of groups.
 - **Source status:** M.7 was visually checked at [S1, Ch. 9, Misc. Ex. M.7, printed p. 288, PDF p. 300]. The decomposition and topology are independently derived.

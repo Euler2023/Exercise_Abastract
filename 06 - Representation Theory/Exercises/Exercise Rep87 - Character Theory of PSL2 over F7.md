@@ -73,7 +73,19 @@ created: 2026-08-27
 
 - [[06 - Representation Theory/Concepts/Characters|Characters]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA90 - Orders of GL2 and SL2 over Fp|LA90]] — Specialize the determinant-one group count to $p=7$ and divide by the order of the line stabilizer.
+- [[01 - Group Theory/Exercises/Exercise G358 - Degree of a Modular Curve Projection|G358]] — Explain why the sign leaves the degree of this level-seven projection equal to the line count.
 
 ## Notes
+
+> [!example] Eight lines at level seven
+> The [[07 - Modular Forms/Concepts/Congruence Subgroups#Important Congruence Subgroups|congruence subgroup]] $\Gamma_0(7)$ is the inverse image of the upper triangular subgroup under reduction onto $SL_2(\mathbb F_7)$ [Diamond–Shurman, S7, §1.2, printed p. 13, PDF p. 28].
+>
+> The map $g\Gamma_0(7)\mapsto g\,\mathbb F_7(1,0)^{\mathsf T}$ identifies the left cosets with the eight lines in part (c). Indeed the action is transitive by completion to a determinant-one basis, and the stabilizer is exactly $\Gamma_0(7)$. Thus the coset action has [[06 - Representation Theory/Concepts/Characters|character]] $\chi_1+\chi_5$. Since $-I\in\Gamma_0(7)$, the same index $8$ gives the degree of the [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curve]] projection $X_0(7)\to X(1)$ [Diamond–Shurman, S7, §3.1, printed p. 66, PDF p. 80].
 
 - The full source table and matrices were visually checked at [S1, Ch. 10, §6, Ex. 6.11, printed p. 319, PDF p. 331].

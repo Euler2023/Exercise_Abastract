@@ -70,6 +70,9 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Modular Forms Definition]]
 - [[07 - Modular Forms/Concepts/L-functions]]
 
+## Related Exercises
+- [[02 - Ring Theory/Exercises/Exercise R250 - Generalized Bernoulli Polynomials for Periodic Functions|R250]] — The specialization $L(1-k,\chi)=-B_{k,\chi}/k$ supplies the constant term.
+
 ## Notes
 
 - **Source status:** The complete original problem was checked on the rendered 200 dpi source pages [S7, Exercise 4.5.2, printed p. 130 / PDF p. 144]. The solution is independently supplied; statements assigned as exercises are not treated as proofs printed in the textbook.

@@ -70,6 +70,9 @@ created: 2026-10-28
 - [[08 - Arithmetic Geometry/Concepts/Elliptic Curves Arithmetic|Elliptic Curves Arithmetic]]
 - [[08 - Arithmetic Geometry/Concepts/Algebraic Varieties|Algebraic Varieties]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA329 - Lattice Index Equals the Covolume Ratio|LA329]] — The kernel size measures the degree of the isogeny and controls the composition with its dual.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise and its subparts were checked against the original PDF rendered at 200 dpi, printed p. 304 / PDF p. 317. The source assigns this exercise; its appearance there is not a source proof.

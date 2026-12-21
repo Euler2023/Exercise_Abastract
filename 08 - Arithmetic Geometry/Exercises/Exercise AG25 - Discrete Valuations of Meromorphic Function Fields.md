@@ -88,8 +88,20 @@ created: 2026-09-25
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[08 - Arithmetic Geometry/Concepts/Valuations and Places|Valuations and Places]]
 - [[08 - Arithmetic Geometry/Concepts/Algebraic Varieties|Algebraic Varieties]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[07 - Modular Forms/Concepts/Modular Functions|Modular Functions]]
+- [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+
+## Related Exercises
+- [[07 - Modular Forms/Exercises/Exercise MF42 - The Laurent Expansion of j|MF42]] — The leading term $q^{-1}$ gives the negative valuation of $j$ at the cusp.
+- [[07 - Modular Forms/Exercises/Exercise MF38 - The Cusp Coordinate Is a Homeomorphism|MF38]] — A local parameter at the added cusp defines a valuation on functions meromorphic there.
 
 ## Notes
+
+> [!example] Why the cusp matters
+> The [[07 - Modular Forms/Concepts/j-Invariant|modular invariant]] $j$ identifies $Y(1)$ with the complex plane and its compactification $X(1)$ with the sphere [Diamond–Shurman, S7, §3.2, printed p. 73, PDF p. 87]. On the field of [[07 - Modular Forms/Concepts/Modular Functions|modular functions]] $\mathbb C(X(1))=\mathbb C(j)$, order at the [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|cusp]] is a [[08 - Arithmetic Geometry/Concepts/Valuations and Places|discrete valuation]] with $v(j)=-1$, since $j=q^{-1}+744+O(q)$.
+>
+> The exercise applies instead to all meromorphic functions on $Y(1)\cong\mathbb C$, with $z=j$. Every discrete valuation ring of that larger field containing $\mathbb C$ contains $j$. Hence the cusp valuation cannot extend to a discrete valuation of that field with the same valuation ring on $\mathbb C(j)$. For example, $e^j$ is holomorphic on $Y(1)$ and has an essential singularity at the cusp.
 
 - **Routing:** The conclusion classifies valuations of one-dimensional meromorphic function fields by geometric point centers, so Arithmetic Geometry is the closest existing topic. The proof itself uses substantial complex analysis.
 - **Source and proof status:** [S2, Ch. XII, Exercise 20, printed pp. 498–499, PDF pp. 513–514]. The valuation argument is independently derived from Lang's hint. The analytic existence of entire and surface-wide holomorphic functions with specified zero divisors, entire roots of functions with divisible zero orders, and meromorphic quotients of holomorphic functions are explicitly imported Weierstrass/Stein inputs. Lang names Iss'sa–Hironaka; their cited paper has not been checked separately here.

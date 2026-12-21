@@ -56,6 +56,10 @@ created: 2026-10-28
 - [[02 - Ring Theory/Concepts/Product Rings and the Chinese Remainder Theorem|Product Rings and the Chinese Remainder Theorem]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 
+## Related Exercises
+- [[02 - Ring Theory/Exercises/Exercise R147 - Residue Rings of the Gaussian Integers|R147]] — Ideals of index $p$ in the Gaussian ring are counted by the factors of its residue ring modulo $p$.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA345 - Two Gaussian Actions on the Group of Order Five|LA345]] — The two scalar actions on a group of order five give the two Gaussian ideals of index five.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 97 / PDF 111. The solution above is independently derived.

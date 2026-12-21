@@ -60,7 +60,7 @@ created: 2026-08-28
 > N(2+\delta)=18=2\cdot3^2,
 > $$
 >
-> direct divisibility gives $(2+\delta)=P\overline Q^{,2}$ and hence $[P]=[Q]^2$. The class $[P]$ is nontrivial, while $Q$ is not principal because $a^2+14b^2=3$ has no solution. Consequently $[Q]$ has order four and
+> direct divisibility gives $(2+\delta)=P\overline{Q}^{\,2}$ and hence $[P]=[Q]^2$. The class $[P]$ is nontrivial, while $Q$ is not principal because $a^2+14b^2=3$ has no solution. Consequently $[Q]$ has order four and
 >
 > $$
 > \operatorname{Cl}(R)\cong C_4,
@@ -96,12 +96,22 @@ created: 2026-08-28
 
 - [[02 - Ring Theory/Concepts/Ideal Classes and Class Groups|Ideal Classes and Class Groups]]
 - [[02 - Ring Theory/Concepts/Prime Splitting in Quadratic Fields|Prime Splitting in Quadratic Fields]]
+- [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
 
 ## Related Exercises
 
 - [[02 - Ring Theory/Exercises/Exercise R156 - Ideal Lattice Shapes in Five Quadratic Orders|R156]] — Compare the lattice shapes of ideals under complex scaling.
+- [[02 - Ring Theory/Exercises/Exercise R171 - A Common Principalizing Ideal Characterizes Similarity|R171]] — A common principalizing ideal would force the two conjugate lattices in part (c) to have the same ideal class.
 
 ## Notes
+
+> [!example] Why reflected lattice shapes can have distinct modular invariants
+> In (c) put $\delta=i\sqrt{14}$. The [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|ideal lattices]] $Q$ and $\overline Q$ have [[07 - Modular Forms/Concepts/Modular Group#Action on Upper Half-Plane|upper half-plane]] ratios $\tau=(1+\delta)/3$ and $-\overline\tau=(-1+\delta)/3$. Reflection interchanges them. Their [[02 - Ring Theory/Concepts/Ideal Classes and Class Groups|ideal classes]] are inverse because $Q\overline Q=(3)$, and they differ because $[Q]$ has order four. Hence their [[07 - Modular Forms/Concepts/j-Invariant|modular invariants]] are distinct. Equality would give an isomorphism of [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|complex tori]], lifting to a complex scaling between the two ideals. Such a scalar belongs to $\mathbb Q(\delta)$ by taking a ratio of nonzero ideal elements.
+>
+> Independent application of [S7, Diamond–Shurman, §1.3, printed pp. 26–27, PDF pp. 41–42. §3.2, printed pp. 72–73, PDF pp. 86–87].
 
 - **Routing:** Ring Theory is primary because the drawings represent ideal classes obtained from prime-ideal arithmetic.
 - **Source figure:** `artin-algebra-2e-ch13-ex-8.5-class-group-lattice-shapes.png` is an independent TikZ reconstruction for this exercise, not a crop from Artin. It records the source exercise at [S1, Ch. 13, §13.8, Ex. 8.5, printed p. 410, PDF p. 422].

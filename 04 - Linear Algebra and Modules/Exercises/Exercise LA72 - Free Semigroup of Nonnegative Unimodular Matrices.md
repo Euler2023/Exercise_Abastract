@@ -28,6 +28,9 @@ created: 2026-08-23
 > 
 > Show that every element of $S$ has exactly one such expression.
 
+> [!info] The convention in Artin M.4
+> Artin includes an identity in a [[01 - Group Theory/Concepts/Semigroups Monoids and Units|semigroup]] and requires associativity. Inverses and cancellation are optional [S1, Ch. 2, Misc. M.4, printed p. 75, PDF p. 87]. Thus the empty word represents $I$ here.
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -58,7 +61,19 @@ created: 2026-08-23
 - [[01 - Group Theory/Concepts/Semigroups Monoids and Units|Semigroups, Monoids, and Units]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
+- [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA71 - Generators of SL2 over the Integers|LA71]] — The nonnegative generators give the full integral determinant-one group once their inverses are allowed.
+- [[01 - Group Theory/Exercises/Exercise G101 - Classification of Monogenic Semigroups|G101]] — The identity in Artin's semigroup convention corresponds to the empty word in the two generators.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA607 - Primitive Columns and the Action on Cusps|LA607]] — Adding adjacent primitive columns produces the mediant cusp while preserving determinant one.
 
 ## Notes
+
+> [!example] The two elementary moves on rational cusps
+> In the [[07 - Modular Forms/Concepts/Modular Group|modular group]] write $T(z)=z+1$ and $S_0(z)=-1/z$. The two generators act as $U=T$ and $L=S_0T^{-1}S_0^{-1}$. A nonnegative matrix with columns $(a,c)^t,(b,d)^t$ and $ad-bc=1$ sends the [[07 - Modular Forms/Concepts/Congruence Subgroups#Cusps|cusps]] $\infty,0$ to $a/c,b/d$, using infinity for a zero denominator.
+>
+> Right multiplication by $U$ or $L$ replaces one column by the sum of the two, so one endpoint becomes the mediant $(a+b)/(c+d)$. This fraction is reduced because the new matrix still has determinant one. The column subtraction in the proof reverses this step. Uniqueness here concerns nonnegative words, while the full group also allows inverses.
 
 - **Source status:** The problem statement is transcribed from [S1, Ch. 2, Misc. Problems, Ex. M.15, printed p. 77, PDF p. 89]. The solution is an independent derivation for this vault, not a solution printed in Artin.

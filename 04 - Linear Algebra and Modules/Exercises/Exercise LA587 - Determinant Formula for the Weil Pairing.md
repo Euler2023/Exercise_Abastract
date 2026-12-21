@@ -118,6 +118,9 @@ created: 2026-10-24
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA409 - Determinant Exact Sequence Modulo N|LA409]] — The determinant exact sequence isolates the changes of basis preserving the Weil pairing.
+
 ## Notes
 
 - **Source status:** The determinant definition, all four subparts and the unnumbered commutative diagram were visually checked at [Diamond–Shurman, Ch. 1, §1.3, printed pp. 30–31, PDF pp. 45–46]. The source appendix hint was checked at [Appendix A, printed p. 414, PDF p. 425]. The solution is an independent determinant calculation.

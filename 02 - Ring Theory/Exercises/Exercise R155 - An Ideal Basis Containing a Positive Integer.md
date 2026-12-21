@@ -63,8 +63,20 @@ created: 2026-08-28
 - [[02 - Ring Theory/Concepts/Ideals|Ideals]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Number Fields and Rings of Integers]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA586 - Oriented Bases of a Complex Lattice|LA586]] — An oriented basis change sends the period ratio to another point in the same modular orbit.
 
 ## Notes
+
+> [!example] Normalizing the period of an ideal lattice
+> For a nonzero [[02 - Ring Theory/Concepts/Ideals|ideal]] write $A=\mathbb Z n+\mathbb Z\beta$ with $n>0$ as in the proof and choose the sign of $\beta$ so that $\operatorname{Im}\beta>0$. Division by $n$ identifies the [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|complex torus]] $\mathbb C/A$ with $\mathbb C/(\mathbb Z\tau+\mathbb Z)$ for $\tau=\beta/n$. Replacing $\beta$ by $\beta+kn$ translates $\tau$ by $k\in\mathbb Z$. More generally every oriented basis change acts through the [[07 - Modular Forms/Concepts/Modular Group|modular group]], so the [[07 - Modular Forms/Concepts/j-Invariant|modular invariant]] $j(\tau)$ is independent of the chosen basis.
+>
+> Independent application of [S7, Diamond–Shurman, §1.3, Lemma 1.3.1, printed p. 25, PDF p. 40. §1.3, printed pp. 26–27, PDF pp. 41–42. §3.2, printed pp. 72–73, PDF pp. 86–87].
 
 - **Routing:** Ring Theory is primary because the ideal property puts the norm inside $A$; lattice primitivity then completes the basis argument.
 - **Imported result:** A rational algebraic integer is an ordinary integer, and a primitive vector in $\mathbb Z^2$ extends to a unimodular basis.

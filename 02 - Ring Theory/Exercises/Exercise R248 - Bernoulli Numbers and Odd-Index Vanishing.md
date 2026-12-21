@@ -60,7 +60,20 @@ created: 2026-09-06
 
 - [[02 - Ring Theory/Concepts/Bernoulli Numbers and Polynomials|Bernoulli Numbers and Polynomials]]
 - [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]
+- [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF18 - Bernoulli Numbers Zeta Values and Eisenstein Coefficients|MF18]] — This exercise continues the same generating series through the even zeta values to the normalized Fourier coefficients.
+- [[02 - Ring Theory/Exercises/Exercise R249 - Bernoulli Polynomial Distribution and Difference Formulas|R249]] — Evaluating the generating function of the Bernoulli polynomials at zero gives the number sequence.
 
 ## Notes
+
+> [!example] Modular forms and the first Eisenstein coefficient
+> For even $k\ge4$, the [[02 - Ring Theory/Concepts/Bernoulli Numbers and Polynomials|Bernoulli numbers]] in the question fix the normalization of the level-one [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein series]] [S7, Ex. 1.1.7(a),(b), printed pp. 9–10, PDF pp. 24–25]. With $q=e^{2\pi i\tau}$ and $\operatorname{Im}\tau>0$,
+> $$
+> E_k(\tau)=1-\frac{2k}{B_k}\sum_{n\ge1}\left(\sum_{d\mid n}d^{k-1}\right)q^n.
+> $$
+> For instance, continuing the coefficient comparison gives $B_4=-1/30$, so the first positive coefficient is $-8/B_4=240$. Part (b) rules out dividing by $B_k$ at odd $k>1$.
 
 - **Source status:** The complete numbered statement and its subparts were checked against the original PDF at [S2, Ch. IV, Ex. 25, printed pp. 218-219, PDF pp. 233-234]. The solution is independently derived; any imported theorem or corrected hypothesis is identified above.

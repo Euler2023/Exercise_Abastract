@@ -45,7 +45,24 @@ created: 2026-08-10
 
 - [[03 - Field Theory/Concepts/Algebraic and Transcendental Elements|Algebraic and Transcendental Elements]]
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
+- [[03 - Field Theory/Concepts/Function Fields|Function Fields]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+
+## Related Exercises
+- [[05 - Galois Theory/Exercises/Exercise Gal119 - Degree of Rational Functions and Automorphisms of Rational Function Fields|Gal119]] — The degree of the reduced rational function gives the exact degree of the equation obtained by clearing denominators.
+- [[07 - Modular Forms/Exercises/Exercise MF50 - Modularity of the Function j of N Tau|MF50]] — Compare algebraicity over $\mathbb C(j)$ on the rational curve $X(2)$ with the general finite cover $X_0(N)$.
+- [[03 - Field Theory/Exercises/Exercise F81 - Degrees of Rational Function Subfields|F81]] — The transcendental generator satisfies a polynomial over every intermediate field containing a nonconstant rational function.
 
 ## Notes
+
+> [!example] Algebraicity after forgetting level two
+> Take the [[07 - Modular Forms/Concepts/j-Invariant#The Legendre parameter and level two|Legendre parameter]] $\alpha=\lambda$ in the [[03 - Field Theory/Concepts/Function Fields|function field]] of the full level-two [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curve]] $X(2)$ over $\mathbb C$. The parameter $\lambda$ labels the third finite branch point in $y^2=x(x-1)(x-\lambda)$ after the first two are sent to $0$ and $1$. Forgetting the labels gives the [[07 - Modular Forms/Concepts/j-Invariant|modular invariant]] $\beta=j$. Here the polynomial obtained by clearing denominators in the exercise is
+> $$
+> 256(1-X+X^2)^3-jX^2(1-X)^2.
+> $$
+> It vanishes at $\lambda$. Its degree six is exact, since the six permutations of the three nonzero points of order two give six distinct rational functions of $\lambda$ with the same $j$. This calculation specializes the level structure in Diamond–Shurman [S7, §1.5, printed pp. 38–39, PDF pp. 53–54].
+>
+> The rationality hypothesis matters. Although $j(N\tau)$ is algebraic over $\mathbb C(j)$ for positive $N$, the general reason is the finite map $X_0(N)\to X(1)$, which works even in positive genus [S7, Prop. 7.5.1, printed pp. 283–284, PDF pp. 296–297].
 
 This independent proof is the one-variable form of the fact that a nonconstant rational map of curves induces a finite extension of function fields.

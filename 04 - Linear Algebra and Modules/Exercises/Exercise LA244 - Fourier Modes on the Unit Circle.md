@@ -103,8 +103,21 @@ created: 2026-08-24
 
 - [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem|Normal Operators and the Spectral Theorem]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
+- [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
+- [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF17 - Fourier Coefficients by Residues and Poisson Summation|MF17]] — The same coefficient integral on a horizontal line unfolds to an integral over the real axis.
 
 ## Notes
+
+> [!example] Modular forms and Fourier coefficients on a circle
+> Fix $y>0$ in the [[07 - Modular Forms/Concepts/Modular Forms Definition#Fourier Expansion|Fourier expansion]] $f(\tau)=\sum_{n\ge0}a_nq^n$ of a period-one modular form, where $q=e^{2\pi i\tau}$. As $\tau=x+iy$ runs through one period, $q$ traverses the circle of radius $e^{-2\pi y}$. With $\theta=2\pi x$, the [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|orthogonality]] in part (b) gives
+> $$
+> \int_0^1 f(x+iy)e^{-2\pi i m x}\,dx=a_m e^{-2\pi m y}\qquad(m\ge0).
+> $$
+> Uniform convergence on this circle justifies using the polynomial calculation term by term. This recovers the horizontal-line integral used for the [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein series]] calculation in [S7, Ex. 1.1.6(a), printed pp. 8–9, PDF pp. 23–24].
 
 - The sign of the eigenvalue comes from the source's choice $T=i\,d/d\theta$ rather than $-i\,d/d\theta$.
 - **Source status:** The printed statement, including the differentiability hypothesis and the claim in part (c), was visually verified at [S1, Ch. 8, §6, Ex. 6.8, printed p. 257, PDF p. 269]. The domain correction and solution are independent derivations.

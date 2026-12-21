@@ -89,6 +89,7 @@ created: 2026-01-19
 ## Related Exercises
 
 - [[07 - Modular Forms/Exercises/Exercise MF3 - Discriminant Function|MF3]] — The normalization of $\Delta$ determines the leading coefficient of $j$.
+- [[03 - Field Theory/Exercises/Exercise F61 - Automorphisms of the Rational Function Field|F61]] — Distinguish an invariant function of $\tau$ from a new generator of $\mathbb C(j)$.
 
 ## Notes
 

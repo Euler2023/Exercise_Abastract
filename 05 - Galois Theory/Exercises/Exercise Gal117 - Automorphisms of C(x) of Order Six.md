@@ -143,8 +143,29 @@ created: 2026-09-12
 - [[05 - Galois Theory/Concepts/Automorphisms|Automorphisms]]
 - [[01 - Group Theory/Concepts/Dihedral Groups|Dihedral Groups]]
 - [[01 - Group Theory/Concepts/Symmetric Groups|Symmetric Groups]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+
+## Related Exercises
+- [[01 - Group Theory/Exercises/Exercise G52 - A Fractional Linear Model of S3|G52]] — A fractional change of variable turns the order-three generator into multiplication by a cube root of unity.
+- [[05 - Galois Theory/Exercises/Exercise Gal12 - Fixed Fields of Elementary Mobius Groups|Gal12]] — Part (d) has the same order-six action and the same generator for its fixed field.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG12 - Cubic Function Fields with Two Branch Points|AG12]] — The quotient by the rotations alone gives the cyclic cubic of class $C_7$.
 
 ## Notes
+
+> [!example] Lang's invariant in a level-two coordinate
+> Let $\lambda$ be the [[07 - Modular Forms/Concepts/j-Invariant#The Legendre parameter and level two|Legendre parameter]] on the [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curve]] $X(2)$. Set $a=e^{\pi i/3}$, so $a^2-a+1=0$, and change coordinates by
+> $$
+> x=\frac{\lambda-a}{a\lambda-1}.
+> $$
+> Substitution sends $\lambda\mapsto1/\lambda$ to $x\mapsto1/x$ and $\lambda\mapsto(\lambda-1)/\lambda$ to $x\mapsto a^{-2}x$. The multiplier $a^{-2}$ is a primitive cube root. These are the two generators of the exercise for this choice of $\zeta$.
+>
+> Expanding $(x^3+1)^2/x^3$ gives
+> $$
+> y+2=27\,\frac{\lambda^2(1-\lambda)^2}{(1-\lambda+\lambda^2)^3},
+> \qquad j=\frac{6912}{y+2}.
+> $$
+> Thus $y$ and the [[07 - Modular Forms/Concepts/j-Invariant|modular invariant]] $j$ generate the same field. This is an independent change of coordinate for the level-two quotient [Diamond–Shurman, S7, §7.5, printed pp. 284–285, PDF pp. 297–298].
 
 - The 6 conjugates of $x$ under $G$ are the roots of the polynomial $T^6 - y T^3 + 1 = 0$.
 - This is a concrete realization of $S_3$ as the Galois group of a rational function field extension $\mathbf{C}(x)/\mathbf{C}(y)$ of degree 6.

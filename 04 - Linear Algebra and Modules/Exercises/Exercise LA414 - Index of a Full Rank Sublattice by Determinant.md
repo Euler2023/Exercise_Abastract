@@ -55,12 +55,22 @@ created: 2026-09-26
 
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
 
 ## Related Exercises
 
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA310 - Determinant Formula for Lattice Index|LA310]] — Express the basis change as an integer matrix and count cosets by its determinant.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA618 - Invertible Lattice Maps and Isogenies of Complex Tori|LA618]] — The same index counts the kernel of an invertible map between the covering spaces of complex tori.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA432 - Index of a Full Rank Free Abelian Subgroup|LA432]] — Write a basis of the subgroup in ambient coordinates to compute the index by a determinant.
 
 ## Notes
+
+> [!example] The determinant of complex multiplication
+> On the square lattice, multiplication by $i$ gives [[07 - Modular Forms/Concepts/j-Invariant#Complex multiplication|complex multiplication]]. Take $L=\mathbb Z[i]$ and $M=(a+bi)L$ for integers $a,b$ not both zero. In Lang's row convention, the basis $a+bi,(a+bi)i$ of $M$ gives $\begin{pmatrix}a&b\\-b&a\end{pmatrix}$. The [[04 - Linear Algebra and Modules/Concepts/Determinants|determinant]] $a^2+b^2$ counts the kernel of multiplication by $a+bi$ on the [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|complex torus]] $\mathbb C/L$, since this kernel is $(a+bi)^{-1}L/L\cong L/M$. For $a=2,b=1$ this gives a self-isogeny of degree five, one of the quotients in the level-one [[07 - Modular Forms/Concepts/Hecke Operators|Hecke correspondence]] at five.
+>
+> Independent application of [S7, Diamond–Shurman, §1.3, printed pp. 27–28, PDF pp. 42–43. §1.3, printed p. 30, PDF p. 45. §5.2, printed pp. 174–175, PDF pp. 188–189].
 
 - **Source and proof status:** [S2, Ch. XIII, Ex. 27, printed p. 548, PDF p. 563]. The source statement was checked visually. Smith normal form is a named prior structure theorem; its application here is explicit.
 - **Relationship to existing note:** Exercise LA310 treats a two-dimensional Artin version with a source-ordering error. Lang's statement here has consistent inclusion and works in arbitrary finite rank.

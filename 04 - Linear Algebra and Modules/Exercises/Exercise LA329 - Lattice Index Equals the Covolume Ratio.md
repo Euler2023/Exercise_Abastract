@@ -65,12 +65,22 @@ created: 2026-08-28
 
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
 
 ## Related Exercises
 
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA311 - Picks Theorem and the Lattice Area Index Formula|LA311]] — Compare the general covolume ratio with the planar lattice area formula.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG118 - An Explicit Degree Two Isogeny and Its Dual|AG118]] — The explicit degree-two isogeny and its dual illustrate how the kernel order controls the composition.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA350 - Bases Duals and Discriminants of Euclidean Lattices|LA350]] — The reciprocal covolume of the dual lattice determines the factor in Poisson summation.
 
 ## Notes
+
+> [!example] Area, degree and a Gaussian endomorphism
+> Write $\operatorname{area}(L)$ for the [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|covolume]] denoted by $\Delta(L)$ here. For $m\ne0$ with $mL\subseteq M$ in $\mathbb C$, the [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|isogeny]] $z+L\mapsto mz+M$ has kernel $m^{-1}M/L\cong M/mL$. Its degree is therefore $|m|^2\operatorname{area}(L)/\operatorname{area}(M)$, since multiplication by $m$ scales area by $|m|^2$. On the square torus $L=M=\mathbb Z[i]$, multiplication by $1+i$ has degree $2$ and kills $(1+i)/2+L$. This scalar outside $\mathbb Z$ illustrates [[07 - Modular Forms/Concepts/j-Invariant#Complex multiplication|complex multiplication]] and gives a self-isogeny in the level-one [[07 - Modular Forms/Concepts/Hecke Operators|Hecke correspondence]] at two.
+>
+> Independent application of [S7, Diamond–Shurman, §1.3, printed pp. 27–28, PDF pp. 42–43. §1.3, printed p. 30, PDF p. 45. §5.2, printed pp. 174–175, PDF pp. 188–189].
 
 - **Routing:** Linear Algebra is primary because Smith diagonalization reduces both index and covolume to the same product of invariant factors.
 - **Source status:** [S1, Ch. 14, §14.4, Ex. 4.9, printed p. 438, PDF p. 450]. This is an independent diagonalization proof, distinct from the Pick's-Theorem proof archived for Chapter 13.

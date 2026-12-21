@@ -72,8 +72,19 @@ created: 2026-08-28
 - [[02 - Ring Theory/Concepts/Subrings|Subrings]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Number Fields and Rings of Integers]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG65 - Holomorphic Group Maps between Complex Tori|AG65]] — The multiplier condition for a holomorphic group map recovers the order acting on its own period lattice.
 
 ## Notes
+
+> [!example] Orders as endomorphism rings
+> For a unital [[02 - Ring Theory/Concepts/Subrings|lattice subring]] $S$, holomorphic group endomorphisms of the [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|complex torus]] $\mathbb C/S$ are the scalars $m$ satisfying $mS\subseteq S$. Evaluating at $1$ shows that this ring is precisely $S$. Thus every [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|imaginary quadratic order]] in the answer occurs as a ring of [[07 - Modular Forms/Concepts/j-Invariant#Complex multiplication|complex multiplication]], meaning the endomorphism ring strictly contains $\mathbb Z$. An oriented basis gives an imaginary quadratic ratio $\tau$, and the [[07 - Modular Forms/Concepts/j-Invariant|modular invariant]] $j(\tau)$ labels the isomorphism class of the torus. Scaling $S$ to $2S$ leaves the torus and multiplier ring unchanged, illustrating the role of the identity assumption.
+>
+> Independent application of [S7, Diamond–Shurman, §1.3, printed pp. 26–27, PDF pp. 41–42. §1.3, printed p. 30, PDF p. 45. §3.2, printed pp. 72–73, PDF pp. 86–87].
 
 - **Routing:** Ring Theory is primary because multiplicative closure classifies the lattices as quadratic orders.
 - **Convention boundary:** If “subring” is allowed to omit the identity, additional nonunital lattice rings occur. The classification above follows the unital convention used in the text.

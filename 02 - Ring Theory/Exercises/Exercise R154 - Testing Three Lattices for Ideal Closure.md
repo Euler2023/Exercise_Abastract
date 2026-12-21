@@ -85,8 +85,21 @@ created: 2026-08-28
 - [[02 - Ring Theory/Concepts/Ideals|Ideals]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Number Fields and Rings of Integers]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG65 - Holomorphic Group Maps between Complex Tori|AG65]] — The scalar criterion for a torus endomorphism turns the ideal test into a condition on the period lattice.
+- [[02 - Ring Theory/Exercises/Exercise R158 - Lattice Bases and Conjugate Ideal Products|R158]] — Multiplication by the quadratic generator tests whether an integer span already equals the ideal.
 
 ## Notes
+
+> [!example] When does a scalar descend to the torus?
+> For each [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|lattice]] $L$ here, set $R=\mathbb Z[\delta]$. Then multiplication by $\delta$ defines an endomorphism of the [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|complex torus]] $\mathbb C/L$ exactly when $\delta L\subseteq L$. In (a) and (b) this fails, but the torus still has [[07 - Modular Forms/Concepts/j-Invariant#Complex multiplication|complex multiplication]]. Indeed, for $m=5,7$ the inclusion $mR\subseteq L\subseteq R$ implies $m\delta L\subseteq L$. In (c) scaling $2R$ to $R$ identifies the torus with the one having period ratio $i\sqrt5$. On it $\delta$ itself acts, with degree $[R:\delta R]=5$. Its kernel thus contributes a self-isogeny to the level-one [[07 - Modular Forms/Concepts/Hecke Operators|Hecke correspondence]] at five.
+>
+> Independent application of [S7, Diamond–Shurman, §1.3, printed pp. 26–27, PDF pp. 41–42. §1.3, printed pp. 27–28, PDF pp. 42–43. §5.2, printed pp. 174–175, PDF pp. 188–189].
 
 - **Routing:** Ring Theory is primary because multiplication by the ring generator detects ideal closure.
 - **Basis boundary:** Part (c) gives three generators for a rank-two lattice; they are not asserted to be a lattice basis.

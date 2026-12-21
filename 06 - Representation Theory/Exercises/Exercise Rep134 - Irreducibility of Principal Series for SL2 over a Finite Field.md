@@ -101,13 +101,22 @@ created: 2026-09-29
 - [[06 - Representation Theory/Concepts/Induced Representations and Frobenius Reciprocity|Induced representations]]
 - [[06 - Representation Theory/Concepts/Characters|Characters]]
 - [[06 - Representation Theory/Concepts/Isotypic Components and Clifford Theory|Isotypic decomposition]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+- [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 
 ## Related Exercises
 
 - [[06 - Representation Theory/Exercises/Exercise Rep139 - Equivariant Kernels between Induced Modules|Rep139]] — Describe the intertwining space by kernels supported on Borel double cosets.
 - [[06 - Representation Theory/Exercises/Exercise Rep135 - Character Tables of SL2 over Finite Fields|Rep135]] — Locate the principal series among the irreducible characters of the full group.
+- [[07 - Modular Forms/Exercises/Exercise MF75 - Trivial Character and the Weight Parity Condition|MF75]] — Evaluate the weight action at the negative identity to recover the parity restriction.
+- [[01 - Group Theory/Exercises/Exercise G347 - Orders and Indices of Congruence Subgroups|G347]] — Identify the lower right entry modulo $p$ as the quotient map on $\Gamma_0(p)$ with kernel $\Gamma_1(p)$.
 
 ## Notes
+
+> [!example] Which character appears in the modular transformation law?
+> Take $F=\mathbb F_p$. The [[07 - Modular Forms/Concepts/Congruence Subgroups#Important Congruence Subgroups|congruence subgroup]] $\Gamma_0(p)$ reduces onto $B$. A [[07 - Modular Forms/Concepts/Modular Forms Definition|modular form]] $f\in M_k(p,\chi)$ satisfies $f(\gamma\tau)=\chi(d)(c\tau+d)^k f(\tau)$ for $\gamma=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in\Gamma_0(p)$, where $\chi$ is a [[06 - Representation Theory/Concepts/Characters|character]] of $\mathbb F_p^\times$ evaluated modulo $p$ [Diamond–Shurman, S7, §1.2, printed p. 13, PDF p. 28 and §4.3, printed p. 119, PDF p. 133].
+>
+> Here $ad\equiv1\pmod p$, so the pullback of $\psi_\mu$ is $\mu(a)=\mu^{-1}(d)$. Thus the corresponding character in this convention is $\chi=\mu^{-1}$. Evaluating at $-I$ forces $\chi(-1)=(-1)^k$ for any nonzero $f$. This parity condition is separate from the hypothesis $\mu^2\ne1$ for irreducibility.
 
 - **Source and proof status:** The matrices, character definition, and condition $\mu^2\ne1$ were checked on [S2, Ch. XVIII, Exercise 10, printed p. 724, PDF p. 739]. The factorization and kernel calculation are independent; the kernel theorem is proved explicitly in Rep139.
 - **Textbook comparison:** The calculation agrees with Lang's double-coset inner-product and irreducibility criteria [S2, Ch. XVIII, Corollaries 7.8–7.9, printed p. 696, PDF p. 711], whose original page was checked. It spells out the two double cosets and their compatibility conditions.

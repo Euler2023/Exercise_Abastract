@@ -61,6 +61,12 @@ created: 2026-10-24
 - [[07 - Modular Forms/Concepts/Discriminant Function|Discriminant Function]]
 - [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
 
+## Related Exercises
+- [[03 - Field Theory/Exercises/Exercise F62 - Automorphisms of K of X over an Arbitrary Field|F62]] — Fixing the two elliptic values and the cusp removes the freedom to change the modular coordinate.
+- [[01 - Group Theory/Exercises/Exercise G149 - Symmetries of the Equilateral Triangular Lattice|G149]] — A sixth root of unity preserving the lattice forces the weight-four series to vanish.
+- [[02 - Ring Theory/Exercises/Exercise R213 - The Gaussian Integers Form a Principal Ring|R213]] — Multiplication by $i$ preserves the Gaussian lattice and forces the weight-six series to vanish.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA348 - Real Matrices That Stabilize a Lattice|LA348]] — A lattice rotation forces one of the two Eisenstein series to vanish at the associated elliptic point.
+
 ## Notes
 
 - **Dependency:** Modular transformation laws force the two vanishings, but the two nonvanishing statements additionally require that $\Delta$ is nonzero on $\mathcal H$. That later source input is stated visibly in the solution.

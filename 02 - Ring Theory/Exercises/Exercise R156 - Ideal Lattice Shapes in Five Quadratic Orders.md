@@ -29,6 +29,9 @@ created: 2026-08-28
 >
 > **(e)** $R=\mathbb Z[\sqrt{-10}]$.
 
+> [!info] The method cited as Proposition 13.3.3
+> The text labels this result **Theorem 13.3.3**. For $R=\mathbb Z[\delta]$, $\delta=\sqrt{-5}$, choose a shortest nonzero element $\alpha$ in the ideal. Either $(\alpha,\alpha\delta)$ is a basis and the ideal is principal, or $(\alpha,(\alpha+\alpha\delta)/2)$ is a basis and it is nonprincipal. The proof locates possible extra points of the ideal in a fundamental rectangle using the shortest length [S1, printed pp. 387-389, PDF pp. 399-401]. The exercise transfers the method to five other rings. The two alternatives are specific to the example in the theorem.
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -82,7 +85,7 @@ created: 2026-08-28
 > The area bound gives maximum indices $2,1,2,1,3$. For $R=\mathbb Z[\delta]$, an index-two superlattice corresponds to one of the three nonzero half-classes
 >
 > $$
-> \frac12,qquad\frac\delta2,qquad\frac{1+\delta}{2}pmod R.
+> \frac12,\qquad\frac\delta2,\qquad\frac{1+\delta}{2}\pmod R.
 > $$
 >
 > A class is allowed only if adjoining it neither creates a vector shorter than $1$ nor destroys stability under multiplication by $\delta$. For $d=-3$, only $(1+\delta)/2$ survives. For $d=-6$ and $d=-10$, only $\delta/2$ survives. In the last case an index-three superlattice would give a one-dimensional invariant subspace for multiplication by $\delta$ on $R/3R$. Its matrix has characteristic polynomial $x^2+10\equiv x^2+1$ over $\mathbb F_3$, which has no root, so no such subspace exists. This proves exhaustiveness.
@@ -98,8 +101,23 @@ Each blue parallelogram is a normalized fundamental cell; gray points show the c
 - [[02 - Ring Theory/Concepts/Ideals|Ideals]]
 - [[03 - Field Theory/Concepts/Quadratic Number Fields and Rings of Integers|Quadratic Number Fields and Rings of Integers]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
+- [[07 - Modular Forms/Concepts/Fundamental Domain|Fundamental Domain]]
+- [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA586 - Oriented Bases of a Complex Lattice|LA586]] — Passing from a shortest-vector basis to any oriented basis preserves the modular orbit.
+- [[02 - Ring Theory/Exercises/Exercise R173 - Class Group of Z Square Root Minus Six|R173]] — Compare the two ideal classes for discriminant $-24$ using their normalized lattice shapes.
+- [[02 - Ring Theory/Exercises/Exercise R178 - Four Imaginary Quadratic Class Groups and Their Lattice Shapes|R178]] — Compare the lattice shapes of ideals under complex scaling and reflection.
 
 ## Notes
+
+> [!example] The reduced region in the lattice drawings
+> Write a normalized [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|lattice]] as $B=\mathbb Z+\mathbb Z\tau$ with $\operatorname{Im}\tau>0$. Subtracting an integer gives $|\operatorname{Re}\tau|\le1/2$, and minimality of $1$ gives $|\tau|\ge1$. These are exactly the inequalities for the closed [[07 - Modular Forms/Concepts/Fundamental Domain|fundamental domain]] of the [[07 - Modular Forms/Concepts/Modular Group|modular group]]. The [[07 - Modular Forms/Concepts/j-Invariant|modular invariant]] $j(\tau)$ identifies the shapes up to complex scaling, including the boundary identifications. In (c), for instance, $i\sqrt6$ and $i\sqrt6/2$ give nonisomorphic [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|complex tori]]. Both shortest lengths are $1$, so a complex scaling between the lattices would preserve area, yet their areas differ.
+>
+> Independent application of [S7, Diamond–Shurman, §1.3, Lemma 1.3.1, printed p. 25, PDF p. 40. §1.3, printed pp. 26–27, PDF pp. 41–42. §3.2, printed pp. 72–73, PDF pp. 86–87].
 
 - **Routing:** Ring Theory is primary because ideal closure under the quadratic-order generator selects the admissible superlattices; lattice geometry supplies the finite bound.
 - **Order boundary:** Part (a) uses the nonmaximal order $\mathbb Z[\sqrt{-3}]$, while part (b) uses the full ring of integers of $\mathbb Q(\sqrt{-3})$; their ideal behavior is therefore genuinely different.

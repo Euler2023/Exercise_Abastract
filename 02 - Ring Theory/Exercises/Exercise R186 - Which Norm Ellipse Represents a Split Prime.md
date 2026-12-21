@@ -94,8 +94,19 @@ created: 2026-08-28
 - [[02 - Ring Theory/Concepts/Ideal Classes and Class Groups|Ideal Classes and Class Groups]]
 - [[02 - Ring Theory/Concepts/Prime Splitting in Quadratic Fields|Prime Splitting in Quadratic Fields]]
 - [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series|Quadratic Forms and Theta Series]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF94 - Theta Series and Sums of Two Six and Eight Squares|MF94]] — The same coefficient extraction counts lattice points for the form $x^2+y^2$.
+- [[07 - Modular Forms/Exercises/Exercise MF107 - The Eisenstein Norm Form and a Weight One Series|MF107]] — The Eisenstein norm has one ideal class, whereas the nonprincipal class here shifts the test from $p$ to $2p$.
 
 ## Notes
+
+> [!example] Modular forms and the two ellipses
+> For $q=e^{2\pi i\tau}$ with $\operatorname{Im}\tau>0$, form the [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series#Theta Series of Quadratic Forms|theta series]] $\Theta(\tau)=\sum_{x,y\in\mathbb Z}q^{x^2+5y^2}$. The [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series#Modularity|theta transformation theorem]] is an external input. The Gram matrix $B=\operatorname{diag}(2,10)$ has level $20$, the least $N>0$ for which $NB^{-1}$ is even integral. Thus $\Theta$ has weight one on [[07 - Modular Forms/Concepts/Congruence Subgroups|the congruence subgroup]] $\Gamma_1(20)$, where the character is trivial.
+>
+> Independently of modularity, the [[02 - Ring Theory/Concepts/Prime Splitting in Quadratic Fields|split primes]] in this problem satisfy a coefficient test. The [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series#Representation Numbers|representation number]] at $p$ is positive precisely for $p\equiv1,9\pmod{20}$, and the one at $2p$ precisely for $p\equiv3,7\pmod{20}$. For instance, $3$ is absent but $6=1+5$ occurs four times. Compare the square-lattice count in [S7, Ex. 4.8.7(c), printed p. 143, PDF p. 157].
 
 - **Routing:** Ring Theory is primary because the two representations distinguish the two ideal classes above a split prime.
 - **Hypothesis boundary:** “Splits” means a product of two distinct conjugate prime ideals, so the ramified primes $2$ and $5$ are excluded.

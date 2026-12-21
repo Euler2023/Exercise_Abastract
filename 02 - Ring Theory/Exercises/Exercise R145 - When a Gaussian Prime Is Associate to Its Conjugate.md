@@ -49,8 +49,21 @@ created: 2026-08-28
 
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]
 - [[02 - Ring Theory/Concepts/Integral Domains|Integral Domains]]
+- [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series|Quadratic Forms and Theta Series]]
+- [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+- [[02 - Ring Theory/Concepts/Prime Splitting in Quadratic Fields|Prime Splitting in Quadratic Fields]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF94 - Theta Series and Sums of Two Six and Eight Squares|MF94]] — The two-square divisor formula gives the same three counts at prime indices.
 
 ## Notes
+
+> [!example] Modular forms and Gaussian associates
+> With $q=e^{2\pi i\tau}$ and $\operatorname{Im}\tau>0$, the [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series#Theta Series of Quadratic Forms|theta series]] $\sum_{x,y\in\mathbb Z}q^{x^2+y^2}$ is a weight-one [[07 - Modular Forms/Concepts/Modular Forms Definition|modular form]] on [[07 - Modular Forms/Concepts/Congruence Subgroups|the congruence subgroup]] $\Gamma_1(4)$ [S7, Ex. 4.8.7(a),(c), printed pp. 142–143, PDF pp. 156–157]. Its coefficient of $q^p$ counts Gaussian integers of norm $p$.
+>
+> Here is the count from this exercise and [[02 - Ring Theory/Concepts/Prime Splitting in Quadratic Fields|prime splitting]]. For $p\equiv1\pmod4$, two nonassociate conjugate primes each have four unit multiples, giving $8$. At $p=2$ the conjugates $1\pm i$ are associates, giving just $4$. An inert prime $p\equiv3\pmod4$ gives $0$ since it has no factor of norm $p$.
 
 - **Routing:** Ring Theory is primary because units, associates, conjugation, and prime elements determine the cases.
 - **Source status:** The problem statement is from [S1, Ch. 12, §12.5, Ex. 5.5, printed p. 381, PDF p. 393]. The case analysis is independent.

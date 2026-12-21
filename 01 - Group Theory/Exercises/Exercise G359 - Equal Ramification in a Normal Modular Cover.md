@@ -59,6 +59,9 @@ created: 2026-10-28
 - [[01 - Group Theory/Concepts/Cosets and Lagrange Theorem|Cosets and Lagrange Theorem]]
 - [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
 
+## Related Exercises
+- [[01 - Group Theory/Exercises/Exercise G135 - Simplicity of PSL2 over F4 and F5|G135]] — Simplicity of the level-five projective group rules out proper nontrivial normal intermediate covers.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 69 / PDF 83. The solution above is independently derived.

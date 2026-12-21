@@ -31,6 +31,9 @@ created: 2026-08-28
 >
 > for some integers $a$ and $b$.
 
+> [!info] The Gaussian argument to adapt
+> In $\mathbb Z[i]$ a rational prime stays prime exactly when $p\equiv3\pmod4$. Otherwise it factors as a Gaussian integer times its conjugate, equivalently $p=a^2+b^2$. Artin tests whether the quotient $\mathbb F_p[X]/(X^2+1)$ is a field and, for odd $p$, detects a root by an element of order four in $\mathbb F_p^\times$ [S1, Thm. 12.5.2 and Lemma 12.5.3, printed pp. 376-378, PDF pp. 388-390]. The polynomial here detects elements of order three when $p\ne3$.
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -93,8 +96,25 @@ created: 2026-08-28
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]
 - [[02 - Ring Theory/Concepts/Prime and Maximal Ideals|Prime and Maximal Ideals]]
 - [[02 - Ring Theory/Concepts/Euclidean Domains|Euclidean Domains]]
+- [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series|Quadratic Forms and Theta Series]]
+- [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
+- [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
+- [[06 - Representation Theory/Concepts/Characters|Characters]]
+- [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]
+- [[02 - Ring Theory/Concepts/Prime Splitting in Quadratic Fields|Prime Splitting in Quadratic Fields]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF107 - The Eisenstein Norm Form and a Weight One Series|MF107]] — Changing the sign of one coordinate matches the two norm forms and explains the factor of six in the representation count.
 
 ## Notes
+
+> [!example] Modular forms and the Eisenstein norm
+> Set $q=e^{2\pi i\tau}$ with $\operatorname{Im}\tau>0$. Since $N(a-b\omega)=a^2+ab+b^2$, replacing $b$ by $-b$ identifies the [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series#Theta Series of Quadratic Forms|theta series]] here with six times the series in [S7, Thm. 4.11.3, printed pp. 159–160, PDF pp. 173–174, and Ex. 4.11.5, printed p. 162, PDF p. 176].
+> $$
+> \sum_{a,b\in\mathbb Z}q^{a^2+ab+b^2}=6\theta_1(\tau).
+> $$
+> The factor $6$ removes the source's unit normalization. This is a weight-one [[07 - Modular Forms/Concepts/Modular Forms Definition|modular form]] on [[07 - Modular Forms/Concepts/Congruence Subgroups|the congruence subgroup]] $\Gamma_0(3)$ with the quadratic [[06 - Representation Theory/Concepts/Characters|character]] modulo $3$. By part (c) and [[02 - Ring Theory/Concepts/Unique Factorization Domains|unique factorization]], a [[02 - Ring Theory/Concepts/Prime Splitting in Quadratic Fields|split prime]] $p\equiv1\pmod3$ contributes two conjugate factors with six associates each, giving coefficient $12$. An inert prime $p\equiv2\pmod3$ gives $0$. The excluded prime $3$ gives $6$, since $1-\omega$ and its conjugate are associates of norm $3$.
 
 - **Routing:** Ring Theory is primary because quotient rings, norms, and element factorization carry the proof; the finite cyclic group is the key cross-topic input.
 - **Excluded prime:** At $p=3$, the polynomial has a repeated root and $3$ ramifies, so the stated dichotomy deliberately excludes it.

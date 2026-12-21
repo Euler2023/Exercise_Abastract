@@ -81,12 +81,25 @@ created: 2026-09-06
 - [[02 - Ring Theory/Concepts/Bernoulli Numbers and Polynomials|Bernoulli Numbers and Polynomials]]
 - [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]
 - [[02 - Ring Theory/Concepts/Integer-Valued Polynomials|Integer-Valued Polynomials]]
+- [[06 - Representation Theory/Concepts/Characters|Characters]]
+- [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 
 ## Related Exercises
 
 - [[02 - Ring Theory/Exercises/Exercise R248 - Bernoulli Numbers and Odd-Index Vanishing|R248]] — Evaluate the polynomial generating series at zero to recover the Bernoulli numbers.
+- [[02 - Ring Theory/Exercises/Exercise R466 - Bernoulli Polynomial and Character Generating Functions|R466]] — Formula (4.30) inserts a periodic weight into the distribution sum at zero.
+- [[02 - Ring Theory/Exercises/Exercise R250 - Generalized Bernoulli Polynomials for Periodic Functions|R250]] — A periodic weight on the residue classes yields the generalized distribution identity.
 
 ## Notes
+
+> [!example] Modular forms and weighted distribution
+> Part (b) at $X=0$ adds the values of the [[02 - Ring Theory/Concepts/Bernoulli Numbers and Polynomials|Bernoulli polynomial]] with equal weights. Giving the $a$th term weight $\chi(a)$ instead yields the generalized number
+> $$
+> B_{k,\chi}=N^{k-1}\sum_{a=0}^{N-1}\chi(a)B_k(a/N)
+> $$
+> by substituting $Nt$ into the generating series [S7, (4.28)–(4.30), printed p. 135, PDF p. 149]. For $N>1$, a Dirichlet character is a one-dimensional [[06 - Representation Theory/Concepts/Characters|character]] of the units modulo $N$, extended by zero to nonunits. Thus even the principal character omits terms from the original sum.
+>
+> For primitive $\chi$ of conductor $N>1$ with $\chi(-1)=(-1)^k$ and $k\ge3$, the constant term of the [[07 - Modular Forms/Concepts/Eisenstein Series#Eisenstein Series for Congruence Subgroups|Eisenstein series]] $E_k^{1,\chi}$ is $-B_{k,\chi}/k$, with $1$ denoting the character of conductor one [S7, Thm. 4.5.1 and §4.7, printed pp. 129, 137, PDF pp. 143, 151].
 
 - **Index boundary:** The leading-two-terms formulation in (c) is read for $k\ge1$; at $k=0$ the polynomial is simply $1$. The difference in (e) uses the source’s explicit range $k\ge1$.
 

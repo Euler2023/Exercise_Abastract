@@ -53,12 +53,25 @@ created: 2026-09-06
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
 - [[03 - Field Theory/Concepts/Degree of Extension|Degree of Extension]]
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
 
 ## Related Exercises
 
 - [[03 - Field Theory/Exercises/Exercise F62 - Automorphisms of K of X over an Arbitrary Field|F62]] — Apply the degree calculation to classify automorphisms of the rational function field over an arbitrary field.
+- [[03 - Field Theory/Exercises/Exercise F21 - A Transcendental Generator Is Algebraic over F Beta|F21]] — The transcendental generator satisfies a polynomial over every intermediate field containing a nonconstant rational function.
+- [[05 - Galois Theory/Exercises/Exercise Gal119 - Degree of Rational Functions and Automorphisms of Rational Function Fields|Gal119]] — Both degree computations work over an arbitrary field and require cancelling common factors first.
+- [[07 - Modular Forms/Exercises/Exercise MF29 - Forgetting Torsion Data|MF29]] — The two stages of forgetting level-two data give the extension degrees two and three.
 
 ## Notes
+
+> [!example] The tower from a marked point to an unmarked curve
+> Use the [[07 - Modular Forms/Concepts/j-Invariant#The Legendre parameter and level two|Legendre parameter]] $\lambda$ for a labelling of the three nonzero points of order two. Keeping one point amounts to identifying $\lambda$ and $1/\lambda$, with invariant $s=\lambda+1/\lambda$. Forgetting it gives the [[07 - Modular Forms/Concepts/j-Invariant|modular invariant]] $j=256(s-1)^3/(s-2)$. Both quotients are in lowest terms. Part (b) gives
+> $$
+> [\mathbb C(\lambda):\mathbb C(s)]=2,\qquad
+> [\mathbb C(s):\mathbb C(j)]=3.
+> $$
+> The product six is the degree of the composite of [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curves]] $X(2)\to X_0(2)\to X(1)$. This is an independent calculation using the level structures in Diamond–Shurman [S7, §1.5, printed pp. 38–39, PDF pp. 53–54].
 
 - **Imported input:** Gauss’s lemma over a UFD [S2, Ch. IV, §2, printed pp. 181–182, PDF pp. 196–197].
 - **Source scope.** The degree calculation and its application to field automorphisms are separate numbered exercises.

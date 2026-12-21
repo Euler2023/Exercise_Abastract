@@ -59,6 +59,9 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Modular Functions|Modular Functions]]
 - [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
 
+## Related Exercises
+- [[03 - Field Theory/Exercises/Exercise F21 - A Transcendental Generator Is Algebraic over F Beta|F21]] — Compare algebraicity over $\mathbb C(j)$ on the rational curve $X(2)$ with the general finite cover $X_0(N)$.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise and its subparts were checked against the original PDF rendered at 200 dpi, printed p. 289 / PDF p. 302. The source assigns this exercise; its appearance there is not a source proof.

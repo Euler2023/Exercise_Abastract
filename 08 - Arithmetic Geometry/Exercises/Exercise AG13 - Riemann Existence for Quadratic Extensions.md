@@ -65,7 +65,23 @@ created: 2026-08-10
 - [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
 - [[08 - Arithmetic Geometry/Concepts/Valuations and Places|Valuations and Places]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+- [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+
+## Related Exercises
+- [[05 - Galois Theory/Exercises/Exercise Gal119 - Degree of Rational Functions and Automorphisms of Rational Function Fields|Gal119]] — Factoring $j-1728$ on the Legendre line exhibits the quadratic subfield fixed by the even permutations.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG12 - Cubic Function Fields with Two Branch Points|AG12]] — The cyclic cubic and the quadratic sign quotient are successive maps in $X(2)\to X(2)/A_3\to X(1)$.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG14 - Computing Branch Points and Monodromy|AG14]] — Taking the signs of the three branch permutations detects exactly the two branch values of the quadratic quotient.
+- [[05 - Galois Theory/Exercises/Exercise Gal87 - Galois Groups of Six Rational Function Cubics|Gal87]] — The discriminant of the cubic in (d) cuts out the double cover branched at $1728$ and infinity.
 
 ## Notes
+
+> [!example] A quadratic intermediate modular curve
+> The [[07 - Modular Forms/Concepts/j-Invariant#The Legendre parameter and level two|Legendre parameter]] $\lambda$ orders the three nonzero points of order two. Keeping only the parity of that ordering gives the intermediate cover $X(2)/A_3\to X(1)$ of [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curves]] [level-two action from Diamond–Shurman, S7, §7.5, printed p. 284, PDF p. 297]. Indeed, put
+> $$
+> w=8\,\frac{(\lambda+1)(2\lambda-1)(\lambda-2)}{\lambda(\lambda-1)}.
+> $$
+> The two transpositions $\lambda\mapsto1-\lambda,1/\lambda$ each negate $w$. Squaring and substituting the [[07 - Modular Forms/Concepts/j-Invariant|modular invariant]] gives $w^2=j-1728$. The two odd orders of $j-1728$ on $X(1)$ are $1$ at $1728$ and $-1$ at the [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|cusp]]. These are exactly the two [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|branch points]]. The order-three stabilizer at $j=0$ acts by even permutations and contributes no branch point to this double cover.
 
 The proof is complete for degree $2$ over $\mathbb C(t)$. It imports only elementary valuation/divisor facts for rational functions. It does not prove the general degree-$n$ Riemann Existence Theorem stated in S1.

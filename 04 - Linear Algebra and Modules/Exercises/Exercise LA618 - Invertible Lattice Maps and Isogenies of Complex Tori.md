@@ -48,6 +48,12 @@ created: 2026-10-28
 - [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|Linear Transformations]]
 - [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
 
+## Related Exercises
+- [[02 - Ring Theory/Exercises/Exercise R157 - Product of Two Prime-Ideal Lattices in Z Square Root Minus Six|R157]] — Each inclusion of ideal lattices gives a kernel that can be read off from the corresponding lattice quotient.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA310 - Determinant Formula for Lattice Index|LA310]] — A determinant computes the index of the image lattice and hence the size of the kernel.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA414 - Index of a Full Rank Sublattice by Determinant|LA414]] — The index of the image lattice computes the kernel size on complex tori.
+- [[02 - Ring Theory/Exercises/Exercise R158 - Lattice Bases and Conjugate Ideal Products|R158]] — The two lattice inclusions in part (a) give two successive isogenies of degree two.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise and every original subpart were checked on the original 200 dpi page images at the printed/PDF anchors in the source field.

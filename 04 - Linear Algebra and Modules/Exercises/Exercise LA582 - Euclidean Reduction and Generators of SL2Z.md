@@ -63,6 +63,10 @@ created: 2026-10-24
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA410 - Two Generators of SL2 Integers|LA410]] — Express the two steps of Euclidean reduction as words in inversion and translation.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA71 - Generators of SL2 over the Integers|LA71]] — Use the Euclidean algorithm on a primitive row to derive the integral generators.
+
 ## Notes
 
 - **Routing:** The proof is an integer matrix reduction algorithm with a decreasing Euclidean remainder, so this note belongs in Linear Algebra and Modules.

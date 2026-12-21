@@ -112,7 +112,22 @@ created: 2026-08-10
 - [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
 - [[08 - Arithmetic Geometry/Concepts/Algebraic Varieties|Algebraic Varieties]]
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+- [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
+
+## Related Exercises
+- [[05 - Galois Theory/Exercises/Exercise Gal12 - Fixed Fields of Elementary Mobius Groups|Gal12]] — Substituting $x=3/(s-1)$ identifies the cubic in (d) with the map from $X_0(2)$ to $X(1)$.
+- [[07 - Modular Forms/Exercises/Exercise MF29 - Forgetting Torsion Data|MF29]] — Keeping only a cyclic subgroup of order two gives the three sheets of the cubic in (d).
+- [[05 - Galois Theory/Exercises/Exercise Gal87 - Galois Groups of Six Rational Function Cubics|Gal87]] — The cubic covers in the two parts labelled (d) both describe forgetting a point of order two.
 
 ## Notes
+
+> [!example] The cubic in (d) as a modular covering
+> Write $\lambda$ for the [[07 - Modular Forms/Concepts/j-Invariant#The Legendre parameter and level two|Legendre parameter]]. On the [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curve]] $X_0(2)$ one marks just one of the three nonzero points of order two, so exchanging the other two leaves $s=\lambda+1/\lambda$ unchanged. The [[07 - Modular Forms/Concepts/j-Invariant|modular invariant]] is $j=256(s-1)^3/(s-2)$. With $x=3/(s-1)$ the covering becomes exactly
+> $$
+> t=x^3-3x^2=-\frac{6912}{j}.
+> $$
+> The two finite branch values $t=0,-4$ correspond to the [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|cusp]] and $j=1728$. On compactifying, the totally ramified point above $t=\infty$ lies over $j=0$. This recovers the two transpositions and the three-cycle from the same equation. The change of variables is independent, using the cyclic subgroup interpretation in Diamond–Shurman [S7, §1.5, printed pp. 38–39, PDF pp. 53–54].
 
 S1 Proposition 15.9.13, printed p. 469, PDF p. 481, is used for the local $k$-cycle criterion. The computations and the treatment of the false branch point in part (h) are independent derivations. Permutations depend on cuts and sheet numbering; only their simultaneous-conjugacy class is intrinsic.

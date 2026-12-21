@@ -83,6 +83,9 @@ created: 2026-08-28
 - [[02 - Ring Theory/Concepts/Euclidean Domains|Euclidean Domains]]
 - [[02 - Ring Theory/Concepts/Integral Domains|Integral Domains]]
 
+## Related Exercises
+- [[02 - Ring Theory/Exercises/Exercise R213 - The Gaussian Integers Form a Principal Ring|R213]] — Division with decreasing Gaussian norm produces a generator of each nonzero ideal.
+
 ## Notes
 
 - **Routing:** Ring Theory is primary because the task constructs and applies Euclidean division in $\mathbb Z[i]$.

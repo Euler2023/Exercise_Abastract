@@ -75,6 +75,10 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Eta Function|Eta Function]]
 - [[07 - Modular Forms/Concepts/Discriminant Function|Discriminant Function]]
 
+## Related Exercises
+- [[03 - Field Theory/Exercises/Exercise F61 - Automorphisms of the Rational Function Field|F61]] — The principal part fixes the scale of a generator with its pole at the cusp, and $744$ fixes the translation.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG25 - Discrete Valuations of Meromorphic Function Fields|AG25]] — The leading term $q^{-1}$ gives the negative valuation of $j$ at the cusp.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 76 / PDF 90. The solution above is independently derived.

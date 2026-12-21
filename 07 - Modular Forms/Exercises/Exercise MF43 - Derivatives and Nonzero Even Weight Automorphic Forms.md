@@ -59,6 +59,9 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Modular Functions|Modular Functions]]
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 
+## Related Exercises
+- [[03 - Field Theory/Exercises/Exercise F95 - Differentials of Rational Functions and the Logarithmic Differential|F95]] — Differentiating the invariance of $j$ supplies the weight-two numerator of the logarithmic derivative.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked directly on 200 dpi page images, printed 76–77 / PDF 90–91. The solution above is independently derived.

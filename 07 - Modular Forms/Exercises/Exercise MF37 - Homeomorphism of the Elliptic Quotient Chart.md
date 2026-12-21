@@ -87,6 +87,8 @@ created: 2026-10-28
 ## Related Exercises
 
 - [[07 - Modular Forms/Exercises/Exercise MF2 - Fundamental Domain|MF2]] — The stabilizer calculation in the fundamental domain determines the order of the local quotient action.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA351 - Fixed Points and Dynamics of Mobius Transformations|LA351]] — Conjugating a finite stabilizer to rotations gives the local power map used in the elliptic chart.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA200 - Conjugacy of Two Companion-Type Matrices|LA200]] — Both generators of a stabilizer of order three yield the same local quotient by rotations.
 
 ## Notes
 

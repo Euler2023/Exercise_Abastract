@@ -141,8 +141,19 @@ created: 2026-08-10
 - [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|Branch Points and Monodromy]]
 - [[03 - Field Theory/Concepts/Field Extensions|Field Extensions]]
 - [[01 - Group Theory/Concepts/Symmetric Groups|Symmetric Groups]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+
+## Related Exercises
+- [[05 - Galois Theory/Exercises/Exercise Gal117 - Automorphisms of C(x) of Order Six|Gal117]] — The quotient by the rotations alone gives the cyclic cubic of class $C_7$.
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG13 - Riemann Existence for Quadratic Extensions|AG13]] — The cyclic cubic and the quadratic sign quotient are successive maps in $X(2)\to X(2)/A_3\to X(1)$.
 
 ## Notes
+
+> [!example] The cyclic cubic in class $C_7$
+> The [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curve]] $X(2)$ has [[07 - Modular Forms/Concepts/j-Invariant#The Legendre parameter and level two|Legendre coordinate]] $\lambda$. The three-cycle $g(\lambda)=(\lambda-1)/\lambda$ permutes the three nonzero points of order two. Set $a=e^{\pi i/3}$ and $x=(\lambda-a)/(a\lambda-1)$. Then $x(g(\lambda))=a^{-2}x(\lambda)$, so $v=x^3$ is a coordinate on the quotient by $A_3$.
+>
+> With $t=(1+v)/(1-v)$, this intermediate map $X(2)\to X(2)/A_3$ becomes $x^3=(t-1)/(t+1)$, the representative of $C_7$. Its two [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy|local monodromies]] are inverse three-cycles. The quotient uses the level-two group in Diamond–Shurman [S7, §7.5, printed p. 284, PDF p. 297]. The coordinate calculation is independent.
 
 Level: A1-A2; domain: function fields, branched coverings, and permutation monodromy. Prerequisites are the Riemann Existence Theorem, simultaneous conjugacy in $S_3$, and the transitivity criterion for connected coverings. The principal source is S1, Chapter 15, Section 9.
 

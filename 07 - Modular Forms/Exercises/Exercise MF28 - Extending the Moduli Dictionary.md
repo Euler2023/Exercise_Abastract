@@ -75,6 +75,9 @@ created: 2026-10-24
 - [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies]]
 - [[07 - Modular Forms/Concepts/Congruence Subgroups]]
 
+## Related Exercises
+- [[01 - Group Theory/Exercises/Exercise G52 - A Fractional Linear Model of S3|G52]] — At level two, an ordered basis determines an ordering of all three nonzero torsion points.
+
 ## Notes
 
 The text leaves (a) and (c) as this exercise; the argument above is independent. Appendix A gives the lifting strategy for (c), printed p. 414 / PDF p. 425. We classify complex points; no fine moduli scheme or universal family is asserted.

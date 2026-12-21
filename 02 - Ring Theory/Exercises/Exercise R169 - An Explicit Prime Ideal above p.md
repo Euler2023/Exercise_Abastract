@@ -86,8 +86,21 @@ created: 2026-08-28
 - [[02 - Ring Theory/Concepts/Prime Splitting in Quadratic Fields|Prime Splitting in Quadratic Fields]]
 - [[02 - Ring Theory/Concepts/Prime and Maximal Ideals|Prime and Maximal Ideals]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
+- [[02 - Ring Theory/Concepts/Ideals|Ideals]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[07 - Modular Forms/Concepts/Hecke Operators|Hecke Operators]]
+- [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA628 - Torsion Lattices in the Prime Hecke Correspondence|LA628]] — The period $(a+\delta)/p$ selects a particular cyclic subgroup in the prime Hecke correspondence.
 
 ## Notes
+
+> [!example] Which order-$p$ subgroups respect the quadratic action?
+> Restrict to $d<0$ and take $\delta=i\sqrt{|d|}$. For the [[02 - Ring Theory/Concepts/Ideals|ideal]] $P=(p,a+\delta)$ the subgroup $C=(\tfrac1pP)/R$ of the [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|complex torus]] $\mathbb C/R$ has order $p$ and generator $x=(a+\delta)/p+R$. The identity $\delta(a+\delta)=a(a+\delta)+(d-a^2)$ shows that $\delta x=ax$ exactly when $a^2\equiv d\pmod p$. Thus this kernel in the level-one [[07 - Modular Forms/Concepts/Hecke Operators|Hecke correspondence]] $T_p$ is stable under the quadratic action. Its quotient is $\mathbb C/(\tfrac1pP)$ with period ratio $(a+\delta)/p$. The [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|eigenvalue]] on $C\cong P/pR$ is $a$, whereas on $R/P$ it is $-a$.
+>
+> Independent application of [S7, Diamond–Shurman, §1.3, printed pp. 27–28, PDF pp. 42–43. §5.2, printed pp. 174–175, PDF pp. 188–189].
 
 - **Routing:** Ring Theory is primary because the lattice is certified as an ideal, a residue-field kernel, and a divisor of $(p)$.
 - **Sign convention:** The source uses $(p,a+\delta)$; its quotient sends $\delta$ to $-a$. Replacing $a$ by $-a$ gives the conjugate prime factor.

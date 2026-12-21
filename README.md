@@ -94,20 +94,21 @@ Each exercise includes:
 
 [Full change history](CHANGELOG.md)
 
+### 2026-12-21 (Modular forms in Artin and Lang)
+
+- Used Exercise Manager keyword and related-file searches, local BGE-M3 retrieval and a source-filtered Markdown review. Added modular applications to 86 exercises (57 Artin, 29 Lang), including F61. Linked definitions in the text and added or completed 166 reciprocal exercise pairs. Concept pages retain dynamic exercise lists.
+- Explained the elliptic invariant, discriminant normalizations, cusp and generator changes in F61. Corrected the normalization and elliptic orders in Modular Functions. Added the Legendre parameter and complex multiplication to j-Invariant.
+- Restated cited material, flagged the printed exponent in Lang IV.27(d) and clarified the source references in R156 and LA255. Completed the normal-subgroup argument in G135, corrected the denominator degree in Gal13 and repaired math formatting in four solutions and Fixed Fields.
+- Checked selected original pages, exact rational identities, group and theta counts, links, formulas and archive queries. Sources and learning statuses are unchanged, including the existing nonstandard status in LA250 and LA252. Page rendering and validation ran in memory and left no temporary files.
+
+### 2026-12-21 (F61 and the modular function field)
+
+- Added a level-one application to F61 and linked MF7 and MF42. The example distinguishes the modular action on the upper half-plane from changes of the generator on the quotient and explains how the Laurent expansion fixes the coordinate.
+- Checked Artin M.6 and Diamond–Shurman §3.2 on rendered pages. The problem, proof, classification and study status are unchanged. All page checks ran in memory and left no temporary files.
+
 ### 2026-12-21 (Exercise retrieval, solution templates and corrections)
 
 - Documented vault-root Exercise Manager keyword, local BGE-M3 and related-file searches in AGENTS.md and CLAUDE.md. Updated the exercise template and the Artin/Lang skill with source checks, restatements of cited passages, independent proof review and annotated cross-links. The project rules also cover concept backlinks and shared DataviewJS progress.
 - Checked all 2,355 exercise notes and updated 2,337. Every collapsed solution now has an Approach and a Proof. Filled 28 missing Notes sections and organized 556 verified exercise links in 364 notes. Preserved all source fields and study statuses, including the two legacy `done` values in LA250 and LA252.
 - Completed MF11 from Sorensen and corrected specific errors found during the template pass. These include the identity convention in G102, the Sylow count in G225, the missing square in G238, the two proofs in G253, the prime over two in R175, the quartic arguments in Gal17, Gal37 and Gal42, and the roots-of-unity proof in Gal126. Repaired notation and calculations in early representation, modular-form and arithmetic-geometry exercises. Only selected solutions received a fresh mathematical and source review.
 - Tested all three search modes, validated the skill and its 15 source hashes, and checked exercise structure, links, math delimiters and selected computations. README and Index both returned 2,304/2,409. Removed the temporary strategy files and verified cleanup. Source page inspections ran in memory.
-
-### 2026-12-21 (Artin and Lang — Lie Algebras and Related Exercises)
-
-- Reviewed 73 existing exercises (48 Artin, 25 Lang) against the original pages. Used Exercise Manager keyword searches and BGE-M3 similarity results to find connections. Grouped 206 annotated links under Related Exercises and added that optional section to the exercise template.
-- Restored the target group in Rep30(c) and the conjugation bar in LA222(b). The corrected form is Hermitian with one negative direction for each unordered pair of distinct indices. The November 9–15, 2026 review deck retains the earlier transcription. Expanded the proofs of orbit classification, surjectivity of adjoint maps, Casimir invariance and irreducibility of spherical harmonics. Clarified characteristic restrictions and low-dimensional cases.
-- Verified links, formulas, selected matrix identities and archive coverage (Artin 1,063/1,063 and Lang 529/529). All exercise metadata and study statuses are unchanged. Page renders and validation ran in memory and left no temporary files.
-
-### 2026-12-21 (Rep34 — Complex Lie Algebras in Low Dimensions)
-
-- Reworked Artin Exercise 6.10 around the derived ideal. Proved the existence of an abelian plane in the nonperfect cases, justified the isomorphism criterion at every rank, and constructed the sl₂ basis in the perfect case. Kept the original problem and learning status.
-- Checked the Artin and Lang pages on brackets, intertwiners and Jordan form. Explained the extra scalar from the quotient action and flagged the repeated-eigenvalue error in Lang XIV §2, Remark 1. Verified Jacobi, the changes of basis and the Heisenberg automorphism symbolically. PDF checks used in-memory renders and left no temporary files.

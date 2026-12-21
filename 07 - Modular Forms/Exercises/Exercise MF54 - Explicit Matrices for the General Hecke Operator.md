@@ -63,6 +63,10 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Hecke Operators]]
 - [[07 - Modular Forms/Concepts/Cusp Forms]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA349 - Right GLn Orbits and Column Hermite Normal Form|LA349]] — Transpose the column normal forms to obtain the upper triangular representatives of the full-level Hecke sum.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA432 - Index of a Full Rank Free Abelian Subgroup|LA432]] — At index $p^2$ the scalar matrix $pI$ gives a noncyclic kernel alongside cyclic ones of the same order.
+
 ## Notes
 
 - **Source status:** The complete original problem was checked on the rendered 200 dpi source pages [S7, Exercise 5.3.1, printed p. 181 / PDF p. 195]. The solution is independently supplied; statements assigned as exercises are not treated as proofs printed in the textbook.

@@ -117,6 +117,7 @@ created: 2026-10-24
 ## Related Exercises
 
 - [[07 - Modular Forms/Exercises/Exercise MF16 - Partial Fractions and Fourier Series for the Cotangent|MF16]] — Compare the cotangent expansion with the independent residue calculation of the Fourier coefficients.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA244 - Fourier Modes on the Unit Circle|LA244]] — Unfold a periodic sum to compute its Fourier coefficient by an integral over the real line.
 
 ## Notes
 

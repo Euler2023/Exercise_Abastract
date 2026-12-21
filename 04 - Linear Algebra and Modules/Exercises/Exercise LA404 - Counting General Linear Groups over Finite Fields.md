@@ -61,6 +61,10 @@ created: 2026-09-26
 - [[04 - Linear Algebra and Modules/Concepts/Linear Independence|Linear Independence]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 
+## Related Exercises
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA405 - Orders of Special and Projective Special Linear Groups|LA405]] — Dividing the ordered-basis count by the size of the determinant image gives the special linear order.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA406 - Upper Unitriangular Sylow Subgroups|LA406]] — The characteristic-prime part of the general linear order is the size of the upper unitriangular subgroup.
+
 ## Notes
 
 - **Source and proof status:** The formula and printed counting hint were checked against [S2, Ch. XIII, Ex. 15, printed p. 546, PDF p. 561]. The full counting argument is independently derived.

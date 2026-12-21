@@ -60,8 +60,21 @@ created: 2026-08-28
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity|Matrix Centralizers and Similarity]]
 - [[04 - Linear Algebra and Modules/Concepts/Cyclic Vectors and Companion Matrices|Cyclic Vectors and Companion Matrices]]
+- [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|Complex Tori and Isogenies]]
+- [[07 - Modular Forms/Concepts/j-Invariant|j-Invariant]]
+- [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
+
+## Related Exercises
+
+- [[08 - Arithmetic Geometry/Exercises/Exercise AG68 - Square and Hexagonal Weierstrass Lattices|AG68]] — The square and hexagonal cases realize the possible extra complex-linear symmetries.
+- [[07 - Modular Forms/Exercises/Exercise MF19 - Special Values of the Modular Invariant at Elliptic Points|MF19]] — The rotations force one of the weight-four and weight-six series to vanish at the corresponding period ratio.
 
 ## Notes
+
+> [!example] Which lattice symmetries act holomorphically?
+> For a [[08 - Arithmetic Geometry/Concepts/Complex Tori and Isogenies|complex torus]] $\mathbb C/L$, a holomorphic group automorphism lifts to $z\mapsto uz$ with $uL=L$. This special case of the real problem has [[04 - Linear Algebra and Modules/Concepts/Determinants|determinant]] $|u|^2=1$ and integral [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity#Trace|trace]] $2\operatorname{Re}u$. Apart from $u=\pm1$, the trace is $0$ or $\pm1$, giving fourth, third or sixth roots of unity. The square [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|lattice]] $\mathbb Z[i]$ admits $i$, and $\mathbb Z[\rho]$ with $\rho=e^{2\pi i/3}$ admits $-\rho$. The corresponding [[07 - Modular Forms/Concepts/j-Invariant|modular invariant]] has values $j(i)=1728$ and $j(\rho)=0$.
+>
+> Independent application of [S7, Diamond–Shurman, §1.3, printed pp. 26–27, PDF pp. 41–42. Ex. 1.1.8, printed p. 10, PDF p. 25].
 
 - **Routing:** Linear Algebra is primary because conjugacy, trace, determinant, and lattice bases characterize stabilization.
 - **Convention:** “Stabilize” is interpreted as $A(L)=L$, not merely $A(L)\subseteq L$.

@@ -51,8 +51,21 @@ created: 2026-08-24
 - [[01 - Group Theory/Concepts/Quotient Groups|Quotient Groups]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
+- [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
+- [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+
+## Related Exercises
+- [[06 - Representation Theory/Exercises/Exercise Rep43 - Topological Structure of SL2R|Rep43]] — The positive determinant action identifies the upper half-plane with the orbit of $i$ under $\mathrm{SL}_2(\mathbb R)$.
+- [[07 - Modular Forms/Exercises/Exercise MF39 - Holomorphic Maps Induced by Rational Matrices|MF39]] — The sign in the imaginary-part formula explains the positive determinant hypothesis for maps of modular curves.
 
 ## Notes
+
+> [!example] Which real matrices act on the upper half-plane?
+> For $n=2$ a real matrix $M=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ of nonzero determinant acts by $M\tau=(a\tau+b)/(c\tau+d)$. Subtracting its complex conjugate gives
+> $$
+> \operatorname{Im}(M\tau)=\frac{\det M}{|c\tau+d|^2}\operatorname{Im}\tau .
+> $$
+> Consequently the subgroup of $\mathrm{PGL}_2(\mathbb R)$ preserving the [[07 - Modular Forms/Concepts/Modular Group#Action on Upper Half-Plane|upper half-plane]] is precisely $\mathrm{PSL}_2(\mathbb R)$. A positive determinant can be rescaled to one, and real scalar multiplication preserves the sign. This explains the ambient group for the [[07 - Modular Forms/Concepts/Modular Group|modular group]] and the positive determinant condition on rational matrices defining maps of [[07 - Modular Forms/Concepts/Modular Curves and Moduli|modular curves]] [Diamond–Shurman, S7, §1.1, printed p. 2, PDF p. 17]. To descend from the upper half-plane to a map between quotients one also needs compatibility of the groups, for instance $M\Gamma M^{-1}\subseteq\Gamma'$.
 
 - For even $n$, the natural map is still injective onto the identity component of $PGL_n(\mathbb R)$.
 - **Source status:** Ex. 8.7 was visually checked at [S1, Ch. 9, §9.8, printed p. 287, PDF p. 299]. The scalar-root and component arguments are independent.

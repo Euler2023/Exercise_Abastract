@@ -60,6 +60,10 @@ created: 2026-10-24
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
 
+## Related Exercises
+- [[01 - Group Theory/Exercises/Exercise G279 - Surjectivity of Reduction from SL2Z to SL2Fp|G279]] — At prime level a lift can also be obtained by factoring the matrix into elementary matrices.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA407 - Reduction of SL2 Integers Is Surjective|LA407]] — Compare a factorization by elementary matrices with the construction using a primitive lift of a row.
+
 ## Notes
 
 The statement and Appendix A hint (printed p. 413 / PDF p. 424) were checked against page images. The complete construction above is independent; its external elementary inputs are Bezout's identity and the Chinese Remainder Theorem. Routing follows the integral determinant-lifting calculation.

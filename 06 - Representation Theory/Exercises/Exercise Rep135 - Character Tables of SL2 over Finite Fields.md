@@ -206,6 +206,9 @@ Here $F=\mathbb F_q$ is a finite field, as in the preceding exercise. All charac
 - [[06 - Representation Theory/Concepts/Isotypic Components and Clifford Theory|Isotypic Components and Clifford Theory]]
 - [[01 - Group Theory/Concepts/Conjugacy Classes Centralizers and the Class Equation|Conjugacy Classes, Centralizers, and the Class Equation]]
 
+## Related Exercises
+- [[06 - Representation Theory/Exercises/Exercise Rep134 - Irreducibility of Principal Series for SL2 over a Finite Field|Rep134]] — Locate the induced principal series among the irreducible characters of the full group.
+
 ## Notes
 
 - **Source and proof status:** The exercise [S2, Ch. XVIII, Ex. 11, printed p. 725, PDF p. 740] was checked on the original page image. The named $GL_2$ input, including the parameter identifications and character values, was checked in Theorem 12.6 and Tables 12.5(II)–(IV) at the precise printed/PDF anchors given in the proof. The class classification for $SL_2$, restriction identity, exceptional splitting, square-root values, and completeness argument are independent derivations.

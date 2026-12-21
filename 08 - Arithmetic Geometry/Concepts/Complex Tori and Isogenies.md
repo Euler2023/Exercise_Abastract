@@ -62,6 +62,7 @@ A fundamental parallelogram has opposite sides identified. Enlarging its lattice
 - [[08 - Arithmetic Geometry/Concepts/Riemann Surfaces|Riemann Surfaces]]
 - [[08 - Arithmetic Geometry/Concepts/Weierstrass Elliptic Functions|Weierstrass Elliptic Functions]]
 - [[07 - Modular Forms/Concepts/Modular Curves and Moduli|Modular Curves and Moduli]]
+- [[07 - Modular Forms/Concepts/j-Invariant#Complex multiplication|Complex multiplication and the j-invariant]]
 
 ## Source and Proof Status
 

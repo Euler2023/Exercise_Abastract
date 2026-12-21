@@ -98,8 +98,22 @@ created: 2026-08-24
 
 - [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem|Normal Operators and the Spectral Theorem]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+- [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
+- [[04 - Linear Algebra and Modules/Concepts/Skew-Symmetric Bilinear Forms|Skew-Symmetric Bilinear Forms]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep166 - The Finite Symplectic Fourier Involution|Rep166]] — Two geometric sums give inversion for the alternating kernel and explain why its square is the identity.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA62 - Vandermonde Determinants and Polynomial Interpolation|LA62]] — Interpolation at distinct roots of unity gives the Fourier matrix as a Vandermonde matrix.
 
 ## Notes
+
+> [!example] Modular forms and the sign in Fourier inversion
+> Here the normalized [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem#Examples|Fourier matrix]] $A/\sqrt n$ squares to reflection. For the functional equation of nonholomorphic [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein series]], [S7, §4.10, printed p. 151, PDF p. 165] uses the [[04 - Linear Algebra and Modules/Concepts/Skew-Symmetric Bilinear Forms|alternating pairing]] $[w,v]=w_1v_2-w_2v_1$ on $G=(\mathbb Z/n\mathbb Z)^2$ instead. For a function $a$ on $G$ set
+> $$
+> \widehat a(v)=\frac1n\sum_{w\in G}a(w)\zeta^{-[w,v]}.
+> $$
+> Applying the transform twice gives the kernel $n^{-2}\sum_{v\in G}\zeta^{[u-w,v]}$ at $(u,w)$. The two geometric sums vanish unless $u=w$, when the kernel is $1$. Thus alternation cancels the reflection and $\widehat{\widehat a}=a$.
 
 - **External standard input:** The exact multiplicities in part (c) use the classical quadratic Gauss-sum evaluation displayed in the solution. The restriction to the four possible eigenvalues follows from Chapter 8 alone.
 - The sign of the two imaginary multiplicities depends on the convention $\zeta=e^{2\pi i/n}$; the table uses Artin's positive-exponent convention.

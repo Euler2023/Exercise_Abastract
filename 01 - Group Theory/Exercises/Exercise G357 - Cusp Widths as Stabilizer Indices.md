@@ -97,6 +97,11 @@ created: 2026-10-28
 - [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
 - [[07 - Modular Forms/Concepts/Modular Curve Charts and Cusp Widths|Modular Curve Charts and Cusp Widths]]
 
+## Related Exercises
+- [[01 - Group Theory/Exercises/Exercise G137 - Sylow Subgroups and the Three Groups of Order Sixty|G137]] — At level five the translation generates a Sylow subgroup of order five that fixes a cusp.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA199 - Class Equation of SL2 over F3|LA199]] — At level three the two opposite translations have the same cusp width and different conjugacy classes.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA406 - Upper Unitriangular Sylow Subgroups|LA406]] — At prime level the upper unitriangular group gives the order of the translation in the cusp stabilizer quotient.
+
 ## Notes
 
 - **Source status:** The complete exercise and width definition were checked on rendered original pages [S7, Exercise 2.4.4, printed p. 62 / PDF p. 77; definition and discussion, printed pp. 59–60 / PDF pp. 74–75]. The hints above and solution are independent derivations; the printed pointer to Appendix A is retained in the statement.
