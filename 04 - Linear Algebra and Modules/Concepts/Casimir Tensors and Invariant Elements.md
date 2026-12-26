@@ -106,6 +106,7 @@ These arguments require neither characteristic zero nor division by $2$.
 
 ## Related Concepts
 
+- [[06 - Representation Theory/Concepts/Kac-Moody Algebras#Restricted modules and the generalized Casimir|Kac-Moody Algebras]] explains how restricted modules support an ordered Casimir sum in infinite dimension and why arbitrary tensor sums need extra care.
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor|Hom Functor and Dual Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]

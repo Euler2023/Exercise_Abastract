@@ -1,5 +1,7 @@
 ---
-title: "Exercise Rep9: Jacobi Triple Product from Affine sl₂"
+title: "Exercise Rep9: Jacobi Triple Product and Quintuple Product"
+aliases:
+  - "Exercise Rep9: Jacobi Triple Product from Affine sl₂"
 topic: representation-theory
 difficulty: advanced
 status: not-started
@@ -10,176 +12,191 @@ tags:
   - affine-algebras
   - number-theory
 source: "Kac - Infinite Dimensional Lie Algebras"
+verified_source: "Victor G. Kac, Infinite-Dimensional Lie Algebras, 3rd ed., reprinted with corrections, Cambridge University Press, 1995, Ch. 10, Section 10.11, Exercise 10.9, printed p. 185, PDF p. 208"
+source_refs:
+  - "S9/ch-10/sec-11/ex-9"
 created: 2026-01-19
 ---
 
-# Exercise Rep9: Jacobi Triple Product from Affine sl₂
+# Exercise Rep9: Jacobi Triple Product and Quintuple Product
 
 ## Problem Statement
 
-> [!question] Problem
-> The **Jacobi triple product identity** is:
+> [!question] Original Exercise 10.9
+> Show that if we set $u=e(-\alpha_1)$, $v=e(-\alpha_2)$, the identity (10.4.4) for $A=\begin{pmatrix}2&-2\\-2&2\end{pmatrix}$ turns into the famous Jacobi triple product identity:
 > $$
-> \prod_{n=1}^\infty (1 - q^n)(1 - zq^{n-1})(1 - z^{-1}q^n) = \sum_{m \in \mathbb{Z}} (-1)^m z^m q^{m(m+1)/2}
+> \begin{aligned}
+> &\prod_{n=1}^{\infty}(1-u^nv^n)(1-u^{n-1}v^n)(1-u^nv^{n-1})\\
+> &\qquad=\sum_{m\in\mathbb Z}(-1)^m u^{m(m-1)/2}v^{m(m+1)/2},
+> \end{aligned}
 > $$
->
-> This classical identity from number theory can be derived from the **Weyl-Kac denominator formula** for the affine Lie algebra $\widehat{\mathfrak{sl}}_2$.
->
-> **Part (a):** Describe the root system of $\widehat{\mathfrak{sl}}_2$ and identify the positive roots with their multiplicities.
->
-> **Part (b):** Identify the affine Weyl group and compute the Weyl vector $\rho$.
->
-> **Part (c):** Write out the Macdonald-Kac denominator identity for $\widehat{\mathfrak{sl}}_2$.
->
-> **Part (d):** Make appropriate substitutions to derive the Jacobi triple product identity.
+> and if $A=\begin{pmatrix}2&-4\\-1&2\end{pmatrix}$, the identity (10.4.4) becomes the important quintuple product identity:
+> $$
+> \begin{aligned}
+> &\prod_{n=1}^{\infty}\Bigl[
+> (1-u^{2n}v^n)(1-u^{2n-1}v^{n-1})(1-u^{2n-1}v^n)\\
+> &\qquad{}\cdot(1-u^{4n-4}v^{2n-1})(1-u^{4n}v^{2n-1})\Bigr]\\
+> &\quad=\sum_{m\in\mathbb Z}
+> \left(u^{3m^2-2m}v^{(3m^2+m)/2}
+> -u^{3m^2-4m+1}v^{(3m^2-m)/2}\right).
+> \end{aligned}
+> $$
+
+> [!warning] Vault transcription correction
+> Kac asks for **both** products in one exercise [S9, §10.11, Exercise 10.9, printed p. 185, PDF p. 208]. The old four questions were a study guide to the first product. Its old statement paired a product with constant term $1-z$ with a series having constant term $1-z^{-1}$. The correct specialization with $z^m$ uses $q^{m(m-1)/2}$. The error was in the vault. The printed exponents above are consistent.
 
 ## Background
 
-> [!info] Affine sl₂
-> The affine Kac-Moody algebra $\widehat{\mathfrak{sl}}_2$ is the central extension of the loop algebra $\mathfrak{sl}_2[t, t^{-1}]$:
-> $$
-> \widehat{\mathfrak{sl}}_2 = \mathfrak{sl}_2[t, t^{-1}] \oplus \mathbb{C}c \oplus \mathbb{C}d
-> $$
+> [!info] Study guide to the first identity — vault adaptation
+> **(a)** Describe the root system of $\widehat{\mathfrak{sl}}_2$ and identify the positive roots with their multiplicities.
 >
-> Its Cartan matrix is:
-> $$
-> A = \begin{pmatrix} 2 & -2 \\ -2 & 2 \end{pmatrix}
-> $$
+> **(b)** Identify the affine Weyl group and compute the Weyl vector $\rho$.
+>
+> **(c)** Write out the Macdonald-Kac denominator identity for $\widehat{\mathfrak{sl}}_2$.
+>
+> **(d)** Make appropriate substitutions to derive the Jacobi triple product identity.
 
-> [!warning] Statement clarification
-> The two sides as written have different constant terms in $q$, namely $1-z$ and $1-z^{-1}$. With the displayed product the exponent must be $m(m-1)/2$. This corrects the vault statement without attributing the mismatch to the book.
+> [!info] Equation (10.4.4) — Denominator identity
+> For a symmetrizable generalized Cartan matrix, take the highest weight $\Lambda=0$ in Theorem 10.4, (10.4.1). The trivial representation has character one, so Kac obtains
+> $$
+> \prod_{\beta\in\Delta_+}(1-e(-\beta))^{\operatorname{mult}\beta}
+> =\sum_{w\in W}\epsilon(w)e(w\rho-\rho).
+> $$
+> Here $e(\lambda+\mu)=e(\lambda)e(\mu)$, $\Delta_+$ is the set of positive roots, $\operatorname{mult}\beta=\dim\mathfrak g_\beta$ and $\epsilon(w)=\det(w)$. The formula is the consequence **after** the proof of the character theorem [S9, §§10.3–10.4, printed pp. 173–174, PDF pp. 196–197]. The first matrix is symmetric. Left multiplication of the second by $\operatorname{diag}(1,4)$ makes it symmetric.
+
+> [!info] Reflections and root multiplicities
+> Use the exercise's indices $1,2$ for the nodes usually numbered $0,1$ in the affine tables. Put $h_i=\alpha_i^\vee$, so $\alpha_j(h_i)=a_{ij}$. Choose $\rho(h_i)=a_{ii}/2=1$. The Weyl group is generated by $s_i(\lambda)=\lambda-\lambda(h_i)\alpha_i$ [S9, §§1.1, 2.5, 3.7, printed pp. 1, 22, 35, PDF pp. 24, 45, 58].
+>
+> The matrices have types $A_1^{(1)}$ and $A_2^{(2)}$, with primitive null roots $\delta=\alpha_1+\alpha_2$ and $\delta=2\alpha_1+\alpha_2$, respectively [S9, §4.8, Tables Aff 1 and Aff 2, printed pp. 54–55, PDF pp. 77–78]. In each case $A$ kills the corresponding column of coefficients. The real roots are the Weyl translates of the simple roots, each of multiplicity one. The positive imaginary roots are exactly $n\delta$ for $n\ge1$ [S9, §5.1, definition and Proposition 5.1(a), printed p. 59, PDF p. 82 and §5.6, Theorem 5.6(b), printed p. 64, PDF p. 87].
+>
+> For type $X_N^{(r)}$ of rank $\ell+1$, Corollary 8.3 gives multiplicity $\ell$ for $n\delta$ if $r$ divides $n$, and $(N-\ell)/(r-1)$ otherwise [S9, §8.3, printed p. 131, PDF p. 154]. Here $\ell=1$. For $A_1^{(1)}$ every $n$ is divisible by $1$. For $A_2^{(2)}$ even $n$ give $1$, and odd $n$ give $(2-1)/(2-1)=1$.
+
+> [!info] Affine sl₂
+> In the untwisted realization the central extension of the loop algebra adds $c$. The full affine algebra also includes the degree derivation $d$, with $[d,xt^n]=nxt^n$. The loop directions $Et^n,Ft^n,Ht^n$ have weights $\alpha+n\delta,-\alpha+n\delta,n\delta$, where $\alpha=\alpha_2$ and $E,F,H$ are the usual raising, lowering and diagonal elements of $\mathfrak{sl}_2$. The term $Ht^0$ belongs to the Cartan space [S9, §7.4, root-space decomposition and Theorem 7.4, printed pp. 100–101, PDF pp. 123–124].
 
 ## Hints
 
-> [!hint]- Hint 1: Affine root system
-> For $\widehat{\mathfrak{sl}}_2$, let $\alpha$ be the finite root and $\delta$ the null root.
->
-> **Real roots**: $\alpha + n\delta$ and $-\alpha + n\delta$ for $n \in \mathbb{Z}$ (multiplicity 1 each)
->
-> **Imaginary roots**: $n\delta$ for $n \neq 0$ (multiplicity 1, the rank of $\mathfrak{sl}_2$)
->
-> **Positive roots**:
-> - Real: $\alpha + n\delta$ for $n \geq 0$, and $-\alpha + n\delta$ for $n > 0$
-> - Imaginary: $n\delta$ for $n > 0$
+> [!hint]- Hint 1 — Recover the three families
+> In the first case put $\alpha=\alpha_2$ and $\alpha_1=\delta-\alpha$. Which of $\alpha+k\delta$, $-\alpha+k\delta$ and $k\delta$ have nonnegative simple-root coefficients and are nonzero?
 
-> [!hint]- Hint 2: Affine Weyl group
-> The affine Weyl group $\widetilde{W}$ is generated by $s_0$ and $s_1$ (reflections for simple roots $\alpha_0, \alpha_1$).
->
-> It acts on the root lattice as a semidirect product:
-> $$
-> \widetilde{W} \cong W \ltimes Q^\vee
-> $$
->
-> where $W = \{1, s\}$ is the finite Weyl group and $Q^\vee$ is the coroot lattice.
->
-> For $\widehat{\mathfrak{sl}}_2$: $\widetilde{W} \cong \mathbb{Z} \rtimes \mathbb{Z}/2\mathbb{Z}$
+> [!hint]- Hint 2 — Track the shifted orbit
+> For $\lambda=\rho-a\alpha_1-b\alpha_2$, record the pair $(a,b)$. A simple reflection changes only one coordinate. Follow the two alternating words starting from $(0,0)$.
 
-> [!hint]- Hint 3: Weyl vector
-> The affine Weyl vector $\rho$ satisfies $\langle \rho, \alpha_i^\vee \rangle = 1$ for all simple roots.
->
-> For $\widehat{\mathfrak{sl}}_2$ with simple roots $\alpha_0 = \delta - \alpha$ and $\alpha_1 = \alpha$:
-> $$
-> \rho = \alpha/2+2\Lambda_0
-> $$
->
-> where $\Lambda_0$ is the fundamental weight dual to $\alpha_0$.
+> [!hint]- Hint 3 — Separate the two real-root lengths
+> In the second case use $\alpha_1,\delta$ as coordinates, so $\alpha_2=\delta-2\alpha_1$. On a root $x\alpha_1+y\delta$, the product $s_2s_1$ fixes $x$ and subtracts $x$ from $y$. Which parity occurs for $y$ on the orbit of $\alpha_2$?
 
-> [!hint]- Hint 4: Substitutions
-> Set $q = e^{-\delta}$ and $z = e^{\alpha}$.
->
-> Then:
-> - $e^{-\alpha - n\delta} = z^{-1}q^n$
-> - $e^{\alpha - n\delta} = zq^n$
-> - $e^{-n\delta} = q^n$
+> [!hint]- Hint 4 — Specialize the first identity
+> Take $q=uv=e(-\delta)$ and $z=v=e(-\alpha_2)$. Check the constant term before comparing higher powers of $q$.
 
 ## Solution
 
 > [!success]- Solution
 > ### Approach
-> Split the positive affine roots into three families. Index the Weyl orbit by integers using the two simple reflections and compare the two sides after specialization.
+> Compute two actions of the same reflections. Acting on simple roots gives the factors of the product. Acting on $\rho$ gives the exponents of the series, with a minus sign for every odd word.
 >
 > ### Proof
-> **Part (a): Root system of $\widehat{\mathfrak{sl}}_2$**
->
-> Let $\alpha$ be the positive root of $\mathfrak{sl}_2$ and $\delta$ be the null root (imaginary).
->
-> **Positive roots $\widehat{\Delta}^+$**:
->
-> | Type | Roots | Multiplicity |
-> |------|-------|--------------|
-> | Real | $\alpha, \alpha + \delta, \alpha + 2\delta, \ldots$ | 1 |
-> | Real | $-\alpha + \delta, -\alpha + 2\delta, \ldots$ | 1 |
-> | Imaginary | $\delta, 2\delta, 3\delta, \ldots$ | 1 |
->
-> Written explicitly:
+> **Common coordinates.** Write $A=\begin{pmatrix}2&-p\\-r&2\end{pmatrix}$ with $(p,r)=(2,2)$ or $(4,1)$. Since $\delta(h_i)=0$, both reflections fix $\delta$. For $w\rho=\rho-a\alpha_1-b\alpha_2$ the contribution before its sign is $u^av^b$. Left multiplication of $w$ by a generator changes the pair by
 > $$
-> \widehat{\Delta}^+ = \{\alpha + n\delta : n \geq 0\} \cup \{-\alpha + n\delta : n > 0\} \cup \{n\delta : n > 0\}
+> s_1:(a,b)\longmapsto(1-a+pb,b),\qquad
+> s_2:(a,b)\longmapsto(a,1+ra-b).
 > $$
+> Indeed, $(w\rho)(h_1)=1-2a+pb$ and $(w\rho)(h_2)=1+ra-2b$. The added ones come from $\rho$. For the action on roots themselves the corresponding formulas omit the ones.
 >
-> ---
+> Put $T=s_2s_1$, acting from right to left. Because $s_i^2=1$, cancellation leaves an alternating word. Hence each element has the form $T^k$ or $s_1T^k$ with $k\in\mathbb Z$. Each reflection has determinant $-1$, so the two families have signs $+1$ and $-1$. In each case below $T$ has infinite order, proving uniqueness within each family. The signs separate the families. Since $s_1Ts_1=T^{-1}$, the group is the infinite dihedral group $\mathbb Z\rtimes\mathbb Z/2\mathbb Z$.
 >
-> **Part (b): Affine Weyl group**
+> **I. Jacobi triple product.**
 >
-> Simple roots: $\alpha_0 = \delta - \alpha$, $\alpha_1 = \alpha$
+> **(a) Roots and multiplicities.** Put $\alpha=\alpha_2$ and $\delta=\alpha_1+\alpha_2$. The loop description gives all roots. The positive ones are $\alpha+k\delta$ for $k\ge0$, $-\alpha+k\delta$ for $k\ge1$, and $k\delta$ for $k\ge1$. Indeed their simple-root coordinates are $(k,k+1),(k,k-1),(k,k)$, respectively. Each root space is a line.
 >
-> The affine Weyl group $\widetilde{W}$ is infinite, generated by reflections $s_0, s_1$ with:
-> - $s_1(\mu) = \mu - \langle \mu, \alpha^\vee \rangle \alpha$ (finite reflection)
-> - $s_0(\mu) = \mu - \langle \mu, \alpha_0^\vee \rangle \alpha_0$ (affine reflection)
->
-> Elements of $\widetilde{W}$ can be written as $t_m s^{\epsilon}$ where:
-> - $t_m$ is translation by $m \in \mathbb{Z}$ (in the coroot lattice direction)
-> - $s^{\epsilon}$ with $\epsilon \in \{0, 1\}$ is the finite Weyl group element
->
-> For $w = t_m s^\epsilon$: $\epsilon(w) = (-1)^\epsilon$ because a basic translation is a product of two reflections.
->
-> The Weyl vector: Using $\rho(\alpha_i^\vee) = 1$:
+> **(b) Weyl group and Weyl vector.** On $x\alpha+y\delta$, $s_2$ changes the sign of $x$ and $s_1$ gives $-x\alpha+(y+2x)\delta$. Thus $T^k\alpha=\alpha+2k\delta$, proving infinite order. In the usual affine indexing let $\Lambda_0$ take values $(1,0)$ on the exercise's $(h_1,h_2)$ and vanish on $d$. Since $\alpha$ takes values $(-2,2)$, one choice is
 > $$
-> \rho = \frac{\alpha}{2} + 2\Lambda_0.
+> \rho=\tfrac12\alpha+2\Lambda_0.
 > $$
-> Indeed $\alpha$ pairs with the two simple coroots in order $0,1$ as $(-2,2)$, and $\Lambda_0$ as $(1,0)$. The result has pairings $(1,1)$ and is determined up to a multiple of $\delta$.
+> The Cartan space has dimension three, and the simple coroots are independent. The freedom in $\rho$ is therefore precisely a multiple of $\delta$, which cancels in $w\rho-\rho$.
 >
-> ---
+> **(c) Denominator identity.** In order of the three printed factors, the positive roots are $n\delta$, $(n-1)\delta+\alpha$ and $n\delta-\alpha$ for $n\ge1$. Thus their monomials are $u^nv^n$, $u^{n-1}v^n$ and $u^nv^{n-1}$.
 >
-> **Part (c): Denominator identity**
+> For the sum, put
+> $$
+> \lambda_m=\rho-m\alpha-\tfrac{m(m-1)}2\delta
+> =\rho-\tfrac{m(m-1)}2\alpha_1-\tfrac{m(m+1)}2\alpha_2.
+> $$
+> Its values on $h_1,h_2$ are $1+2m,1-2m$. Subtracting the corresponding multiple of each simple root gives
+> $$
+> s_1\lambda_m=\lambda_{-1-m},\qquad
+> s_2\lambda_m=\lambda_{1-m},\qquad
+> T\lambda_m=\lambda_{m+2}.
+> $$
+> Since $\lambda_0=\rho$, the elements $T^k$ give the indices $2k$, and $s_1T^k$ give $-1-2k$. Each integer occurs once, with sign $(-1)^m$. The displayed coefficients of the two simple roots now give precisely the first printed sum.
 >
-> The Macdonald-Kac denominator identity states:
+> **(d) The one-variable base and the Laurent variable.** Set $u=q/z$ and $v=z$. Then $u^{m(m-1)/2}v^{m(m+1)/2}=z^m q^{m(m-1)/2}$. The identity becomes
 > $$
-> \prod_{\beta \in \widehat{\Delta}^+} (1 - e^{-\beta})^{\text{mult}(\beta)} = \sum_{w \in \widetilde{W}} \epsilon(w) e^{w(\rho) - \rho}
+> \prod_{n\ge1}(1-q^n)(1-zq^{n-1})(1-z^{-1}q^n)
+> =\sum_{m\in\mathbb Z}(-1)^m z^m q^{m(m-1)/2}.
 > $$
+> Only $m=0,1$ contribute to the constant term, giving $1-z$. With the old exponent $m(m+1)/2$ the indices would be $0,-1$, giving $1-z^{-1}$. The specialization is valid coefficient by coefficient in $q$ with Laurent polynomial coefficients in $z$. For each fixed power of $q$ only finitely many factors and indices contribute.
 >
-> **Left-hand side** (product over positive roots):
-> $$
-> \prod_{n \geq 0}(1 - e^{-\alpha - n\delta}) \cdot \prod_{n > 0}(1 - e^{\alpha - n\delta}) \cdot \prod_{n > 0}(1 - e^{-n\delta})
-> $$
+> **II. Quintuple product.**
 >
-> **Right-hand side** (sum over affine Weyl group):
+> **Roots.** Now $\delta=2\alpha_1+\alpha_2$. On $x\alpha_1+y\delta$ the reflections act by
+> $$
+> s_1:(x,y)\mapsto(-x,y),\qquad
+> s_2:(x,y)\mapsto(-x,y+x),\qquad
+> T:(x,y)\mapsto(x,y-x).
+> $$
+> In particular $T$ has infinite order. Starting from $\alpha_1$ with coordinates $(1,0)$, its powers and $s_1$ give precisely $(\pm1,k)$ for $k\in\mathbb Z$. Starting from $\alpha_2$ with coordinates $(-2,1)$, they give precisely $(\pm2,2k+1)$. These are all the real roots by the two word families. In simple-root coordinates $x\alpha_1+y\delta$ has coefficients $(x+2y,y)$. Requiring both coefficients to be nonnegative gives the following list, including the imaginary roots. For each $n\ge1$,
+> $$
+> \begin{array}{c|c}
+> \text{positive root}&e(-\beta)\\ \hline
+> n\delta&u^{2n}v^n\\
+> \alpha_1+(n-1)\delta&u^{2n-1}v^{n-1}\\
+> -\alpha_1+n\delta&u^{2n-1}v^n\\
+> -2\alpha_1+(2n-1)\delta&u^{4n-4}v^{2n-1}\\
+> 2\alpha_1+(2n-1)\delta&u^{4n}v^{2n-1}
+> \end{array}
+> $$
+> All five multiplicities are one. Thus the left side of (10.4.4) gives exactly the five printed factors.
 >
-> Put $\lambda_r=\rho-r\alpha-r(r-1)\delta/2$. Since $\delta$ pairs trivially with both simple coroots, the pairings of $\lambda_r$ with coroots $1,0$ are $1-2r,1+2r$. Thus
+> **Shifted orbit.** Return to the pair $(a,b)$ for $w\rho$. Here $(p,r)=(4,1)$, so
 > $$
-> s_1\lambda_r=\lambda_{1-r},\qquad s_0\lambda_r=\lambda_{-1-r}.
+> T:(a,b)\longmapsto(1-a+4b,\,2-a+3b).
 > $$
-> Starting with $\lambda_0=\rho$, the product $s_1s_0$ adds two to the index. Its powers reach every even index, and composing with $s_1$ reaches every odd index. Every reduced word alternates between the reflections, hence is a power of $s_1s_0$ or such a power followed by $s_1$. These words send $0$ to distinct indices and contribute sign $(-1)^r$.
->
-> **Part (d)**
->
-> With $q=e^{-\delta}$ and $z=e^\alpha$ as in the hint the sum is $\sum_r(-1)^r z^{-r}q^{r(r-1)/2}$. Replace $z$ by its inverse on both sides to match the product in the question. This gives
+> If $(a_m,b_m)$ represents $T^m\rho$, subtracting twice the second coordinate from the first gives $a_{m+1}-2b_{m+1}=a_m-2b_m-3$. The initial pair is zero, hence $a_m-2b_m=-3m$. It follows that $b_{m+1}-b_m=2+3m$, and therefore
 > $$
-> \prod_{n\ge1}(1-q^n)(1-zq^{n-1})(1-z^{-1}q^n)=\sum_{r\in\mathbb Z}(-1)^r z^r q^{r(r-1)/2}.
+> (a_m,b_m)=\left(3m^2-2m,\frac{3m^2+m}{2}\right).
 > $$
-> The constant terms now agree.
+> The formulas solve the recurrence in both directions, since $T$ is invertible. Index the negative-sign family by $s_1T^{-m}$. Its pair is
+> $$
+> (1-a_{-m}+4b_{-m},b_{-m})
+> =\left(3m^2-4m+1,\frac{3m^2-m}{2}\right).
+> $$
+> Subtracting these monomials from those for $T^m$ gives precisely the printed quintuple sum. Both identities hold as formal power series in $u,v$. At each bounded total degree there are only finitely many relevant roots, and the exponents on the sum sides grow quadratically.
 
 ## Related Concepts
 
-- [[06 - Representation Theory/Concepts/Weyl Character Formula|Weyl Character Formula]]
-- [[06 - Representation Theory/Concepts/Kac-Moody Algebras|Kac-Moody Algebras]]
+- [[07 - Modular Forms/Concepts/Jacobi Triple Product|Jacobi Triple Product]]
+- [[07 - Modular Forms/Concepts/Rogers-Ramanujan Identities|Rogers-Ramanujan Identities]]
+- [[06 - Representation Theory/Concepts/Weyl Character Formula#Jacobi Triple Product|Weyl Character Formula — Jacobi Triple Product]]
+- [[06 - Representation Theory/Concepts/Kac-Moody Algebras#Denominator Identity|Kac-Moody Algebras — Denominator Identity]]
 - [[06 - Representation Theory/Concepts/Affine Lie Algebras|Affine Lie Algebras]]
+- [[02 - Ring Theory/Concepts/Formal Power Series|Formal Power Series]]
 - [[07 - Modular Forms/Concepts/Theta Functions|Theta Functions]]
 - [[07 - Modular Forms/Concepts/Eta Function|Eta Function]]
 
 ## Related Exercises
 
-- [[06 - Representation Theory/Exercises/Exercise Rep10 - Euler Pentagonal Theorem|Rep10]] — The specialization of the triple product at base $q^3$ and $z=q$ gives the pentagonal exponents.
+- [[06 - Representation Theory/Exercises/Exercise Rep8 - Weyl Denominator for sl2|Rep8]] — The finite rank-one calculation has just one positive root and two Weyl elements before the loop directions are added.
+- [[06 - Representation Theory/Exercises/Exercise Rep10 - Euler Pentagonal Theorem|Rep10]] — Substitution of base $q^3$ and variable $z=q$ in the corrected triple product yields the pentagonal exponents.
+- [[06 - Representation Theory/Exercises/Exercise Rep230 - Alternation of the Weyl Denominator|Rep230]] — The determinant sign of each reflection also governs the alternating finite Weyl denominator.
+- [[07 - Modular Forms/Exercises/Exercise MF108 - A Finite Proof of the Jacobi Triple Product|MF108]] — Centering a finite product proves the first identity independently of the denominator formula.
+- [[07 - Modular Forms/Exercises/Exercise MF109 - The Jacobi Cube and Partition Congruences|MF109]] — Remove the factor $1-z$ before specializing at $z=1$ to recover Jacobi's cubic identity.
+- [[07 - Modular Forms/Exercises/Exercise MF110 - Gap Conditions and Residues Modulo Five|MF110]] — Taking $Q=q^5$ selects the three factors complementary to each allowed pair of residues.
+- [[07 - Modular Forms/Exercises/Exercise MF111 - From Finite Rogers Sums to Both Infinite Products|MF111]] — The partition rectangle proves the same triple product and evaluates both gap series.
 
 ## Notes
 
-- The affine denominator identity is an external input. The sign and exponent follow from the reflection action. The multiplicities come from the three one-dimensional loop directions $et^n,ft^n,ht^n$ with the zero root excluded.
+- **Hardy's convention.** In G. H. Hardy, *Ramanujan* (Cambridge, 1940), XII §12.2 [printed pp. 212–213, PDF pp. 217–218], put $a=-v,b=-u$ in the unnumbered factorization of $f(a,b)$. The sign is $(-1)^{m^2}=(-1)^m$ and the product is the first one in this exercise. With $Q=uv,z=v$ this reads $f(-z,-Q/z)=J(z;Q)$. The second product of Exercise 10.9 is a separate identity.
+- **Source and proof.** Kac, third edition, corrected 1995 reprint, §10.11, Exercise 10.9 [S9, printed p. 185, PDF p. 208]. The section heading is on printed p. 183, PDF p. 206. Both identities appear under the same number with no printed hint. The hints and orbit calculations here are independent. The denominator identity, loop description and multiplicity results are inputs from Kac.
+- **Why the exponents can look reversed.** Example 12.1, (12.1.5) [S9, printed p. 218, PDF p. 241] writes the sum with $u^{j(j+1)/2}v^{j(j-1)/2}$. Setting $j=-m$ gives Exercise 10.9 exactly. If one keeps the old hint's variable $Z=e(\alpha)$ instead, the first sum uses $Z^{-m}q^{m(m-1)/2}$, equivalently $Z^m q^{m(m+1)/2}$ after reindexing. The product must then have constant term $1-Z^{-1}$.
+- **Finite check.** Exact integer multiplication agreed with both double series through total degree $100$. Independent enumeration of alternating reflection words gave the same coefficients in that range. The Laurent specialization also agreed through $q^{100}$. These are checks of the formulas, separate from the proof.
+- [[00 - Home/Kac Infinite-Dimensional Lie Algebras Exercise Archive#Individually verified exercises|Kac exercise archive]]

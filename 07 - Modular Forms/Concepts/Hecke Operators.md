@@ -137,6 +137,8 @@ At general level include the diamond operators on $M_k(\Gamma_1(N))$; they act b
 
 ## Related Concepts
 
+- [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series#Twenty-four squares|Quadratic Forms and Theta Series]] uses the full-level eigenvalues $\tau(n)$ and $\tau(n/2)$ in the correction to the divisor sum.
+
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 - [[07 - Modular Forms/Concepts/Cusp Forms|Cusp Forms]]
 - [[07 - Modular Forms/Concepts/L-functions|L-functions]]

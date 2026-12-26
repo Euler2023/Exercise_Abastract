@@ -138,11 +138,15 @@ created: 2026-10-24
 
 ## Related Concepts
 
+- [[07 - Modular Forms/Concepts/Additive Representation Functions and Convolution|Additive Representation Functions and Convolution]] explains the convolution in (c).
+- [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series#Twenty-four squares|Quadratic Forms and Theta Series]] applies the weight-twelve coefficients from (b).
+
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]
 - [[07 - Modular Forms/Concepts/Riemann Zeta Function|Riemann Zeta Function]]
 - [[07 - Modular Forms/Concepts/Discriminant Function|Discriminant Function]]
 
 ## Related Exercises
+- [[07 - Modular Forms/Exercises/Exercise MF112 - Recovering Representation Numbers by Finite Fourier Sums|MF112]] — The normalized discriminant and the weight-twelve divisor sum supply the two ingredients of the twenty-four-square comparison.
 - [[02 - Ring Theory/Exercises/Exercise R248 - Bernoulli Numbers and Odd-Index Vanishing|R248]] — The Bernoulli generating series supplies the numbers that normalize the Eisenstein coefficients.
 - [[02 - Ring Theory/Exercises/Exercise R251 - Mobius Inversion with Abelian Group Values|R251]] — Recover the function $n\mapsto n^3$ from the weight-four divisor sums by inversion.
 

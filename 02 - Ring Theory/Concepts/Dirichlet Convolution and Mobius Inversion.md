@@ -11,6 +11,8 @@ tags:
   - dirichlet-convolution
   - mobius-inversion
 created: 2026-08-28
+source_status: verified
+status: not-started
 source: "Serge Lang, Algebra, rev. 3rd ed., Ch. II, Exercise 12, printed p. 116, PDF p. 131"
 ---
 
@@ -62,7 +64,20 @@ $$
 > =\mu(1)+\mu(p)=0.
 > $$
 
+## Theorems
+
+> [!abstract] Möbius inversion (Lang, Ch. II, Exercise 12(c) and its concluding observation)
+> Let $\mu(1)=1$, let $\mu(d)=(-1)^r$ on products of $r$ distinct primes, and let $\mu(d)=0$ otherwise. Then $\sum_{d\mid n}\mu(d)=\delta(n)$ for $n\ge1$. Thus $g(n)=\sum_{d\mid n}f(d)$ implies $f(n)=\sum_{d\mid n}\mu(d)g(n/d)$ and conversely [S2, printed p. 116, PDF p. 131].
+
+**Independent proof.** Only squarefree divisors contribute. If $n$ has $r$ distinct prime factors, summing over their subsets gives $(1-1)^r$ for $r>0$ and the empty product for $r=0$. Associativity now gives both implications. See [[02 - Ring Theory/Exercises/Exercise R216 - Dirichlet Convolution and Mobius Inversion#Solution|R216]] for the ring laws and multiplicativity.
+
+The index set matters. In $r_2(n)/4=\sum_{d\mid n}\chi_{-4}(d)$, inversion recovers the character from positive indices. In $r_4(n)=\sum_{j=0}^n r_2(j)r_2(n-j)$ the two inputs add, and omitting the zero index changes the count.
+
 ## Related Concepts
+
+- [[07 - Modular Forms/Concepts/Goldbach Partitions|Goldbach Partitions]] uses the divisor sum of the Möbius function to select units in a finite Fourier average.
+
+- [[07 - Modular Forms/Concepts/Additive Representation Functions and Convolution|Additive Representation Functions and Convolution]] shows how the two-square counts combine to count four squares.
 
 - [[02 - Ring Theory/Concepts/Ring Definition|Ring Definition]]
 - [[02 - Ring Theory/Concepts/Unique Factorization Domains|Unique Factorization Domains]]

@@ -45,6 +45,8 @@ $$
 
 ## Key Properties
 
+The first three assertions are for even $k\ge4$ at full level.
+
 1. $E_k \in M_k$ (modular form of weight $k$)
 2. $E_k$ is **not** a [[07 - Modular Forms/Concepts/Cusp Forms|cusp form]] (constant term is 1)
 3. $E_k$ spans the complement of $S_k$ in $M_k$ for $k \geq 4$
@@ -68,7 +70,7 @@ $$
 > $$
 > M_* = \mathbb{C}[E_4, E_6]
 > $$
-> with the relation that $E_4^3$ and $E_6^2$ both have weight 12.
+> The two independent monomials $E_4^3$ and $E_6^2$ both have weight $12$.
 
 ## Relation to Discriminant
 
@@ -76,7 +78,7 @@ $$
 \Delta = \frac{E_4^3 - E_6^2}{1728}
 $$
 
-This follows from dimension counting: both sides are cusp forms of weight 12.
+The weight-twelve cusp space at full level is one-dimensional. Both sides are cuspidal, and $(3\cdot240-2(-504))/1728=1$ matches the first coefficient of the normalized product. See [[07 - Modular Forms/Exercises/Exercise MF18 - Bernoulli Numbers Zeta Values and Eisenstein Coefficients#Solution|MF18(d)]] for the other normalization.
 
 ## Examples
 
@@ -102,9 +104,11 @@ This follows from dimension counting: both sides are cusp forms of weight 12.
 
 ## Eisenstein Series for Congruence Subgroups
 
-For [[07 - Modular Forms/Concepts/Congruence Subgroups|congruence subgroups]] $\Gamma$, Eisenstein series are defined using sums over cosets, one for each cusp of $\Gamma$.
+For [[07 - Modular Forms/Concepts/Congruence Subgroups|congruence subgroups]] in even weights $k\ge4$ with trivial character, a basis can be obtained from sums over cosets associated to the cusps. For a concrete weight-twelve combination at level four, see [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series#Why seven coefficients suffice|the Eisenstein part for twenty-four squares]]. The constant $65520/691$ in the table becomes $16/691$ after the combination is normalized by $4095$.
 
 ## Related Concepts
+
+- [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series|Quadratic Forms and Theta Series]] separates a signed divisor sum from a cusp contribution.
 
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 - [[07 - Modular Forms/Concepts/Cusp Forms|Cusp Forms]]

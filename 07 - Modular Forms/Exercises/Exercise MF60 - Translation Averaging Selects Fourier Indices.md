@@ -52,11 +52,15 @@ created: 2026-10-28
 
 ## Related Concepts
 
+- [[07 - Modular Forms/Concepts/Additive Representation Functions and Convolution|Additive Representation Functions and Convolution]] uses a weighted average to pick any residue class.
+
 - [[07 - Modular Forms/Concepts/Hecke Operators]]
 - [[07 - Modular Forms/Concepts/Cusp Forms]]
 
 ## Related Exercises
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA255 - Diagonalization of the Cyclic Shift|LA255]] — In a shift eigenbasis the translation average projects onto the frequencies divisible by $d$.
+- [[07 - Modular Forms/Exercises/Exercise MF112 - Recovering Representation Numbers by Finite Fourier Sums|MF112]] — Multiplication by the inverse character selects a prescribed residue class instead of just multiples of the modulus.
+- [[07 - Modular Forms/Exercises/Exercise MF115 - The Goldbach Singular Series from Finite Fourier Sums|MF115]] — A finite average tests the sum of two residues and groups the frequencies by denominator.
 
 ## Notes
 

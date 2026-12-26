@@ -109,6 +109,8 @@ Key facts:
 
 ## Related Concepts
 
+- [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series#Why seven coefficients suffice|Quadratic Forms and Theta Series]] shows how the transformation law and holomorphy at all cusps make a finite coefficient comparison conclusive at level four.
+
 - [[07 - Modular Forms/Concepts/Modular Group|Modular Group]]
 - [[07 - Modular Forms/Concepts/Cusp Forms|Cusp Forms]]
 - [[07 - Modular Forms/Concepts/Eisenstein Series|Eisenstein Series]]

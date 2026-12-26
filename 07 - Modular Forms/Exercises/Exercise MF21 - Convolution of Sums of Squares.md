@@ -53,8 +53,20 @@ created: 2026-10-24
 
 ## Related Concepts
 
+- [[07 - Modular Forms/Concepts/Additive Representation Functions and Convolution|Additive Representation Functions and Convolution]] treats an arbitrary cost function with finite fibers.
+- [[07 - Modular Forms/Concepts/Goldbach Partitions|Goldbach Partitions]] changes the entries to primes and corrects for order.
+
 - [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series|Quadratic Forms and Theta Series]]
 - [[07 - Modular Forms/Concepts/Theta Functions|Theta Functions]]
+
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF6 - Theta Series and Squares|MF6]] — The first five coefficients check the one-coordinate factors and the sign of each nonzero coordinate.
+- [[07 - Modular Forms/Exercises/Exercise MF87 - A Basis at Level Four and the Four Squares Series|MF87]] — The four-square theta series is the square of the two-square series.
+- [[07 - Modular Forms/Exercises/Exercise MF94 - Theta Series and Sums of Two Six and Eight Squares|MF94]] — The split into a long block and four final coordinates supplies a lower bound in part (d).
+- [[07 - Modular Forms/Exercises/Exercise MF112 - Recovering Representation Numbers by Finite Fourier Sums|MF112]] — Part I generalizes the block argument and Part II recovers the counts by Fourier averaging.
+- [[07 - Modular Forms/Exercises/Exercise MF113 - From Two Squares to Four by Ramanujan's Method|MF113]] — Squaring the two-square series turns this convolution into a divisor sum.
+- [[07 - Modular Forms/Exercises/Exercise MF114 - Counting Prime Partitions by Length|MF114]] — Two ordered prime slots obey the same product rule before the diagonal correction.
 
 ## Notes
 

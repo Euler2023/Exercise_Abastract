@@ -138,6 +138,16 @@ Hall calls the descending sequence $C^j$ the “upper central series” in Defin
 >
 > For the full upper triangular Lie algebra, every commutator has zero diagonal, so its first derived algebra lies in the strictly upper triangular one and the derived series reaches zero. For $n\ge2$, $[E_{11},E_{12}]=E_{12}$ keeps $E_{12}$ in every term of the lower central series, showing that the full algebra is solvable and fails to be nilpotent.
 
+### Double extension by a skew derivation
+
+Let $B_0$ be a nondegenerate invariant symmetric bilinear form on a finite-dimensional complex Lie algebra $\mathfrak g_0$. A derivation $D$ with $B_0(Dx,y)=-B_0(x,Dy)$ gives a **double extension** on $\mathfrak g_0\oplus\mathbb C c\oplus\mathbb C d$. Make $c$ central, set $[d,x]=Dx$ and put
+$$
+[x,y]=[x,y]_0+B_0(Dx,y)c.
+$$
+Extend the form by an orthogonal plane with $B(c,c)=B(d,d)=0$ and $B(c,d)=1$. The central term is forced by $B(d,[x,y])=B(Dx,y)$. For instance, take an abelian plane with isotropic basis vectors $e,f$ paired to $1$ and let $De=e$, $Df=-f$. Then $[e,f]=c$ and the derived algebra is the three-dimensional Heisenberg algebra.
+
+Conversely, for a nonzero solvable algebra with such a form, $Z(\mathfrak g)=[\mathfrak g,\mathfrak g]^\perp\ne0$. A nonisotropic central line splits off orthogonally. For an isotropic central line $\mathbb C c$, the smaller algebra is $c^\perp/\mathbb C c$, with the derivation induced by bracketing with an isotropic partner of $c$. Kac poses the construction and reduction in Exercises 2.10–2.11 [S9, §2.10, printed p. 28, PDF p. 51]. The independent proofs are in [[06 - Representation Theory/Exercises/Exercise Rep270 - Double Extension by a Skew Derivation|Rep270]] and [[06 - Representation Theory/Exercises/Exercise Rep271 - Reduction of a Solvable Lie Algebra with an Invariant Form|Rep271]].
+
 ### Semisimple and Simple
 
 > [!info] Definition
@@ -211,6 +221,7 @@ The low ranks satisfy $B_1=C_1=A_1$, $B_2=C_2$ and $D_3=A_3$. The diagram $D_2$ 
 
 ## Related Concepts
 
+- [[06 - Representation Theory/Concepts/Kac-Moody Algebras#Full algebra, derived algebra and central quotient|Kac-Moody Algebras]] compares the derived ideal, the center and the full algebra for a singular matrix.
 - [[06 - Representation Theory/Concepts/Connected Lie Subgroups and Integration of Homomorphisms|Connected Lie Subgroups and Integration of Homomorphisms]] tests when a subalgebra yields a closed subgroup.
 - [[06 - Representation Theory/Concepts/Weights and Weight Spaces|Weights and Weight Spaces]] gives the root-space shifts used with PBW bases.
 - [[01 - Group Theory/Concepts/Heisenberg Group|Heisenberg Group]] realizes the three-dimensional example by upper triangular matrices.
@@ -232,6 +243,8 @@ WHERE contains(file.outlinks, this.file.link)
 ```
 
 ## Source and Proof Status
+
+The double extension and its converse are exercises in Kac, with the independent verification and dimension reduction linked above.
 
 The adjoint identity, the two triangular examples and the PBW comparison are independent calculations. The semisimple decomposition in characteristic zero, Cartan's criteria and the classification theorem are external inputs. Hall's treatment of compact real forms has the scope described above.
 

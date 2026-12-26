@@ -2,6 +2,39 @@
 
 Complete change history for the Abstract Algebra Exercises vault, newest first. The [README](README.md#changelog) displays only the latest three entries.
 
+### 2026-12-26 (Hardy IX, sums of squares and Goldbach partitions)
+
+- Added Additive Representation Functions and Convolution and Goldbach Partitions, with a study order in the Modular Forms Hub. Added four original problems MF112–MF115 with source pages, adaptation credits, progressive hints, proofs and reciprocal links to MF21 and companion exercises. They use `adaptation_refs` and remain `not-started`. Restored the Diamond–Shurman statements and printed hints in MF87 and MF94 and added a four-square lower bound in MF94(d).
+- Expanded the theta, partition and discriminant notes. Proved Ramanujan's twenty-four-square formula by a weight-twelve coefficient comparison at level four and separated the exact prime counts from the Hardy–Littlewood conjecture. Flagged Hardy's misprints on pp. 135, 142, 144 and 155. Corrected the square-lattice normalization, the integer-matrix restriction of the Fifteen Theorem and the weight-24 cusp basis. Added links to the convolution and Chinese remainder arguments.
+- Checked the two-, four-, eight- and twenty-four-square formulas through 500, both prime partition recurrences through 120, and 1,000 finite local counts. The sieve found 905 unordered pairs for 30030. Checked metadata, links, headings, study filters and MathML conversion. Page renders and checks ran in memory. No temporary files remain.
+
+### 2026-12-26 (Rogers–Ramanujan study order)
+
+- Linked the proof of the Rogers–Ramanujan identities directly to the MF111 solution and linked back to the cosine proof from MF111. Added a six-exercise reading order to the concept page and Modular Forms Hub, with a shorter route from MF110 to MF111. Kept the live exercise queries and study statuses. Checked links and headings in memory. No temporary files remain.
+
+### 2026-12-26 (Hardy, Jacobi products and partitions)
+
+- Added Jacobi Triple Product and Rogers-Ramanujan Identities. Expanded Theta Functions and Partition Function using Hardy's *Ramanujan* (1940), Lectures VI, VII and XII §12.2. The notes separate Hardy's proofs from independent arguments and flag the harmonic in (6.13.4), the doubled initial term in §7.8 and the shifted recurrence on printed p. 130.
+- Added four original, multi-part problems MF108–MF111 with adaptation credits, local PDF links, hints and independent solutions. Linked all four to Rep9 and Rep10 in both directions, clarified the character in MF10 and added a filtered view to the Modular Forms Hub. The new problems remain `not-started`. They use `adaptation_refs` because they have no printed exercise numbers or registered sampler source.
+- Checked the finite product for sizes 1–14 and compared the triple product, Gauss and Jacobi specializations and both Rogers–Ramanujan identities through degree 120. Two partition recurrences agree through 1000. Checked metadata, headings, backlinks, tracker filters and MathML conversion. Page images and checks ran in memory with no scratch files left behind.
+
+### 2026-12-26 (Rep9, Kac Exercise 10.9)
+
+- Checked Rep9 against Kac §10.11, Exercise 10.9 (printed p. 185, PDF p. 208) and the denominator identity (10.4.4). Restored both the Jacobi triple product and the quintuple product in the existing file. Kept the four earlier questions as a study guide and corrected the vault's mismatched exponent. Example 12.1 reverses the summation index.
+- Added independent reflection calculations and checked both products through total degree 100, including the Laurent specialization through degree 100 in the base variable. Preserved the original source field, study status, creation date and incoming links. Added the precise locator and S9 key. The Kac dashboard tracks 10.9 separately from the two complete chapters. Checked links, formulas and source parsing in memory. No temporary files remain.
+
+### 2026-12-26 (Kac, Chapter 2)
+
+- Audited §2.10 against printed pp. 27–28 (PDF pp. 50–51). Archived all 11 exercises as LA726–LA728 and Rep264–Rep271 with independent solutions, both printed hints and S9 references. All remain `not-started`. The Kac dashboard and both home views now cover Chapters 1–2. All 27 numbers reconcile without missing, duplicate, unexpected or unparsed entries.
+- In 2.5 the proof distinguishes restrictions from the full algebra from arbitrary invariant forms on its derived algebra. Heisenberg and affine counterexamples show why the distinction matters. In 2.7 an infinite change of dual bases alters the tensor operator under the stated finiteness condition. The solution proves valid versions and keeps the restricted-module result separate. Linked the invariant form, generalized Casimir and double extension to three existing concept pages.
+- Checked the cycle criterion on 15,625 matrices, tested the basis change and finite Casimir examples, and checked the four-dimensional double extension on all 64 ordered basis triples. Verified metadata, links, formulas, Dataview backlinks, sampler parsing and dashboard error handling. All temporary checks and page renders ran in memory. No scratch files remain.
+
+### 2026-12-26 (Kac, Chapter 1)
+
+- Audited §1.8 in the corrected 1995 reprint of Kac's third edition (printed pp. 12–14, PDF pp. 35–37). Archived 1.1–1.16 as LA723–LA725, G387 and Rep252–Rep263, all `not-started`, with both printed hints, independent solutions and structured S9 references. The new Kac dashboard reconciles 16/16 labels with no missing, duplicate, unexpected or unparsed entries. Both home views count only the audited chapter for Kac.
+- Documented the smaller Cartan space in 1.2, the zero-weight exception in 1.5, the scope of the hints in 1.9 and 1.11 and the missing evaluation pairing in 1.15. For 1.14 a centerless loop algebra disproves the printed conclusion. The solution proves the derived central quotient statement over the complex numbers and gives a sufficient condition for the full algebra.
+- Expanded the Kac-Moody concept page and linked all 16 exercises. Checked the 1.6 criterion on 625 matrices and the 1.7 construction over the nine-element field. Verified metadata, links, math delimiters, Dataview backlinks, source parsing and dashboard error handling. Page renders and validation ran in memory with no temporary files left behind.
+
 ### 2026-12-26 (Hall, concept review)
 
 - Reviewed 64 existing concept notes linked from all 170 Hall exercises. Added Connected Lie Subgroups and Integration of Homomorphisms, Covering Maps and Fundamental Groups, and Weyl Groups and Weyl Chambers. Linked them from the Hall archive and Representation Theory hub. Added 132 prerequisite links in 90 exercise notes. All other exercise text and metadata are unchanged. Corrected the topic of Characters and Representation Theory and supplied three missing concept statuses as `not-started`.

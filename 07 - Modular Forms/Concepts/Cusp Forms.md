@@ -91,7 +91,7 @@ This makes $S_k$ a finite-dimensional Hilbert space.
 > [!tip] Eigenforms
 > Cusp forms that are simultaneous eigenfunctions of all [[07 - Modular Forms/Concepts/Hecke Operators|Hecke operators]] are called **eigenforms** (or **Hecke eigenforms**).
 >
-> They have multiplicative Fourier coefficients and correspond to [[07 - Modular Forms/Concepts/L-functions|L-functions]] with Euler products.
+> After normalization by $a_1=1$, their Fourier coefficients are multiplicative and their [[07 - Modular Forms/Concepts/L-functions|L-functions]] have Euler products.
 
 ## Examples
 
@@ -105,9 +105,13 @@ This makes $S_k$ a finite-dimensional Hilbert space.
 > $S_{16}$ is 1-dimensional, spanned by $\Delta \cdot E_4$.
 
 > [!example] Example 3: Weight 24
-> $S_{24}$ is 2-dimensional, spanned by $\Delta^2$ and $\Delta \cdot E_4 \cdot E_6$.
+> $S_{24}$ is two-dimensional, spanned by $\Delta^2$ and $\Delta E_4^3$. Their first nonzero terms have degrees two and one, respectively. The previous second vector $\Delta E_4E_6$ has weight $22$.
+
+**Twenty-four squares have weight twelve.** In [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series#Twenty-four squares|Ramanujan's formula]] the number of coordinates is $24$, so the theta power has weight $12$ at level four. Its cusp contribution is a linear combination of $\Delta(z+1/2)$ and $\Delta(2z)$. Vanishing only at infinity would not suffice at this level, as [[07 - Modular Forms/Exercises/Exercise MF87 - A Basis at Level Four and the Four Squares Series|MF87]] illustrates.
 
 ## Related Concepts
+
+- [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series|Quadratic Forms and Theta Series]] proves cuspidality of the two substituted discriminants at every cusp.
 
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 - [[07 - Modular Forms/Concepts/Discriminant Function|Discriminant Function]]

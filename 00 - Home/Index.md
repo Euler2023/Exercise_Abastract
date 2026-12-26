@@ -23,7 +23,7 @@ await dv.view("00 - Home/Textbook Archive Coverage")
 
 Each source exercise counts once per book. The chapter count includes appendices with numbered exercises. [[#Study Progress|Study Progress]] tracks learning separately.
 
-**Archive details** · [[00 - Home/Artin Exercise Archive|Artin]] · [[00 - Home/Lang Algebra Exercise Archive|Lang]] · [[00 - Home/Neukirch Algebraic Number Theory Exercise Archive|Neukirch]] · [[00 - Home/Diamond-Shurman Modular Forms Exercise Archive|Diamond & Shurman]] · [[00 - Home/Hall Lie Groups Exercise Archive|Hall]]
+**Archive details** · [[00 - Home/Artin Exercise Archive|Artin]] · [[00 - Home/Lang Algebra Exercise Archive|Lang]] · [[00 - Home/Neukirch Algebraic Number Theory Exercise Archive|Neukirch]] · [[00 - Home/Diamond-Shurman Modular Forms Exercise Archive|Diamond & Shurman]] · [[00 - Home/Hall Lie Groups Exercise Archive|Hall]] · [[00 - Home/Kac Infinite-Dimensional Lie Algebras Exercise Archive|Kac]]
 
 ## Quick Navigation
 

@@ -50,6 +50,36 @@ Modular forms are complex analytic functions on the upper half-plane that satisf
 - [[07 - Modular Forms/Concepts/Partition Function|Partition Function]]
 - [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series|Quadratic Forms and Theta Series]]
 
+### From the affine denominator to partitions
+
+- [[07 - Modular Forms/Concepts/Jacobi Triple Product|Jacobi Triple Product]] identifies the root variables in [[06 - Representation Theory/Exercises/Exercise Rep9 - Jacobi Triple Product|Rep9]] with Hardy's $f(a,b)$. A specialization gives the recurrence in [[06 - Representation Theory/Exercises/Exercise Rep10 - Euler Pentagonal Theorem|Rep10]].
+- [[07 - Modular Forms/Concepts/Rogers-Ramanujan Identities|Rogers-Ramanujan Identities]] follows the two residue products through Hardy's cosine expansions and Jackson's finite sums.
+
+**[[07 - Modular Forms/Concepts/Rogers-Ramanujan Identities#Suggested study order|Suggested study order]]**
+
+[[06 - Representation Theory/Exercises/Exercise Rep9 - Jacobi Triple Product|Rep9]] → [[07 - Modular Forms/Exercises/Exercise MF108 - A Finite Proof of the Jacobi Triple Product|MF108]] → [[06 - Representation Theory/Exercises/Exercise Rep10 - Euler Pentagonal Theorem|Rep10]] → [[07 - Modular Forms/Exercises/Exercise MF109 - The Jacobi Cube and Partition Congruences|MF109]] → [[07 - Modular Forms/Exercises/Exercise MF110 - Gap Conditions and Residues Modulo Five|MF110]] → [[07 - Modular Forms/Exercises/Exercise MF111 - From Finite Rogers Sums to Both Infinite Products|MF111]]
+
+### From squares to prime pairs
+
+[[07 - Modular Forms/Concepts/Additive Representation Functions and Convolution|Additive Representation Functions and Convolution]] starts with three ways to count a sum of ten. [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series#Twenty-four squares|Ramanujan's twenty-four-square formula]] separates the divisor sum from the cusp contribution. [[07 - Modular Forms/Concepts/Goldbach Partitions|Goldbach Partitions]] compares an exact count with the Hardy–Littlewood prediction.
+
+**[[07 - Modular Forms/Concepts/Additive Representation Functions and Convolution#Suggested study order|Lecture IX study order]]**
+
+- **Common start.** [[07 - Modular Forms/Exercises/Exercise MF6 - Theta Series and Squares|MF6]] → [[07 - Modular Forms/Exercises/Exercise MF21 - Convolution of Sums of Squares|MF21]] → [[07 - Modular Forms/Exercises/Exercise MF112 - Recovering Representation Numbers by Finite Fourier Sums|MF112]] I–II.
+- **Squares.** [[07 - Modular Forms/Exercises/Exercise MF113 - From Two Squares to Four by Ramanujan's Method|MF113]] → [[07 - Modular Forms/Exercises/Exercise MF87 - A Basis at Level Four and the Four Squares Series|MF87]] → [[07 - Modular Forms/Exercises/Exercise MF94 - Theta Series and Sums of Two Six and Eight Squares|MF94]] → [[07 - Modular Forms/Exercises/Exercise MF112 - Recovering Representation Numbers by Finite Fourier Sums|MF112]] III. Revisit [[07 - Modular Forms/Exercises/Exercise MF109 - The Jacobi Cube and Partition Congruences|MF109]] to estimate the correction in dimension twenty-four.
+- **Primes.** From [[07 - Modular Forms/Exercises/Exercise MF21 - Convolution of Sums of Squares|MF21]] and [[07 - Modular Forms/Exercises/Exercise MF112 - Recovering Representation Numbers by Finite Fourier Sums|MF112]] I–II, use the length variable in [[07 - Modular Forms/Exercises/Exercise MF110 - Gap Conditions and Residues Modulo Five|MF110]], then work through [[07 - Modular Forms/Exercises/Exercise MF114 - Counting Prime Partitions by Length|MF114]] → [[07 - Modular Forms/Exercises/Exercise MF115 - The Goldbach Singular Series from Finite Fourier Sums|MF115]].
+
+### Adapted problems from Hardy
+
+Each problem identifies its sources, printed and PDF pages, and the extensions introduced for practice.
+
+```dataview
+TABLE WITHOUT ID file.link AS Problem, difficulty AS Difficulty, status AS Status
+FROM #exercise AND #hardy-ramanujan
+WHERE contains(file.tags, "#adapted-problem")
+SORT file.name ASC
+```
+
 ## Key Relationships
 
 ```mermaid
@@ -140,6 +170,7 @@ SORT file.name ASC
 
 ## References
 
+- G. H. Hardy, *Ramanujan* (Cambridge, 1940), [Lecture VI](file:///E:/project/math/ant/input/Ramanujan%20Twelve%20lectures%20on%20subjects%20suggested%20by%20his%20life%20and%20work%20by%20G.%20H.%20Hardy%20%28z-lib.org%29.pdf#page=88), [Lecture VII](file:///E:/project/math/ant/input/Ramanujan%20Twelve%20lectures%20on%20subjects%20suggested%20by%20his%20life%20and%20work%20by%20G.%20H.%20Hardy%20%28z-lib.org%29.pdf#page=106) and [XII §12.2](file:///E:/project/math/ant/input/Ramanujan%20Twelve%20lectures%20on%20subjects%20suggested%20by%20his%20life%20and%20work%20by%20G.%20H.%20Hardy%20%28z-lib.org%29.pdf#page=217). See [[#From the affine denominator to partitions]] for the adapted problems.
 - Serre, *A Course in Arithmetic* (Chapter VII)
 - Diamond & Shurman, *A First Course in Modular Forms* — [[00 - Home/Diamond-Shurman Modular Forms Exercise Archive|exercise archive navigation]]
 - Koblitz, *Introduction to Elliptic Curves and Modular Forms*

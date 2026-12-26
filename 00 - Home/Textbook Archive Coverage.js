@@ -53,7 +53,11 @@ const diamond = book("Diamond & Shurman · A First Course in Modular Forms",
 const hall = book("Hall · Lie Groups, Lie Algebras, and Representations (2nd ed.)",
     "Hall Lie Groups", "Live Coverage and Reconciliation",
     numbered([18, 11, 22, 14, 14, 12, 14, 14, 7, 10, 10, 9, 15]));
-const books = [artin, lang, neukirch, diamond, hall];
+// Kac numbers exercises by chapter. Only include ranges checked against the book.
+const kac = book("Kac · Infinite-Dimensional Lie Algebras (3rd ed., Chs. 1–2)",
+    "Kac Infinite-Dimensional Lie Algebras", "Chapter Coverage", { 1: 16, 2: 11 });
+const kacSections = { 1: "8", 2: "10" };
+const books = [artin, lang, neukirch, diamond, hall, kac];
 
 // A source can cover multiple books or chapters. LA47 and LA65 omit Artin's
 // name in the second chapter locator. Ignore unnumbered adaptations and figures.
@@ -93,6 +97,9 @@ function readSource(source) {
             for (const match of s.matchAll(/(?:Exercise|Ex\.)\s*(\d+)\b(?!\.\d)/gi)) {
                 hall.seen.add(ch + "." + match[1]);
             }
+        } else if (s.startsWith("Victor G. Kac, Infinite-Dimensional Lie Algebras,")) {
+            const key = s.match(/\bCh\.\s*(\d+),\s*Section\s+\1\.(\d+),\s*Exercise\s+\1\.([1-9]\d*)\b(?!\.\d)/);
+            if (key && kacSections[key[1]] === key[2]) kac.seen.add(key[1] + "." + key[3]);
         }
     }
 }
@@ -102,6 +109,8 @@ for (const page of dv.pages("#exercise")) {
     const refs = page.source_refs?.array?.() ?? page.source_refs;
     for (const ref of Array.isArray(refs) ? refs : [refs]) {
         if (typeof ref !== "string") continue;
+        const kacRef = ref.match(/^S9\/ch-(\d+)\/sec-(\d+)\/ex-([1-9]\d*)$/i);
+        if (kacRef && kacSections[kacRef[1]] === kacRef[2]) kac.seen.add(kacRef[1] + "." + kacRef[3]);
         const match = ref.match(/^S(4|7|10)\/ch-([IVX]+|\d+)\/sec-([1-9]\d*)\/ex-([1-9]\d*)$/i);
         if (!match) continue;
         const [, id, ch, sec, ex] = match;
@@ -115,8 +124,8 @@ function gapLink(b, ch, label) {
     // Some archives append a title to the chapter number in the actual heading.
     const headings = dv.app?.metadataCache?.getCache?.(b.path)?.headings ?? [];
     const target = headings.find(h => h.heading === unit || h.heading.startsWith(unit + " — "));
-    const fallback = b === hall || b === diamond ? unit : b.heading;
-    const text = unit.replace("Chapter ", "Ch. ") + ", Ex. " + label;
+    const fallback = b === hall || b === diamond || b === kac ? unit : b.heading;
+    const text = unit.replace("Chapter ", "Ch. ") + ", Ex. " + (b === kac ? ch + "." : "") + label;
     return dv.sectionLink(b.path, target?.heading ?? fallback, false, text);
 }
 
@@ -153,13 +162,13 @@ const rows = books.map(b => {
     const result = summarize(b);
     archived += result.archived;
     total += result.total;
-    if (result.archived === result.total) fullBooks++;
+    if (b !== kac && result.archived === result.total) fullBooks++;
     return [
         dv.sectionLink(b.path, b.heading, false, b.title),
         fraction(result.archived, result.total), percent(result.archived, result.total),
         fraction(result.complete, result.units), result.firstGap ?? "—"
     ];
 });
-dv.paragraph("**" + fraction(archived, total) + " numbered exercises archived (" + percent(archived, total)
-    + ")** · " + number(total - archived) + " remaining · " + fullBooks + " of " + books.length + " books fully covered");
+dv.paragraph("**" + fraction(archived, total) + " numbered exercises archived in audited ranges (" + percent(archived, total)
+    + ")** · " + number(total - archived) + " remaining in those ranges · " + fullBooks + " books fully covered. Kac covers Chapters 1–2 only.");
 dv.table(["Textbook and archive", "Archived / total", "Coverage", "Chapters & appendices", "First gap"], rows);

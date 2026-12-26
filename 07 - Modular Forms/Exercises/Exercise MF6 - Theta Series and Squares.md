@@ -90,10 +90,18 @@ created: 2026-01-19
 
 ## Related Concepts
 
+- [[07 - Modular Forms/Concepts/Additive Representation Functions and Convolution|Additive Representation Functions and Convolution]] distinguishes signed integer roots from distinct square values.
+
 - [[07 - Modular Forms/Concepts/Theta Functions|Theta Functions]]
 - [[07 - Modular Forms/Concepts/Quadratic Forms and Theta Series|Quadratic Forms and Theta Series]]
 - [[07 - Modular Forms/Concepts/Modular Forms Definition|Modular Forms Definition]]
 
+## Related Exercises
+
+- [[07 - Modular Forms/Exercises/Exercise MF21 - Convolution of Sums of Squares|MF21]] — The first coefficients here use the case of a split into two one-dimensional blocks.
+- [[07 - Modular Forms/Exercises/Exercise MF112 - Recovering Representation Numbers by Finite Fourier Sums|MF112]] — The finite Fourier test recovers these counts and exposes collisions between degrees.
+
 ## Notes
 
 - The two signs for a nonzero coordinate contribute separately. A zero coordinate has only one sign choice.
+- The Koblitz attribution in the original metadata has no exercise locator and remains unverified. The coefficient calculation can be checked independently against Hardy, *Ramanujan*, IX §§9.1–9.2, (9.1.1), (9.2.1)–(9.2.2), printed pp. 132–133, PDF pp. 137–138.

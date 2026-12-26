@@ -258,6 +258,7 @@ For a direct decomposition algorithm, take a maximal weight of the product chara
 
 ## Related Concepts
 
+- [[06 - Representation Theory/Concepts/Kac-Moody Algebras#Detecting a root vector|Kac-Moody Algebras]] tests the multiplicity of a positive root by simultaneous lowering.
 - [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]] identifies the dominant representative of each orbit.
 - [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|Adjoint Representation and Invariant Trace Forms]] supplies the action whose nonzero weights are the roots.
 - [[06 - Representation Theory/Concepts/Weyl Character Formula|Weyl Character Formula]]

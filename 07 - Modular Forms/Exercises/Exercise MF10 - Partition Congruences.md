@@ -73,7 +73,7 @@ created: 2026-01-19
 > $$
 > \frac{\eta(\tau)^5}{\eta(5\tau)}=\frac{F(q)^5}{F(q^5)}\equiv1\pmod5,\qquad \frac1{F(q)}\equiv \frac{F(q)^4}{F(q^5)}\pmod5.
 > $$
-> Use Euler's pentagonal theorem and Jacobi's cubic identity as inputs.
+> Use [[07 - Modular Forms/Concepts/Jacobi Triple Product#Euler and Gauss|Euler's pentagonal theorem]] and [[07 - Modular Forms/Concepts/Jacobi Triple Product#Jacobi's cubic identity|Jacobi's cubic identity]] as inputs.
 > $$
 > F(q)=\sum_{k\in\mathbb Z}(-1)^k q^{k(3k-1)/2},\qquad F(q)^3=\sum_{m\ge0}(-1)^m(2m+1)q^{m(m+1)/2}.
 > $$
@@ -106,6 +106,7 @@ created: 2026-01-19
 
 ## Related Concepts
 
+- [[07 - Modular Forms/Concepts/Jacobi Triple Product|Jacobi Triple Product]]
 - [[07 - Modular Forms/Concepts/Partition Function|Partition Function]]
 - [[07 - Modular Forms/Concepts/Eta Function|Eta Function]]
 - [[07 - Modular Forms/Concepts/Congruence Subgroups|Congruence Subgroups]]
@@ -114,7 +115,9 @@ created: 2026-01-19
 ## Related Exercises
 
 - [[06 - Representation Theory/Exercises/Exercise Rep10 - Euler Pentagonal Theorem|Rep10]] — Use the pentagonal recurrence to compute the partition counts in the tables.
+- [[07 - Modular Forms/Exercises/Exercise MF109 - The Jacobi Cube and Partition Congruences|MF109]] — Derive the two product expansions used in (c) and extend the coefficient argument to modulus seven.
 
 ## Notes
 
+- **Character in (c).** The eta quotient has weight two and quadratic character $\chi(d)=(5/d)$ in Kronecker notation by the eta-quotient criterion (external input). If modularity on $\Gamma_0(5)$ is understood to require trivial character, the premise needs this qualification. The proof uses only the product expansion.
 - **Correction.** The earlier shifted generating series had zero constant term but the proposed right side began with $5$. The coefficient argument avoids that shift.
