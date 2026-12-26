@@ -65,6 +65,8 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Root Systems#Reflections and Weyl Group|Reflections and Weyl Group]]
 - [[06 - Representation Theory/Concepts/Representation Theory#Irreducibility|Irreducibility of a Representation]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces#Orthogonal Complement|Orthogonal Complement]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
+- [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 
 ## Related Exercises
 

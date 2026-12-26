@@ -83,6 +83,7 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 - [[01 - Group Theory/Concepts/Discrete and Dense Subgroups|Discrete and Dense Subgroups]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
+- [[06 - Representation Theory/Concepts/Connected Lie Subgroups and Integration of Homomorphisms|Connected Lie Subgroups and Integration of Homomorphisms]]
 
 ## Related Exercises
 

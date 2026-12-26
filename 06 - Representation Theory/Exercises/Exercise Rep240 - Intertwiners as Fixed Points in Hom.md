@@ -81,6 +81,8 @@ created: 2026-12-26
 - [[04 - Linear Algebra and Modules/Concepts/Linear Transformations#Space of Linear Transformations|Space of Linear Transformations]]
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor#Functorial Properties|Precomposition and Postcomposition]]
 - [[01 - Group Theory/Concepts/Group Actions#Definition|Group Actions]]
+- [[06 - Representation Theory/Concepts/Characters#Compact Groups and Matrix Entries|Character Orthogonality and Matrix Entries]]
+- [[06 - Representation Theory/Concepts/Representation Theory#Haar Averaging|Haar Averaging]]
 
 ## Related Exercises
 

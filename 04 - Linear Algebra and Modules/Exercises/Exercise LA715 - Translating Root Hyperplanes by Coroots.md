@@ -75,6 +75,7 @@ created: 2026-12-26
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
 - [[06 - Representation Theory/Concepts/Lie Groups#Maximal Tori|Maximal Tori]]
 - [[06 - Representation Theory/Concepts/Root Systems#Reflections and Weyl Group|Reflections and Weyl Group]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
 
 ## Related Exercises
 

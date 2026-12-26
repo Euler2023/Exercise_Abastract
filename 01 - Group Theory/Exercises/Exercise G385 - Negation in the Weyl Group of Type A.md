@@ -70,6 +70,7 @@ created: 2026-12-26
 - [[01 - Group Theory/Concepts/Symmetric Groups#Permutation Matrices|Permutation Matrices]]
 - [[06 - Representation Theory/Concepts/Root Systems#Classical Root Systems|Classical Root Systems]]
 - [[06 - Representation Theory/Concepts/Root Systems#Reflections and Weyl Group|Reflections and Weyl Group]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
 
 ## Related Exercises
 

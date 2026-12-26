@@ -103,6 +103,7 @@ In the three Stiefel diagrams the arrows represent roots, the black dots mark **
 - [[06 - Representation Theory/Concepts/Root Systems#Alcoves and Affine Reflections|Alcoves and affine reflections]]
 - [[06 - Representation Theory/Concepts/Weights and Weight Spaces|Weights and Weight Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
 
 ## Related Exercises
 

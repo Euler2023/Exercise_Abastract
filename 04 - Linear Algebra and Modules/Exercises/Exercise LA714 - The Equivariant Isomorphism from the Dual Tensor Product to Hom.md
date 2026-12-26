@@ -95,6 +95,7 @@ created: 2026-12-26
 - [[04 - Linear Algebra and Modules/Concepts/Linear Transformations#Space of Linear Transformations|Space of Linear Transformations]]
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor#Functorial Properties|Contravariance in the First Argument]]
 - [[06 - Representation Theory/Concepts/Representation Theory#Morphisms|Intertwining Operators]]
+- [[06 - Representation Theory/Concepts/Characters#Compact Groups and Matrix Entries|Character Orthogonality and Matrix Entries]]
 
 ## Related Exercises
 

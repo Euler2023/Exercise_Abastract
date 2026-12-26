@@ -93,6 +93,8 @@ created: 2026-12-26
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity|Matrix Centralizers and Similarity]]
 - [[06 - Representation Theory/Concepts/Root Systems#Classical Root Systems|Classical Root Systems]]
 - [[06 - Representation Theory/Concepts/Lie Groups#Maximal Tori|Maximal Tori]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
+- [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 
 ## Related Exercises
 

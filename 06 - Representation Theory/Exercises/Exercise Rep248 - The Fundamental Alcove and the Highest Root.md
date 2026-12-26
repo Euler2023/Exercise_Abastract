@@ -95,6 +95,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Representations of Lie Algebras#Highest Weight Theory|Highest Weight Theory]]
 - [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|Adjoint Representation and Invariant Trace Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
 
 ## Related Exercises
 

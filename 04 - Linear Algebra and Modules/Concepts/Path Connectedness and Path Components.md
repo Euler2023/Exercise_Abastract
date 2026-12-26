@@ -35,7 +35,7 @@ To prove that a matrix group is path connected, one must construct paths that **
 > $$
 > A nonempty space $X$ is **path connected** if every pair of its points can be joined by such a path. A subset is path connected when it is path connected in its subspace topology.
 
-Only continuity is required: a path need not be injective, smooth, or a straight line. For matrix spaces, continuity means continuity of every matrix entry in the usual real or complex Euclidean topology.
+Only continuity is required: a path need not be injective, smooth, or a straight line. For [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|matrix spaces]], continuity means continuity of every matrix entry in the usual real or complex Euclidean topology.
 
 This note requires a path-connected space to be nonempty, as in the path-connectedness comparison in [[08 - Arithmetic Geometry/Concepts/Connectedness and Connected Components|Connectedness and Connected Components]]. Artin's pairwise definition in M.6 does not explicitly impose nonemptiness; if read literally, it also applies vacuously to the empty set. This difference has no effect on the nonempty examples below. The empty space has no path components.
 
@@ -44,6 +44,8 @@ This note requires a path-connected space to be nonempty, as in the path-connect
 Path connectedness gives a way to move continuously between two points while respecting all defining conditions. A proposed path in $GL_n(\mathbb R)$ must remain invertible, and one in $U_n$ must remain unitary.
 
 For example, the segment $(1-t)I+t(-I)$ passes through the zero matrix, so it is not a path in $GL_n$. A formula with the correct endpoints is not sufficient.
+
+A **based loop** at $x$ is a path whose two endpoints are $x$. The constant loop always exists, even if there are no paths to other points. The question whether every such loop can be contracted with the base point fixed leads to [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]].
 
 ## Path Components
 
@@ -148,7 +150,7 @@ stays in $SL_n(\mathbb R)$ and joins $I$ to $E_{ij}(a)$. If a matrix is a finite
 
 ### Use the spectral theorem
 
-For $P\in U_n$, the spectral theorem gives
+For $P\in U_n$, the [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem|spectral theorem]] gives
 
 $$
 P=V\operatorname{diag}(e^{i\theta_1},\ldots,e^{i\theta_n})V^*,
@@ -163,11 +165,11 @@ $$
 
 is unitary for every $t$, with $\gamma(0)=I$ and $\gamma(1)=P$. Thus $U_n$ is path connected. The arguments $\theta_j$ are chosen for this fixed matrix; no continuous choice of arguments across all of $U_n$ is required or asserted.
 
-This is the construction in Hall's Proposition 1.13 [S10, printed p. 18, PDF p. 30], and it solves the unitary-group exercise in this vault.
+This reverses the path in Hall's proof of Proposition 1.13 [S10, printed p. 18, PDF p. 30].
 
 ### Separate components with a discrete invariant
 
-A continuous map from a path-connected space to a discrete space is constant, because its image is connected. Hence determinant sign is constant along paths in $GL_n(\mathbb R)$, and the pair of determinant sign and a suitable entry sign obstructs paths in $O_{1,1}$.
+A continuous map from a path-connected space to a discrete space is constant, because its image is connected. Hence determinant sign is constant along paths in $GL_n(\mathbb R)$, and the pair of determinant sign and the sign of the upper-left entry separates the four [[04 - Linear Algebra and Modules/Concepts/Indefinite Bilinear Forms and Lorentz Groups#The Group $O_{1,1}$|components of the indefinite orthogonal group]] in signature $(1,1)$.
 
 An invariant proves only that points with different values cannot be joined. To prove that its fibers are precisely the path components, **also construct paths within every nonempty fiber**. The real general linear group and Lorentz-group exercises carry out this second step.
 
@@ -189,6 +191,13 @@ $$
 
 gives a path from $A$ to a determinant-one matrix, remaining in the positive-determinant subset throughout. The shear argument connects that endpoint to $I$. Multiplication by $J=\operatorname{diag}(-1,1,\ldots,1)$ is a homeomorphism between the positive- and negative-determinant subsets. Both are therefore path connected, and the determinant-sign obstruction shows there are exactly two components.
 
+## Theorems
+
+> [!abstract] Proposition 1.13 (Hall)
+> For $n\ge1$, $U(n)$ and $SU(n)$ are path connected. [S10, printed p. 18, PDF p. 30]
+
+The spectral path above handles $U(n)$. For $P\in SU(n)$ the phases initially satisfy $\sum_j\theta_j=2\pi m$ for some integer $m$. Subtract $2\pi m$ from the last phase. This preserves $P$ and makes $\det\gamma(t)=\exp(it\sum_j\theta_j)=1$ throughout, completing Hall’s indicated modification. Without adjusting the phases, the path may leave $SU(n)$ even when both endpoints have determinant one.
+
 ## Related Concepts
 
 - [[08 - Arithmetic Geometry/Concepts/Connectedness and Connected Components|Connectedness and Connected Components]]
@@ -199,6 +208,7 @@ gives a path from $A$ to a determinant-one matrix, remaining in the positive-det
 - [[04 - Linear Algebra and Modules/Concepts/Symplectic Groups|Symplectic Groups]]
 - [[01 - Group Theory/Concepts/Normal Subgroups|Normal Subgroups]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
 
 ## Exercises
 
@@ -206,6 +216,7 @@ gives a path from $A$ to a determinant-one matrix, remaining in the positive-det
 TABLE status, difficulty, source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 SORT file.name ASC
 ```
 

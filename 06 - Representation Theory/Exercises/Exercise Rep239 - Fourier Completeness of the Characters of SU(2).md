@@ -127,6 +127,8 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover#Conjugacy Classes|Conjugacy Classes in SU(2)]]
 - [[06 - Representation Theory/Concepts/sl2 Representations#Weight Space Decomposition|Weight Space Decomposition]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
+- [[06 - Representation Theory/Concepts/Characters#Weyl Integration on a Maximal Torus|Weyl Integration on a Maximal Torus]]
 
 ## Related Exercises
 

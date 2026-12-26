@@ -75,6 +75,8 @@ created: 2026-11-25
 - [[01 - Group Theory/Concepts/Normal Subgroups|Normal Subgroups]]
 - [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover|SU(2), Quaternions, and the Spin Cover]]
 - [[06 - Representation Theory/Concepts/Lie Algebras|Lie Algebras]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
+- [[01 - Group Theory/Concepts/Conjugacy Classes Centralizers and the Class Equation|Conjugacy Classes, Centralizers, and the Class Equation]]
 
 ## Related Exercises
 

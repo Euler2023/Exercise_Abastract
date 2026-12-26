@@ -11,20 +11,23 @@ source_status: partially-verified
 status: not-started
 ---
 
-
 # Linear Transformations
 
 ## Definition
 
 > [!info] Definition (Linear Transformation)
-> A **linear transformation** (or linear map) $T: V \to W$ between vector spaces $V$ and $W$ over field $F$ is a function satisfying:
+> A **linear transformation** (or linear map) $T: V \to W$ between [[04 - Linear Algebra and Modules/Concepts/Vector Spaces|vector spaces]] $V$ and $W$ over field $F$ is a function satisfying:
 > 1. **Additivity**: $T(u + v) = T(u) + T(v)$ for all $u, v \in V$
 > 2. **Homogeneity**: $T(cv) = cT(v)$ for all $c \in F, v \in V$
 >
 > Equivalently: $T(au + bv) = aT(u) + bT(v)$ for all scalars $a, b$ and vectors $u, v$.
 
 > [!tip] Module Perspective
-> A linear transformation is exactly a module homomorphism when viewing vector spaces as $F$-modules.
+> A linear transformation is exactly a [[04 - Linear Algebra and Modules/Concepts/Module Homomorphisms|module homomorphism]] when viewing vector spaces as $F$-modules.
+
+## Intuition
+
+A linear map is determined by where a [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|basis]] goes. Given arbitrary images $w_i$ of basis vectors $v_i$, the assignment $\sum_i a_i v_i\mapsto\sum_i a_i w_i$ is well defined by uniqueness of coordinates and is linear by construction.
 
 ## Key Properties
 
@@ -40,7 +43,7 @@ status: not-started
 > $$
 > \ker(T) = \{v \in V : T(v) = 0\}
 > $$
-> This is a subspace of $V$.
+> This is a [[04 - Linear Algebra and Modules/Concepts/Subspaces|subspace]] of $V$.
 
 > [!info] Definition (Image)
 > The **image** (or range) of $T: V \to W$ is:
@@ -48,21 +51,6 @@ status: not-started
 > \text{im}(T) = \{T(v) : v \in V\}
 > $$
 > This is a subspace of $W$.
-
-## Fundamental Theorems
-
-> [!abstract] Rank-Nullity Theorem (Dimension Theorem)
-> For a linear transformation $T: V \to W$ with $V$ finite-dimensional:
-> $$
-> \dim V = \dim(\ker T) + \dim(\text{im } T)
-> $$
-> Or equivalently: $\dim V = \text{nullity}(T) + \text{rank}(T)$
-
-> [!abstract] First Isomorphism Theorem
-> For linear $T: V \to W$:
-> $$
-> V/\ker(T) \cong \text{im}(T)
-> $$
 
 ## Types of Linear Transformations
 
@@ -78,11 +66,11 @@ status: not-started
 ## Matrix Representation
 
 > [!info] Definition (Matrix of a Linear Transformation)
-> Given ordered bases $\mathcal{B} = (v_1, \ldots, v_n)$ for $V$ and $\mathcal{C} = (w_1, \ldots, w_m)$ for $W$, the **[[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Definition|matrix]] of $T$** is the $m \times n$ matrix $[T]_\mathcal{B}^\mathcal{C}$ whose $j$-th column is $[T(v_j)]_\mathcal{C}$.
+> Given ordered bases $\mathcal{B} = (v_1, \ldots, v_n)$ for $V$ and $\mathcal{C} = (w_1, \ldots, w_m)$ for $W$, the **[[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Definition|matrix]] of $T$** is the $m \times n$ matrix $[T]_{\mathcal{B}}^{\mathcal{C}}$ whose $j$-th column is $[T(v_j)]_{\mathcal{C}}$.
 
 > [!tip] Matrix-Vector Correspondence
 > $$
-> [T(v)]_\mathcal{C} = [T]_\mathcal{B}^\mathcal{C} \cdot [v]_\mathcal{B}
+> [T(v)]_{\mathcal{C}} = [T]_{\mathcal{B}}^{\mathcal{C}} \cdot [v]_{\mathcal{B}}
 > $$
 > See [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Why Linear Transformations Have Matrices|why the columns determine the map]] and [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Key Properties|how composition becomes matrix multiplication]].
 
@@ -100,7 +88,7 @@ status: not-started
 > [!example] Example 3: Differentiation
 > $D: P_n(\mathbb{R}) \to P_{n-1}(\mathbb{R})$ defined by $D(p) = p'$.
 > - Linear: $(p + q)' = p' + q'$ and $(cp)' = cp'$
-> - $\ker(D) = \{$constant polynomials$\}$
+> - $\ker D=\mathbb R\cdot1$ for $n\ge1$. Here $P_n$ means polynomials of degree at most $n$.
 > - Matrix w.r.t. standard bases: $\begin{pmatrix} 0 & 1 & 0 & \cdots \\ 0 & 0 & 2 & \cdots \\ \vdots & & \ddots \end{pmatrix}$
 
 > [!example] Example 4: Rotation in $\mathbb{R}^2$
@@ -137,7 +125,28 @@ The eigenspace $E_\lambda = \ker(T - \lambda I)$ is the set of all eigenvectors 
 > - $(S + T)(v) = S(v) + T(v)$
 > - $(cT)(v) = cT(v)$
 >
-> If $\dim V = n$ and $\dim W = m$, then $\dim \text{Hom}(V, W) = mn$.
+> If $\dim V=n$ and $\dim W=m$, then $\dim\operatorname{Hom}(V,W)=mn$ by the matrix correspondence. The [[04 - Linear Algebra and Modules/Concepts/Tensor Product#Theorems|dual-tensor description]] sends $\ell\otimes w$ to $v\mapsto\ell(v)w$, and the [[04 - Linear Algebra and Modules/Concepts/Hom Functor#Functorial Properties|Hom functor]] explains how changes of source and target act.
+
+## Theorems
+
+### Fundamental Theorems
+
+> [!abstract] Rank-Nullity Theorem (Dimension Theorem)
+> For a linear transformation $T: V \to W$ with $V$ finite-dimensional:
+> $$
+> \dim V = \dim(\ker T) + \dim(\text{im } T)
+> $$
+> Or equivalently: $\dim V = \text{nullity}(T) + \text{rank}(T)$
+
+> [!abstract] First Isomorphism Theorem
+> For linear $T: V \to W$:
+> $$
+> V/\ker(T) \cong \text{im}(T)
+> $$
+
+**Proofs.** Send $v+\ker T$ to $T(v)$. Representatives give the same value exactly when their difference is in the kernel, proving well-definedness and injectivity. Surjectivity onto the image holds by definition. In finite dimension extend a basis of the kernel to a basis of $V$. The added vectors project to a basis of the quotient, giving the dimension formula.
+
+For a finite-dimensional operator, injectivity means its matrix has [[04 - Linear Algebra and Modules/Concepts/Linear Independence|independent columns]] or, equivalently, nonzero [[04 - Linear Algebra and Modules/Concepts/Determinants|determinant]]. An eigenbasis gives a [[04 - Linear Algebra and Modules/Concepts/Diagonalization|diagonal matrix]]. In a positive-definite [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|inner product space]], an orthogonal projection has an orthonormal eigenbasis adapted to its range and kernel.
 
 ## Related Concepts
 
@@ -145,6 +154,11 @@ The eigenspace $E_\lambda = \ker(T - \lambda I)$ is the set of all eigenvectors 
 - [[04 - Linear Algebra and Modules/Concepts/Module Homomorphisms|Module Homomorphisms]]
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory]]
+- [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
+- [[04 - Linear Algebra and Modules/Concepts/Subspaces|Subspaces]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+- [[04 - Linear Algebra and Modules/Concepts/Hom Functor|Hom Functor]]
+- [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
 
 ## Exercises
 
@@ -152,8 +166,9 @@ The eigenspace $E_\lambda = \ker(T - \lambda I)$ is the set of all eigenvectors 
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status
 
-This note has a named source with printed-page and physical-PDF-page provenance, and the cited bounded slice was checked for the core definitions or results used here. Because the note may also contain independent exposition or claims beyond that slice, its overall status remains partially verified unless a claim-level audit is recorded.
+The Artin reference covers linear maps and their matrix representation. The basis construction and proofs of the quotient isomorphism and dimension formula here are independent, using basis extension. The Hom and tensor descriptions are linked separately.

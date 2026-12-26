@@ -78,6 +78,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Lie Algebras#The Killing Form|The Killing Form]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+- [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|Adjoint Representation and Invariant Trace Forms]]
 
 ## Related Exercises
 

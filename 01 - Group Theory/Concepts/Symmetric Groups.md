@@ -32,7 +32,11 @@ $$
 $$
 elements, because a permutation is determined by successively choosing the images of $1,2,\ldots,n$.
 
-## Group Structure
+## Intuition
+
+A permutation sends label $j$ to a new position $\sigma(j)$. When the labels index coordinates, the value in a specified output position $i$ came from $\sigma^{-1}(i)$. The [[01 - Group Theory/Concepts/Group Actions|action]] on labels and the action on coordinates therefore display inverse indices.
+
+### Group Structure
 
 The group operation is composition of functions. Throughout this note, products act from right to left:
 $$
@@ -45,7 +49,30 @@ $$
 
 Thus the group structure is obtained as the group of units of the transformation monoid $\operatorname{End}(X)$; see [[01 - Group Theory/Concepts/Semigroups Monoids and Units|Semigroups, Monoids, and Units]].
 
-## Cycle Notation
+## Key Properties
+
+1. $S_n$ consists of all bijections of an $n$-element set and has order $n!$.
+2. Multiplication is function composition and is generally noncommutative.
+3. Every finite permutation has a disjoint-cycle decomposition.
+4. Every permutation in $S_n$ is a product of transpositions. A permutation of an infinite set moving infinitely many points cannot be a finite product of transpositions.
+5. The inverse of a cycle is obtained by reversing its direction.
+6. Permutation matrices realize $S_n$ as a subgroup of $GL_n(F)$, with $P_\sigma P_\tau=P_{\sigma\tau}$ and $P_\sigma^{-1}=P_\sigma^{\mathsf T}$.
+7. Over $\mathbb R$, $\det(P_\sigma)=\operatorname{sgn}(\sigma)$, and a $k$-cycle has sign $(-1)^{k-1}$.
+
+## Examples
+
+> [!example] Example 1: Inverting a Cycle
+> Since $(123)$ sends $1\mapsto2\mapsto3\mapsto1$, its inverse follows the arrows backward:
+> $$
+> (123)^{-1}=(132).
+> $$
+
+> [!example] Example 2: Solving a Permutation Equation
+> An equation such as $xyz=e$ can be solved by multiplying by inverses in the correct order. Cyclic rearrangement gives $yzx=e$, but reversing the factors need not preserve the equation; see [[01 - Group Theory/Exercises/Exercise G12 - Solving Group Equations|Exercise G12]].
+
+## Theorems
+
+### Cycle Notation
 
 The cycle
 $$
@@ -83,14 +110,14 @@ $$
 > [!abstract] Proposition (Generation by Transpositions)
 > Every element of $S_n$ is a product of transpositions.
 >
-> **Proof.** By the disjoint-cycle decomposition, it suffices to treat one cycle. For a $k$-cycle,
+> **Proof.** By the disjoint-cycle decomposition, it suffices to treat one cycle. For a $k$-cycle with $k\ge2$,
 > $$
 > (a_1\ a_2\ \cdots\ a_k)
 > =(a_1a_k)(a_1a_{k-1})\cdots(a_1a_2).
 > $$
 > Apply the rightmost factor first: $a_1$ moves to $a_2$; each $a_i$ for $2\le i<k$ first moves to $a_1$ under $(a_1a_i)$ and then to $a_{i+1}$ under the next factor; and $a_k$ moves to $a_1$. Thus the product on the right has exactly the action of the cycle on the left. Applying this formula to every disjoint cycle proves the claim. $\square$
 
-## Permutation Matrices
+### Permutation Matrices
 
 Permutation matrices turn the movement of labels into a linear transformation: the label $j$ is represented by the standard basis vector $e_j$, and moving $j$ to $\sigma(j)$ means sending $e_j$ to $e_{\sigma(j)}$.
 
@@ -115,7 +142,7 @@ P_\sigma=\sum_{j=1}^n E_{\sigma(j),j},
 $$
 where $E_{ij}$ has a single $1$ in position $(i,j)$ and zeros elsewhere. Here $E_{ij}$ denotes a matrix, whereas $e_j$ denotes a column vector.
 
-### Action on Coordinates
+#### Action on Coordinates
 
 For $x=\sum_j x_j e_j$, linearity gives
 $$
@@ -146,7 +173,7 @@ $$
 > $$
 > In particular, the first entry moves to the second position. Reading the output as $(x_2,x_3,x_1)^{\mathsf T}$ instead would describe the inverse cycle $(132)$.
 
-### Composition, Inverses, and Transposes
+#### Composition, Inverses, and Transposes
 
 > [!abstract] Proposition (The Matrix Model of $S_n$)
 > With the right-to-left composition convention of this note,
@@ -176,7 +203,7 @@ $$
 $$
 Thus left multiplication moves original row $j$ to row $\sigma(j)$, whereas column $j$ of $BP_\sigma$ is column $\sigma(j)$ of $B$. In particular, when $\sigma=(ab)$, left multiplication swaps rows $a,b$ and right multiplication swaps columns $a,b$.
 
-### Determinant and Sign
+#### Determinant and Sign
 
 Regard $P_\sigma$ as a matrix over $\mathbb R$ when defining the sign of a permutation.
 
@@ -197,9 +224,11 @@ $$
 $$
 A $k$-cycle is a product of $k-1$ transpositions, so its sign is $(-1)^{k-1}$; in particular, $(123)$ is even. Over any field $F$, the determinant of the same $0$–$1$ matrix is the image of this integer sign in $F$. If $\operatorname{char}(F)=2$, then $1=-1$ in $F$, so that determinant cannot distinguish even from odd permutations.
 
+The [[01 - Group Theory/Concepts/Normal Subgroups|normal subgroup]] $A_n=\ker(\operatorname{sgn})$ has index two for $n\ge2$ because the sign of a transposition is $-1$. For $n=1$ the image is trivial. Consequently the [[01 - Group Theory/Concepts/Quotient Groups|quotient]] $S_n/A_n$ has order two only for $n\ge2$.
+
 The matrix construction and transpose formula are used in [[01 - Group Theory/Exercises/Exercise G29 - Permutation Matrix of a Four Cycle|Exercise G29]] and [[01 - Group Theory/Exercises/Exercise G30 - Inverse of a Permutation Matrix|Exercise G30]].
 
-## The Group $S_3$
+### The Group $S_3$
 
 The six elements of $S_3$ are
 $$
@@ -232,39 +261,22 @@ These relations provide a compact way to calculate the complete multiplication t
 > $$
 > These products are different, so $(12)$ and $(23)$ do not commute. Hence $S_n$ is non-abelian for $n\ge3$. $\square$
 
-## Key Properties
-
-1. $S_n$ consists of all bijections of an $n$-element set and has order $n!$.
-2. Multiplication is function composition and is generally noncommutative.
-3. Every finite permutation has a disjoint-cycle decomposition.
-4. Every permutation is a product of transpositions.
-5. The inverse of a cycle is obtained by reversing its direction.
-6. Permutation matrices realize $S_n$ as a subgroup of $GL_n(F)$, with $P_\sigma P_\tau=P_{\sigma\tau}$ and $P_\sigma^{-1}=P_\sigma^{\mathsf T}$.
-7. Over $\mathbb R$, $\det(P_\sigma)=\operatorname{sgn}(\sigma)$, and a $k$-cycle has sign $(-1)^{k-1}$.
-
-## Examples
-
-> [!example] Example 1: Inverting a Cycle
-> Since $(123)$ sends $1\mapsto2\mapsto3\mapsto1$, its inverse follows the arrows backward:
-> $$
-> (123)^{-1}=(132).
-> $$
-
-> [!example] Example 2: Solving a Permutation Equation
-> An equation such as $xyz=e$ can be solved by multiplying by inverses in the correct order. Cyclic rearrangement gives $yzx=e$, but reversing the factors need not preserve the equation; see [[01 - Group Theory/Exercises/Exercise G12 - Solving Group Equations|Exercise G12]].
-
 ## Related Concepts
 
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]] explains why the action by permuting coordinates has exactly one weakly decreasing representative per orbit.
 - [[01 - Group Theory/Concepts/Group Definition|Group Definition]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 - [[01 - Group Theory/Concepts/Abelian Groups|Abelian Groups]]
 - [[01 - Group Theory/Concepts/Semigroups Monoids and Units|Semigroups, Monoids, and Units]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Why Linear Transformations Have Matrices|Matrix Representation — A Cyclic Coordinate Permutation]]
-- [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension#Standard Coordinate Basis|Standard Coordinate Basis]]
-- [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups#Orthogonal Matrices|Orthogonal Matrices]]
+- [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension#Standard Coordinate Basis|Basis and Dimension — Standard Coordinate Basis]]
+- [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups#Orthogonal Matrices|Classical Linear Groups — Orthogonal Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[08 - Arithmetic Geometry/Concepts/Branch Points and Monodromy#Definition|Branch Points and Monodromy]] — Each point over a branch value contributes one cycle whose length is its local degree.
+- [[01 - Group Theory/Concepts/Cosets and Lagrange Theorem|Cosets and Lagrange Theorem]]
+- [[01 - Group Theory/Concepts/Normal Subgroups|Normal Subgroups]]
+- [[01 - Group Theory/Concepts/Quotient Groups|Quotient Groups]]
 
 ## Exercises
 
@@ -272,12 +284,12 @@ These relations provide a compact way to calculate the complete multiplication t
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
-
 
 ## Source and Proof Status
 
-The entry point and $S_3$ exercise follow [S1, Ch. 2, Section 2, especially Ex. 2.1]. The counting argument, cycle identities, and noncommutativity proposition are proved or explicitly verified in this note; no classification theorem is used.
+Artin defines $S_n$ and lists generators and relations for $S_3$ in (2.2.5)–(2.2.7) [S1, §2.2, printed pp. 41–42, PDF pp. 53–54]. The multiplication table is assigned as Exercise 2.1 [S1, Ch. 2, printed p. 69, PDF p. 81]. The counting argument, cycle identities, and noncommutativity proposition are proved or explicitly verified in this note; no classification theorem is used.
 
 The permutation-matrix convention, the $(123)$ example, the coordinate reindexing, and the definition of sign were checked against rendered pages of [S1, Michael Artin, *Algebra*, 2nd ed., Ch. 1, §1.5, (1.5.6)–(1.5.11), printed pp. 26–27, PDF pp. 38–39]. Artin proves Proposition 1.5.10(c), the product formula, using matrix units, but explicitly omits the verification of (a), the row/column characterization, and (b), the determinant being $\pm1$.
 

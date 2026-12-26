@@ -120,6 +120,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Root Systems#Reflections and Weyl Group|Reflections and Weyl Group]]
 - [[06 - Representation Theory/Concepts/Representations of Lie Algebras#Irreducibility and Complete Reducibility|Irreducibility and Complete Reducibility]]
 - [[06 - Representation Theory/Concepts/Representations of Lie Algebras#Verma Modules|Verma Modules]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
 
 ## Related Exercises
 

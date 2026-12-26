@@ -179,7 +179,13 @@ $$
 
 Thus $gG_s\mapsto gs$ is well defined, injective and onto the orbit. Here $G/G_s$ is a set of left cosets. The stabilizer need not be normal. In LA289, once $P_0e_1=v$, the rotations with first column $v$ form $P_0G_{e_1}$. The stabilizer consists of all rotations about the $e_1$-axis. The kernel of the action must fix every point on the sphere, so it consists only of the identity.
 
-What changes if we lift the rotation to $SU_2$? The composite with the spin double cover is the [[06 - Representation Theory/Concepts/Hopf Fibration#From a unit vector to a rotation|Hopf map]]. Its fiber is the circle of unit vectors on one complex line. The spin cover identifies opposite points of this circle, giving the circle of rotations above $v$.
+What changes if we lift the rotation to $SU_2$? The composite with the spin double cover is the [[06 - Representation Theory/Concepts/Hopf Fibration#From a unit vector to a rotation|Hopf map]] after a fixed change of coordinates on the sphere. In the linked conventions the projective coordinates $(u_0,u_1,u_2)$ become $(-u_0,u_2,u_1)$ for the first column. Its fiber is the circle of unit vectors on one complex line. The spin cover identifies opposite points of this circle, giving the circle of rotations above $v$.
+
+### Why a fiber count may change
+
+A continuous map into a discrete set is constant on each [[08 - Arithmetic Geometry/Concepts/Connectedness and Connected Components|connected component]]. For smooth maps between oriented manifolds of the same dimension, even the size of a nonempty fiber need not determine the signed count. For example, $f(e^{it})=e^{i\pi\sin t}$ traverses the whole circle. The fiber over $1$ consists of $1$ and $-1$, and the angular derivatives at those inputs are $\pi$ and $-\pi$. Their signs cancel. The fiber over $-1$ consists of $i$ and $-i$, where the derivatives vanish.
+
+For a different phenomenon, let $K=\mathrm{SU}(2)$ and let $T$ be its diagonal subgroup. The map $(H,xT)\mapsto xe^{2\pi H}x^{-1}$ for traceless diagonal skew-Hermitian $H$ is well defined since $T$ commutes with $H$. For a fixed $H$ with distinct exponential eigenvalues, equal outputs force $x^{-1}x'$ to preserve both coordinate lines, hence $xT=x'T$. At $H=0$ every coset gives the identity. The change is explained by the larger [[01 - Group Theory/Concepts/Conjugacy Classes Centralizers and the Class Equation|centralizer]], even with $H$ held fixed.
 
 ### A fiber as a pullback
 
@@ -295,6 +301,10 @@ A $k$-valued point assigns four elements of $k$ to the four variables subject to
 - [[06 - Representation Theory/Concepts/Hopf Fibration|Hopf Fibration]] compares the two circle fibers in LA284 and LA289 and shows how they fit together over a neighborhood.
 - [[06 - Representation Theory/Concepts/Fiber Bundles and Fibrations|Fiber Bundles and Fibrations]] gives a projection whose fibers are homotopy equivalent even though a point and an interval occur in the same family.
 - [[08 - Arithmetic Geometry/Concepts/Morphisms of Schemes|Morphisms of Schemes]] treats fibers over residue fields and base change.
+- [[01 - Group Theory/Concepts/Conjugacy Classes Centralizers and the Class Equation|Conjugacy Classes Centralizers and the Class Equation]]
+- [[01 - Group Theory/Concepts/Normal Subgroups|Normal Subgroups]]
+- [[01 - Group Theory/Concepts/Quotient Groups|Quotient Groups]]
+- [[08 - Arithmetic Geometry/Concepts/Connectedness and Connected Components|Connectedness and Connected Components]]
 
 ## Exercises
 
@@ -302,13 +312,14 @@ A $k$-valued point assigns four elements of $k$ to the four variables subject to
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status
 
 ### Artin and the counting problem
 
-- **S1** is Michael Artin, *Algebra*, 2nd ed. The definition, partition argument and circle example follow §2.7, (2.7.11)–(2.7.12), printed p. 55, PDF p. 67. The square map and finite counting rule are independent illustrations.
+- **S1** is Michael Artin, *Algebra*, 2nd ed. The definition, partition argument and circle example follow §2.7, (2.7.11)–(2.7.12), printed p. 55, PDF p. 67. The square map, finite counting rule and examples of changing fibers are independent illustrations. The coordinate change and circle-cover comparison use the linked Hopf fibration note.
 - Artin deduces Proposition 2.7.15 (printed p. 56, PDF p. 68) from Proposition 2.5.8 (printed p. 49, PDF p. 61). The proof above expands the equivalences and supplies the explicit bijection.
 - Artin assigns the determinant comparison as Ch. 3, Ex. M.1 (printed p. 101, PDF p. 113) and the rotation problem as Ch. 9, Ex. 4.2 (printed p. 284, PDF p. 296). The solutions here are independent. The group argument imports multiplicativity (Theorem 1.4.9, printed p. 21, PDF p. 33) and gives the two-by-two inverse explicitly. Direct enumeration for $p=2,3,5,7$ confirmed the counts in those four cases.
 

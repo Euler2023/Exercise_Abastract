@@ -31,6 +31,8 @@ Representation theory studies abstract algebraic structures by representing thei
 
 ### Lie Theory
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
+- [[06 - Representation Theory/Concepts/Connected Lie Subgroups and Integration of Homomorphisms|Connected Lie Subgroups and Integration of Homomorphisms]] — Integrate infinitesimal maps and test whether the image is closed.
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]] — Lift paths and compute the kernel of a universal covering homomorphism.
 - [[06 - Representation Theory/Concepts/Borel Subgroups|Borel Subgroups]]
 - [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover|SU2, Quaternions, and the Spin Cover]]
 - [[06 - Representation Theory/Concepts/Fiber Bundles and Fibrations|Fiber Bundles and Fibrations]] — Local product charts and homotopy lifting for projections of matrix groups.
@@ -41,6 +43,7 @@ Representation theory studies abstract algebraic structures by representing thei
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[06 - Representation Theory/Concepts/sl2 Representations|sl₂ Representations]]
 - [[06 - Representation Theory/Concepts/Root Systems|Root Systems]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]] — Find the unique dominant point of an orbit, including on the walls.
 - [[06 - Representation Theory/Concepts/Semisimple Lie Algebras|Semisimple Lie Algebras]]
 - [[06 - Representation Theory/Concepts/Representations of Lie Algebras|Representations of Lie Algebras]]
 - [[06 - Representation Theory/Concepts/Weights and Weight Spaces|Weights and Weight Spaces]]
@@ -88,22 +91,26 @@ SORT file.name ASC
 
 > [!abstract] Schur's Lemma
 > A $G$-homomorphism between irreducibles is either zero or an isomorphism.
-> Over algebraically closed fields: endomorphisms are scalars.
+> Endomorphisms of a nonzero finite-dimensional irreducible representation over an algebraically closed field are scalars.
 
 > [!abstract] Orthogonality Relations
-> Irreducible characters form an orthonormal basis for the space of class functions.
+> For a finite group the irreducible complex characters are an orthonormal basis of the complex class functions for the normalized counting measure.
 
 > [!abstract] Weyl's Theorem (Lie Algebras)
-> Every finite-dimensional representation of a semisimple Lie algebra is completely reducible.
+> Every finite-dimensional complex representation of a finite-dimensional complex semisimple Lie algebra is completely reducible.
 
 > [!abstract] Highest Weight Classification
-> Finite-dimensional irreducible representations of semisimple Lie algebras are classified by dominant integral weights.
+> After choosing a Cartan subalgebra and positive roots, the finite-dimensional irreducible complex representations of a finite-dimensional complex semisimple Lie algebra are classified up to isomorphism by dominant integral weights.
 
 > [!abstract] Weyl-Kac Character Formula
-> For integrable highest weight modules over Kac-Moody algebras, the character is given by a ratio involving the Weyl group.
+> For a symmetrizable Kac–Moody algebra, the character of an irreducible integrable highest weight module is the quotient of two Weyl alternants.
 
 > [!abstract] Jacobi Triple Product (from Affine sl₂)
-> $\prod_{n=1}^\infty (1-q^n)(1-zq^{n-1})(1-z^{-1}q^n) = \sum_{m \in \mathbb{Z}}(-1)^m z^m q^{m(m+1)/2}$
+> For $0<|q|<1$ and $z\ne0$, the normalization used here gives
+> $$
+> \prod_{n=1}^\infty (1-q^n)(1-zq^{n-1})(1-z^{-1}q^n) = \sum_{m \in \mathbb{Z}}(-1)^m z^m q^{m(m-1)/2}.
+> $$
+> The constant term in $q$ on both sides is $1-z$.
 
 > [!abstract] Monstrous Moonshine (Borcherds, 1992)
 > The McKay-Thompson series $T_g(\tau)$ for each $g \in \mathbb{M}$ is a Hauptmodul for a genus-zero subgroup of $\text{SL}_2(\mathbb{R})$.

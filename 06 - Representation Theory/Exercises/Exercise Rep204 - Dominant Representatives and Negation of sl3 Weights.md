@@ -89,6 +89,8 @@ Figure 6.3 singles out the equilateral triangle whose symmetries give $W$ [S10, 
 - [[06 - Representation Theory/Concepts/Root Systems#Reflections and Weyl Group|Reflections and Weyl Group]]
 - [[06 - Representation Theory/Concepts/Weights and Weight Spaces#Dominant Weights|Dominant Weights]]
 - [[06 - Representation Theory/Concepts/Representations of Lie Algebras|Representations of Lie Algebras]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
+- [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 
 ## Related Exercises
 

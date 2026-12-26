@@ -81,6 +81,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Lie Algebras#Subalgebras and Ideals|Subalgebras and Ideals]]
 - [[06 - Representation Theory/Concepts/Lie Algebras#Complexification and Real Forms|Complexification and Real Forms]]
 - [[06 - Representation Theory/Concepts/Lie Algebras#Semisimple and Simple|Semisimple and Simple Lie Algebras]]
+- [[06 - Representation Theory/Concepts/Semisimple Lie Algebras|Semisimple Lie Algebras]]
 
 ## Related Exercises
 

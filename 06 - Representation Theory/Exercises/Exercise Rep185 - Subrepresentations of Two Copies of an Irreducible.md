@@ -69,6 +69,7 @@ created: 2026-12-21
 - [[06 - Representation Theory/Concepts/Representation Theory|Schur's lemma and intertwining operators]]
 - [[06 - Representation Theory/Concepts/Representations of Lie Algebras|Lie algebra subrepresentations]]
 - [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct sums]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity|Matrix Centralizers and Similarity]]
 
 ## Related Exercises
 

@@ -100,6 +100,8 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Representation Theory#Morphisms|Intertwining Operators]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms#Transpose and Conjugate Transpose|Transpose and Conjugate Transpose]]
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
+- [[06 - Representation Theory/Concepts/Representation Theory#Haar Averaging|Haar Averaging]]
+- [[06 - Representation Theory/Concepts/Characters#Matrix coefficient orthogonality|Matrix Coefficient Orthogonality]]
 
 ## Related Exercises
 

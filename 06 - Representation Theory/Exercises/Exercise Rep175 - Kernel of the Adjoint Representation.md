@@ -47,6 +47,8 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|Adjoint Representation and Invariant Trace Forms]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[01 - Group Theory/Concepts/Conjugacy Classes Centralizers and the Class Equation|Conjugacy Classes, Centralizers, and the Class Equation]]
+- [[08 - Arithmetic Geometry/Concepts/Connectedness and Connected Components|Connectedness and Connected Components]]
+- [[06 - Representation Theory/Concepts/Lie Groups#Connected Components|Connected Components of Lie Groups]]
 
 ## Related Exercises
 

@@ -20,7 +20,7 @@ status: not-started
 ## Definition
 
 > [!info] Alternating and skew-symmetric forms
-> A bilinear form $\omega:V\times V\to F$ is **alternating** if $\omega(v,v)=0$ for every $v$. It is **skew-symmetric** if
+> A [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|bilinear form]] $\omega:V\times V\to F$ is **alternating** if $\omega(v,v)=0$ for every $v$. It is **skew-symmetric** if
 >
 > $$
 > \omega(u,v)=-\omega(v,u).
@@ -30,7 +30,13 @@ status: not-started
 
 Relative to any basis, an alternating form is represented by a matrix $A$ with $A^{\mathsf T}=-A$ and zero diagonal. Unlike a symmetric form, it does not define a useful quadratic form through $v\mapsto\omega(v,v)$: that function is identically zero.
 
-## Nondegeneracy and Symplectic Bases
+## Intuition
+
+The oriented area of two vectors vanishes for a repeated vector and changes sign under a swap. Expanding $\omega(u+v,u+v)$ shows why alternation implies skew-symmetry in every characteristic. In characteristic two the form $xy$ on a one-dimensional space is skew-symmetric in the sign sense but takes the value $1$ at $(1,1)$. Artin uses “skew-symmetric” with zero diagonal there [S1, (8.8.1)–(8.8.2), printed p. 250, PDF p. 262].
+
+## Key Properties
+
+### Nondegeneracy and Symplectic Bases
 
 The radical is
 
@@ -40,15 +46,6 @@ $$
 
 The form is nondegenerate if its radical is zero.
 
-> [!abstract] Standard-form theorem
-> A finite-dimensional nondegenerate alternating space has even dimension $2n$ and a basis in which the matrix is
->
-> $$
-> J=\begin{pmatrix}0&I_n\\-I_n&0\end{pmatrix}.
-> $$
-
-Such a basis is a **symplectic basis**. The theorem follows inductively by choosing $u,v$ with $\omega(u,v)=1$ and splitting off their nondegenerate two-dimensional span.
-
 ## Orthogonal Complements and Projection
 
 For $W\le V$, define
@@ -57,11 +54,13 @@ $$
 W^{\perp_\omega}=\{v\in V:\omega(w,v)=0\text{ for all }w\in W\}.
 $$
 
-If the restriction of $\omega$ to $W$ is nondegenerate, then
+If $W$ is finite-dimensional and the restriction of $\omega$ to $W$ is nondegenerate, then
 
 $$
 V=W\oplus W^{\perp_\omega}.
 $$
+
+**Proof.** The injective map $w\mapsto\omega(-,w)|_W$ from $W$ to $W^*$ is bijective by finite dimension. For $x\in V$ choose its unique $w\in W$ representing $\omega(-,x)|_W$. Then $x-w\in W^{\perp_\omega}$, and uniqueness gives directness. If $V$ is nondegenerate, a vector of $W^{\perp_\omega}$ orthogonal to that whole complement pairs trivially with all of $V$ and is zero.
 
 This decomposition defines the projection onto $W$ along $W^{\perp_\omega}$; it is not an orthogonal projection in the Euclidean metric unless additional structure is present.
 
@@ -131,7 +130,19 @@ Thus an integral alternating matrix of even size has a determinant that is the s
 > (I-S)(I+S)^{-1}
 > $$
 >
-> is orthogonal.
+> is [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups#Orthogonal Matrices|orthogonal]].
+> Indeed $(I+S)x=0$ forces $0=x^{\mathsf T}(I+S)x=\|x\|^2$. The factors $I\pm S$ commute and are transposes of each other, so the transpose of the displayed product is its inverse.
+
+## Theorems
+
+> [!abstract] Theorem 8.8.7(a) (Artin) — Standard form after reordering
+> A finite-dimensional nondegenerate alternating space has even dimension $2n$ and a basis in which the matrix is
+>
+> $$
+> J=\begin{pmatrix}0&I_n\\-I_n&0\end{pmatrix}.
+> $$
+
+Artin first puts pairs next to each other, then groups the first vectors of all pairs before the second vectors in (8.8.9), giving the displayed $J$ [S1, printed pp. 251–252, PDF pp. 263–264]. Such a basis is a [[04 - Linear Algebra and Modules/Concepts/Symplectic Groups#Symplectic Bases|symplectic basis]]. The theorem follows inductively by choosing $u,v$ with $\omega(u,v)=1$ and splitting off their nondegenerate two-dimensional span.
 
 ## Related Concepts
 
@@ -139,6 +150,8 @@ Thus an integral alternating matrix of even size has a determinant that is the s
 - [[04 - Linear Algebra and Modules/Concepts/Perfect Pairings over Finite Local Rings|Perfect Pairings over Finite Local Rings]]
 - [[04 - Linear Algebra and Modules/Concepts/Quadratic Forms|Quadratic Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
+- [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
+- [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 
 ## Exercises
 
@@ -146,11 +159,11 @@ Thus an integral alternating matrix of even size has a determinant that is the s
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
-
 
 ## Source and Proof Status
 
-- The definitions, orthogonal decomposition, and standard-form theorem are proved in [S1, Ch. 8, §8.8, Thms. 8.8.6–8.8.7, printed pp. 249–252, PDF pp. 261–264].
+- Artin refers the proof of Theorem 8.8.6 to the symmetric case and proves Theorem 8.8.7(a) by splitting off a plane [S1, Ch. 8, §8.8, printed pp. 250–252, PDF pp. 262–264]. The decomposition argument here and Cayley-transform verification are independent.
 - The universal polynomial construction, Lang's normalization, and the determinant and congruence identities were checked in [S2, Ch. XV, §§8–9, printed pp. 587–589, PDF pp. 602–604]. The odd-size extension is requested in Exercise 19 and follows from the universal argument above.
 - Emil Artin's alternative normalization and seven Pfaffian properties were checked directly in the [1957 original scan, printed pp. 141–142 / PDF pp. 153–154](https://archive.org/download/geometricalgebra033556mbp/geometricalgebra033556mbp.pdf#page=153). This is Emil Artin's *Geometric Algebra*, distinct from S1. The matching definition and the explicit sign conversion above make the convention used by each displayed formula unambiguous.

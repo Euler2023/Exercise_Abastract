@@ -69,6 +69,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Root Systems#Simple Roots and Positive Roots|Simple Roots and Positive Roots]]
 - [[06 - Representation Theory/Concepts/Root Systems#Dynkin Diagrams|Dynkin Diagrams]]
 - [[01 - Group Theory/Concepts/Group Actions#Stabilizers|Stabilizers]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
 
 ## Related Exercises
 

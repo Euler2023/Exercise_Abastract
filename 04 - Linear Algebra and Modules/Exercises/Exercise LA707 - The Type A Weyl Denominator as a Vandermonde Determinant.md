@@ -113,6 +113,7 @@ created: 2026-12-26
 - [[01 - Group Theory/Concepts/Symmetric Groups#Determinant and Sign|Determinant and Sign]]
 - [[06 - Representation Theory/Concepts/Root Systems#Classical Root Systems|Classical Root Systems]]
 - [[06 - Representation Theory/Concepts/Weyl Character Formula#The Weyl Denominator Formula|The Weyl Denominator Formula]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
 
 ## Related Exercises
 

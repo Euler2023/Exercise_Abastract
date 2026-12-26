@@ -88,6 +88,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Weights and Weight Spaces#Basic Definitions|Weights and Weight Spaces]]
 - [[06 - Representation Theory/Concepts/Semisimple Lie Algebras#Root Space Decomposition|Root Space Decomposition]]
 - [[04 - Linear Algebra and Modules/Concepts/Linear Independence|Linear Independence]]
+- [[06 - Representation Theory/Concepts/Lie Algebras#Universal Enveloping Algebra|Universal Enveloping Algebra and PBW Bases]]
 
 ## Related Exercises
 

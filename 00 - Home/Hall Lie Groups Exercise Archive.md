@@ -461,6 +461,15 @@ if (!duplicates.length && !unexpected.length && !unparsed.length)
 - [[00 - Home/Hall Lie Groups Exercise Archive#Chapter 12|Chapter 12 — The Compact Group Approach to Representation Theory]]
 - [[00 - Home/Hall Lie Groups Exercise Archive#Chapter 13|Chapter 13 — Fundamental Groups of Compact Lie Groups]]
 
+## Concept Navigation
+
+- **Chapters 1–3.** For paths and limits in [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|matrix groups]], first check where the limit lies. Compare the local inverse in [[04 - Linear Algebra and Modules/Concepts/Matrix Logarithms|Matrix Logarithms]] with global questions about the [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]].
+- **Chapters 3–5.** The kernel of the [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|adjoint action]] centralizes the identity component. [[06 - Representation Theory/Concepts/Connected Lie Subgroups and Integration of Homomorphisms|Connected Lie Subgroups and Integration of Homomorphisms]] explains how to integrate the infinitesimal action and when the image is closed.
+- **Chapters 6–8.** Start with [[06 - Representation Theory/Concepts/Weights and Weight Spaces|Weights and Weight Spaces]] and [[06 - Representation Theory/Concepts/Root Systems|Root Systems]]. Use [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]] to move a weight to the dominant chamber and to distinguish an orbit point from its stabilizer.
+- **Chapters 9–10.** An [[06 - Representation Theory/Concepts/Lie Algebras#Universal Enveloping Algebra|ordered PBW basis]] gives the weight space calculation in [[06 - Representation Theory/Concepts/Representations of Lie Algebras#Verma Modules|Verma modules]]. Compare it with the finite-dimensional multiplicities in the [[06 - Representation Theory/Concepts/Weyl Character Formula|Weyl Character Formula]].
+- **Chapters 11–12.** [[06 - Representation Theory/Concepts/Lie Groups#Maximal Tori|Maximal tori]] reduce conjugacy to a Weyl group action. [[06 - Representation Theory/Concepts/Representation Theory#Haar Averaging|Haar averaging]] projects onto invariant vectors and gives [[06 - Representation Theory/Concepts/Characters#Matrix coefficient orthogonality|matrix coefficient orthogonality]].
+- **Chapter 13.** [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]] relates loops to lifted endpoints. For compact connected groups, compare the [[06 - Representation Theory/Concepts/Lie Groups#Periods and Fundamental Groups|period and coroot lattices]] with the translations of [[06 - Representation Theory/Concepts/Root Systems#Alcoves and Affine Reflections|alcoves]].
+
 ## Source Exercise to Archived Note Mapping
 
 ### Chapter 1

@@ -79,6 +79,10 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Lie Groups#Homomorphisms|Lie Group Homomorphisms]]
 - [[06 - Representation Theory/Concepts/Exponential Map#The Lie Group-Lie Algebra Connection|The Exponential Map and Homomorphisms]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms#Kernel and Image|Kernel and Image]]
+- [[06 - Representation Theory/Concepts/Connected Lie Subgroups and Integration of Homomorphisms|Connected Lie Subgroups and Integration of Homomorphisms]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
+- [[06 - Representation Theory/Concepts/Characters|Characters]]
+- [[06 - Representation Theory/Concepts/Weights and Weight Spaces#Weight Lattice|Weight Lattice]]
 
 ## Related Exercises
 

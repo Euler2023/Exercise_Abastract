@@ -109,6 +109,7 @@ created: 2026-12-26
 - [[02 - Ring Theory/Concepts/Formal Power Series#Definition|Formal Power Series]] — The exponent shift is formal, while a translation of the origin can require summing infinitely many contributions to one coefficient.
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 - [[06 - Representation Theory/Concepts/Root Systems#Simple Roots and Positive Roots|Simple Roots and Positive Roots]]
+- [[06 - Representation Theory/Concepts/Weyl Character Formula|Weyl Character Formula]]
 
 ## Related Exercises
 

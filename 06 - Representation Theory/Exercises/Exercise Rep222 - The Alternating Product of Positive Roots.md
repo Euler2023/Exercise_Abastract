@@ -82,6 +82,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Root Systems#Simple Roots and Positive Roots|Simple Roots and Positive Roots]]
 - [[06 - Representation Theory/Concepts/Root Systems#Reflections and Weyl Group|Reflections and Weyl Group]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants#Key Properties|Multiplicativity of the Determinant]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
 
 ## Related Exercises
 

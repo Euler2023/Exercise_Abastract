@@ -59,6 +59,7 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
+- [[01 - Group Theory/Concepts/Orthogonal Transformations of the Plane|Orthogonal Transformations of the Plane]]
 
 ## Related Exercises
 

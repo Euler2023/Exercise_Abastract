@@ -11,7 +11,7 @@ tags:
   - lattices
   - free-modules
 created: 2026-08-24
-source: "Michael Artin, Algebra, 2nd ed., Ch. 6, Section 5, printed pp. 168–172, PDF pp. 180–184; Jürgen Neukirch, Algebraic Number Theory, English ed., 1999, Ch. I, §4, printed pp. 24–27, PDF pp. 43–46; Jürgen Neukirch, Algebraic Number Theory, English ed., 1999, Ch. I, §5, printed pp. 29–33, PDF pp. 48–52"
+source: "Michael Artin, Algebra, 2nd ed., Ch. 6, Section 5, printed pp. 168–172, PDF pp. 180–184; Jürgen Neukirch, Algebraic Number Theory, English ed., 1999, Ch. I, §4, printed pp. 24–27, PDF pp. 43–46; Jürgen Neukirch, Algebraic Number Theory, English ed., 1999, Ch. I, §5, printed pp. 29–33, PDF pp. 48–52; Brian C. Hall, Lie Groups, Lie Algebras, and Representations, 2nd ed., §13.4, printed pp. 380–381, PDF pp. 384–385"
 source_status: partially-verified
 status: not-started
 ---
@@ -21,7 +21,7 @@ status: not-started
 ## Definition
 
 > [!info] Lattice
-> Let $V$ be a finite-dimensional real inner-product space. A **lattice of rank $r$** is a subgroup
+> Let $V$ be a finite-dimensional real [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|inner product space]]. A **lattice of rank $r$** is a subgroup
 >
 > $$
 > L=\mathbb Zv_1\oplus\cdots\oplus\mathbb Zv_r
@@ -33,16 +33,16 @@ If $r=\dim V$, the lattice is full. A rank-one lattice lies on a line, while a r
 
 ## Intuition
 
-A vector-space basis allows arbitrary real coefficients; a lattice basis allows only integer coefficients. Thus a lattice is simultaneously a discrete geometric set and a free $\mathbb Z$-module embedded in a real vector space.
+A vector-space basis allows arbitrary real coefficients; a lattice basis allows only integer coefficients. Thus a lattice is simultaneously a discrete geometric set and a [[04 - Linear Algebra and Modules/Concepts/Free Modules|free module]] over $\mathbb Z$ embedded in a real vector space.
 
 ## Key Properties
 
 1. A lattice is discrete: every bounded region contains only finitely many lattice points.
 2. Two bases of the same rank-$r$ lattice differ by a matrix in $GL_r(\mathbb Z)$.
 3. A sublattice $L'\subseteq L$ of full rank has finite index, and the index equals the absolute determinant of a change-of-generators matrix.
-4. Reduction modulo $pL$ identifies index-$p$ sublattices with hyperplanes in the vector space $L/pL$.
+4. For prime $p$, reduction modulo $pL$ identifies index-$p$ sublattices with hyperplanes in the vector space $L/pL$.
 5. Every discrete additive subgroup of $\mathbb R^n$ is a lattice in its real span.
-6. If an orthogonal group preserves $L$, it acts through integral matrices relative to a lattice basis.
+6. A group of orthogonal transformations preserving $L$ acts on its span by integral matrices relative to a lattice basis. It need not act faithfully there when $L$ is not full.
 
 ## Fundamental Parallelepiped
 
@@ -67,13 +67,13 @@ $$
 =\sqrt{\det\bigl(\langle v_i,v_j\rangle\bigr)}.
 $$
 
-The Gram matrix is $B^{\mathsf T}B$, which gives the last equality. A different lattice basis replaces $B$ by $BU$ with $U\in GL_n(\mathbb Z)$ and $\det U=\pm1$, so the covolume is independent of the lattice basis. Neukirch writes this quantity as $\operatorname{vol}(L)$: it is the volume of a fundamental mesh, rather than the volume of the discrete set $L$. The formula here is for a full lattice in its ambient Euclidean space. [S4, Ch. I, §4, printed p. 26, PDF p. 45]
+The [[04 - Linear Algebra and Modules/Concepts/Gram Determinants|Gram matrix]] is $B^{\mathsf T}B$, which gives the last equality. A different lattice basis replaces $B$ by $BU$ with $U\in GL_n(\mathbb Z)$ and $\det U=\pm1$, so the covolume is independent of the lattice basis. Neukirch writes this quantity as $\operatorname{vol}(L)$: it is the volume of a fundamental mesh, rather than the volume of the discrete set $L$. The formula here is for a full lattice in its ambient Euclidean space. [S4, Ch. I, §4, printed p. 26, PDF p. 45]
 
 ## Minkowski's Lattice Point Theorem
 
 A set $X\subseteq V$ is **centrally symmetric** here when $X=-X$, and **convex** when $tx+(1-t)y\in X$ for $x,y\in X$ and $0\le t\le1$.
 
-> [!abstract] Minkowski's lattice point theorem
+> [!abstract] Theorem (4.4) (Neukirch, I §4) — Minkowski's lattice point theorem
 > Let $V$ have dimension $n\ge1$, let $L$ be a full lattice in $V$, and let $X\subseteq V$ be centrally symmetric and convex. If
 > $$
 > \operatorname{vol}(X)>2^n\operatorname{covol}(L),
@@ -158,15 +158,28 @@ Both members of a complex conjugate pair are included in this product. Correspon
 > [!example] Irrational generators
 > The subgroup $\mathbb Z+\sqrt2\mathbb Z$ of $\mathbb R$ is not a lattice: its two proposed generators are linearly dependent over $\mathbb R$, and the subgroup is dense rather than discrete.
 
+### Periods in a compact group
+
+For a maximal torus $T$ of a connected compact matrix Lie group $K$, the scaled exponential has kernel $\Gamma=\{H\in\mathfrak t:e^{2\pi H}=1\}$. Its subgroup $I$ is generated by the real coroots. See [[06 - Representation Theory/Concepts/Lie Groups#Periods and Fundamental Groups|periods and fundamental groups]] for Hall’s identification $\pi_1(K)\cong\Gamma/I$ [S10, §13.4, Proposition 13.14, Definition 13.16 and Corollary 13.18, printed pp. 380–381, PDF pp. 384–385]. The full-rank condition in the index formula matters. For a circle, $\Gamma\cong\mathbb Z$ but there are no roots, so $I=0$ and the quotient is infinite.
+
+## Theorems
+
+> [!abstract] Proposition (independent) — Index and determinant
+> If $L'$ has the same rank $r$ as $L$ and its basis columns in a basis of $L$ form $A\in M_r(\mathbb Z)$, then $[L:L']=|\det A|$.
+
+**Proof.** The quotient is $\mathbb Z^r/A\mathbb Z^r$. By Smith normal form, integer basis changes reduce $A$ to diagonal entries $d_i>0$. They preserve the index and absolute determinant. The quotient now has order $\prod_i d_i$. In particular, for prime index $p$ it is killed by $p$, so $pL\subseteq L'$ and $L'/pL$ has codimension one over $\mathbb F_p$. Conversely every hyperplane has preimage of index $p$.
+
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
-- [[02 - Ring Theory/Concepts/Orders and Conductors|Orders, Integral Bases, and Discriminants]]
+- [[02 - Ring Theory/Concepts/Orders and Conductors|Orders and Conductors — Integral Bases and Discriminants]]
 - [[01 - Group Theory/Concepts/Discrete and Dense Subgroups|Discrete and Dense Subgroups]]
 - [[01 - Group Theory/Concepts/Discrete Isometry Groups and Frieze Groups|Discrete Isometry Groups and Frieze Groups]]
+- [[04 - Linear Algebra and Modules/Concepts/Gram Determinants|Gram Determinants]]
+- [[06 - Representation Theory/Concepts/Lie Groups#Periods and Fundamental Groups|Lie Groups — Periods and Fundamental Groups]]
 
 ## Exercises
 
@@ -174,9 +187,12 @@ Both members of a complex conjugate pair are included in this product. Correspon
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status
+
+The lattice index calculation uses Smith normal form as an external input. The scaled periods and quotient are quoted from Hall, with the circle as an independent example.
 
 Artin classifies discrete additive subgroups of $\mathbb R^2$, defines lattices and lattice bases, proves bounded-region finiteness, and introduces the fundamental parallelogram in Theorem 6.5.5 and Lemmas 6.5.7–6.5.8. [S1, Ch. 6, printed pp. 168–170, PDF pp. 180–182] The higher-dimensional formulation and $GL_r(\mathbb Z)$ language are standard extensions, proved for the active cases in Exercises LA193–LA194.
 

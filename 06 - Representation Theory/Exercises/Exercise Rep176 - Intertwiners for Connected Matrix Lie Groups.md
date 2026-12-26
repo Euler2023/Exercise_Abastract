@@ -68,6 +68,7 @@ created: 2026-12-21
 - [[06 - Representation Theory/Concepts/Representations of Lie Algebras|Representations of Lie Algebras]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
+- [[06 - Representation Theory/Concepts/Connected Lie Subgroups and Integration of Homomorphisms|Connected Lie Subgroups and Integration of Homomorphisms]]
 
 ## Related Exercises
 

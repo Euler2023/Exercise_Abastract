@@ -91,6 +91,8 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Lie Groups#Maximal Tori|Maximal Tori]]
 - [[06 - Representation Theory/Concepts/Root Systems#Root Space Decomposition|Root Space Decomposition]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms#First Isomorphism Theorem|First Isomorphism Theorem]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
+- [[01 - Group Theory/Concepts/Isomorphism Theorems|Isomorphism Theorems]]
 
 ## Related Exercises
 

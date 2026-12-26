@@ -87,6 +87,8 @@ created: 2026-11-12
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
 - [[06 - Representation Theory/Concepts/Characters|Characters]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
+- [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 
 ## Related Exercises
 

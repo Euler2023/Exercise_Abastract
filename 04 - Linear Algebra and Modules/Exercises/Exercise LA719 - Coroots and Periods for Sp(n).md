@@ -96,6 +96,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Lie Groups#Maximal Tori|Maximal Tori]]
 - [[06 - Representation Theory/Concepts/Exponential Map#Examples|Diagonal and Rotation Exponentials]]
 - [[04 - Linear Algebra and Modules/Concepts/Symplectic Groups#Notation Warning|Compact and Real Symplectic Groups]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
 
 ## Related Exercises
 

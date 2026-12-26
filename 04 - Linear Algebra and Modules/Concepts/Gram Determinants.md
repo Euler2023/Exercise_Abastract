@@ -11,7 +11,7 @@ tags:
   - definition
   - linear-algebra
 created: 2026-11-27
-source: "Michael Artin, Algebra, 2nd ed., Ch. 8, §§8.3–8.4, printed pp. 232–234, 241, 255, PDF pp. 244–246, 253, 267; Jürgen Neukirch, Algebraic Number Theory, English ed., 1999, Ch. I, §4 and Ch. III, §4, printed pp. 26, 228, PDF pp. 45, 247; Brian C. Hall, Lie Groups, Lie Algebras, and Representations, 2nd ed., Ch. 8, §8.8, printed p. 227, PDF p. 234"
+source: "Michael Artin, Algebra, 2nd ed., Ch. 8, §§8.3–8.4, printed pp. 232–234, 241, 255, PDF pp. 244–246, 253, 267; Jürgen Neukirch, Algebraic Number Theory, English ed., 1999, Ch. I, §4 and Ch. III, §4, printed pp. 26, 228, PDF pp. 45, 247; Brian C. Hall, Lie Groups, Lie Algebras, and Representations, 2nd ed., Ch. 8, §8.8, printed p. 227, PDF p. 234; Hall, §8.12, Exercise 3, printed pp. 238–239, PDF pp. 245–246"
 source_status: partially-verified
 status: not-started
 ---
@@ -21,7 +21,7 @@ status: not-started
 ## Definition
 
 > [!info] Gram matrix and Gram determinant
-> Let $v_1,\ldots,v_k$ be a finite list in a real or complex inner product space. In the complex case, take the inner product to be conjugate-linear in the first variable and linear in the second. The **Gram matrix** and **Gram determinant** are
+> Let $v_1,\ldots,v_k$ be a finite list in a real or complex [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|inner product space]]. In the complex case, take the inner product to be conjugate-linear in the first variable and linear in the second. The **Gram matrix** and **Gram determinant** are
 >
 > $$
 > G(v_1,\ldots,v_k)=\bigl(\langle v_i,v_j\rangle\bigr)_{i,j=1}^k,
@@ -29,7 +29,7 @@ status: not-started
 > \Delta(v_1,\ldots,v_k)=\det G(v_1,\ldots,v_k).
 > $$
 >
-> In orthonormal coordinates on a finite-dimensional subspace containing the list, let $A$ have columns $v_1,\ldots,v_k$. Then $G=A^*A$, where $A^*$ is the conjugate transpose. Over $\mathbb R$, $A^*=A^{\mathsf T}$. Set $\Delta()=1$ for the empty list.
+> In orthonormal coordinates on a finite-dimensional subspace containing the list, let $A$ have columns $v_1,\ldots,v_k$. Then $G=A^*A$, where $A^*$ is the [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms#Transpose and Conjugate Transpose|conjugate transpose]]. Over $\mathbb R$, $A^*=A^{\mathsf T}$. Set $\Delta()=1$ for the empty list.
 
 With the first-variable-linear convention used in [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]], the same entry order gives $G^{\mathsf T}$ and leaves $\Delta$ unchanged.
 
@@ -59,9 +59,9 @@ $$
 \Delta(v_1,\ldots,v_k)=\prod_{j=1}^k\|r_j\|^2.
 $$
 
-This proves $\Delta\ge0$. Since $\|r_j\|\le\|v_j\|$ by orthogonal projection, it also gives Hadamard's inequality $\Delta\le\prod_j\|v_j\|^2$. For nonzero $v_j$, equality holds exactly when every $v_j$ is orthogonal to the preceding span. A zero $v_j$ gives equality with both sides zero.
+This proves $\Delta\ge0$. Since $\|r_j\|\le\|v_j\|$ by [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces#Orthogonal Projection|orthogonal projection]], it also gives Hadamard's inequality $\Delta\le\prod_j\|v_j\|^2$. For nonzero $v_j$, equality holds exactly when every $v_j$ is orthogonal to the preceding span. A zero $v_j$ gives equality with both sides zero.
 
-For an independent real list, its coordinate matrix $R$ in an orthonormal basis of its span is square. In those coordinates the parallelepiped has $k$-dimensional volume $|\det R|$, and $\det(R^{\mathsf T}R)=|\det R|^2$. For a dependent real list the span has dimension less than $k$, so its $k$-volume and Gram determinant both vanish. If the independent list is a lattice basis, $\sqrt{\Delta}$ is the covolume in its real span.
+For an independent real list, its coordinate matrix $R$ in an orthonormal basis of its span is square. In those coordinates the parallelepiped has $k$-dimensional volume $|\det R|$, and $\det(R^{\mathsf T}R)=|\det R|^2$. For a dependent real list the span has dimension less than $k$, so its $k$-volume and Gram determinant both vanish. If the independent list is a [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|lattice basis]], $\sqrt{\Delta}$ is the covolume in its real span.
 
 If $v_1,\ldots,v_k$ are independent and $W$ is their span, appending any vector $x$ adds the factor $\|x-\operatorname{proj}_W x\|^2$ to the product. Consequently
 
@@ -82,7 +82,7 @@ To see the identity here, expand each column of $A^*A$ as a linear combination o
 
 ### Exterior-power norm
 
-The induced inner product on an exterior power makes the increasing wedges of an orthonormal basis orthonormal. In orthonormal coordinates, multilinearity and alternation give $\det A_I$ as the coefficient of the basis wedge indexed by $I$ in $v_1\wedge\cdots\wedge v_k$. The sum of squared minors therefore gives
+The induced inner product on an [[04 - Linear Algebra and Modules/Concepts/Exterior Algebra|exterior power]] makes the increasing wedges of an orthonormal basis orthonormal. In orthonormal coordinates, multilinearity and alternation give $\det A_I$ as the coefficient of the basis wedge indexed by $I$ in $v_1\wedge\cdots\wedge v_k$. The sum of squared minors therefore gives
 
 $$
 \|v_1\wedge\cdots\wedge v_k\|^2=\Delta(v_1,\ldots,v_k).
@@ -98,6 +98,13 @@ $$
 > [!example] An isotropic vector for an indefinite form
 > For the symmetric bilinear form $B(u,v)=u_1v_1-u_2v_2$ on $\mathbb R^2$, the single nonzero vector $v=(1,1)$ has $B(v,v)=0$. Its Gram matrix is $(0)$ even though the singleton list is linearly independent. The independence criterion above uses a positive-definite inner product.
 
+## Theorems
+
+> [!abstract] Exercise 3 (Hall, §8.12) — Inverse Gram matrices
+> Let $v_1,\ldots,v_n$ be a basis of a real inner product space and let $w_i$ satisfy $\langle w_i,v_j\rangle=\delta_{ij}$. The Gram matrix of the $w_i$ is the inverse of that of the $v_i$. [S10, printed pp. 238–239, PDF pp. 245–246]
+
+**Independent proof.** In orthonormal coordinates place the two bases in the columns of $A$ and $B$. Then $B^{\mathsf T}A=I$, so $B=A^{-\mathsf T}$ and $B^{\mathsf T}B=A^{-1}A^{-\mathsf T}=(A^{\mathsf T}A)^{-1}$. These $w_i$ are the vectors representing the [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension#Dual Basis|dual basis]] of functionals. Over $\mathbb C$ the same proof uses adjoints, with the conjugate-linear-first convention fixed above.
+
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
@@ -106,6 +113,8 @@ $$
 - [[04 - Linear Algebra and Modules/Concepts/Exterior Algebra|Exterior Algebra]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 - [[04 - Linear Algebra and Modules/Concepts/Metrized Modules and Determinant Metrics|Metrized Modules and Determinant Metrics]]
+- [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
+- [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
 
 ## Exercises
 
@@ -113,6 +122,7 @@ $$
 TABLE status, difficulty, source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 SORT file.name ASC
 ```
 
@@ -121,4 +131,4 @@ SORT file.name ASC
 - **Artin** gives the conjugate-linear-first convention, the matrix of a Hermitian form in a basis, and the congruence law $P^*AP$. He also gives the Gram–Schmidt residual for an independent list. [S1, Ch. 8, §8.3, (8.3.3), Prop. 8.3.8, (8.3.9) and Cor. 8.3.10, printed pp. 232–234, PDF pp. 244–246; §8.4, printed p. 241, PDF p. 253]
 - **Neukirch** derives the determinant formula for parallelepiped volume for an independent list spanning a real Euclidean space, and uses it for full lattice covolume. In a later section he defines the exterior-power metric by the determinant of the pairings. His complex inner product is linear in the first variable, which gives the same determinant for a self-pairing. [S4, Ch. I, §4, printed p. 26, PDF p. 45; Ch. III, §4, printed p. 228, PDF p. 247]
 - **Hall** names the Gram matrix of a real basis and uses strict Cauchy–Schwarz for positivity of its determinant in rank two. [S10, Ch. 8, §8.8, proof of Lemma 8.41, (8.10), printed p. 227, PDF p. 234]
-- **Independent derivations in this note** include the Gram–Schmidt product, the distance ratio, and the Cauchy–Binet expansion. The worked example uses the same spanning pair as Artin's projection exercise, where the vector to project is $(1,0,0)$. [S1, Ch. 8, §8.4, Ex. 4.15, printed p. 255, PDF p. 267]
+- **Independent derivations in this note** include the inverse Gram identity, Gram–Schmidt product, the distance ratio, and the Cauchy–Binet expansion. The worked example uses the same spanning pair as Artin's projection exercise, where the vector to project is $(1,0,0)$. [S1, Ch. 8, §8.4, Ex. 4.15, printed p. 255, PDF p. 267]

@@ -78,6 +78,8 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Exponential Map#Local Diffeomorphism|Local Diffeomorphism of the Exponential Map]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms#Kernel and Image|Kernel and Image]]
 - [[06 - Representation Theory/Concepts/Lie Groups#Fundamental Groups|Fundamental Groups]]
+- [[06 - Representation Theory/Concepts/Connected Lie Subgroups and Integration of Homomorphisms|Connected Lie Subgroups and Integration of Homomorphisms]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
 
 ## Related Exercises
 

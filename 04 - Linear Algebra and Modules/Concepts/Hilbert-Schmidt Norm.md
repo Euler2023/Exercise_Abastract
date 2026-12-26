@@ -9,8 +9,9 @@ tags:
   - definition
   - linear-algebra
   - matrix-norms
-source: "Brian C. Hall, Lie Groups, Lie Algebras, and Representations: An Elementary Introduction, 2nd ed., corrected publication, GTM 222, Springer, 2015, Ch. 2, Definition 2.2 and Proposition 2.1 proof, printed p. 32, PDF p. 44; Section 2.6, Exercises 1–2, printed p. 46, PDF p. 58"
+source: "Brian C. Hall, Lie Groups, Lie Algebras, and Representations: An Elementary Introduction, 2nd ed., corrected publication, GTM 222, Springer, 2015, Ch. 2, Definition 2.2 and Proposition 2.1, printed pp. 31–32, PDF pp. 43–44; Section 2.6, Exercises 1–2, printed p. 46, PDF p. 58"
 source_status: verified
+status: not-started
 created: 2026-11-17
 ---
 
@@ -25,13 +26,15 @@ created: 2026-11-17
 > =\left(\sum_{j,k=1}^{n}|X_{jk}|^2\right)^{1/2}
 > =\bigl(\operatorname{tr}(X^*X)\bigr)^{1/2}.
 > $$
-> Here $X^*=\overline X^{\,T}$. Hall abbreviates this norm to $\|X\|$.
+> Here the [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms#Transpose and Conjugate Transpose|conjugate transpose]] is $X^*=\overline X^{\,T}$. Hall abbreviates this norm to $\|X\|$.
 
 The trace equality follows because $(X^*X)_{kk}=\sum_j\overline{X_{jk}}X_{jk}$. [S10, Definition 2.2 and (2.2), printed p. 32, PDF p. 44]
 
-## Intuition and Conventions
+## Intuition
 
-This is the Euclidean length of the vector consisting of all matrix entries. In particular, it measures entrywise convergence:
+### Intuition and Conventions
+
+This is the Euclidean length of the vector consisting of all matrix entries. In particular, it measures [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|entrywise convergence]].
 $$
 X_m\longrightarrow X
 \quad\Longleftrightarrow\quad
@@ -39,7 +42,7 @@ X_m\longrightarrow X
 $$
 One direction follows from $|(X_m-X)_{jk}|\le\|X_m-X\|_{\mathrm{HS}}$; the other follows by summing finitely many squared entry differences.
 
-The associated Hermitian inner product may be written as $\langle X,Y\rangle_{\mathrm{HS}}=\operatorname{tr}(X^*Y)$, conjugate linear in the first variable, as in Hall. The existing Inner Product Spaces note uses first-variable linearity, hence the reversed trace convention. Both conventions give the same norm.
+The associated Hermitian inner product may be written as $\langle X,Y\rangle_{\mathrm{HS}}=\operatorname{tr}(X^*Y)$, conjugate linear in the first variable, as in Hall. The [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]] note uses first-variable linearity, hence the reversed trace convention. Both conventions give the same norm.
 
 ## Key Properties
 
@@ -53,9 +56,20 @@ For $X,Y\in M_n(\mathbb C)$ and $c\in\mathbb C$:
 
 The cyclic trace identity used above is $\operatorname{tr}(AB)=\operatorname{tr}(BA)$, obtained by exchanging the two finite summation indices.
 
-## Matrix Power Series
+## Examples
 
-Submultiplicativity gives $\|X^m\|\le\|X\|^m$ for integers $m\ge1$. Therefore
+- $\|E_{jk}\|=1$ for a matrix unit.
+- $\|\operatorname{diag}(3,4)\|=5$, while its induced operator norm is 4.
+- For $N=sE_{12}$ in dimension two, $\|N\|=|s|$ but $N^2=0$. Thus a large norm does not prevent a [[04 - Linear Algebra and Modules/Concepts/Matrix Logarithms|matrix logarithm series]] from terminating.
+
+## Theorems
+
+### Matrix Power Series
+
+> [!abstract] Proposition 2.1 (Hall)
+> For every complex square matrix $X$, the [[06 - Representation Theory/Concepts/Exponential Map|matrix exponential]] series converges absolutely and its sum depends continuously on $X$. [S10, printed pp. 31–32, PDF pp. 43–44]
+
+**Proof.** Submultiplicativity gives $\|X^m\|\le\|X\|^m$ for integers $m\ge1$. Therefore
 $$
 \sum_{m=0}^{\infty}\left\|\frac{X^m}{m!}\right\|
 \le\sqrt n+\sum_{m=1}^{\infty}\frac{\|X\|^m}{m!}<\infty.
@@ -67,12 +81,6 @@ This proves absolute convergence of the matrix exponential. On $\|X\|\le R$, the
 
 For completeness, $\|X\|_{\mathrm{op}}\le\|X\|_{\mathrm{HS}}\le\sqrt n\|X\|_{\mathrm{op}}$. The first inequality follows by Cauchy–Schwarz on each row of $Xv$; the second follows from $\|X\|_{\mathrm{HS}}^2=\sum_k\|Xe_k\|_2^2\le n\|X\|_{\mathrm{op}}^2$.
 
-## Examples
-
-- $\|E_{jk}\|=1$ for a matrix unit.
-- $\|\operatorname{diag}(3,4)\|=5$, while its induced operator norm is 4.
-- For $N=sE_{12}$ in dimension two, $\|N\|=|s|$ but $N^2=0$. Thus a large norm does not prevent a matrix logarithm series from terminating.
-
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
@@ -80,6 +88,7 @@ For completeness, $\|X\|_{\mathrm{op}}\le\|X\|_{\mathrm{HS}}\le\sqrt n\|X\|_{\ma
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Logarithms|Matrix Logarithms]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
+- [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 
 ## Exercises
 
@@ -87,6 +96,7 @@ For completeness, $\|X\|_{\mathrm{op}}\le\|X\|_{\mathrm{HS}}\le\sqrt n\|X\|_{\ma
 TABLE status, difficulty, source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status

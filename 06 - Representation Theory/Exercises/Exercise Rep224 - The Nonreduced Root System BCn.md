@@ -88,6 +88,7 @@ Figure 7.1 marks a hypothetical pair $\beta=2\alpha$. In the proof of Theorem 7.
 - [[06 - Representation Theory/Concepts/Root Systems#Classical Root Systems|Classical Root Systems]]
 - [[06 - Representation Theory/Concepts/Root Systems#Reflections and Weyl Group|Reflections and Weyl Group]]
 - [[01 - Group Theory/Concepts/Symmetric Groups#Action on Coordinates|Action on Coordinates]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
 
 ## Related Exercises
 

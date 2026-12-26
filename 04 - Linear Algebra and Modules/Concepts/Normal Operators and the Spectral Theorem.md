@@ -11,7 +11,7 @@ tags:
   - normal-operators
   - spectral-theorem
 created: 2026-08-24
-source: "Michael Artin, Algebra, 2nd ed., Ch. 8, §8.3, formulas (8.3.1)–(8.3.3), printed p. 232, PDF p. 244; §8.6, printed pp. 242–245, PDF pp. 254–257"
+source: "Michael Artin, Algebra, 2nd ed., Ch. 8, §8.3, formulas (8.3.1)–(8.3.3), printed p. 232, PDF p. 244; §8.6, printed pp. 242–245, PDF pp. 254–257; Brian C. Hall, Lie Groups, Lie Algebras, and Representations, 2nd ed., Appendix A, Theorem A.3, printed p. 411, PDF p. 415"
 source_status: verified
 status: not-started
 updated: 2026-11-22
@@ -20,13 +20,15 @@ updated: 2026-11-22
 
 Artin's spectral theorem supplies an orthonormal eigenbasis, rather than merely an arbitrary eigenbasis. It is the prerequisite that turns a real symmetric or complex Hermitian matrix into diagonal data without changing lengths and angles. This note gives the statements and the proof chain needed before applying the theorem in exercises.
 
-## Definitions
+## Definition
+
+### Definitions
 
 Throughout, $V$ is **finite-dimensional**. A Hermitian space here means a complex vector space with a **positive definite** Hermitian form; a Euclidean space means a real vector space with a positive definite symmetric form.
 
-We follow Artin's convention: $(v,w)$ is conjugate linear in $v$ and linear in $w$, and the standard form is $v^*w$. The separate Inner Product Spaces note uses first-variable linearity. The two conventions give the same notions of norm and orthogonality, but scalar conjugations in formulas must follow the convention in use. [S1, §8.3, formulas (8.3.1)–(8.3.3), printed p. 232, PDF p. 244]
+We follow Artin's convention: $(v,w)$ is conjugate linear in $v$ and linear in $w$, and the standard form is $v^*w$. The separate [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]] note uses first-variable linearity. The two conventions give the same notions of norm and orthogonality, but scalar conjugations in formulas must follow the convention in use. [S1, §8.3, formulas (8.3.1)–(8.3.3), printed p. 232, PDF p. 244]
 
-The adjoint $T^*$ is characterized by
+The adjoint $T^*$, represented in orthonormal bases by the [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms#Transpose and Conjugate Transpose|conjugate transpose]], is characterized by
 $$
 (Tv,w)=(v,T^*w).
 $$
@@ -48,11 +50,17 @@ A'(A')^*=P^*AA^*P.
 $$
 Thus $A^*A=AA^*$, $A^*=A$, and $A^*A=I$ are respectively equivalent to the same identities for $A'$. [S1, Lemma 8.6.2, printed p. 242, PDF p. 254]
 
-## Spectral Theorem
+## Intuition
 
-### Complex normal operators — Theorem 8.6.6
+A general [[04 - Linear Algebra and Modules/Concepts/Diagonalization|diagonalization]] may distort lengths. A unitary diagonalization keeps the inner product fixed and turns the adjoint into entrywise conjugation of the diagonal. Normality is the exact condition for this stronger choice over $\mathbb C$.
 
-> [!abstract] Artin's normal spectral theorem
+## Key Properties
+
+### Spectral Theorem
+
+#### Complex normal operators — Theorem 8.6.6
+
+> [!abstract] Theorem 8.6.6 (Artin) — Normal spectral theorem
 > A normal operator $T$ on a finite-dimensional Hermitian space has an orthonormal basis of eigenvectors.
 >
 > Equivalently, for $A\in M_n(\mathbb C)$ with $A^*A=AA^*$, there is a unitary matrix $P$ and a diagonal matrix $D$ such that
@@ -63,9 +71,9 @@ Thus $A^*A=AA^*$, $A^*=A$, and $A^*A=I$ are respectively equivalent to the same 
 
 [S1, Theorem 8.6.6(a)–(b), printed p. 244, PDF p. 256]
 
-### Hermitian operators — Corollary 8.6.7
+#### Hermitian operators — Corollary 8.6.7
 
-> [!abstract] Hermitian spectral theorem
+> [!abstract] Corollary 8.6.7 (Artin) — Hermitian spectral theorem
 > If $T=T^*$, the orthonormal eigenbasis can be chosen with **real eigenvalues**. Equivalently, a Hermitian matrix is unitarily diagonalizable with a real diagonal:
 > $$
 > A=A^*\quad\Longrightarrow\quad P^*AP=\operatorname{diag}(\lambda_1,\ldots,\lambda_n),
@@ -74,9 +82,9 @@ Thus $A^*A=AA^*$, $A^*=A$, and $A^*A=I$ are respectively equivalent to the same 
 
 [S1, Corollary 8.6.7, printed p. 244, PDF p. 256]
 
-### Unitary matrices — Corollary 8.6.8
+#### Unitary matrices — Corollary 8.6.8
 
-> [!abstract] Unitary spectral theorem
+> [!abstract] Corollary 8.6.8 (Artin) — Unitary spectral theorem
 > A unitary matrix $A$ is unitarily diagonalizable. Its diagonal eigenvalues satisfy $|\lambda_j|=1$:
 > $$
 > P^*AP=\operatorname{diag}(\lambda_1,\ldots,\lambda_n).
@@ -85,9 +93,9 @@ Thus $A^*A=AA^*$, $A^*=A$, and $A^*A=I$ are respectively equivalent to the same 
 
 The diagonalization and conjugacy statements are Corollary 8.6.8. The modulus-one assertion follows directly from norm preservation and is independently proved below. [S1, printed p. 244, PDF p. 256]
 
-### Real symmetric operators — Theorem 8.6.10
+#### Real symmetric operators — Theorem 8.6.10
 
-> [!abstract] Real symmetric spectral theorem
+> [!abstract] Theorem 8.6.10 (Artin) — Real symmetric spectral theorem
 > A symmetric operator on a finite-dimensional Euclidean space has a **real orthonormal eigenbasis** and real eigenvalues. Equivalently,
 > $$
 > A\in M_n(\mathbb R),\quad A^{\mathsf T}=A
@@ -300,6 +308,18 @@ The following are independent deductions from the proved theorems, not additiona
 - **Similarity and congruence differ.** An arbitrary change of coordinates for a form gives $P^*AP$, while operator similarity gives $P^{-1}AP$. They coincide for a unitary $P$, which is why the orthonormal-basis hypothesis matters.
 - **Finite-dimensional scope.** No spectral theorem for infinite-dimensional operators or indefinite spaces is being imported here.
 
+## Theorems
+
+> [!abstract] Theorem A.3 (Hall, Appendix A)
+> Every complex normal matrix has an orthonormal eigenbasis. The eigenvalues are real in the self-adjoint case, purely imaginary in the skew-adjoint case, and of modulus one in the unitary case. [S10, printed p. 411, PDF p. 415]
+
+Hall states this result in his appendix. The proofs above give the normal, Hermitian and unitary cases. For any complex $A$ satisfying $A^*=-A$, $iA$ is Hermitian, so $i\lambda\in\mathbb R$ for each eigenvalue $\lambda$ of $A$.
+
+> [!abstract] Proposition (independent) — Commuting unitary families
+> An arbitrary pairwise commuting family of unitary operators on a finite-dimensional Hermitian space has a common orthonormal eigenbasis.
+
+**Proof.** If the family consists of scalars, any orthonormal basis works. Otherwise choose a nonscalar member and decompose the space into its mutually orthogonal eigenspaces. Every other member preserves them by commutation, and its restriction is a surjective isometry because each invariant space is finite-dimensional. Induct on the dimensions of these proper summands. Combining the bases handles an infinite family as well. For a family in [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups#Unitary Matrices|the special unitary group]] of positive degree, scaling one basis vector by the reciprocal of the diagonalizing matrix’s determinant keeps the basis orthonormal and the matrix special unitary.
+
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]]
@@ -307,6 +327,8 @@ The following are independent deductions from the proved theorems, not additiona
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
+- [[04 - Linear Algebra and Modules/Concepts/Path Connectedness and Path Components|Path Connectedness and Path Components]]
+- [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 
 ## Exercises
 
@@ -314,6 +336,7 @@ The following are independent deductions from the proved theorems, not additiona
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status
@@ -331,6 +354,8 @@ WHERE contains(file.outlinks, this.file.link)
 | Corollary 8.6.8 | 244 | 256 | Unitary specialization and conjugacy statement; the full short derivation and modulus condition are included here |
 | Proposition 8.6.9 | 245 | 257 | Real symmetric/orthogonal characterizations, stated in the source; their adjoint derivation is included here |
 | Theorem 8.6.10 | 245 | 257 | Source cites its earlier real-spectrum result and the normal-proof pattern; the real-eigenvector and induction steps are supplied here |
+
+Hall’s Theorem A.3 is a source statement. The commuting-family extension and determinant adjustment are independent deductions here.
 
 The original pages were inspected at 200 dpi on 2026-11-22. This note is an independent expanded exposition of Artin's results, not a transcription of every source proof. The Fundamental Theorem of Algebra and Gram–Schmidt/orthogonal decomposition are named prerequisites; the normal-to-Hermitian-to-real proof chain is noncircular.
 

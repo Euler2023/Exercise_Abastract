@@ -78,6 +78,8 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Root Systems|Root Systems]]
 - [[06 - Representation Theory/Concepts/Root Systems#Cartan Matrix|Cartan Matrix]]
 - [[06 - Representation Theory/Concepts/Root Systems#Exceptional Root Systems|Exceptional Root Systems]]
+- [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces#Theorems|Cauchy–Schwarz Inequality]]
+- [[04 - Linear Algebra and Modules/Concepts/Subspaces|Subspaces]]
 
 ## Related Exercises
 

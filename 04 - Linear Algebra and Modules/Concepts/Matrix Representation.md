@@ -147,11 +147,13 @@ The matrix nearest to $A$ acts first. See [[04 - Linear Algebra and Modules/Exer
 > [!info] Definition (Matrix of a Linear Transformation)
 > Let $T: V \to W$ be a [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|linear transformation]] between finite-dimensional $F$-vector spaces, with [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension#Ordered Bases and Coordinates|ordered bases]] $\mathcal{B} = (v_1, \ldots, v_n)$ for $V$ and $\mathcal{C} = (w_1, \ldots, w_m)$ for $W$. The **matrix of $T$** with respect to $\mathcal{B}$ and $\mathcal{C}$ is:
 > $$
-> [T]_\mathcal{B}^\mathcal{C} = [a_{ij}] \in M_{m \times n}(F)
+> [T]_{\mathcal{B}}^{\mathcal{C}} = [a_{ij}] \in M_{m \times n}(F)
 > $$
 > where $T(v_j) = \sum_{i=1}^m a_{ij} w_i$.
 
-## Why Linear Transformations Have Matrices
+## Intuition
+
+### Why Linear Transformations Have Matrices
 
 Let $T:V\to W$ be linear between finite-dimensional vector spaces over the same field $F$. Fix ordered bases $\mathcal B=(v_1,\ldots,v_n)$ of $V$ and $\mathcal C=(w_1,\ldots,w_m)$ of $W$. Every input $v$ has a unique expansion $v=\sum_{j=1}^n x_jv_j$. Linearity then gives $T(v)=\sum_{j=1}^n x_jT(v_j)$. So the $n$ images $T(v_j)$ determine the map on all of $V$. [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension#Ordered Bases and Coordinates|Ordered bases and coordinates]] · [[04 - Linear Algebra and Modules/Concepts/Linear Transformations#Key Properties|Linearity]]
 
@@ -180,7 +182,7 @@ The inner sum is exactly entry $i$ of $A[v]_{\mathcal B}$, so $[T(v)]_{\mathcal 
 > $$
 > This is the three-cycle matrix in [[04 - Linear Algebra and Modules/Exercises/Exercise LA138 - Three Complex Diagonalizations|Exercise LA138(b)]].
 
-### Beyond Finite-Dimensional Vector Spaces
+#### Beyond Finite-Dimensional Vector Spaces
 
 **Any field.** The proof works over every field $F$, including a [[03 - Field Theory/Concepts/Finite Fields#Definition|finite field]] such as $\mathbb F_2$. It uses only the field operations and the existence of a basis.
 
@@ -203,8 +205,8 @@ The norm-limit argument also applies to bounded linear maps between Banach space
 
 Use fixed ordered bases in each space. Take [[04 - Linear Algebra and Modules/Concepts/Linear Transformations#Space of Linear Transformations|sums and scalar multiples]] of maps with the same domain and codomain. For [[04 - Linear Algebra and Modules/Concepts/Linear Transformations#Key Properties|composition]], use the same basis for the intermediate space.
 
-1. $[T(v)]_\mathcal{C} = [T]_\mathcal{B}^\mathcal{C} [v]_\mathcal{B}$
-2. $[S \circ T]_\mathcal{B}^\mathcal{D} = [S]_\mathcal{C}^\mathcal{D} [T]_\mathcal{B}^\mathcal{C}$
+1. $[T(v)]_{\mathcal{C}} = [T]_{\mathcal{B}}^{\mathcal{C}} [v]_{\mathcal{B}}$
+2. $[S \circ T]_{\mathcal{B}}^{\mathcal{D}} = [S]_{\mathcal{C}}^{\mathcal{D}} [T]_{\mathcal{B}}^{\mathcal{C}}$
 3. $[T + S] = [T] + [S]$
 4. $[\alpha T] = \alpha [T]$
 5. When $\dim V=\dim W$, $T$ is [[04 - Linear Algebra and Modules/Concepts/Linear Transformations#Types of Linear Transformations|invertible]] iff its square matrix $[T]$ is invertible.
@@ -214,18 +216,18 @@ Use fixed ordered bases in each space. Take [[04 - Linear Algebra and Modules/Co
 > [!info] Definition (Change of Basis Matrix)
 > For ordered bases $\mathcal{B}=(v_1,\ldots,v_n)$ and $\mathcal{B}'=(v'_1,\ldots,v'_n)$ of $V$, define
 > $$
-> P=\begin{pmatrix}[v'_1]_\mathcal B&\cdots&[v'_n]_\mathcal B\end{pmatrix}.
+> P=\begin{pmatrix}[v'_1]_{\mathcal B}&\cdots&[v'_n]_{\mathcal B}\end{pmatrix}.
 > $$
 > Thus its columns describe the **new basis in old coordinates**, and
 > $$
-> [v]_\mathcal B=P[v]_{\mathcal B'},\qquad
-> [v]_{\mathcal B'}=P^{-1}[v]_\mathcal B.
+> [v]_{\mathcal B}=P[v]_{\mathcal B'},\qquad
+> [v]_{\mathcal B'}=P^{-1}[v]_{\mathcal B}.
 > $$
 
-Indeed, writing $v=\sum_j x'_jv'_j$ and taking old coordinates gives $[v]_\mathcal B=\sum_j x'_j[v'_j]_\mathcal B$. Since both coordinate maps are [[04 - Linear Algebra and Modules/Concepts/Linear Transformations#Types of Linear Transformations|isomorphisms]], $P$ is invertible. Specifying this direction is necessary before writing a similarity formula.
+Indeed, writing $v=\sum_j x'_jv'_j$ and taking old coordinates gives $[v]_{\mathcal B}=\sum_j x'_j[v'_j]_{\mathcal B}$. Since both coordinate maps are [[04 - Linear Algebra and Modules/Concepts/Linear Transformations#Types of Linear Transformations|isomorphisms]], $P$ is invertible. Specifying this direction is necessary before writing a similarity formula.
 
-> [!abstract] Theorem (Similar Matrices)
-> Let $T:V\to V$ be a linear operator. If $[T]_\mathcal{B} = A$ and $[T]_{\mathcal{B}'} = A'$, then:
+> [!abstract] Proposition 4.3.5(a) (Artin) — Similar matrices
+> Let $T:V\to V$ be a linear operator. If $[T]_{\mathcal{B}} = A$ and $[T]_{\mathcal{B}'} = A'$, then:
 > $$
 > A' = P^{-1}AP.
 > $$
@@ -233,10 +235,10 @@ Indeed, writing $v=\sum_j x'_jv'_j$ and taking old coordinates gives $[v]_\mathc
 >
 > **Proof.** For every $v$, the old and new coordinates of $T(v)$ satisfy
 > $$
-> PA'[v]_{\mathcal B'}=[T(v)]_\mathcal B
-> =A[v]_\mathcal B=AP[v]_{\mathcal B'}.
+> PA'[v]_{\mathcal B'}=[T(v)]_{\mathcal B}
+> =A[v]_{\mathcal B}=AP[v]_{\mathcal B'}.
 > $$
-> Hence $PA'=AP$, and multiplying on the left by $P^{-1}$ gives the formula. $\square$
+> Hence $PA'=AP$, and multiplying on the left by $P^{-1}$ gives the formula. Conversely every invertible $P$ specifies a new basis by its columns, as in part (b) [S1, printed p. 109, PDF p. 121]. $\square$
 
 ## Invariants Under Similarity
 
@@ -280,6 +282,13 @@ Each form represents $A\in M_n(F)$ in a suitable basis. The [[#Change of Basis|c
 | [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form#Definition\|Jordan]] | The [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors#Characteristic Polynomial\|characteristic polynomial]] splits over $F$, as it always does over $\mathbb C$. | Eigenvalues and Jordan block sizes, up to block order. |
 | [[04 - Linear Algebra and Modules/Concepts/Cyclic Vectors and Companion Matrices#Rational Canonical Form\|Rational canonical]] | Always, over any field $F$. | [[04 - Linear Algebra and Modules/Concepts/Cyclic Vectors and Companion Matrices#Companion Matrix\|Companion blocks]] in invariant-factor order. |
 
+## Theorems
+
+> [!abstract] Proposition (independent) — Products of strict triangular matrices
+> A product of $r\ge1$ strictly upper triangular $n\times n$ matrices has zero $(i,j)$ entry whenever $j-i<r$. In particular every product of $n$ such matrices vanishes, even if the factors differ.
+
+**Proof.** An entry in the matrix product is a sum over intermediate indices. A nonzero term requires a chain $i=i_0<i_1<\cdots<i_r=j$, so $j-i\ge r$. Reversing the inequalities proves the lower triangular version. This explains why the exponential of a strictly upper triangular complex matrix and the [[04 - Linear Algebra and Modules/Concepts/Matrix Logarithms#Nilpotent and Global Boundaries|logarithm of a unitriangular matrix]] reduce to finite sums.
+
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Infinite Matrices|Infinite Matrices]]
@@ -288,21 +297,26 @@ Each form represents $A\in M_n(F)$ in a suitable basis. The [[#Change of Basis|c
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]]
-- [[01 - Group Theory/Concepts/Symmetric Groups#Permutation Matrices|Permutation Matrices]]
+- [[01 - Group Theory/Concepts/Symmetric Groups#Permutation Matrices|Symmetric Groups — Permutation Matrices]]
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory]] (group homomorphisms to $GL(V)$)
 
 ### Applications
 
-- [[04 - Linear Algebra and Modules/Concepts/Hilbert-Schmidt Norm#Definition|Hilbert–Schmidt norm]] of a complex matrix and [[06 - Representation Theory/Concepts/Exponential Map#Computing Exponentials|matrix exponentials]] via canonical forms.
-- [[04 - Linear Algebra and Modules/Concepts/Quadratic Forms#Change of Basis and Congruence|Congruence of quadratic forms]] and the [[04 - Linear Algebra and Modules/Concepts/Indefinite Bilinear Forms and Lorentz Groups#Column Criterion|column criterion for indefinite orthogonal groups]].
-- [[04 - Linear Algebra and Modules/Concepts/Perfect Pairings over Finite Local Rings#Matrix Criterion|Matrix criterion for a perfect pairing]] on a finite free module.
+- [[04 - Linear Algebra and Modules/Concepts/Hilbert-Schmidt Norm#Definition|Hilbert-Schmidt Norm]] measures the size of a complex matrix in orthonormal coordinates.
+- [[06 - Representation Theory/Concepts/Exponential Map#Computing Exponentials|Exponential Map]] evaluates the matrix series using canonical forms.
+- [[04 - Linear Algebra and Modules/Concepts/Quadratic Forms#Change of Basis and Congruence|Quadratic Forms]] explains why changing the basis of a form gives a congruence.
+- [[04 - Linear Algebra and Modules/Concepts/Indefinite Bilinear Forms and Lorentz Groups#Column Criterion|Indefinite Bilinear Forms and Lorentz Groups]] gives the column criterion for an indefinite orthogonal matrix.
+- [[04 - Linear Algebra and Modules/Concepts/Perfect Pairings over Finite Local Rings#Matrix Criterion|Perfect Pairings over Finite Local Rings]] tests a pairing by its matrix on a finite free module.
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Logarithms|Matrix Logarithms]]
+- [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form|Jordan Canonical Form]]
 
 ## Exercises
 
 ```dataview
 TABLE status,difficulty,source
 FROM #exercise
-WHERE any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
+WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status

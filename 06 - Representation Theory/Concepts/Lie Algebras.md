@@ -24,6 +24,18 @@ The structural results below concern finite-dimensional Lie algebras over a fiel
 > 1. **Alternation**: $[X,X]=0$ for every $X$. Over a field of characteristic zero this is equivalent to $[X,Y]=-[Y,X]$.
 > 2. **Jacobi identity**: $[X, [Y, Z]] + [Y, [Z, X]] + [Z, [X, Y]] = 0$
 
+## Intuition
+
+For matrices the two orders of multiplication differ by $XY-YX$. This difference already determines the bracket. If $X=E_{12}$ and $Y=E_{23}$ then $[X,Y]=E_{13}$, a new direction in the [[01 - Group Theory/Concepts/Heisenberg Group|Heisenberg group]].
+
+## Key Properties
+
+Bilinearity and alternation applied to $X+Y$ give skew symmetry. Its converse requires characteristic different from two. For the [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|adjoint operator]] $\operatorname{ad}_X(Y)=[X,Y]$, Jacobi gives
+$$
+\operatorname{ad}_X[Y,Z]=[\operatorname{ad}_X Y,Z]+[Y,\operatorname{ad}_X Z].
+$$
+Equivalently $[\operatorname{ad}_X,\operatorname{ad}_Y]=\operatorname{ad}_{[X,Y]}$. Thus the center is the kernel of a representation.
+
 ## Examples
 
 ### Matrix Lie Algebras
@@ -37,11 +49,11 @@ The structural results below concern finite-dimensional Lie algebras over a fiel
 > Dimension: $n^2 - 1$.
 
 > [!example] Example 3: $\mathfrak{so}_n(F)$
-> Skew-symmetric matrices: $\{A : A^T = -A\}$.
+> For the identity form and $\operatorname{char}F\ne2$, take the skew-symmetric matrices $\{A : A^T = -A\}$.
 > Dimension: $\frac{n(n-1)}{2}$.
 
 > [!example] Example 4: $\mathfrak{su}_n$
-> Skew-Hermitian traceless: $\{A : A^\dagger = -A, \text{tr}(A) = 0\}$.
+> The **real** Lie algebra of traceless skew-Hermitian complex matrices consists of $\{A : A^\dagger = -A, \text{tr}(A) = 0\}$.
 > Dimension: $n^2 - 1$.
 
 ### The Fundamental Example: $\mathfrak{sl}_2$
@@ -68,14 +80,13 @@ $$
 > Any vector space with $[X, Y] = 0$ for all $X, Y$.
 
 > [!example] Example 6: Heisenberg Algebra
-> $\mathfrak{h}_3 = \text{span}\{x, y, z\}$ with $[x, y] = z$, all others zero.
-> (Models $[q, p] = i\hbar$ in quantum mechanics)
+> $\mathfrak{h}_3 = \text{span}\{x, y, z\}$ with $[x,y]=z$, $[y,x]=-z$ and $[x,z]=[y,z]=0$. The remaining products follow from alternation. The matrices $E_{12},E_{23},E_{13}$ realize this bracket by commutators.
 
 ## Subalgebras and Ideals
 
 > [!info] Definition
 > - A **subalgebra** $\mathfrak{h} \subseteq \mathfrak{g}$ is a subspace closed under bracket.
-> - An **ideal** $\mathfrak{i} \subseteq \mathfrak{g}$ satisfies $[\mathfrak{g}, \mathfrak{i}] \subseteq \mathfrak{i}$.
+> - An **ideal** is a linear subspace $\mathfrak{i} \subseteq \mathfrak{g}$ satisfying $[\mathfrak{g}, \mathfrak{i}] \subseteq \mathfrak{i}$.
 
 ### Important Ideals
 
@@ -83,7 +94,7 @@ $$
 |-------|------------|----------|
 | Center | $\{X : [X, Y] = 0 \ \forall Y\}$ | $Z(\mathfrak{g})$ |
 | Derived algebra | $[\mathfrak{g}, \mathfrak{g}]$ | $\mathfrak{g}'$ or $[\mathfrak{g}, \mathfrak{g}]$ |
-| Radical | Maximal solvable ideal | $\text{rad}(\mathfrak{g})$ |
+| Radical | Largest solvable ideal | $\text{rad}(\mathfrak{g})$ |
 
 ## Homomorphisms
 
@@ -93,7 +104,7 @@ $$
 > \phi([X, Y]) = [\phi(X), \phi(Y)].
 > $$
 
-The kernel is always an ideal.
+If $\phi(Y)=0$ then $\phi([X,Y])=[\phi(X),0]=0$, proving the ideal condition. For the corresponding global construction see [[06 - Representation Theory/Concepts/Connected Lie Subgroups and Integration of Homomorphisms|Connected Lie Subgroups and Integration of Homomorphisms]].
 
 ## Complexification and Real Forms
 
@@ -105,7 +116,11 @@ $$
 
 The Jacobi expression is complex trilinear, so its vanishing on the real subspace $\mathfrak g$, which spans $\mathfrak g_{\mathbb C}$ over $\mathbb C$, proves Jacobi for the extension. If $\mathfrak g$ is a real matrix Lie algebra in $M_n(\mathbb C)$, evaluating $X+iY$ as a matrix identifies $\mathfrak g_{\mathbb C}$ with $\mathfrak g+i\mathfrak g$ exactly when $\mathfrak g\cap i\mathfrak g=\{0\}$. Indeed, $X+iY=0$ as a matrix is equivalent to $X=-iY$ lying in the intersection.
 
-A **real form** of a complex Lie algebra is a real Lie algebra whose complexification is isomorphic to it. For example, $\mathfrak{su}(2)$ and $\mathfrak{sl}(2,\mathbb R)$ are both real forms of $\mathfrak{sl}(2,\mathbb C)$. Comparing their adjoint operators distinguishes their real Lie algebra structures in Exercise 11 of §3.9.
+A **real form** of a complex Lie algebra is a real Lie algebra whose complexification is isomorphic to it. For example, $\mathfrak{su}(2)$ and $\mathfrak{sl}(2,\mathbb R)$ are both real forms of $\mathfrak{sl}(2,\mathbb C)$. Comparing their adjoint operators distinguishes their real Lie algebra structures in [[06 - Representation Theory/Exercises/Exercise Rep173 - Distinct Real Forms of sl2|Rep173]].
+
+## Theorems
+
+The structural results here concern finite-dimensional Lie algebras in characteristic zero. The enveloping algebra construction works more generally. The rank restrictions in [[#Classification]] concern complex simple algebras.
 
 ## Structure Theory
 
@@ -116,10 +131,10 @@ A **real form** of a complex Lie algebra is a real Lie algebra whose complexific
 > - $\mathfrak g$ is **solvable** if its derived series $D^0=\mathfrak g$, $D^{j+1}=[D^j,D^j]$ reaches zero.
 > - $\mathfrak g$ is **nilpotent** if its lower central series $C^0=\mathfrak g$, $C^{j+1}=[\mathfrak g,C^j]$ reaches zero.
 
-Hall calls the descending sequence $C^j$ the “upper central series” in Definition 3.15. The recurrence specifies the sequence independently of this terminology. Induction gives $D^j\subseteq C^j$ because $D^j\subseteq\mathfrak g$ and $D^j\subseteq C^j$ imply $[D^j,D^j]\subseteq[\mathfrak g,C^j]$. Thus nilpotence implies solvability.
+Hall calls the descending sequence $C^j$ the “upper central series” in Definition 3.15 [S10, printed p. 54, PDF p. 66]. The recurrence specifies the sequence independently of this terminology. Induction gives $D^j\subseteq C^j$ because $D^j\subseteq\mathfrak g$ and $D^j\subseteq C^j$ imply $[D^j,D^j]\subseteq[\mathfrak g,C^j]$. Thus nilpotence implies solvability.
 
 > [!example] Strictly upper triangular and upper triangular matrices
-> A product of $k$ strictly upper triangular $n\times n$ matrices can have nonzero entries only at least $k$ places above the diagonal. The lower central series of their Lie algebra therefore reaches zero, as in Exercise 3 of §3.9. The Heisenberg algebra is the $3\times3$ case.
+> A product of $k$ strictly upper triangular $n\times n$ matrices can have nonzero entries only at least $k$ places above the diagonal. The lower central series of their Lie algebra therefore reaches zero, as in [[04 - Linear Algebra and Modules/Exercises/Exercise LA679 - Nilpotence of Strictly Upper Triangular Matrices|LA679]]. The Heisenberg algebra is the $3\times3$ case.
 >
 > For the full upper triangular Lie algebra, every commutator has zero diagonal, so its first derived algebra lies in the strictly upper triangular one and the derived series reaches zero. For $n\ge2$, $[E_{11},E_{12}]=E_{12}$ keeps $E_{12}$ in every term of the lower central series, showing that the full algebra is solvable and fails to be nilpotent.
 
@@ -129,8 +144,10 @@ Hall calls the descending sequence $C^j$ the “upper central series” in Defin
 > - $\mathfrak{g}$ is **simple** if it has no non-trivial ideals and $\dim \mathfrak{g} > 1$.
 > - $\mathfrak{g}$ is **semisimple** if $\text{rad}(\mathfrak{g}) = 0$.
 
-> [!abstract] Theorem
-> $\mathfrak{g}$ is semisimple $\iff$ $\mathfrak{g} = \mathfrak{g}_1 \oplus \cdots \oplus \mathfrak{g}_k$ (direct sum of simple ideals).
+> [!abstract] Semisimple decomposition (external structure theorem)
+> In finite dimension over a field of characteristic zero, $\mathfrak{g}$ is semisimple $\iff$ $\mathfrak{g} = \mathfrak{g}_1 \oplus \cdots \oplus \mathfrak{g}_k$ (direct sum of simple ideals).
+
+The zero algebra corresponds to the empty direct sum. Hall's treatment of [[06 - Representation Theory/Concepts/Semisimple Lie Algebras|Semisimple Lie Algebras]] starts from a compact real form in the complex case. Existence of such a form for every conventionally semisimple complex Lie algebra is an additional theorem.
 
 ### The Killing Form
 
@@ -141,9 +158,15 @@ Hall calls the descending sequence $C^j$ the “upper central series” in Defin
 > $$
 > where $\text{ad}_X(Y) = [X, Y]$.
 
-> [!abstract] Cartan's Criterion
+> [!abstract] Cartan's criteria (external results in finite dimension and characteristic zero)
 > - $\mathfrak{g}$ is solvable $\iff$ $\kappa(X, Y) = 0$ for all $X \in \mathfrak{g}$, $Y \in [\mathfrak{g}, \mathfrak{g}]$
 > - $\mathfrak{g}$ is semisimple $\iff$ $\kappa$ is non-degenerate
+
+The trace is symmetric by cyclicity and is invariant since
+$$
+\operatorname{tr}([A,B]C)=\operatorname{tr}(A[B,C])
+$$
+for $A=\operatorname{ad}_X$, $B=\operatorname{ad}_Y$, $C=\operatorname{ad}_Z$. In a nilpotent Lie algebra all $\operatorname{ad}_X$ strictly lower the same central filtration. Hence all products of two such operators have trace zero. The full criteria are used here without proof.
 
 ## Universal Enveloping Algebra
 
@@ -167,23 +190,30 @@ For $A=\operatorname{End}_F(V)$ this gives the unique unital extension of any [[
 
 **Source notation and proof.** The printed “each $n_k$” after (9.8) ranges over all $n_j$, as the next paragraph confirms. Hall proves the finite-dimensional statement in §9.4 [printed pp. 251–255, PDF pp. 258–262]. He mentions the arbitrary-dimensional version before the theorem. With an infinite ordered basis one uses monomials with finite support.
 
+**A basis test.** In $\mathfrak{sl}_2$ order the basis as $f,h,e$. The defining relation gives $ef=fe+h$. In the two-dimensional defining representation the matrix $e$ squares to zero, but the PBW monomial $e^2$ is nonzero in $U(\mathfrak{sl}_2)$. A faithful representation of the Lie algebra can therefore have a nonfaithful extension. Ordering the negative root vectors first similarly gives the right-module expansion over the enveloping algebra of a Borel subalgebra in [[04 - Linear Algebra and Modules/Exercises/Exercise LA706 - Unique PBW Expansion over a Borel Subalgebra|LA706]]. All PBW exponents are nonnegative.
+
 ## Classification
 
 > [!abstract] Theorem (Cartan-Killing Classification)
-> Simple complex Lie algebras are classified by Dynkin diagrams:
+> Nonabelian finite-dimensional simple complex Lie algebras correspond to connected finite-type Dynkin diagrams. A list without duplicating low ranks is given below.
 >
 > | Type | Algebra | Rank |
 > |------|---------|------|
-> | $A_n$ | $\mathfrak{sl}_{n+1}$ | $n$ |
-> | $B_n$ | $\mathfrak{so}_{2n+1}$ | $n$ |
-> | $C_n$ | $\mathfrak{sp}_{2n}$ | $n$ |
-> | $D_n$ | $\mathfrak{so}_{2n}$ | $n$ |
+> | $A_n$, $n\ge 1$ | $\mathfrak{sl}_{n+1}$ | $n$ |
+> | $B_n$, $n\ge 2$ | $\mathfrak{so}_{2n+1}$ | $n$ |
+> | $C_n$, $n\ge 3$ | $\mathfrak{sp}_{2n}$ | $n$ |
+> | $D_n$, $n\ge 4$ | $\mathfrak{so}_{2n}$ | $n$ |
 > | $E_6, E_7, E_8$ | Exceptional | 6, 7, 8 |
 > | $F_4$ | Exceptional | 4 |
 > | $G_2$ | Exceptional | 2 |
 
+The low ranks satisfy $B_1=C_1=A_1$, $B_2=C_2$ and $D_3=A_3$. The diagram $D_2$ has two $A_1$ components, corresponding to $\mathfrak{so}_4(\mathbb C)\cong\mathfrak{sl}_2(\mathbb C)\oplus\mathfrak{sl}_2(\mathbb C)$. See [[06 - Representation Theory/Exercises/Exercise Rep209 - The Real and Complex Decompositions of so4|Rep209]] for the real and complex splittings.
+
 ## Related Concepts
 
+- [[06 - Representation Theory/Concepts/Connected Lie Subgroups and Integration of Homomorphisms|Connected Lie Subgroups and Integration of Homomorphisms]] tests when a subalgebra yields a closed subgroup.
+- [[06 - Representation Theory/Concepts/Weights and Weight Spaces|Weights and Weight Spaces]] gives the root-space shifts used with PBW bases.
+- [[01 - Group Theory/Concepts/Heisenberg Group|Heisenberg Group]] realizes the three-dimensional example by upper triangular matrices.
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|Adjoint Representation and Invariant Trace Forms]]
@@ -198,11 +228,12 @@ For $A=\operatorname{End}_F(V)$ this gives the unique unital extension of any [[
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status
 
-This note has a named source with printed-page and physical-PDF-page provenance, and the cited bounded slice was checked for the core definitions or results used here. Because the note may also contain independent exposition or claims beyond that slice, its overall status remains partially verified unless a claim-level audit is recorded.
+The adjoint identity, the two triangular examples and the PBW comparison are independent calculations. The semisimple decomposition in characteristic zero, Cartan's criteria and the classification theorem are external inputs. Hall's treatment of compact real forms has the scope described above.
 
 The two descending series and the $3\times3$ example were checked in [S10, Ch. 3, Definitions 3.13–3.15 and Proposition 3.16, printed p. 54, PDF p. 66]. The complexification and matrix realization are proved in [S10, §3.6, Definition 3.36 and Propositions 3.37–3.38, printed pp. 65–66, PDF pp. 77–78]. The full upper triangular comparison above is an independent derivation. The general strictly upper triangular result and the distinction between the two real forms are Hall's assigned exercises, with independent proofs in the exercise notes.
 

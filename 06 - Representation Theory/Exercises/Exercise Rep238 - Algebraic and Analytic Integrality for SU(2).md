@@ -81,6 +81,10 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Root Systems#Root Space Decomposition|Root Space Decomposition]]
 - [[06 - Representation Theory/Concepts/Weights and Weight Spaces#Weight Lattice|Weight Lattice]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
+- [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover|SU2, Quaternions, and the Spin Cover]]
+- [[06 - Representation Theory/Concepts/sl2 Representations|sl₂ Representations]]
+- [[06 - Representation Theory/Concepts/Lie Groups#Periods and Fundamental Groups|Periods and Fundamental Groups]]
 
 ## Related Exercises
 

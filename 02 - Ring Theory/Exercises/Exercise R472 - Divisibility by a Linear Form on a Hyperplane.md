@@ -67,6 +67,7 @@ created: 2026-12-26
 - [[02 - Ring Theory/Concepts/Polynomial Rings#Multivariate Polynomials|Multivariate Polynomials]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension#Ordered Bases and Coordinates|Ordered Bases and Coordinates]]
 - [[06 - Representation Theory/Concepts/Root Systems#Reflections and Weyl Group|Reflections and Weyl Group]]
+- [[06 - Representation Theory/Concepts/Weyl Character Formula|Weyl Character Formula]]
 
 ## Related Exercises
 

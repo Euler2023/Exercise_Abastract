@@ -97,6 +97,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover#The Spin Homomorphism|The Spin Homomorphism]]
 - [[06 - Representation Theory/Concepts/Fiber Bundles and Fibrations#Fiber bundle|Fiber Bundles]]
 - [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
 
 ## Related Exercises
 

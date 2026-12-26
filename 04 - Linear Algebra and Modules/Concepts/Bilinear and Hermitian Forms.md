@@ -137,6 +137,10 @@ This is the coordinate correspondence of [S1, Proposition 8.3.8, printed p. 233,
 >
 > Its matrix $A$ satisfies $A^*=A$, and in coordinates $H(v,w)=X^*AY$.
 
+## Intuition
+
+A form takes two vectors. Changing coordinates acts on both arguments, so its matrix changes by congruence. In contrast, the matrix of an endomorphism changes by [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity|similarity]]. Hall and Artin conjugate the first variable in a Hermitian form. The [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]] page takes its first argument to be linear and reverses the two arguments.
+
 ## Symmetric and Skew-Symmetric Parts
 
 Every real bilinear form decomposes uniquely as
@@ -149,7 +153,7 @@ S(v,w)=\frac{B(v,w)+B(w,v)}2,
 K(v,w)=\frac{B(v,w)-B(w,v)}2.
 $$
 
-Here $S$ is symmetric and $K$ is skew-symmetric. In matrix language this is
+Here $S$ is symmetric and $K$ is [[04 - Linear Algebra and Modules/Concepts/Skew-Symmetric Bilinear Forms|skew-symmetric]]. In matrix language this is
 
 $$
 A=\frac{A+A^{\mathsf T}}2+\frac{A-A^{\mathsf T}}2.
@@ -163,13 +167,13 @@ If the coordinate columns are related by $X=PX'$, then the matrix of a bilinear 
 
 $$
 A'=P^{\mathsf T}AP
-\quad\text{over }\mathbb R,
+\quad\text{for bilinear forms over any field},
 \qquad
 A'=P^*AP
-\quad\text{over }\mathbb C.
+\quad\text{for complex Hermitian forms}.
 $$
 
-Congruence is different from similarity. It preserves rank and nondegeneracy; over $\mathbb R$, congruence of symmetric forms also preserves inertia.
+Congruence is different from similarity. It preserves rank and nondegeneracy; over $\mathbb R$, congruence of symmetric forms also preserves inertia by Sylvester's law. This includes the [[04 - Linear Algebra and Modules/Concepts/Indefinite Bilinear Forms and Lorentz Groups|indefinite case]].
 
 ## Positive Definiteness
 
@@ -209,16 +213,31 @@ For a Hermitian form $H=R+iI$, restriction of scalars from $\mathbb C$ to $\math
 >
 > are positive definite Hermitian, while $AB=\begin{pmatrix}2&1\\2&4\end{pmatrix}$ is not Hermitian.
 
+On complex matrices, the [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms#Two Different Invariant Forms|bilinear trace pairing]] $\operatorname{tr}(XY)$ is invariant under simultaneous conjugation by invertible matrices. The Hermitian pairing $\operatorname{tr}(X^*Y)$ uses an adjoint and is invariant under simultaneous unitary conjugation. Both assertions follow from cyclicity of trace.
+
+## Theorems
+
+> [!abstract] Proposition (independent) — Testing Hermitian symmetry
+> For $A\in M_n(\mathbb C)$, $A=A^*$ if and only if $x^*Ax$ is real for every $x$.
+
+**Proof.** Conjugation gives $\overline{x^*Ax}=x^*A^*x$. If every value is real, $D=A-A^*$ satisfies $x^*Dx=0$. Testing $e_i$ gives $d_{ii}=0$. Testing $e_i+e_j$ and $e_i+i e_j$ gives $d_{ij}+d_{ji}=0$ and $i(d_{ij}-d_{ji})=0$, so $D=0$. The same conjugation identity proves the converse.
+
+A Hermitian matrix has $n$ real diagonal choices and $2\binom n2$ real parameters off the diagonal. For invertible $A$, $x^*A^*Ax=\|Ax\|^2>0$ when $x\ne0$. Positivity of sums follows by addition, and $x^*H^{-1}x=y^*Hy$ with $y=H^{-1}x$ proves positivity of the inverse for positive definite Hermitian $H$. For Hermitian $A,B$, $(AB)^*=BA$ tests the product.
+
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
-- [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces#Orthogonal Complement|Orthogonal Complement]]
+- [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces#Orthogonal Complement|Inner Product Spaces — Orthogonal Complement]]
 - [[04 - Linear Algebra and Modules/Concepts/Quadratic Forms|Quadratic Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Skew-Symmetric Bilinear Forms|Skew-Symmetric Bilinear Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Special Matrices|Matrix Representation — Special Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]]
-- [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups#Unitary Matrices|Unitary Matrices]]
+- [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups#Unitary Matrices|Classical Linear Groups — Unitary Matrices]]
 - [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem|Normal Operators and the Spectral Theorem]]
+- [[04 - Linear Algebra and Modules/Concepts/Indefinite Bilinear Forms and Lorentz Groups|Indefinite Bilinear Forms and Lorentz Groups]]
+- [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity|Matrix Centralizers and Similarity]]
+- [[04 - Linear Algebra and Modules/Concepts/Hilbert-Schmidt Norm|Hilbert-Schmidt Norm]]
+- [[04 - Linear Algebra and Modules/Concepts/Gram Determinants|Gram Determinants]]
 
 ## Exercises
 
@@ -226,6 +245,7 @@ For a Hermitian form $H=R+iI$, restriction of scalars from $\mathbb C$ to $\math
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status

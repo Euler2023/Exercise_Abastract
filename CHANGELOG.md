@@ -2,6 +2,12 @@
 
 Complete change history for the Abstract Algebra Exercises vault, newest first. The [README](README.md#changelog) displays only the latest three entries.
 
+### 2026-12-26 (Hall, concept review)
+
+- Reviewed 64 existing concept notes linked from all 170 Hall exercises. Added Connected Lie Subgroups and Integration of Homomorphisms, Covering Maps and Fundamental Groups, and Weyl Groups and Weyl Chambers. Linked them from the Hall archive and Representation Theory hub. Added 132 prerequisite links in 90 exercise notes. All other exercise text and metadata are unchanged. Corrected the topic of Characters and Representation Theory and supplied three missing concept statuses as `not-started`.
+- Corrected the kernel of the adjoint representation for disconnected groups, the extension of eigenspace automorphisms to commuting matrices, low-rank exceptions and the Jacobi and Euler product conventions. Expanded the PBW, Verma module, Haar averaging and matrix coefficient arguments. Recorded source issues including the swapped weights in Hall §6.5, the pairing in (7.8) and the indices following (8.8). The notes distinguish checked passages, independent proofs and imported results.
+- Preserved all 821 existing concept headings. Checked 277 reciprocal pairs within the 67 pages. Extended their Dataview queries to include heading links. The installed query engine ran offline on Markdown-derived rows and recovered all 713 distinct Hall exercise–concept pairs, including 238 requiring the heading fallback, and 3,305 pairs across 2,461 exercises. Rechecked the source ledger, study filter, metadata, links and formulas. Exact tests included finite matrix groups, Weyl orbits and product coefficients through degree 24. No affected historical deck was identified. Page renders and tests ran in memory and left no temporary files.
+
 ### 2026-12-26 (Hall, full-book review)
 
 - Reviewed all 170 statements, solutions and classifications against Hall’s second edition. Updated 62 exercise notes and recorded the findings in the Hall archive. Kept all original questions, source keys, filenames, topics and learning statuses. Matched the 11 page continuations, all 58 printed hint blocks and 13 figure crops. Moved 21 printed hints into separate collapsed callouts. Every exercise now has a verified related exercise, with 421 annotated links in all.

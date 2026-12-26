@@ -1,6 +1,6 @@
 ---
 title: Characters
-topic: linear-algebra
+topic: representation-theory
 tags:
   - concept
   - definition
@@ -25,6 +25,14 @@ The character of a finite-dimensional [[06 - Representation Theory/Concepts/Repr
 > $$
 > where $\text{tr}$ denotes the trace.
 
+## Intuition
+
+For a permutation matrix the trace counts fixed basis vectors. At a transposition the three-dimensional permutation representation of $S_3$ has trace $1$. Subtracting the trivial line leaves trace $0$ on the standard plane. In positive characteristic, the trace only records the image of the count in the field.
+
+## Key Properties
+
+The trace is invariant under similarity and additive on blocks. When an invariant subspace admits no invariant complement, the matrices are still block triangular in an adapted basis, so the character may forget an extension. For instance the two-dimensional shear $m\mapsto I+mE_{12}$ of $\mathbb Z$ has constant trace $2$ and a one-dimensional fixed space, while two trivial copies have a two-dimensional fixed space.
+
 ## Properties
 
 > [!tip] Basic Properties
@@ -46,7 +54,32 @@ The character of a finite-dimensional [[06 - Representation Theory/Concepts/Repr
 
 The complex field alone does not imply the conjugation identity. On $\mathbb Z$, the one-dimensional representation $m\mapsto 2^m$ has character values $2$ and $1/2$ at $1$ and $-1$.
 
-## Orthogonality Relations
+## Examples
+
+### Example: Character Table of $S_3$
+
+|  | $e$ | $(12)$ | $(123)$ |
+|--|-----|--------|---------|
+| $\chi_1$ (trivial) | $1$ | $1$ | $1$ |
+| $\chi_2$ (sign) | $1$ | $-1$ | $1$ |
+| $\chi_3$ (standard) | $2$ | $0$ | $-1$ |
+
+The class sizes are $1,3,2$. The last row has norm squared $(4+2)/6=1$, and $1^2+1^2+2^2=6=|S_3|$.
+
+### Example: Character Table of $\mathbb{Z}/4\mathbb{Z}$
+
+Let $\omega = e^{2\pi i/4} = i$.
+
+|  | $0$ | $1$ | $2$ | $3$ |
+|--|-----|-----|-----|-----|
+| $\chi_0$ | $1$ | $1$ | $1$ | $1$ |
+| $\chi_1$ | $1$ | $i$ | $-1$ | $-i$ |
+| $\chi_2$ | $1$ | $-1$ | $1$ | $-1$ |
+| $\chi_3$ | $1$ | $-i$ | $-1$ | $i$ |
+
+## Theorems
+
+### Orthogonality Relations
 
 Let $G$ be finite and take one complex irreducible character per isomorphism class. Use the convention conjugate-linear in the first argument, as in Hall.
 
@@ -61,6 +94,8 @@ Let $G$ be finite and take one complex irreducible character per isomorphism cla
 > \sum_{\chi\text{ irred.}}\overline{\chi(g_i)}\chi(g_j)
 > =\begin{cases}|C_G(g_i)| & g_i\sim g_j,\\0 & \text{otherwise}.\end{cases}
 > $$
+
+**Proof.** For rows use the [[06 - Representation Theory/Concepts/Representation Theory#Haar Averaging|averaging projection]] on $\operatorname{Hom}(V_i,V_j)$ with normalized counting measure. Its trace is the left side and its rank is $\delta_{ij}$ by Schur's lemma. For columns use the finite complex character theorem that the number of rows equals the number of conjugacy classes. Multiply column $j$ by $\sqrt{|C_j|/|G|}$ for its conjugacy class $C_j$. The resulting square matrix has orthonormal rows, hence orthonormal columns. Undoing the scaling gives the centralizer order by orbit–stabilizer.
 
 ## Compact Groups and Matrix Entries
 
@@ -86,10 +121,26 @@ Indeed $\operatorname{tr}(\Pi(x)A)=\sum_{j,k}\Pi(x)_{jk}A_{kj}$ gives every such
 
 Hall proves uniform approximation of continuous class functions by linear combinations of characters using Stone–Weierstrass for the algebra of matrix entries [S10, proof ending on printed p. 359, PDF p. 363]. Pairing $f$ with its approximants and taking the limit gives $\int_K|f|^2=0$. A nonzero continuous value would give a positive lower bound on an open set of positive measure. Completeness here does not assert a finite expansion for every continuous class function.
 
+### Matrix coefficient orthogonality
+
+In orthonormal bases for invariant inner products, let $\Pi,\Sigma$ be irreducible. The averaged operator
+$$
+P(A)=\int_K\Sigma(x)A\Pi(x)^*\,dx
+$$
+vanishes for inequivalent representations. For identical representations in the same basis it is scalar by Schur's lemma, and trace invariance gives $P(A)=\operatorname{tr}(A)I/\dim V$. Taking $A$ to be the matrix unit sending the $j$th input basis vector to the $\ell$th output vector and reading the $(k,i)$ entry yields
+$$
+\int_K\overline{\Pi(x)_{ij}}\Sigma(x)_{k\ell}\,dx
+=\begin{cases}
+0&\text{for inequivalent irreducibles},\\
+\delta_{ik}\delta_{j\ell}/\dim V&\text{for the same realization}.
+\end{cases}
+$$
+The first case proves [[06 - Representation Theory/Exercises/Exercise Rep241 - Orthogonality of Matrix Entries of Inequivalent Irreducibles|Rep241]]. The second explains the normalization needed for individual entries.
+
 ### Weyl Integration on a Maximal Torus
 
 > [!abstract] Theorem 11.30 (Hall, §11.6) — Weyl Integral Formula
-> For a [[06 - Representation Theory/Concepts/Lie Groups#Maximal Tori|maximal torus]] $T$ of $K$, put $W=N(T)/T$. Let $\operatorname{Ad}'$ denote the restriction to $\mathfrak t^\perp$ for an invariant inner product. For continuous $f$ and invariant measures of total mass one,
+> For a [[06 - Representation Theory/Concepts/Lie Groups#Maximal Tori|maximal torus]] $T$ of $K$, put $W=N(T)/T$, the [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl group]]. Let $\operatorname{Ad}'$ denote the restriction to $\mathfrak t^\perp$ for an invariant inner product. For continuous $f$ and invariant measures of total mass one,
 > $$
 > \int_K f(x)\,dx=\frac1{|W|}\int_T\rho(t)\int_{K/T} f(yty^{-1})\,d[y]\,dt,
 > \qquad \rho(t)=\det(\operatorname{Ad}'_{t^{-1}}-I).
@@ -101,7 +152,7 @@ For a class function the inner average equals $f(t)$. Hall computes the normaliz
 ## Character Table
 
 > [!info] Structure
-> A **character table** is a square matrix:
+> For a finite group over $\mathbb C$, the **ordinary character table** is a square matrix:
 > - Rows: irreducible characters $\chi_1, \ldots, \chi_k$
 > - Columns: conjugacy classes $C_1, \ldots, C_k$
 > - Entry $(i,j)$: value $\chi_i(g_j)$ for any $g_j \in C_j$
@@ -110,27 +161,6 @@ For a class function the inner average equals $f(t)$. Hall computes the normaliz
 > - Number of irreducible representations = number of conjugacy classes
 > - $\sum_i (\dim \rho_i)^2 = |G|$
 > - The ordinary character table alone need not determine the group up to isomorphism.
-
-## Example: Character Table of $S_3$
-
-|  | $e$ | $(12)$ | $(123)$ |
-|--|-----|--------|---------|
-| $\chi_1$ (trivial) | $1$ | $1$ | $1$ |
-| $\chi_2$ (sign) | $1$ | $-1$ | $1$ |
-| $\chi_3$ (standard) | $2$ | $0$ | $-1$ |
-
-Verify: $1^2 + 1^2 + 2^2 = 6 = |S_3|$ ✓
-
-## Example: Character Table of $\mathbb{Z}/4\mathbb{Z}$
-
-Let $\omega = e^{2\pi i/4} = i$.
-
-|  | $0$ | $1$ | $2$ | $3$ |
-|--|-----|-----|-----|-----|
-| $\chi_0$ | $1$ | $1$ | $1$ | $1$ |
-| $\chi_1$ | $1$ | $i$ | $-1$ | $-i$ |
-| $\chi_2$ | $1$ | $-1$ | $1$ | $-1$ |
-| $\chi_3$ | $1$ | $-i$ | $-1$ | $i$ |
 
 ## Applications
 
@@ -148,8 +178,17 @@ Let $\omega = e^{2\pi i/4} = i$.
 > $$
 > where $X^g = \{x \in X : g \cdot x = x\}$.
 
+**Proof.** Count the pairs $(g,x)$ with $gx=x$. Summing first over $x$ gives $|G|$ per orbit by orbit–stabilizer. Summing over $g$ gives the displayed fixed-point sum.
+
 ## Related Concepts
 
+- [[01 - Group Theory/Concepts/Group Actions|Group Actions]] relates the trace of a permutation matrix to orbit counting.
+- [[01 - Group Theory/Concepts/Conjugacy Classes Centralizers and the Class Equation|Conjugacy Classes, Centralizers, and the Class Equation]] explains the centralizer orders in column orthogonality.
+- [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]] explains the multiplication of characters via the trace of a tensor product.
+- [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]] expresses the trace as the sum of eigenvalues counted with algebraic multiplicity.
+- [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]] describes the maximal torus and the conjugation map.
+- [[06 - Representation Theory/Concepts/Weyl Character Formula|Weyl Character Formula]] computes irreducible characters using Weyl alternants.
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]] explains the reflection group in the integral formula.
 - [[06 - Representation Theory/Concepts/Representation Theory|Representation Theory]]
 - [[01 - Group Theory/Concepts/Group Definition|Group Definition]]
 - [[04 - Linear Algebra and Modules/Concepts/Vector Spaces|Vector Spaces]]
@@ -160,8 +199,9 @@ Let $\omega = e^{2\pi i/4} = i$.
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status
 
-The finite-group sections retain their earlier partial verification against Artin and Lang. The counterexample on the integers and the rank-one trace calculation are independent. Hall supplies the compact character theorems and Weyl integral formula. The arguments here summarize the character proofs and cite the integral formula. The matrix-entry orthogonality and unitary-group density calculations are assigned exercises. The general Stone–Weierstrass theorem is an external input.
+The finite-group sections retain their earlier partial verification against Artin and Lang. The counterexample on the integers and the rank-one trace calculation are independent. Hall supplies the compact character theorems and Weyl integral formula. The arguments here summarize the character proofs and cite the integral formula. Hall assigns matrix-entry orthogonality and the unitary-group density to exercises. The coefficient calculation above is independent. The squareness of the finite complex table is imported. The general Stone–Weierstrass theorem is an external input.

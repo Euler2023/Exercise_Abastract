@@ -118,6 +118,7 @@ Fig. 6.2, direct crop [S10, §6.6, printed p. 157, PDF p. 165]. The labeled arro
 - [[06 - Representation Theory/Concepts/Weights and Weight Spaces#Highest Weight|Highest Weight]]
 - [[06 - Representation Theory/Concepts/Representations of Lie Algebras#Dual Representation|Dual Representation]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
 
 ## Related Exercises
 

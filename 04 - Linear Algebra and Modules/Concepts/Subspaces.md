@@ -25,6 +25,10 @@ status: not-started
 >
 > Equivalently: $\alpha u + \beta v \in W$ for all $u, v \in W$ and $\alpha, \beta \in F$.
 
+## Intuition
+
+A [[04 - Linear Algebra and Modules/Concepts/Linear Transformations#Kernel and Image|kernel]] is defined by homogeneous linear conditions, so adding two solutions or rescaling a solution preserves all constraints. In contrast an affine equation $Ax=b$ with $b\ne0$ excludes the origin.
+
 ## Key Properties
 
 1. Every subspace contains $\mathbf{0}$
@@ -36,14 +40,12 @@ status: not-started
 
 > [!info] Definition (Sum of Subspaces)
 > For subspaces $U, W \subseteq V$:
-> $$U + W = \{u + w : u \in U, w \in W\}$$
+> $$
+> U + W = \{u + w : u \in U, w \in W\}
+> $$
 
 > [!info] Definition (Direct Sum)
-> $V = U \oplus W$ if $V = U + W$ and $U \cap W = \{0\}$.
-
-> [!abstract] Dimension Formula
-> For subspaces $U, W$ of a finite-dimensional space:
-> $$\dim(U + W) = \dim U + \dim W - \dim(U \cap W)$$
+> The [[04 - Linear Algebra and Modules/Concepts/Direct Sum|direct sum]] $V=U\oplus W$ occurs if $V = U + W$ and $U \cap W = \{0\}$.
 
 ## Examples
 
@@ -57,10 +59,27 @@ status: not-started
 > The set of solutions to a homogeneous linear system $A\mathbf{x} = \mathbf{0}$ is a subspace of $\mathbb{R}^n$.
 
 > [!example] Example 4: Polynomial subspace
-> $P_n(x) = \{$polynomials of degree $\leq n\}$ is a subspace of the space of all polynomials.
+> $P_n(F)=\{p\in F[x]:p=0\text{ or }\deg p\le n\}$ is a subspace of the space of all polynomials.
 
 > [!warning] Non-example
 > The set $\{(x, y) \in \mathbb{R}^2 : x \geq 0\}$ is **not** a subspace (not closed under scalar multiplication by $-1$).
+
+In a finite-dimensional inner product space the [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces#Orthogonal Complement|orthogonal complement]] of any subspace gives a direct complement. The choice of inner product matters.
+
+## Theorems
+
+> [!abstract] Dimension Formula
+> For subspaces $U, W$ of a finite-dimensional space:
+> $$
+> \dim(U + W) = \dim U + \dim W - \dim(U \cap W)
+> $$
+
+**Proof.** The surjection $U\oplus W\to U+W$ from the external direct sum sends $(u,w)$ to $u+w$. Its kernel is $\{(x,-x):x\in U\cap W\}$. Apply [[04 - Linear Algebra and Modules/Concepts/Linear Transformations#Fundamental Theorems|rank–nullity]].
+
+> [!abstract] Proposition (independent) — Finite unions
+> Over an infinite field a vector space is never a finite union of proper linear subspaces.
+
+**Proof.** Induct on the number of subspaces. For one the claim is immediate. Given $W_1,\ldots,W_m$, choose $a$ outside the first $m-1$ and $b$ outside $W_m$. If $a\notin W_m$ we are done. Otherwise $a+tb$ lies outside $W_m$ for $t\ne0$. Each earlier subspace meets this line for at most one parameter, since two would force $b$ and then $a$ into it. Avoid the finitely many excluded parameters. Over $\mathbb F_2$ the three lines in $\mathbb F_2^2$ cover the plane.
 
 ## Related Concepts
 
@@ -69,6 +88,7 @@ status: not-started
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 - [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct Sum]]
 - [[04 - Linear Algebra and Modules/Concepts/Submodules|Submodules]] (generalization)
+- [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|Linear Transformations]]
 
 ## Exercises
 
@@ -76,8 +96,9 @@ status: not-started
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status
 
-This note has a named source with printed-page and physical-PDF-page provenance, and the cited bounded slice was checked for the core definitions or results used here. Because the note may also contain independent exposition or claims beyond that slice, its overall status remains partially verified unless a claim-level audit is recorded.
+The Artin reference concerns subspaces. The dimension proof uses rank–nullity. The finite-union argument and finite-field counterexample are independent.

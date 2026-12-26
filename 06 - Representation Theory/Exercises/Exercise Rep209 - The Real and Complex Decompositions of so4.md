@@ -121,6 +121,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Root Systems#Classical Root Systems|Classical Root Systems]]
 - [[06 - Representation Theory/Concepts/Lie Algebras#Complexification and Real Forms|Complexification and Real Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
+- [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct Sum]]
 
 ## Related Exercises
 

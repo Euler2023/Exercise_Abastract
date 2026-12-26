@@ -16,11 +16,17 @@ status: not-started
 ## Definition
 
 > [!info] Definition (Linear Independence)
-> A set of vectors $\{v_1, v_2, \ldots, v_n\}$ in a [[04 - Linear Algebra and Modules/Concepts/Vector Spaces|vector space]] $V$ is **linearly independent** if:
-> $$\alpha_1 v_1 + \alpha_2 v_2 + \cdots + \alpha_n v_n = 0 \implies \alpha_1 = \alpha_2 = \cdots = \alpha_n = 0$$
+> An indexed family $(v_1,\ldots,v_n)$ in a [[04 - Linear Algebra and Modules/Concepts/Vector Spaces|vector space]] $V$ is **linearly independent** if:
+> $$
+> \alpha_1 v_1 + \alpha_2 v_2 + \cdots + \alpha_n v_n = 0 \implies \alpha_1 = \alpha_2 = \cdots = \alpha_n = 0
+> $$
 
 > [!info] Definition (Linear Dependence)
 > A set is **linearly dependent** if it is not linearly independent, i.e., there exist scalars $\alpha_i$, not all zero, such that $\sum \alpha_i v_i = 0$.
+
+## Intuition
+
+The coefficients of any expansion in the family are unique, because subtracting two expansions gives a relation. For an infinite family every relation is required to have finite support. Repetitions in an indexed family matter even if the underlying set forgets them.
 
 ## Key Properties
 
@@ -36,13 +42,8 @@ status: not-started
 > For $\{v_1, \ldots, v_n\}$ in $V$, the following are equivalent:
 > 1. The set is linearly dependent
 > 2. Some $v_i$ is a linear combination of the others
-> 3. The matrix with columns $v_i$ has non-trivial null space
-> 4. $\det[v_1 | \cdots | v_n] = 0$ (if $n = \dim V$)
-
-> [!abstract] Theorem
-> In an $n$-dimensional vector space:
-> - Any set of more than $n$ vectors is linearly dependent
-> - Any linearly independent set has at most $n$ vectors
+> 3. The coordinate matrix with columns $[v_i]$ in a fixed [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|basis]] of the finite-dimensional span has nontrivial null space
+> 4. The [[04 - Linear Algebra and Modules/Concepts/Determinants|determinant]] of the column matrix in a basis of $V$ is zero (if $n=\dim V$)
 
 ## Testing Linear Independence
 
@@ -63,7 +64,18 @@ For vectors in $F^n$:
 > $\{1, x, x^2\}$ is linearly independent in the space of polynomials.
 
 > [!example] Example 4: Functions
-> $\{e^x, e^{2x}, e^{3x}\}$ is linearly independent (can verify via Wronskian).
+> $\{e^x, e^{2x}, e^{3x}\}$ is linearly independent as a family of functions on $\mathbb R$. A relation would give a polynomial of degree at most three vanishing at every $t=e^x>0$, hence the zero polynomial.
+
+In a positive-definite inner product space, the [[04 - Linear Algebra and Modules/Concepts/Gram Determinants|Gram determinant]] is positive precisely for an independent finite list. With an indefinite form even a nonzero singleton can have Gram determinant zero.
+
+## Theorems
+
+> [!abstract] Theorem
+> In an $n$-dimensional vector space:
+> - Any set of more than $n$ vectors is linearly dependent
+> - Any linearly independent set has at most $n$ vectors
+
+**Proof.** For $n+1$ vectors, their coordinate matrix has $n$ rows and $n+1$ columns. At most $n$ columns can carry pivots, so the homogeneous system has a nonzero solution. Every larger family contains such a subfamily.
 
 ## Related Concepts
 
@@ -72,6 +84,8 @@ For vectors in $F^n$:
 - [[04 - Linear Algebra and Modules/Concepts/Subspaces|Subspaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Rank and Nullity|Rank and Nullity]]
 
+- [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
+- [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|Linear Transformations]]
 
 ## Exercises
 
@@ -79,8 +93,9 @@ For vectors in $F^n$:
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status
 
-This note has a named source with printed-page and physical-PDF-page provenance, and the cited bounded slice was checked for the core definitions or results used here. Because the note may also contain independent exposition or claims beyond that slice, its overall status remains partially verified unless a claim-level audit is recorded.
+Artin gives Definition 3.4.8 and explains the role of repetitions [S1, printed p. 87, PDF p. 99]. The pivot argument and polynomial verification are independent. They use Gaussian elimination and the root bound for a nonzero polynomial over a field.

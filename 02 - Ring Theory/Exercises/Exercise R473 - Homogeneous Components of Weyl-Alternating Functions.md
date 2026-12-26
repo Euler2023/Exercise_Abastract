@@ -79,6 +79,8 @@ created: 2026-12-26
 - [[02 - Ring Theory/Concepts/Polynomial Rings#Multivariate Polynomials|Multivariate Polynomials]]
 - [[02 - Ring Theory/Concepts/Formal Power Series#Definition|Formal Power Series]] — Formal equality is coefficientwise by definition. Here the proof starts from equality of function values.
 - [[06 - Representation Theory/Concepts/Root Systems#Reflections and Weyl Group|Reflections and Weyl Group]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
+- [[06 - Representation Theory/Concepts/Weyl Character Formula|Weyl Character Formula]]
 
 ## Related Exercises
 

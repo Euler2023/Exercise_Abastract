@@ -100,6 +100,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Lie Groups#Maximal Tori|Maximal Tori]]
 - [[06 - Representation Theory/Concepts/Exponential Map#Examples|Diagonal and Rotation Exponentials]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups#Orthogonal Matrices|Orthogonal Matrices]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
 
 ## Related Exercises
 

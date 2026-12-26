@@ -110,6 +110,8 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Lie Groups#Homomorphisms|Lie Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Path Connectedness and Path Components#Topological Groups and the Identity Path Component|Path Connectedness and Path Components]]
 - [[01 - Group Theory/Concepts/Discrete and Dense Subgroups|Discrete and Dense Subgroups]]
+- [[06 - Representation Theory/Concepts/Connected Lie Subgroups and Integration of Homomorphisms|Connected Lie Subgroups and Integration of Homomorphisms]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
 
 ## Related Exercises
 

@@ -27,6 +27,14 @@ status: not-started
 >
 > If $R$ is commutative, $\text{Hom}_R(M, N)$ is an $R$-module via $(rf)(m) = r \cdot f(m)$.
 
+## Intuition
+
+A map $A:M\to N$ has two places to compose another map. Changing the target acts on the left, and changing the source acts on the right in reverse order. For representations $\rho$ on $V$ and $\sigma$ on $W$, the action on [[04 - Linear Algebra and Modules/Concepts/Linear Transformations#Space of Linear Transformations|linear maps]] $A:V\to W$ is
+$$
+g\cdot A=\sigma(g)A\rho(g)^{-1}.
+$$
+The inverse makes this a left action. Fixed points are exactly the [[06 - Representation Theory/Concepts/Representation Theory#Morphisms|intertwiners]] since $g\cdot A=A$ is equivalent to $\sigma(g)A=A\rho(g)$.
+
 ## Functorial Properties
 
 > [!info] Covariant Functor
@@ -55,6 +63,8 @@ status: not-started
 > $$
 > is exact.
 
+**Proof of both assertions.** Identify $A$ with the kernel of $B\to C$. A map $M\to B$ with zero composite into $C$ factors uniquely through $A$. Dually a map $B\to N$ vanishing on $A$ factors uniquely through $B/A\cong C$. This proves injectivity at the first term and exactness at the middle in each sequence.
+
 ## Projective and Injective Modules
 
 > [!info] Definition (Projective)
@@ -69,7 +79,7 @@ status: not-started
 2. $\text{Hom}_R(M \oplus N, P) \cong \text{Hom}(M, P) \times \text{Hom}(N, P)$
 3. $\text{Hom}_R(M, N \times P) \cong \text{Hom}(M, N) \times \text{Hom}(M, P)$
 
-For an arbitrary family $(M_i)$, the corresponding formulas are
+For an arbitrary family $(M_i)$, the corresponding [[04 - Linear Algebra and Modules/Concepts/Direct Sum|sum and product]] formulas are
 
 $$
 \operatorname{Hom}_R\left(\bigoplus_iM_i,N\right)
@@ -107,28 +117,35 @@ $$
 
 It is injective when $E$ is finitely generated and an isomorphism when $E$ is finitely presented. See [[04 - Linear Algebra and Modules/Concepts/Direct and Inverse Limits|Direct and Inverse Limits]] and [[04 - Linear Algebra and Modules/Concepts/Finitely Generated Modules|Finitely Generated Modules]].
 
-## Adjunction with Tensor
+## Examples
+
+> [!example] Example 1: Dual space
+> For [[04 - Linear Algebra and Modules/Concepts/Vector Spaces|vector space]] $V$: $V^* = \text{Hom}_F(V, F)$ is the **dual space**. For finite-dimensional $V$, alternating $r$-forms are the dual of its [[04 - Linear Algebra and Modules/Concepts/Exterior Algebra|exterior power]] $\bigwedge^r V$.
+
+> [!example] Example 2: Endomorphisms
+> $\text{End}_R(M) = \text{Hom}_R(M, M)$ is a ring under composition.
+
+> [!example] Example 3 — Cyclic groups of positive orders $m,n$
+> $\text{Hom}_{\mathbb{Z}}(\mathbb{Z}/m\mathbb{Z}, \mathbb{Z}/n\mathbb{Z}) \cong \mathbb{Z}/\gcd(m,n)\mathbb{Z}$
+
+> A map is determined by the image of $1$. This can be any class killed by $m$ modulo $n$, precisely a multiple of $n/\gcd(m,n)$.
+
+> [!example] Example 4: Zero Hom
+> $\text{Hom}_{\mathbb{Z}}(\mathbb{Q}, \mathbb{Z}) = 0$.
+> For each rational $x$ and each positive integer $n$, the integer $f(x)=nf(x/n)$ is divisible by $n$, forcing it to vanish.
+
+## Theorems
+
+### Adjunction with Tensor
 
 > [!abstract] Tensor-Hom Adjunction
-> For modules $L$, $M$, $N$:
+> For modules $L,M,N$ over a **commutative** ring $R$, the [[04 - Linear Algebra and Modules/Concepts/Tensor Product|tensor product]] satisfies
 > $$
 > \text{Hom}_R(L \otimes_R M, N) \cong \text{Hom}_R(L, \text{Hom}_R(M, N))
 > $$
 > This is a natural isomorphism.
 
-## Examples
-
-> [!example] Example 1: Dual space
-> For [[04 - Linear Algebra and Modules/Concepts/Vector Spaces|vector space]] $V$: $V^* = \text{Hom}_F(V, F)$ is the **dual space**.
-
-> [!example] Example 2: Endomorphisms
-> $\text{End}_R(M) = \text{Hom}_R(M, M)$ is a ring under composition.
-
-> [!example] Example 3: $\mathbb{Z}$-modules
-> $\text{Hom}_\mathbb{Z}(\mathbb{Z}/m\mathbb{Z}, \mathbb{Z}/n\mathbb{Z}) \cong \mathbb{Z}/\gcd(m,n)\mathbb{Z}$
-
-> [!example] Example 4: Zero Hom
-> $\text{Hom}_\mathbb{Z}(\mathbb{Q}, \mathbb{Z}) = 0$
+**Proof.** A map $F$ on the tensor product gives $\ell\mapsto(m\mapsto F(\ell\otimes m))$. Conversely, evaluation of a map $G$ on the right gives the bilinear map $(\ell,m)\mapsto G(\ell)(m)$, hence a unique linear map on the tensor product. The constructions undo each other on elementary tensors. Commutativity supplies the displayed inner Hom with its $R$-module structure.
 
 ## Related Concepts
 
@@ -140,6 +157,8 @@ It is injective when $E$ is finitely generated and an isomorphism when $E$ is fi
 - [[04 - Linear Algebra and Modules/Concepts/Direct and Inverse Limits|Direct and Inverse Limits]]
 - [[04 - Linear Algebra and Modules/Concepts/Finitely Generated Modules|Finitely Generated Modules]]
 
+- [[04 - Linear Algebra and Modules/Concepts/Direct Sum|Direct Sum]]
+- [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|Linear Transformations]]
 
 ## Exercises
 
@@ -147,6 +166,7 @@ It is injective when $E$ is finitely generated and an isomorphism when $E$ is fi
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status

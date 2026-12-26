@@ -92,6 +92,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Weights and Weight Spaces#Highest Weight|Highest Weight]]
 - [[06 - Representation Theory/Concepts/sl2 Representations|sl₂ Representations]]
 - [[06 - Representation Theory/Concepts/Lie Algebras|Lie Algebras]]
+- [[02 - Ring Theory/Concepts/Polynomial Rings|Polynomial Rings]]
 
 ## Related Exercises
 

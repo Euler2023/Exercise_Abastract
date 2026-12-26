@@ -48,6 +48,12 @@ J=\begin{pmatrix}0&I_n\\-I_n&0\end{pmatrix},
 I_{p,q}=\operatorname{diag}(I_p,-I_q).
 $$
 
+## Intuition
+
+To recognize a group preserving a form with matrix $B$, compute the matrix of pairings of its columns. For a bilinear form this is $P^{\mathsf T}BP$. For a Hermitian form written as $x^*By$ it is $P^*BP$. In particular, an [[04 - Linear Algebra and Modules/Concepts/Skew-Symmetric Bilinear Forms|alternating form]] gives the [[04 - Linear Algebra and Modules/Concepts/Symplectic Groups|symplectic]] equation, while a symmetric form of mixed signature gives the [[04 - Linear Algebra and Modules/Concepts/Indefinite Bilinear Forms and Lorentz Groups|indefinite orthogonal]] equation.
+
+Artin’s (9.1.5) uses $GL_n$ for $O_{3,1}$, where $n=4$ is forced by the size of the form. [S1, printed p. 262, PDF p. 274]
+
 ## Orthogonal Matrices
 
 > [!info] Orthogonal matrix
@@ -160,7 +166,7 @@ A [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms#Hermit
 
 ## Real and Complex Versions
 
-Unless explicitly stated otherwise, Artin uses $GL_n$, $SL_n$, $O_n$, and $SP_{2n}$ for the **real** groups in Chapter 9. Their complex analogues are defined by the same polynomial equations over $\mathbb C$.
+Except in §9.8, Artin uses $GL_n$, $SL_n$, $O_n$, and $SP_{2n}$ for the **real** groups in Chapter 9. Their complex analogues are defined by the same polynomial equations over $\mathbb C$.
 
 The complex orthogonal group and the unitary group must not be confused:
 $$
@@ -195,7 +201,7 @@ and $\rho(A)=0$ only when $A=0$. Hence $\rho$ embeds $GL_n(\mathbb C)$ into $GL_
 1. Each defining equation is preserved by products and inverses, so it defines a group.
 2. Orthogonal and unitary matrices have columns forming orthonormal bases for the corresponding products.
 3. Lorentz and symplectic matrices have analogous column relations for indefinite or skew-symmetric forms.
-4. The topology inherited from the ambient matrix space distinguishes compact, connected, and disconnected classical groups.
+4. The [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|topology]] inherited from the ambient matrix space distinguishes compact, connected, and disconnected classical groups.
 5. Every real symplectic matrix has determinant $1$; the equation alone first gives only $(\det P)^2=1$, and connectedness eliminates the negative sign.
 
 ## Examples
@@ -222,8 +228,24 @@ and $\rho(A)=0$ only when $A=0$. Hence $\rho$ embeds $GL_n(\mathbb C)$ into $GL_
 > $$
 > Its entries become arbitrarily large, so $O_{3,1}$ is not bounded.
 
+> [!example] A triangular matrix group
+> The [[01 - Group Theory/Concepts/Heisenberg Group|Heisenberg group]] consists of real upper unitriangular $3\times3$ matrices. Its diagonal forces determinant one. It lies in $SL_3(\mathbb R)$, and its only orthogonal element is $I$, since an upper triangular orthogonal matrix has an inverse that is both upper and lower triangular.
+
+> [!example] A low-dimensional link between classical groups
+> In the [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover#The Spin Homomorphism|spin homomorphism]], conjugation by a unit quaternion acts orthogonally on the three-dimensional space of imaginary quaternions. This gives a surjection $SU(2)\to SO(3)$ with kernel $\{\pm I\}$.
+
+## Theorems
+
+> [!abstract] Proposition (independent) — Realification of the unitary group
+> Under $\rho$, $U_n$ maps onto $O_{2n}(\mathbb R)\cap SP_{2n}(\mathbb R)$.
+
+**Proof.** The identity $\rho(A^*)=\rho(A)^{\mathsf T}$ makes unitarity equivalent to orthogonality of the realification. An orthogonal matrix $Q$ satisfies $Q^{\mathsf T}JQ=J$ exactly when it commutes with $J$, which is multiplication by $-i$ on $\mathbb C^n$. Commutation means complex linearity, so $Q=\rho(A)$ for a unique complex matrix $A$, and orthogonality forces $A$ to be unitary.
+
+This identification explains the [[04 - Linear Algebra and Modules/Concepts/Path Connectedness and Path Components#Use the spectral theorem|paths obtained by varying eigenvalue phases]] inside the orthogonal symplectic subgroup. The [[04 - Linear Algebra and Modules/Concepts/Normal Operators and the Spectral Theorem#Spectral Theorem|unitary spectral theorem]] supplies an orthonormal eigenbasis. More generally, a commuting family of unitaries is diagonal in a common orthonormal basis. Its [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity|centralizer]] preserves every common eigenspace.
+
 ## Related Concepts
 
+- [[09 - Set Theory and Foundations/Concepts/Fibers of a Map|Fibers of a Map]] identifies the special linear group as the fiber of the determinant over $1$.
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Special Matrices|Matrix Representation — Special Matrices]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
@@ -232,9 +254,10 @@ and $\rho(A)=0$ only when $A=0$. Hence $\rho$ embeds $GL_n(\mathbb C)$ into $GL_
 - [[04 - Linear Algebra and Modules/Concepts/Indefinite Bilinear Forms and Lorentz Groups|Indefinite Bilinear Forms and Lorentz Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
-- [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms#Hermitian Matrices|Hermitian Matrices]]
-- [[01 - Group Theory/Concepts/Symmetric Groups#Permutation Matrices|Permutation Matrices]]
+- [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms#Hermitian Matrices|Bilinear and Hermitian Forms — Hermitian Matrices]]
+- [[01 - Group Theory/Concepts/Symmetric Groups#Permutation Matrices|Symmetric Groups — Permutation Matrices]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
+- [[01 - Group Theory/Concepts/Heisenberg Group|Heisenberg Group]]
 
 ## Exercises
 
@@ -242,6 +265,7 @@ and $\rho(A)=0$ only when $A=0$. Hence $\rho$ embeds $GL_n(\mathbb C)$ into $GL_
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status

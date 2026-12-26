@@ -38,7 +38,7 @@ This is the definition used for spectra in **Lang, Chapter IX, Exercise 14**, pr
 
 Connectedness asks whether the whole space can be split into two pieces that are topologically separated from each other. It does not prohibit a decomposition into intersecting closed pieces. This distinction explains why two intersecting algebraic curves can form a connected but reducible space.
 
-For $\operatorname{Spec}(A)$, a clopen decomposition records an algebraic decomposition of $A$ into a product. An idempotent acts as an indicator: it is $1$ on one factor and $0$ on the other.
+For $\operatorname{Spec}(A)$ in the [[08 - Arithmetic Geometry/Concepts/Zariski Topology|Zariski topology]], a clopen decomposition records an algebraic decomposition of $A$ into a product. An [[02 - Ring Theory/Concepts/Nilpotent and Idempotent Elements|idempotent]] acts as an indicator: it is $1$ on one factor and $0$ on the other.
 
 ## Key Properties
 
@@ -48,7 +48,7 @@ If $f:X\to Y$ is continuous and $C\subseteq X$ is connected, then $f(C)$ is conn
 
 ### Closures, unions, and connected components
 
-The following are the elementary component properties in [Stacks, Lemma 5.7.3](https://stacks.math.columbia.edu/tag/004T).
+The following component properties and common-point argument appear in the statement and proof of [Stacks, Lemma 5.7.3](https://stacks.math.columbia.edu/tag/004T).
 
 - **Closure:** If $C$ is connected, so is $\overline C$. A separation of $\overline C$ forces $C$ into one of its closed pieces, hence forces its closure there too.
 - **Union with a common point:** If connected subsets $C_i$ all contain $x$, then $\bigcup_i C_i$ is connected. In any separation, each $C_i$ must lie in the piece containing $x$.
@@ -62,49 +62,7 @@ The union property makes $C(x)$ connected. Every connected set meeting it has co
 
 Components need not be open; see the rational-number example below. If $X$ has only finitely many components, however, each is open because its complement is a finite union of closed components.
 
-## Connectedness of a Ring Spectrum
-
-Throughout this section, rings are commutative with identity. Lang asks for the following equivalences in **Chapter IX, Exercise 14**, printed p. 411 / PDF p. 426:
-
-$$
-\begin{aligned}
-\operatorname{Spec}(A)\text{ is connected}
-&\Longleftrightarrow \text{every }e\in A\text{ with }e^2=e\text{ belongs to }\{0,1\}\\
-&\Longleftrightarrow A\text{ is not a product of two nonzero rings}.
-\end{aligned}
-$$
-
-The full independent proof is in [[02 - Ring Theory/Exercises/Exercise R275 - Connectedness of Spec and Idempotents in Commutative Rings|Exercise R275]]. Its mechanism is as follows.
-
-**From an idempotent to a separation.** If $e^2=e$, then $e(1-e)=0$ and $e+(1-e)=1$. Every prime contains exactly one of $e$ and $1-e$, so
-
-$$
-\operatorname{Spec}(A)=D(e)\amalg D(1-e),
-\qquad D(e)=V(1-e).
-$$
-
-Both pieces are clopen. If $e\ne0,1$, both are nonempty: for example, $D(e)=\varnothing$ would make $e$ nilpotent, whereas an idempotent satisfies $e^n=e$ for every $n\ge1$ and therefore would be zero.
-
-**From a separation to an idempotent.** Write the two closed pieces as $V(I)$ and $V(J)$. Disjointness gives $I+J=A$, so choose $a\in I,b\in J$ with $a+b=1$. Their union is the whole spectrum, giving $IJ\subseteq\sqrt{(0)}$; choose $N\ge1$ with $(ab)^N=0$. Split the expansion of $(a+b)^{2N}=1$ into the terms with exponent of $a$ at least $N$ and the remaining terms. The two sums $e,f$ satisfy
-
-$$
-e+f=1,\qquad e\in I,\qquad f\in J,\qquad ef=0.
-$$
-
-Indeed, the first sum is divisible by $a^N$ and the second by $b^N$. Hence $e^2=e$ and $f^2=f$. Neither is zero or one, since that would put $1$ in $I$ or $J$ and make one closed piece empty.
-
-**From an idempotent to a product.** The maps
-
-$$
-A\longrightarrow Ae\times A(1-e),\qquad
-a\longmapsto(ae,a(1-e)),
-$$
-
-and $(u,v)\mapsto u+v$ are inverse ring isomorphisms; the factors have identities $e$ and $1-e$. Conversely, a product of two nonzero rings has the nontrivial idempotent $(1,0)$.
-
-For the zero ring, $\operatorname{Spec}(A)=\varnothing$ and $0=1$, so the displayed criterion still holds with this note's convention. With the Stacks convention, append the hypothesis $A\ne0$.
-
-## Connectedness, Path Connectedness, and Irreducibility
+### Connectedness, Path Connectedness, and Irreducibility
 
 For path concatenation, path components, the local path-connectedness criterion, and matrix-group constructions, see [[04 - Linear Algebra and Modules/Concepts/Path Connectedness and Path Components|Path Connectedness and Path Components]].
 
@@ -141,8 +99,65 @@ An [[08 - Arithmetic Geometry/Concepts/Irreducible Topological Spaces and Compon
 >
 > For every sufficiently small $\delta>0$, the intermediate value theorem shows that $u([a,a+\delta])$ contains $[0,u(a+\delta)]$. Within this interval there are arbitrarily small positive numbers at which $\sin(1/x)=1$, and others at which it is $-1$. Thus $v$ attains both values arbitrarily close to $a$ from the right, contradicting its continuity at $a$. No such path exists. This independent example uses only interval connectedness, the intermediate value theorem, and elementary compactness in $\mathbb R$.
 
+## Theorems
+
+### Continuous maps into discrete spaces
+
+> [!abstract] Proposition — Constancy on connected components
+> A continuous map $f:X\to D$ into a discrete space is constant on each connected component.
+
+**Independent proof.** The image of a component is connected. If it contained two points, a singleton and its complement would separate it. Equivalently, every [[09 - Set Theory and Foundations/Concepts/Fibers of a Map|fiber]] is clopen and therefore contains the whole component of each of its points.
+
+For example, let $N$ be a [[01 - Group Theory/Concepts/Discrete and Dense Subgroups|discrete]] [[01 - Group Theory/Concepts/Normal Subgroups|normal subgroup]] of a connected topological group $G$. For each $n\in N$, the map $g\mapsto gng^{-1}$ takes values in $N$ by normality. It is continuous for the subspace topology and equals $n$ at the identity. It follows that $N$ lies in the center. No path between two given elements is required.
+
+### Connectedness of a Ring Spectrum
+
+> [!abstract] Exercise 14 (Lang, Ch. IX) — Connected spectrum
+> For a commutative ring $A$ with identity, connectedness of the spectrum is equivalent to the absence of a nontrivial idempotent, or to the absence of a nontrivial product splitting [S2, printed p. 411, PDF p. 426].
+
+$$
+\begin{aligned}
+\operatorname{Spec}(A)\text{ is connected}
+&\Longleftrightarrow \text{every }e\in A\text{ with }e^2=e\text{ belongs to }\{0,1\}\\
+&\Longleftrightarrow A\text{ is not a product of two nonzero rings}.
+\end{aligned}
+$$
+
+The full independent proof is in [[02 - Ring Theory/Exercises/Exercise R275 - Connectedness of Spec and Idempotents in Commutative Rings|Exercise R275]]. Its mechanism is as follows.
+
+Use the standard prime ideal facts that every proper ideal lies in a maximal ideal and that the nilradical is the intersection of all [[02 - Ring Theory/Concepts/Prime and Maximal Ideals|prime ideals]]. In particular $D(a)$ is empty exactly when $a$ is nilpotent.
+
+**From an idempotent to a separation.** If $e^2=e$, then $e(1-e)=0$ and $e+(1-e)=1$. Every prime contains exactly one of $e$ and $1-e$, so
+
+$$
+\operatorname{Spec}(A)=D(e)\amalg D(1-e),
+\qquad D(e)=V(1-e).
+$$
+
+Both pieces are clopen. If $e\ne0,1$, both are nonempty: for example, $D(e)=\varnothing$ would make $e$ nilpotent, whereas an idempotent satisfies $e^n=e$ for every $n\ge1$ and therefore would be zero.
+
+**From a separation to an idempotent.** Write the two closed pieces as $V(I)$ and $V(J)$. Disjointness gives $I+J=A$, so choose $a\in I,b\in J$ with $a+b=1$. Their union is the whole spectrum, giving $IJ\subseteq\sqrt{(0)}$; choose $N\ge1$ with $(ab)^N=0$. Split the expansion of $(a+b)^{2N}=1$ into the terms with exponent of $a$ at least $N$ and the remaining terms. The two sums $e,f$ satisfy
+
+$$
+e+f=1,\qquad e\in I,\qquad f\in J,\qquad ef=0.
+$$
+
+Indeed, the first sum is divisible by $a^N$ and the second by $b^N$. Hence $e^2=e$ and $f^2=f$. Neither is zero or one, since that would put $1$ in $I$ or $J$ and make one closed piece empty.
+
+**From an idempotent to a product.** The maps
+
+$$
+A\longrightarrow Ae\times A(1-e),\qquad
+a\longmapsto(ae,a(1-e)),
+$$
+
+and $(u,v)\mapsto u+v$ are inverse ring isomorphisms; the factors have identities $e$ and $1-e$. Conversely, a product of two nonzero rings has the nontrivial idempotent $(1,0)$.
+
+For the zero ring, $\operatorname{Spec}(A)=\varnothing$ and $0=1$, so the displayed criterion still holds with this note's convention. With the Stacks convention, append the hypothesis $A\ne0$.
+
 ## Related Concepts
 
+- [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]] applies connected components to discrete normal subgroups of matrix groups.
 - [[04 - Linear Algebra and Modules/Concepts/Path Connectedness and Path Components|Path Connectedness and Path Components]]
 - [[08 - Arithmetic Geometry/Concepts/Zariski Topology|Zariski Topology]]
 - [[08 - Arithmetic Geometry/Concepts/Irreducible Topological Spaces and Components|Irreducible Topological Spaces and Components]]
@@ -150,6 +165,9 @@ An [[08 - Arithmetic Geometry/Concepts/Irreducible Topological Spaces and Compon
 - [[02 - Ring Theory/Concepts/Nilpotent and Idempotent Elements|Nilpotent and Idempotent Elements]]
 - [[02 - Ring Theory/Concepts/Product Rings and the Chinese Remainder Theorem|Product Rings and the Chinese Remainder Theorem]]
 - [[02 - Ring Theory/Concepts/Prime and Maximal Ideals|Prime and Maximal Ideals]]
+- [[01 - Group Theory/Concepts/Discrete and Dense Subgroups|Discrete and Dense Subgroups]]
+- [[01 - Group Theory/Concepts/Normal Subgroups|Normal Subgroups]]
+- [[09 - Set Theory and Foundations/Concepts/Fibers of a Map|Fibers of a Map]]
 
 ## Exercises
 
@@ -157,6 +175,7 @@ An [[08 - Arithmetic Geometry/Concepts/Irreducible Topological Spaces and Compon
 TABLE status, difficulty, source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 SORT file.name ASC
 ```
 
@@ -164,4 +183,4 @@ SORT file.name ASC
 
 - **Book source and primary algebraic application:** [S2, Serge Lang, *Algebra*, revised third edition, Chapter IX, Exercise 14, printed p. 411, PDF p. 426] supplies the connectedness definition for spectra and asks for the idempotent/product-ring equivalence. The original PDF page was rendered and inspected. Lang poses the equivalence as an exercise; it is not a proof contained in that page. R275 gives the independent solution, whose construction is summarized above.
 - **General topology source:** Stacks Definition 5.7.1 and Lemmas 5.7.2–5.7.3, linked at the relevant statements, supply the component framework and general topology results with proofs. The short arguments here are written in the notation of this note. The difference in the empty-space convention is stated explicitly.
-- **Independent applications:** The coordinate-axis, product-ring, dual-number, rational-number, and sine-curve examples are verified in the note. The irreducibility of the spectrum of a domain is justified in the linked irreducibility concept. The sine-curve discussion declares its elementary real-analysis inputs. No general theorem identifying connected components with clopen subsets is assumed: components need not be open.
+- **Independent applications:** The discrete-target argument and the coordinate-axis, product-ring, dual-number, rational-number, and sine-curve examples are verified in the note. The irreducibility of the spectrum of a domain is justified in the linked irreducibility concept. The sine-curve discussion declares its elementary real-analysis inputs. No general theorem identifying connected components with clopen subsets is assumed: components need not be open.

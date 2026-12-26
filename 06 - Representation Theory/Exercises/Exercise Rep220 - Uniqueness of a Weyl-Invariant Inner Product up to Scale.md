@@ -87,6 +87,9 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Root Systems#Reflections and Weyl Group|Reflections and Weyl Group]]
 - [[06 - Representation Theory/Concepts/Representation Theory#Fundamental Theorems|Schur's Lemma]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms#Relation to Forms and Self-Adjoint Operators|Forms and Self-Adjoint Operators]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
+- [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
+- [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
 
 ## Related Exercises
 

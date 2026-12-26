@@ -72,6 +72,7 @@ created: 2026-12-26
 - [[01 - Group Theory/Concepts/Heisenberg Group#Commutators, Center, and Quotient|Heisenberg Group]]
 - [[06 - Representation Theory/Concepts/Lie Algebras#Subalgebras and Ideals|Subalgebras and Ideals]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
+- [[06 - Representation Theory/Concepts/Connected Lie Subgroups and Integration of Homomorphisms|Connected Lie Subgroups and Integration of Homomorphisms]]
 
 ## Related Exercises
 

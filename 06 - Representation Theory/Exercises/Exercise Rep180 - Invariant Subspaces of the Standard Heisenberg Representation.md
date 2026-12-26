@@ -70,6 +70,7 @@ created: 2026-12-21
 - [[01 - Group Theory/Concepts/Heisenberg Group|Heisenberg Group]]
 - [[06 - Representation Theory/Concepts/Representation Theory|Subrepresentations and Irreducibility]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Standard Basis and Coordinates]]
+- [[04 - Linear Algebra and Modules/Concepts/Subspaces|Subspaces]]
 
 ## Related Exercises
 

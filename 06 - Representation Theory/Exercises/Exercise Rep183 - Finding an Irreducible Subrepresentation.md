@@ -52,6 +52,7 @@ created: 2026-12-21
 - [[06 - Representation Theory/Concepts/Representation Theory|Subrepresentations and irreducibility]]
 - [[06 - Representation Theory/Concepts/Representations of Lie Algebras|Invariant subspaces for Lie algebras]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and dimension]]
+- [[04 - Linear Algebra and Modules/Concepts/Subspaces|Subspaces]]
 
 ## Related Exercises
 

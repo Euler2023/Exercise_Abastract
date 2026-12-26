@@ -60,6 +60,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Lie Groups#Mapping Degree|Mapping Degree]]
 - [[09 - Set Theory and Foundations/Concepts/Fibers of a Map#Definition|Fibers of a Map]]
 - [[04 - Linear Algebra and Modules/Concepts/Path Connectedness and Path Components#Continuous images and elementary constructions|Continuous Images and Paths]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
 
 ## Related Exercises
 

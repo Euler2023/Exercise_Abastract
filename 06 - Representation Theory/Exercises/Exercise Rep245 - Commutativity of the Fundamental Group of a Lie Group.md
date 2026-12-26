@@ -87,6 +87,7 @@ created: 2026-12-26
 
 - [[06 - Representation Theory/Concepts/Lie Groups#Fundamental Groups|Fundamental Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Path Connectedness and Path Components#Topological Groups and the Identity Path Component|Topological Groups and the Identity Path Component]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
 
 ## Related Exercises
 

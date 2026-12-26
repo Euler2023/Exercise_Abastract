@@ -112,6 +112,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Weyl Character Formula#The Weyl Denominator Formula|The Weyl Denominator Formula]]
 - [[06 - Representation Theory/Concepts/Root Systems#Classical Root Systems|Classical Root Systems]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
 
 ## Related Exercises
 

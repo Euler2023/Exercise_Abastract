@@ -58,7 +58,7 @@ Thus $P(y)=x_0I+x_1\mathbf i+x_2\mathbf j+x_3\mathbf k$ is a unit quaternion. Th
 
 ## Intuition
 
-Conjugating by $P$ rotates $V$. Replacing $P$ by $-P$ leaves the whole rotation unchanged. If we remember only the image of $\mathbf i$, we can replace $P$ by any $PD$ with $D$ diagonal in $SU_2$. This distinction between two lifts of a rotation and a whole circle of lifts of a direction is the key to [[04 - Linear Algebra and Modules/Exercises/Exercise LA289 - Fibres of the First-Column Map on SO3|LA289]].
+Conjugating by $P$ rotates $V$. This is precisely the [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|adjoint action]] of $SU_2$ on $\mathfrak{su}_2$. Replacing $P$ by $-P$ leaves the whole rotation unchanged. If we remember only the image of $\mathbf i$, we can replace $P$ by any $PD$ with $D$ diagonal in $SU_2$. This distinction between two lifts of a rotation and a whole circle of lifts of a direction is the key to [[04 - Linear Algebra and Modules/Exercises/Exercise LA289 - Fibres of the First-Column Map on SO3|LA289]].
 
 ## Key Properties
 
@@ -103,6 +103,8 @@ This calculation holds for every real $\theta$. Proposition 9.3.5 below allows u
 
 The map $\gamma$ (also written $\varphi$) is the spin double cover. Its fibres are antipodal pairs, giving $SO_3\simeq S^3/\{\pm1\}=\mathbb{RP}^3$ [S1, §9.4, (9.4.2), printed p. 270, PDF p. 282].
 
+**Which representations descend?** The kernel is discrete and $SU_2\simeq S^3$ is simply connected, so this is the [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|universal cover]]. A representation factors through $SO_3$ precisely when $-I$ acts as the identity. In $\operatorname{Sym}^m(\mathbb C^2)$ the action on each product of $m$ vectors is $(-1)^m$. Thus exactly the even degrees descend. The corresponding [[06 - Representation Theory/Concepts/sl2 Representations|infinitesimal representation]] has highest weight $m$.
+
 ### Conjugacy Classes
 
 > [!abstract] Proposition 9.3.5 (Artin, §9.3) — Latitudes
@@ -127,6 +129,10 @@ The [[06 - Representation Theory/Concepts/Hopf Fibration#From a unit vector to a
 
 ## Related Concepts
 
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]] identifies the fundamental group of the rotation group from its two lifts.
+- [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|Adjoint Representation and Invariant Trace Forms]] interprets the spin map as conjugation on the Lie algebra.
+- [[06 - Representation Theory/Concepts/sl2 Representations|sl₂ Representations]] explains the symmetric powers and their highest weights.
+- [[06 - Representation Theory/Concepts/Fiber Bundles and Fibrations|Fiber Bundles and Fibrations]] compares the rotation group with the circle fiber in the first-column map.
 - [[06 - Representation Theory/Concepts/Hopf Fibration|Hopf Fibration]] — The first column of the spin rotation records the complex line of a unit vector.
 - [[09 - Set Theory and Foundations/Concepts/Fibers of a Map|Fibers of a Map]] — For conjugation the stabilizer is a centralizer, and its left cosets give the Hopf circles.
 - [[01 - Group Theory/Concepts/Quaternion Group|Quaternion Group]]
@@ -141,10 +147,11 @@ The [[06 - Representation Theory/Concepts/Hopf Fibration#From a unit vector to a
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status
 
 - **Artin's results.** S1 is Michael Artin, *Algebra*, 2nd ed. The matrix model, latitudes and longitudes follow §9.3, printed pp. 266–268, PDF pp. 278–280. The argument for Proposition 9.3.5 expands Lemma 9.3.6. Theorem 9.4.1 is stated on printed p. 269, PDF p. 281. The sketch above follows the proof on printed pp. 271–272, PDF pp. 283–284, using the axis-angle description of rotations. The antipodal quotient is (9.4.2), printed p. 270, PDF p. 282.
-- **Independent calculations.** The scalar-vector product, centralizers and rotation classes are derived here. The comparison of Exercises 2.3 and 4.2 [S1, printed p. 284, PDF p. 296] is summarized above. [[06 - Representation Theory/Concepts/Hopf Fibration#Source and Proof Status|Hopf Fibration]] gives the full derivation and distinguishes the treatments by Hatcher, Hall and Artin. We use the quotient topology and the compact-to-Hausdorff continuous bijection theorem without proof.
+- **Independent calculations.** The scalar-vector product, centralizers, rotation classes and parity test are derived here. The universal cover argument uses simple connectedness of the three-sphere and the covering criterion cited on the linked page. The comparison of Exercises 2.3 and 4.2 [S1, printed p. 284, PDF p. 296] is summarized above. [[06 - Representation Theory/Concepts/Hopf Fibration#Source and Proof Status|Hopf Fibration]] gives the full derivation and distinguishes the treatments by Hatcher, Hall and Artin. We use the quotient topology and the compact-to-Hausdorff continuous bijection theorem without proof.
 

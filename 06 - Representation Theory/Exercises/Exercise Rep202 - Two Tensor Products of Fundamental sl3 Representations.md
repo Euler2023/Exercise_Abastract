@@ -100,6 +100,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Representations of Lie Algebras#Dual Representation|Dual Representation]]
 - [[04 - Linear Algebra and Modules/Concepts/Exterior Algebra|Exterior Algebra]]
 - [[06 - Representation Theory/Concepts/Weights and Weight Spaces|Weights and Weight Spaces]]
+- [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
 
 ## Related Exercises
 

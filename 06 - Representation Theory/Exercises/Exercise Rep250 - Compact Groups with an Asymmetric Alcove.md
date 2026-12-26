@@ -79,6 +79,10 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Root Systems#Alcoves and Affine Reflections|Alcoves and affine reflections]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[01 - Group Theory/Concepts/Group Actions|Group Actions]]
+- [[06 - Representation Theory/Concepts/Connected Lie Subgroups and Integration of Homomorphisms|Connected Lie Subgroups and Integration of Homomorphisms]]
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]]
+- [[06 - Representation Theory/Concepts/Weyl Groups and Weyl Chambers|Weyl Groups and Weyl Chambers]]
+- [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|Lattices in Euclidean Space]]
 
 ## Related Exercises
 

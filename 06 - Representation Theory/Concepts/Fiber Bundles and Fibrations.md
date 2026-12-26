@@ -60,7 +60,7 @@ One chart identifies **all** the fibers over $U$ with copies of $F$ at once. In 
 >
 > Hatcher calls $p$ a **fibration** if this holds for every space $X$ [printed p. 375, PDF p. 192]. This is the **Hurewicz fibration** convention.
 
-For a one-point $X$ this is path lifting. For general $X$ the lifts must vary continuously with $x$. The definition asks for existence and allows more than one lift.
+For a one-point $X$ this is path lifting. For general $X$ the lifts must vary continuously with $x$. The definition asks for existence and allows more than one lift. A [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|covering map]] is locally a product with a discrete fiber. For two lifts of the same path, equality and inequality both persist locally in these charts. Connectedness of the interval thus forces equality everywhere if their initial points agree.
 
 ### Serre fibration
 
@@ -175,10 +175,13 @@ Return to the triangle. Along a path from $0$ to $1$ the minimum formula sends t
 > \longrightarrow\pi_1(B).
 > $$
 
-**Application of the sequence, used without proof.** Hall uses this segment in the proof of Theorem 13.7 [S10, §13.2, (13.1), printed p. 376, PDF p. 380]. If the two outside groups vanish, exactness makes the middle arrow an isomorphism. In the [[06 - Representation Theory/Concepts/Hopf Fibration#What the Hopf map generates|Hopf calculation]], $\pi_2(S^2)\cong\mathbb Z$. The connecting map to $\pi_1(S^1)$ is an isomorphism [Hatcher, §4.2, Example 4.51, printed p. 380, PDF p. 195]. Dropping the first term would lose precisely this information.
+**Application of the sequence, used without proof.** Hall uses this segment in the proof of Theorem 13.7 [S10, §13.2, (13.1), printed p. 376, PDF p. 380]. If the two outside groups vanish, exactness makes the middle arrow an isomorphism. For example, $SO(n-1)\to SO(n)\to S^{n-1}$ induces $\pi_1(SO(n-1))\cong\pi_1(SO(n))$ for $n\ge4$, using $\pi_1(S^k)=\pi_2(S^k)=0$ for $k\ge3$. At $n=3$ the first outside group is $\mathbb Z$, and the inclusion sends a full turn in $SO(2)$ to the nontrivial class of order two, as seen by lifting to the [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover|spin cover]]. In the [[06 - Representation Theory/Concepts/Hopf Fibration#What the Hopf map generates|Hopf calculation]], $\pi_2(S^2)\cong\mathbb Z$. The connecting map to $\pi_1(S^1)$ is an isomorphism [Hatcher, §4.2, Example 4.51, printed p. 380, PDF p. 195]. Dropping the first term would lose precisely this information.
 
 ## Related Concepts
 
+- [[06 - Representation Theory/Concepts/Covering Maps and Fundamental Groups|Covering Maps and Fundamental Groups]] explains the special role of discrete fibers and unique path lifting.
+- [[06 - Representation Theory/Concepts/Lie Groups#Quotient Manifolds|Lie Groups]] constructs the homogeneous spaces underlying the column maps.
+- [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover|SU2, Quaternions, and the Spin Cover]] computes the lifted endpoint of a full turn.
 - [[09 - Set Theory and Foundations/Concepts/Fibers of a Map|Fibers of a Map]] gives an individual fiber its subspace topology. Local triviality compares a whole neighborhood of fibers.
 - [[06 - Representation Theory/Concepts/Hopf Fibration|Hopf Fibration]] compares two nontrivial circle bundles over the same sphere, both of which lift homotopies.
 
@@ -188,10 +191,11 @@ Return to the triangle. Along a path from $0$ to $1$ the minimum formula sends t
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status
 
-- **S10.** Brian C. Hall, *Lie Groups, Lie Algebras, and Representations*, 2nd ed., §13.2. Definition 13.6, Theorem 13.7 and (13.1) are on printed p. 376, PDF p. 380. Proposition 13.9 and (13.2) are on printed p. 377, PDF p. 381. The change of column and local frame chart above are independent calculations.
+- **S10.** Brian C. Hall, *Lie Groups, Lie Algebras, and Representations*, 2nd ed., §13.2. Definition 13.6, Theorem 13.7 and (13.1) are on printed p. 376, PDF p. 380. Proposition 13.9 and (13.2) are on printed p. 377, PDF p. 381. The change of column, local frame chart and lifting comparison are independent calculations. The homotopy groups of spheres used in the stabilization argument are imported.
 - **Hatcher.** Allen Hatcher, *Algebraic Topology*, [local double-page PDF](file:///E:/project/math/ant/input/Algebraic%20Topology%20-%20Allen%20Hatcher%20%282002%2C%20double-page%29.pdf) and [online copy](https://math.uchicago.edu/~farb/algtop2023/Hatcher.pdf#page=192). The definitions and product example are in §4.2, printed pp. 375–377, PDF pp. 192–193. Theorem 4.41 is used without proof. The sketch of Proposition 4.48 follows printed pp. 379–380, PDF pp. 194–195. The stronger theorem for paracompact bases is cited by Hatcher without proof. Spanier was not checked independently.
 - **Fibers along paths.** The argument for [Proposition 4.61](https://math.uchicago.edu/~farb/algtop2023/Hatcher.pdf#page=207) follows §4.3, printed p. 405, PDF p. 207. Hatcher poses the triangle example as [Exercise 9](https://math.uchicago.edu/~farb/algtop2023/Hatcher.pdf#page=214), printed p. 419, PDF p. 214. The minimum formula and explicit return map are independent derivations.

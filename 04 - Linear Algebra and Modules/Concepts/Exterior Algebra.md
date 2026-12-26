@@ -28,7 +28,7 @@ created: 2026-09-29
 > \qquad \bigwedge E=\bigoplus_{r\ge0}\bigwedge^r E.
 > $$
 >
-> Here $T(E)=\bigoplus_{r\ge0}E^{\otimes r}$ and $\bigwedge^0E=R$. Its degree-$r$ quotient represents alternating $r$-multilinear maps:
+> Here the [[04 - Linear Algebra and Modules/Concepts/Tensor Product|tensor]] algebra is $T(E)=\bigoplus_{r\ge0}E^{\otimes r}$ and $\bigwedge^0E=R$. Its degree-$r$ quotient represents alternating $r$-multilinear maps:
 >
 > $$
 > \operatorname{Hom}_R(\bigwedge^rE,M)
@@ -39,20 +39,20 @@ The element represented by $v_1\otimes\cdots\otimes v_r$ is written $v_1\wedge\c
 
 ## Intuition
 
-The wedge product records an ordered family while discarding repetitions and linear dependence. A nonzero decomposable degree-$r$ vector over a field determines an $r$-dimensional subspace, together with a nonzero scale in its determinant line. General exterior vectors need not be decomposable.
+Over a field, the wedge of a finite family vanishes exactly when the vectors are dependent. A dependence allows one vector to be expanded in the others. Conversely an independent family extends to a basis, where its wedge is a basis vector. Over rings the forward implication from dependence can fail, since a nonzero coefficient need not be invertible. For instance $2\in\mathbb Z/4\mathbb Z$ is a nonzero degree-one element killed by $2$. A nonzero decomposable degree-$r$ vector over a field determines an $r$-dimensional subspace, together with a nonzero scale in its determinant line. General exterior vectors need not be decomposable.
 
 ## Key Properties
 
 ### Basis, degree, and maps
 
-For a free module with basis $e_1,\ldots,e_n$, the monomials
+For a [[04 - Linear Algebra and Modules/Concepts/Free Modules|free module]] with basis $e_1,\ldots,e_n$, the monomials
 
 $$
 e_{i_1}\wedge\cdots\wedge e_{i_r},
 \qquad i_1<\cdots<i_r,
 $$
 
-form a basis of $\bigwedge^rE$, of rank $\binom nr$. Reordering and deleting repetitions prove spanning. For each increasing set $I$, the determinant of the selected coordinate rows is an alternating form which takes value $1$ on $e_I$ and $0$ on the other increasing basis candidates; these forms prove independence. Hence $\bigwedge^rE=0$ for $r>n$ and the full exterior algebra has rank $2^n$.
+form a basis of $\bigwedge^rE$, of rank $\binom nr$. Reordering and deleting repetitions prove spanning. For each increasing set $I$, the [[04 - Linear Algebra and Modules/Concepts/Determinants|determinant]] of the selected coordinate rows is an alternating form which takes value $1$ on $e_I$ and $0$ on the other increasing basis candidates; these forms prove independence. Hence $\bigwedge^rE=0$ for $r>n$ and the full exterior algebra has rank $2^n$.
 
 A linear map $f:E\to F$ induces $\bigwedge^r f$ by applying $f$ to every factor. The universal property proves that this is well-defined and that exterior powers respect composition and identities. For homogeneous elements of degrees $r,s$, swapping the factors gives
 
@@ -69,7 +69,7 @@ $$
 \operatorname{tr}(\bigwedge^r f)T^{n-r}.
 $$
 
-The finite free duality is
+The norm on exterior powers from an inner product is computed by [[04 - Linear Algebra and Modules/Concepts/Gram Determinants#Exterior-power norm|Gram determinants]]. The finite free duality is
 
 $$
 \bigwedge^r(E^\vee)\cong(\bigwedge^rE)^\vee,
@@ -78,7 +78,7 @@ $$
 =\det(\lambda_j(v_i)).
 $$
 
-The increasing exterior bases and their duals verify this isomorphism. Evaluating the same determinant after $f$ proves that exterior powers commute with transposes. The linked exercises give the full coefficient and pairing proofs.
+The increasing exterior bases and their duals verify this isomorphism. Evaluating the same determinant after $f$ proves that exterior powers commute with transposes. To see the coefficient formula, expand $\det(TI-f)$ in its columns. Selecting $r$ columns of $-f$ leaves the corresponding principal minor times $(-1)^r T^{n-r}$. The same minors are the diagonal entries of $\bigwedge^r f$ in the increasing basis.
 
 ### Alternating forms and contraction
 
@@ -120,6 +120,13 @@ In the first identity the two orders of deleting distinct factors cancel; in the
 > [!example] A nondecomposable vector
 > Over a field of characteristic different from $2$, put $w=e_1\wedge e_2+e_3\wedge e_4$ in $\bigwedge^2k^4$. Then $w\wedge w=2e_1\wedge e_2\wedge e_3\wedge e_4\ne0$. A decomposable $u\wedge v$ has square zero, so $w$ is not decomposable.
 
+## Theorems
+
+> [!abstract] Proposition (independent) — Exterior square and antisymmetric tensors
+> Over a field of characteristic different from $2$, the map $v\wedge w\mapsto \tfrac12(v\otimes w-w\otimes v)$ identifies $\bigwedge^2 V$ with the $-1$ eigenspace of the flip $\tau$ on $V\otimes V$.
+
+**Proof.** The alternating expression induces a map on the exterior square. Its composite with the quotient back to $\bigwedge^2V$ is the identity. The reverse composite is $(I-\tau)/2$, which fixes every tensor satisfying $\tau z=-z$. The construction commutes with $A\otimes A$ for any endomorphism $A$ because the flip does. In characteristic $2$, a nonzero $v\otimes v$ also satisfies $\tau z=-z$ and maps to zero in the quotient.
+
 ## Related Concepts
 
 - [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
@@ -127,6 +134,7 @@ In the first identity the two orders of deleting distinct factors cancel; in the
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor|Hom Functor]]
 - [[02 - Ring Theory/Concepts/Filtered and Graded Algebras|Filtered and Graded Algebras]]
 - [[02 - Ring Theory/Concepts/Clifford Algebras|Clifford Algebras]]
+- [[04 - Linear Algebra and Modules/Concepts/Free Modules|Free Modules]]
 
 ## Exercises
 
@@ -134,6 +142,7 @@ In the first identity the two orders of deleting distinct factors cancel; in the
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 SORT file.name ASC
 ```
 

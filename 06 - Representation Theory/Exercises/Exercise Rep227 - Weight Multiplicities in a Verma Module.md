@@ -101,6 +101,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Weights and Weight Spaces#Multiplicity|Weight Multiplicity]]
 - [[06 - Representation Theory/Concepts/Root Systems#Simple Roots and Positive Roots|Simple Roots and Positive Roots]]
 - [[06 - Representation Theory/Concepts/Semisimple Lie Algebras#Universal Enveloping Algebra|Universal Enveloping Algebra]]
+- [[06 - Representation Theory/Concepts/Lie Algebras#Universal Enveloping Algebra|Universal Enveloping Algebra and PBW Bases]]
 
 ## Related Exercises
 

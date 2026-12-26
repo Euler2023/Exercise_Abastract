@@ -66,6 +66,7 @@ created: 2026-12-26
 - [[06 - Representation Theory/Concepts/Lie Algebras#Important Ideals|Important Ideals]]
 - [[06 - Representation Theory/Concepts/Lie Algebras#Semisimple and Simple|Semisimple and Simple Lie Algebras]]
 - [[06 - Representation Theory/Concepts/Representations of Lie Algebras#Irreducibility and Complete Reducibility|Irreducibility and Complete Reducibility]]
+- [[06 - Representation Theory/Concepts/Semisimple Lie Algebras|Semisimple Lie Algebras]]
 
 ## Related Exercises
 

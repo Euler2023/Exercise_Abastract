@@ -34,6 +34,10 @@ Artin's finite basis definition and empty-basis convention appear at [S1, Ch. 3,
 > [!info] Definition (Dimension)
 > The **dimension** of a vector space $V$ over $F$, denoted $\dim_F V$ or $\dim V$, is the cardinality of a basis. A space is **finite-dimensional** if it has a finite spanning set; in this case its bases have a finite common size $n$. Otherwise it is **infinite-dimensional**.
 
+## Intuition
+
+A basis turns a vector into a unique finite list of coefficients with positions indexed by the basis. The spanning condition guarantees existence of coordinates. Independence guarantees their uniqueness.
+
 ## Key Properties
 
 1. **Uniqueness of representation**: Every vector has a unique finite linear combination of basis vectors. Existence follows from spanning. Subtracting two expressions gives a finite linear relation, so independence forces every difference of coefficients to be zero [S1, Proposition 3.4.14, printed p. 88, PDF p. 100].
@@ -45,15 +49,6 @@ Artin's finite basis definition and empty-basis convention appear at [S1, Ch. 3,
 If $n$ vectors span $V$, an independent set cannot contain $n+1$ vectors: those finitely many vectors would contradict Theorem 3.4.18. Thus every basis of a finite-dimensional space is finite, including a basis initially described without a size bound.
 
 For arbitrary vector spaces, existence, extension, reduction, and basis-cardinality invariance are external algebraic basis results in the usual Axiom of Choice setting. The existence and extension results follow from Zorn's lemma; these infinite-dimensional results are not proved in this note or attributed to the checked Artin slice.
-
-## Important Results
-
-> [!abstract] Theorem (Dimension of Subspaces)
-> If $W$ is a [[04 - Linear Algebra and Modules/Concepts/Subspaces|subspace]] of finite-dimensional $V$, then:
-> 1. $\dim W \leq \dim V$
-> 2. $\dim W = \dim V$ implies $W = V$
->
-> Statement and proof: [S1, Proposition 3.4.23, printed p. 91, PDF p. 103].
 
 ## Ordered Bases and Coordinates
 
@@ -145,7 +140,7 @@ is unique by comparing each entry. This proves both spanning and independence, a
 ## Dual Basis
 
 > [!info] Definition (Dual Space and Dual Basis)
-> The **algebraic dual space** is $V^*=\operatorname{Hom}_F(V,F)$, the vector space of linear functions from $V$ to $F$. For a finite ordered basis $\mathcal B=(b_1,\ldots,b_n)$, its **dual basis** is $(b^1,\ldots,b^n)$ in $V^*$, defined by
+> The **algebraic dual space** of all [[04 - Linear Algebra and Modules/Concepts/Linear Transformations#Space of Linear Transformations|linear maps]] to the ground field is $V^*=\operatorname{Hom}_F(V,F)$, the vector space of linear functions from $V$ to $F$. For a finite ordered basis $\mathcal B=(b_1,\ldots,b_n)$, its **dual basis** is $(b^1,\ldots,b^n)$ in $V^*$, defined by
 > $$
 > b^i\left(\sum_{j=1}^n x_jb_j\right)=x_i,
 > \qquad
@@ -163,10 +158,15 @@ because both sides take the value $\sum_i x_i f(b_i)$ at $v=\sum_i x_i b_i$. Eva
 
 This differs from a **$B$-dual basis** of vectors in $V$ associated with a nondegenerate bilinear form $B$. Such vectors $b_i'$ obey $B(b_j,b_i')=\delta_{ji}$: the linear map $w\mapsto B(-,w)$ sends $b_i'$ to the functional $b^i$. Nondegeneracy makes this map injective, and $\dim V=\dim V^*$ makes it an isomorphism, so the $b_i'$ exist uniquely and form a basis. The identification of $V$ with $V^*$ therefore requires the specified form. See [[04 - Linear Algebra and Modules/Concepts/Casimir Tensors and Invariant Elements#Definition|Casimir Tensors and Invariant Elements]].
 
+For a real inner product, symmetry also gives $\langle b_i',b_j\rangle=\delta_{ij}$, the vector convention used for [[04 - Linear Algebra and Modules/Concepts/Gram Determinants#Theorems|inverse Gram matrices]]. For a complex Hermitian product conjugate-linear in the first slot, use $x\mapsto\langle b_i',x\rangle$ for the linear coordinate functional. Sending $b_i'$ to that functional is then conjugate-linear in $b_i'$.
+
 ## Other Common Bases
 
 - In a real or complex inner product space, an **orthogonal basis** has mutually orthogonal distinct basis vectors. An **orthonormal basis** additionally has each vector of norm $1$: see [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces#Orthogonality|Orthogonality and Orthonormal Bases]]. These definitions require a specified inner product.
 - For a linear operator $T:V\to V$, an **eigenvector basis** or **eigenbasis** consists entirely of eigenvectors of $T$: see [[04 - Linear Algebra and Modules/Concepts/Diagonalization#Definition|Diagonalization]]. Such a basis exists exactly when $T$ is diagonalizable over the specified field, and it depends on $T$.
+
+- The columns of a real [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups#Orthogonal Matrices|orthogonal matrix]] give an orthonormal basis. A [[04 - Linear Algebra and Modules/Concepts/Symplectic Groups#Symplectic Bases|symplectic basis]] has specified alternating pairings instead.
+- A [[04 - Linear Algebra and Modules/Concepts/Lattices in Euclidean Space|lattice basis]] spans its lattice with integral coefficients and spans the corresponding real subspace over $\mathbb R$. Merely being a real basis of that subspace does not imply integral generation.
 
 These names specify additional properties of a basis. They do not by themselves mean the standard coordinate basis.
 
@@ -191,8 +191,21 @@ See [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Beyond Fini
 > [!example] Example 4: Infinite-dimensional
 > The space of all polynomials $P(x)$ has infinite dimension (basis $\{1, x, x^2, \ldots\}$).
 
+## Theorems
+
+### Important Results
+
+> [!abstract] Proposition 3.4.23 (Artin) — Dimension of subspaces
+> If $W$ is a [[04 - Linear Algebra and Modules/Concepts/Subspaces|subspace]] of finite-dimensional $V$, then:
+> 1. $\dim W \leq \dim V$
+> 2. $\dim W=\dim V$ if and only if $W=V$
+>
+> Statement and proof: [S1, Proposition 3.4.23, printed p. 91, PDF p. 103].
+
 ## Related Concepts
 
+- [[01 - Group Theory/Concepts/Symmetric Groups|Symmetric Groups]] permutes the vectors of the standard basis to construct permutation matrices.
+- [[09 - Set Theory and Foundations/Concepts/Partially Ordered Sets and Zorns Lemma|Partially Ordered Sets and Zorn's Lemma]] gives the maximality argument for extending an independent set to a basis.
 - [[04 - Linear Algebra and Modules/Concepts/Vector Spaces|Vector Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Linear Independence|Linear Independence]]
 - [[04 - Linear Algebra and Modules/Concepts/Subspaces|Subspaces]]
@@ -202,6 +215,9 @@ See [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Beyond Fini
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]] (orthogonal and orthonormal bases)
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]] (eigenvector bases)
 
+- [[04 - Linear Algebra and Modules/Concepts/Gram Determinants|Gram Determinants]]
+- [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|Linear Transformations]]
+- [[04 - Linear Algebra and Modules/Concepts/Tensor Product|Tensor Product]]
 
 ## Exercises
 
@@ -209,6 +225,7 @@ See [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Beyond Fini
 TABLE status,difficulty,source
 FROM #exercise
 WHERE contains(file.outlinks, this.file.link)
+   OR any(file.outlinks, (outlink) => meta(outlink).path = this.file.path)
 ```
 
 ## Source and Proof Status
