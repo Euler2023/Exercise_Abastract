@@ -42,6 +42,8 @@ Equivalently: a [[01 - Group Theory/Concepts/Group Homomorphisms|homomorphism]] 
 
 > [!tip] $G_x \leq G$ is always a [[01 - Group Theory/Concepts/Subgroups|subgroup]].
 
+For the orbit map $g\mapsto g\cdot x$, the [[09 - Set Theory and Foundations/Concepts/Fibers of a Map#Fibers of an orbit map|fiber over a point of the orbit]] is a left coset of $G_x$. Indeed, $h\cdot x=g\cdot x$ exactly when $g^{-1}h\in G_x$.
+
 ## Fundamental Theorem
 
 > [!abstract] Orbit-Stabilizer Theorem

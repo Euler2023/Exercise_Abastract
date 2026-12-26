@@ -54,9 +54,13 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA652 - The Inverse Criterion for Symplectic Matrices|LA652]] — For $2\times2$ matrices the identity $A^{\mathrm{tr}}\Omega A=\Omega$ reduces to one determinant condition.
+
 ## Notes
 
-- **Source status:** The complete numbered exercise and printed hints were checked on the original 200 dpi page image. The solution is independently supplied; the exercise statement is not a source-written proof.
+- **Source status:** The complete numbered exercise was checked on the original 200 dpi page image. No hint is printed for this exercise. The solution is independently supplied; the exercise statement is not a source-written proof.
 - **Notation:** The parameter 1 in $Sp(1;\mathbb R)$ corresponds to matrices of size 2. It must not be read as a one-dimensional real matrix group.
 - **Routing:** The proof is a determinant computation and an intersection of matrix conditions.
 - **Archive navigation:** [[00 - Home/Hall Lie Groups Exercise Archive|Hall Lie Groups Exercise Archive]].

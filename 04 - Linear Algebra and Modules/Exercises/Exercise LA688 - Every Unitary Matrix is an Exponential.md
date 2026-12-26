@@ -18,10 +18,11 @@ created: 2026-11-25
 
 > [!question] Original Chapter 3, Exercise 19
 > Show that the exponential map from $\mathfrak u(n)$ to $U(n)$ is onto, but not one-to-one.
->
-> *Hint:* Every unitary matrix has an orthonormal basis of eigenvectors.
 
 ## Hints
+
+> [!hint]- Printed hint
+> Every unitary matrix has an orthonormal basis of eigenvectors.
 
 > [!hint]- Hint 1
 > In an orthonormal eigenbasis, a unitary matrix is diagonal with eigenvalues on the unit circle. Write each diagonal entry as a scalar exponential.
@@ -59,6 +60,11 @@ created: 2026-11-25
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Logarithms|Matrix Logarithms]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA292 - Path Connectedness of the Unitary Group|LA292]] — The same choice of eigenvalue arguments gives a path $t\mapsto e^{tX}$ from the identity to the given unitary matrix.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA677 - Every Invertible Complex Matrix Has a Logarithm|LA677]] — For an arbitrary invertible complex matrix, a logarithm exists but need not be skew-Hermitian.
 
 ## Notes
 

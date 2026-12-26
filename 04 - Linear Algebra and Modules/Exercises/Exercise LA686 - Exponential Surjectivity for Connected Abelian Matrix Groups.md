@@ -54,9 +54,14 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/Lie Algebras|Lie Algebras]]
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep190 - Surjectivity of the Universal Covering Map|Rep190]] — The covering-map proof lifts each exponential factor separately, a method that also works when the factors do not commute.
+
 ## Notes
 
 - **Source status:** The statement was checked at 200 dpi on printed p. 75 / PDF p. 87. The solution independently combines the three named results proved in Hall.
+- **Factor order.** In the proof of Corollary 3.47, the estimate on $A(s)^{-1}A(t)$ follows by applying Lemma 3.48 to $s\mapsto A(s)^{-1}$. Applied directly to $A$, the lemma controls $A(s)A(t)^{-1}$ [S10, §3.8, printed pp. 71–72, PDF pp. 83–84].
 - **Concrete verification:** For the diagonal subgroup $\{\operatorname{diag}(z_1,z_2): |z_1|=|z_2|=1\}$ of $U(2)$, put $z_j=e^{i\theta_j}$ with $\theta_j\in\mathbb R$. The Lie algebra element $\operatorname{diag}(i\theta_1,i\theta_2)$ exponentiates to the given diagonal matrix.
 - **Role of connectedness:** For $G=\{1,-1\}\subset GL(1;\mathbb C)$, continuity makes every path $t\mapsto e^{tX}$ in $G$ constant. Hence $\mathfrak g=0$ and $\exp(\mathfrak g)=\{1\}$.
 - **Archive navigation:** [[00 - Home/Hall Lie Groups Exercise Archive|Hall Lie Groups Exercise Archive]].

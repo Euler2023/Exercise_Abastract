@@ -94,19 +94,20 @@ Each exercise includes:
 
 [Full change history](CHANGELOG.md)
 
-### 2026-12-21 (Repeated roots and ramification)
+### 2026-12-26 (Hall, full-book review)
 
-- Added an expanded note to Valuations and Places comparing the behaviour of 2 in two quadratic fields with the cusp and node. Linked it from the opening guide and connected all four cases through the order of the base uniformizer.
-- Preserved the detailed proofs, source references and exercise query. Checked the new heading links and formula delimiters in memory. No temporary files were created.
+- Reviewed all 170 statements, solutions and classifications against Hall’s second edition. Updated 62 exercise notes and recorded the findings in the Hall archive. Kept all original questions, source keys, filenames, topics and learning statuses. Matched the 11 page continuations, all 58 printed hint blocks and 13 figure crops. Moved 21 printed hints into separate collapsed callouts. Every exercise now has a verified related exercise, with 421 annotated links in all.
+- Clarified the real symplectic criterion, the orientation of a rotation block, extension of local logarithm identities and the order of factors in the proof of Corollary 3.47. Separated vector and scalar notation in the Lorentz algebra and repaired the trace-form subscripts. Made nonzero and finite-dimensional hypotheses explicit in the direct-sum and Schur arguments. Checked the circle generator, positive-root indexing, lifting of exponentials and local inverse charts.
+- Verified all 13 chapter rosters and both coverage scripts, with no missing, duplicate, unexpected or unparsed Hall keys. Rechecked the study filter, metadata, proof structure, links and formulas. Exact tests covered matrix identities, weight multiplicities, finite orders, dimension products, Weyl densities and closed alcoves. No historical review deck cited the affected exercises. Renders and tests ran in memory and left no temporary files.
 
-### 2026-12-21 (Valuations and places on number fields and curves)
+### 2026-12-26 (Hall, Chapter 13)
 
-- Rebuilt Valuations and Places around the primes above 2 in two quadratic fields and the branches at a cusp and a node. Compared valuations, residue maps, completions, local degrees and product formulas using Lang, Neukirch and Hartshorne with original labels and printed/PDF locators.
-- Recorded the missing restriction on constants in Neukirch II §3, Exercise 3, the contraction in Lang XII §4 and the cross-reference in Exercise 19. Added reciprocal links with Function Fields, Riemann Surfaces and Branch Points and Monodromy. Preserved the Arithmetic Tensor Geometry link and all prior heading targets.
-- Checked the splitting table, branch orders, prime-power lifts, product identities and approximation examples. Verified links, formulas, metadata and the Dataview filter against 59 linked exercises. Rendering and checks ran in memory and left no temporary files.
+- Archived all 15 exercises in §13.9 as LA716–LA722 and Rep244–Rep251. Kept the shared directions, both page continuations, printed hints and notes, and added independent proofs and 52 annotated exercise links. All 15 remain `not-started`. Matched all 170 Hall keys, sections and page ranges to the chapter tables, including 11 multi-page questions. Missing, duplicate, unexpected and unparsed mappings were all zero. The shared view reports 2,409/2,409 numbered exercises across all five books.
+- Documented the trace-zero restriction, block indices, references after Example 13.19, lifted path and spin cover, ambient reflection space, right angles in the extended diagrams and the center criterion. Embedded four direct crops of Figures 13.3–13.5 and 13.8. Connected periods, coroots, alcoves and boundary stabilizers in Lie Groups and Root Systems.
+- Checked the original pages, figure bounds, proofs, metadata, study filter, links, formulas and both coverage scripts. Exact checks included 31 classical coroot matrices and 18 rank-two grids for closed-alcove representatives. Preserved existing concept headings and study metadata. Removed the temporary audit notice. Renders and test scripts ran in memory with no temporary files left behind.
 
-### 2026-12-21 (Arithmetic Tensor Geometry)
+### 2026-12-26 (Hall, Chapter 12)
 
-- Added the ATG concept page under Local and Global Arithmetic Tools in Linear Algebra and Modules. Covered placed tensors, simultaneous adelic comparison and first-order loss with references to the preprint.
-- Compared two matrices with the same determinant, recovered Smith factors from exact local values and worked out two tensors on a triangle. Connected the page to R426, R469, Tensor Product, Finitely Generated Modules and Valuations and Places.
-- Checked the cited PDF pages, 3,002 exponent lists and all eight entries of the transformed group tensor. Verified links, formulas, study metadata and the exercise query. Removed the temporary source PDF and rendered pages in memory.
+- Archived all nine exercises in §12.7 as Rep238–Rep243, LA714–LA715 and R474. Retained the English questions, all subparts, the note to Exercise 1 and the hints to Exercises 5, 7(a) and 9. Added independent proofs and annotated links. All remain `not-started`. Hall coverage reached 155/170 with no missing Chapter 12 labels, duplicate mappings, unexpected keys or unparsed locators. Only Chapter 13 remains.
+- Documented the reversed integrality implication, the domain after (12.25), the affine origin and repeated hyperplane labels, the function space in Conclusion 12.28 and the restricted determinant and strict index range for the Weyl density. Connected character orthogonality, matrix entries and invariant tensors in Characters and Representation Theory. Clarified when inverse and conjugate character values agree.
+- Verified the original pages, provenance, metadata, formulas, study filter, links and both coverage scripts. Exact examples checked equivariance, coefficient averages, affine division, coroot translations and the unitary density through dimension five. No exercise needed a figure. Renders and checks ran in memory with no temporary files left behind.

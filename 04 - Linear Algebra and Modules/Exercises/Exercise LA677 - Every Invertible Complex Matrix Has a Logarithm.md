@@ -18,12 +18,16 @@ created: 2026-11-17
 
 > [!question] Original Chapter 2, Exercise 10
 > Show that every invertible $n\times n$ matrix $A$ can be written as $A=e^X$ for some $X\in M_n(\mathbb C)$.
->
-> *Hint:* Theorem A.5 implies that $A$ is similar to a block-diagonal matrix in which each block is of the form $\lambda I+N_\lambda$, with $N_\lambda$ being nilpotent. Use this result and Exercise 9.
 
 The ambient field is $\mathbb C$, as in the chapter and Theorem A.5. The logarithm sought here is any matrix $X$ with $e^X=A$; it need not be given by the series centered at $I$.
 
+> [!info] Two inputs to the block construction
+> Theorem A.5 decomposes $\mathbb C^n$ into invariant generalized eigenspaces. On each, $A=\lambda I+N_\lambda$ with $N_\lambda$ nilpotent [S10, §A.3, printed p. 412, PDF p. 416]. Exercise 9(c) asks to prove $\exp(\log U)=U$ for every unipotent matrix $U$ [S10, §2.6, printed p. 47, PDF p. 59].
+
 ## Hints
+
+> [!hint]- Printed hint
+> Theorem A.5 implies that $A$ is similar to a block-diagonal matrix in which each block is of the form $\lambda I+N_\lambda$, with $N_\lambda$ being nilpotent. Use this result and Exercise 9.
 
 > [!hint]- Hint 1
 > Invertibility forces each eigenvalue $\lambda$ to be nonzero. Factor $\lambda I+N_\lambda$ as $\lambda(I+\lambda^{-1}N_\lambda)$.

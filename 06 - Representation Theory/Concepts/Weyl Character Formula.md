@@ -21,23 +21,27 @@ The Weyl character formula is one of the most important results in representatio
 
 ## Setup
 
-Let $\mathfrak{g}$ be a semisimple Lie algebra with:
+Fix a complex [[06 - Representation Theory/Concepts/Semisimple Lie Algebras|semisimple Lie algebra]] $\mathfrak g$ and the following data.
 - Cartan subalgebra $\mathfrak{h}$
-- Root system $\Delta \subset \mathfrak{h}^*$
+- [[06 - Representation Theory/Concepts/Root Systems|Root system]] $\Delta \subset \mathfrak{h}^*$
 - Positive roots $\Delta^+$
 - Simple roots $\Pi = \{\alpha_1, \ldots, \alpha_n\}$
 - Weyl group $W$
 - Weyl vector $\rho = \frac{1}{2}\sum_{\alpha \in \Delta^+} \alpha$
 
+Hall writes $R,\Delta,\delta$ for this page's $\Delta,\Pi,\rho$, respectively. For $H\in\mathfrak h$, the formal symbol $e^\nu$ evaluates to $\exp(\nu(H))$, written $\exp\langle\nu,H\rangle$ under Hall's identification. The Weyl vector is the sum of the [[06 - Representation Theory/Concepts/Weights and Weight Spaces#Fundamental Weights|fundamental weights]].
+
 ## The Formula
 
-> [!abstract] Theorem (Weyl Character Formula)
-> For a finite-dimensional irreducible representation $L(\lambda)$ with highest weight $\lambda$:
+> [!abstract] Theorem 10.14 (Hall, §10.4) — Weyl Character Formula
+> For a finite-dimensional irreducible $L(\lambda)$ of highest weight $\lambda$, equation (10.11) gives the following character wherever the denominator $q(H)$ is nonzero [S10, printed p. 279, PDF p. 285].
 > $$
 > \text{ch } L(\lambda) = \frac{\sum_{w \in W} \epsilon(w) e^{w(\lambda + \rho)}}{\sum_{w \in W} \epsilon(w) e^{w(\rho)}}
 > $$
 >
-> where $\epsilon(w) = (-1)^{\ell(w)}$ is the sign of $w$.
+> Here $\epsilon(w)=\det(w)=(-1)^{\ell(w)}$ since each simple reflection has determinant $-1$. Definition 10.15 on the same page names the denominator $q$.
+
+Hall proves the formula in §10.8. As a formal identity one can multiply through by $q$ before evaluation. The character itself is a finite sum of weight exponentials, so it remains defined at zeros of $q$.
 
 ### Alternative Forms
 
@@ -53,12 +57,16 @@ $$
 
 ## The Weyl Denominator Formula
 
-> [!info] Theorem (Weyl Denominator Identity)
+> [!abstract] Lemma 10.28 (Hall, §10.6) — Weyl Denominator Identity
+> For the chosen positive system, equation (10.25) gives the product on the right for $q(H)$ [S10, printed p. 291, PDF p. 297]. Factoring out $e^{\alpha/2}$ in each term gives the middle expression.
 > $$
 > \sum_{w \in W} \epsilon(w) e^{w(\rho)} = e^\rho \prod_{\alpha \in \Delta^+} (1 - e^{-\alpha}) = \prod_{\alpha \in \Delta^+} (e^{\alpha/2} - e^{-\alpha/2})
 > $$
 
-This identity relates the Weyl group sum to a product over positive roots.
+Hall proves the product identity starting on the same page. Replacing $H$ by $uH$ in the sum and writing $w=uv$ gives $q(uH)=\det(u)q(H)$ for every $u\in W$.
+
+> [!warning] Source issue — equation (10.39)
+> [[04 - Linear Algebra and Modules/Exercises/Exercise LA707 - The Type A Weyl Denominator as a Vandermonde Determinant|Exercise 9]] prints an extra $i$ in the exponent of the sum alone [S10, §10.9, printed p. 306, PDF p. 312]. Definition 10.15 and Lemma 10.28 use the same argument $H$ on both sides. Inserting $iH$ would change both sides.
 
 ### Equivalent Form
 
@@ -114,11 +122,16 @@ $$
 
 ## Weyl Dimension Formula
 
-> [!abstract] Corollary (Weyl Dimension Formula)
-> Taking the limit as formal exponentials approach 1:
+> [!abstract] Theorem 10.18 (Hall, §10.5) — Weyl Dimension Formula
+> For a finite-dimensional irreducible representation of a complex semisimple Lie algebra with dominant integral highest weight $\lambda$, Hall gives [S10, printed p. 284, PDF p. 290]
 > $$
 > \dim L(\lambda) = \prod_{\alpha \in \Delta^+} \frac{\langle \lambda + \rho, \alpha \rangle}{\langle \rho, \alpha \rangle}
 > $$
+
+**Proof outline.** Take $H$ in the open fundamental chamber and evaluate the character at $tH$. Each factor of the denominator has leading term $t\alpha(H)$, which is nonzero for $t\ne0$. In the proof of Theorem 10.18 Hall computes the ratio of the leading coefficients of the two alternating sums, both of order $|\Delta^+|$. By continuity the limit is the trace of the identity [S10, printed p. 288, PDF p. 294].
+
+> [!warning] Source issue — division in (10.20)
+> The sentence immediately after (10.20) says “numerator” where division requires a nonzero **denominator**. The next paragraph verifies the denominator condition for sufficiently small nonzero $t$ [S10, printed p. 288, PDF p. 294].
 
 ### Example for $\mathfrak{sl}_2$
 
@@ -234,6 +247,6 @@ WHERE contains(file.outlinks, this.file.link)
 
 ## Source and Proof Status
 
-Ten-source audit: Hall states and proves the finite-dimensional Weyl character formula and derives the Weyl denominator, dimension, and Kostant multiplicity formulas in its complex semisimple setting. [S10, Thm. 10.14 and §§10.4–10.8, printed pp. 279–304, PDF pp. 285–310] Kac proves the Weyl–Kac formula and denominator identity for irreducible integrable highest-weight modules over symmetrizable Kac–Moody algebras. [S9, Thm. 10.4, printed pp. 173–175, PDF pp. 196–198]
+Hall states and proves Theorems 10.14 and 10.18 and Lemma 10.28 in the complex semisimple setting. The discussion from Theorem 10.14 through the end of §10.8 includes the Kostant multiplicity formula [S10, printed pp. 279–305, PDF pp. 285–311]. The notes above distinguish the conditions in (10.20) and (10.39) from the formulas used in the proofs. Kac proves the Weyl–Kac formula and denominator identity for irreducible integrable highest-weight modules over symmetrizable Kac–Moody algebras [S9, Thm. 10.4, printed pp. 173–175, PDF pp. 196–198].
 
 The note is `partially-verified`: Hall's proof is not the BGG-resolution route displayed above, so the BGG exact sequence remains an **External standard input** here. Kac's theorem requires symmetrizability, a dominant integral highest weight, integrability, root multiplicities, and a formal/convergence convention. The Jacobi and pentagonal identities require their own variable substitutions; the corrected triple product above uses exponent $m(m-1)/2$. Hall's compact-real-form convention and the distinction between finite Weyl and affine Weyl–Kac formulas remain in force.

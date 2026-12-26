@@ -87,6 +87,10 @@ $$
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[01 - Group Theory/Concepts/Isomorphism Theorems|Isomorphism Theorems]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep193 - Generating the Heisenberg Group from a Plane|Rep193]] — The commutator of $I+sE_{12}$ and $I+tE_{23}$ realizes the central displacement $stE_{13}$.
+
 ## Notes
 
 - **Source status:** The complete exercise and Hall's defining real matrix model were checked on 200 dpi original-page images. The source assigns the problem; the solution here is independently derived.

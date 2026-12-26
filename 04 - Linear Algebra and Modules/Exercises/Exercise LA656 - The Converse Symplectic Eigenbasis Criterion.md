@@ -18,10 +18,21 @@ created: 2026-11-12
 
 > [!question] Original Chapter 1, Exercise 6
 > Suppose $U$ belongs to $M_{2n}(\mathbb C)$ and $U$ has an orthonormal basis of eigenvectors satisfying the conditions in Theorem 1.6. Show that $U$ belongs to $Sp(n)$.
->
-> Hint: Start by showing that $U$ is unitary. Then show that $\omega(Uz,Uw)=\omega(z,w)$ if $z$ and $w$ belong to the basis $u_1,\ldots,u_n,v_1,\ldots,v_n$.
+
+> [!info] The paired eigenbasis in Theorem 1.6
+> The hypotheses from Theorem 1.6 are an orthonormal basis $u_1,\ldots,u_n,v_1,\ldots,v_n$, with $Ju_j=v_j$, and real $\theta_j$ such that
+> $$
+> Uu_j=e^{i\theta_j}u_j,\qquad Uv_j=e^{-i\theta_j}v_j,
+> $$
+> $$
+> \omega(u_j,u_k)=\omega(v_j,v_k)=0,\qquad \omega(u_j,v_k)=\delta_{jk}.
+> $$
+> The exercise asks for the converse implication of the theorem [S10, §1.2.8, printed pp. 14–15, PDF pp. 26–27]. Here $J(\alpha,\beta)=(-\overline\beta,\overline\alpha)$, $\omega(z,w)=z^{\mathrm{tr}}\begin{pmatrix}0&I\\-I&0\end{pmatrix}w$ and $Sp(n)=U(2n)\cap Sp(n;\mathbb C)$ [S10, §§1.2.4, 1.2.8, printed pp. 9–10, 12, PDF pp. 21–22, 24].
 
 ## Hints
+
+> [!hint]- Printed hint
+> Start by showing that $U$ is unitary. Then show that $\omega(Uz,Uw)=\omega(z,w)$ if $z$ and $w$ belong to the basis $u_1,\ldots,u_n,v_1,\ldots,v_n$.
 
 > [!hint]- Hint 1
 > The specified eigenvalues all have modulus one.
@@ -37,15 +48,6 @@ created: 2026-11-12
 >
 > ### Proof
 > **Proof scope:** Independent derivation.
->
-> The hypotheses from Theorem 1.6 are an orthonormal basis $u_1,\ldots,u_n,v_1,\ldots,v_n$, with $Ju_j=v_j$, and real $\theta_j$ such that
-> $$
-> Uu_j=e^{i\theta_j}u_j,\qquad Uv_j=e^{-i\theta_j}v_j,
-> $$
-> $$
-> \omega(u_j,u_k)=\omega(v_j,v_k)=0,\qquad \omega(u_j,v_k)=\delta_{jk}.
-> $$
-> Here $J(\alpha,\beta)=(-\overline\beta,\overline\alpha)$, $\omega(z,w)=z^{\mathrm{tr}}\Omega w$, and $Sp(n)=U(2n)\cap Sp(n;\mathbb C)$. [S10, Theorem 1.6, printed pp. 14–15, PDF pp. 26–27]
 >
 > For $z=\sum a_ju_j+\sum b_jv_j$ and $w=\sum c_ju_j+\sum d_jv_j$, orthonormality and the modulus-one eigenvalues give
 > $$
@@ -69,6 +71,10 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Symplectic Groups|Symplectic Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA657 - Paths and Determinants in the Compact Symplectic Group|LA657]] — Varying the phases in the same paired eigenbasis gives a path that remains symplectic by this criterion.
 
 ## Notes
 

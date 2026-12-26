@@ -33,10 +33,14 @@ created: 2026-11-25
 > e^{\operatorname{ad}_X}(Y)=\operatorname{Ad}_{e^X}(Y)=e^XYe^{-X}.
 > $$
 > Assume it is legal to multiply power series term by term. (This result was obtained indirectly in Proposition 3.35.)
->
-> *Hint:* Use Pascal’s triangle.
+
+> [!info] The identity to rederive
+> For $X,Y\in M_n(\mathbb C)$, Proposition 3.35 states that conjugating $Y$ by $e^X$ acts by the exponential of the operator $\operatorname{ad}_X:Z\mapsto XZ-ZX$ [S10, §3.5, printed p. 64, PDF p. 76]. Here the identity is a goal, so the computation below starts from the commutator itself.
 
 ## Hints
+
+> [!hint]- Printed hint
+> Use Pascal’s triangle.
 
 > [!hint]- Hint 1
 > Applying $\operatorname{ad}_X$ adds one left factor $X$ in one term and one right factor $-X$ in the other term.
@@ -81,6 +85,10 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|Adjoint Representation and Invariant Trace Forms]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|Linear Transformations]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep170 - Normal Matrix Lie Subgroups and Lie Ideals|Rep170]] — The identity shows that conjugation by $e^X$ preserves each Lie ideal stable under $\operatorname{ad}_X$.
 
 ## Notes
 

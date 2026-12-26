@@ -78,6 +78,8 @@ created: 2026-11-25
 
 ## Related Exercises
 
+- [[01 - Group Theory/Exercises/Exercise G141 - Center of the Special Orthogonal Group|G141]] — The odd-dimensional center computation for $SO_n$ specializes to the trivial center of $SO(3)$.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA665 - The Kernel of the SU2 Rotation Homomorphism|LA665]] — The kernel of the conjugation homomorphism $SU(2)\to SO(3)$ is precisely the center $\{I,-I\}$ computed here.
 - [[06 - Representation Theory/Exercises/Exercise Rep172 - The Cross Product Model of su2|Rep172]] — Compare the cross-product model of the Lie algebra with the distinction between the two group centers.
 
 ## Notes

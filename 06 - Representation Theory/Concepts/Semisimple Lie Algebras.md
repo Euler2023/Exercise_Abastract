@@ -16,12 +16,19 @@ status: not-started
 
 ## Definitions
 
+Work with finite-dimensional [[06 - Representation Theory/Concepts/Lie Algebras|Lie algebras]] over $\mathbb C$ unless another field is specified. Simplicity is tested over the given field. In particular, a simple real Lie algebra can have a nonsimple [[06 - Representation Theory/Concepts/Lie Algebras#Complexification and Real Forms|complexification]].
+
 > [!info] Definition (Simple Lie Algebra)
 > A Lie algebra $\mathfrak{g}$ is **simple** if:
 > 1. $\dim \mathfrak{g} > 1$
 > 2. The only ideals are $\{0\}$ and $\mathfrak{g}$
 
-> [!info] Definition (Semisimple Lie Algebra)
+> [!info] Definitions 7.1–7.2 (Hall, §7.1) — Reductive and semisimple
+> A complex Lie algebra $\mathfrak g$ is **reductive** if $\mathfrak g\cong\mathfrak k_{\mathbb C}$ for the Lie algebra $\mathfrak k$ of a compact matrix Lie group. It is **semisimple** if it is reductive and $Z(\mathfrak g)=0$. A **compact real form** of such a semisimple algebra is a real Lie subalgebra $\mathfrak k$ isomorphic to the Lie algebra of a compact matrix Lie group with $\mathfrak g=\mathfrak k\oplus i\mathfrak k$ as real vector spaces [S10, printed pp. 169–170, PDF pp. 176–177].
+
+The center condition is essential. For example, $\mathfrak{gl}(n;\mathbb C)$ is the complexification of $\mathfrak u(n)$, by taking skew-Hermitian and Hermitian parts. Its scalar matrices are central, so it is reductive but fails the semisimplicity test for every $n\ge1$.
+
+> [!info] Conventional definition via the radical
 > A Lie algebra $\mathfrak{g}$ is **semisimple** if its radical is zero:
 > $$
 > \text{rad}(\mathfrak{g}) = 0
@@ -29,13 +36,15 @@ status: not-started
 >
 > Equivalently: $\mathfrak{g}$ has no non-zero solvable ideals.
 
-> [!abstract] Theorem
-> $\mathfrak{g}$ is semisimple $\iff$ $\mathfrak{g} \cong \mathfrak{g}_1 \oplus \cdots \oplus \mathfrak{g}_k$ where each $\mathfrak{g}_i$ is simple.
+> [!abstract] Theorem 7.8 (Hall, §7.1) — Decomposition into simple ideals
+> A complex semisimple Lie algebra in the sense of Definition 7.1 decomposes as a Lie algebra direct sum $\mathfrak{g} \cong \mathfrak{g}_1 \oplus \cdots \oplus \mathfrak{g}_k$ with each $\mathfrak{g}_i$ simple [S10, printed p. 173, PDF p. 180].
+
+Hall proves this direction by splitting off orthogonal complements of ideals using Proposition 7.5 [S10, printed pp. 172–173, PDF pp. 179–180]. The unnumbered converse immediately after Theorem 7.8 is an external input. In particular, invoking a compact real form for an arbitrary complex simple Lie algebra uses this converse.
 
 ## Characterizations
 
 > [!abstract] Cartan's Criterion
-> For a Lie algebra $\mathfrak{g}$ over a field of characteristic 0:
+> For a finite-dimensional Lie algebra $\mathfrak{g}$ over a field of characteristic zero, using the radical definition,
 >
 > $\mathfrak{g}$ is semisimple $\iff$ the Killing form $\kappa$ is non-degenerate.
 
@@ -47,17 +56,27 @@ status: not-started
 > \kappa(X, Y) = \text{tr}(\text{ad}_X \circ \text{ad}_Y)
 > $$
 
-Properties for semisimple $\mathfrak{g}$:
-- Non-degenerate (by Cartan's criterion)
-- Invariant: $\kappa([X, Y], Z) = \kappa(X, [Y, Z])$
-- Restricts to non-degenerate form on Cartan subalgebra
+For any finite-dimensional Lie algebra, Jacobi and cyclicity of trace give $\kappa([X,Y],Z)=\kappa(X,[Y,Z])$. This is the [[06 - Representation Theory/Concepts/Lie Algebras#The Killing Form|trace pairing in the adjoint representation]].
+
+**Why the center matters.** In Hall's setting, Proposition 7.4 gives an inner product for which $(\operatorname{ad}_X)^\dagger=\operatorname{ad}_{X^*}$, where $(A+iB)^*=-A+iB$ for $A,B\in\mathfrak k$ [S10, §7.1, (7.2)–(7.3), printed p. 171, PDF p. 178]. In an orthonormal basis this yields
+
+$$
+\kappa(X,X^*)=\operatorname{tr}\bigl(\operatorname{ad}_X(\operatorname{ad}_X)^\dagger\bigr)
+=\sum_{j,k}|(\operatorname{ad}_X)_{jk}|^2.
+$$
+
+The right side vanishes precisely when $X$ is central. Thus for a reductive algebra the radical of this bilinear form is the center. For a semisimple algebra it is zero. This independent argument answers the nondegeneracy question in [[06 - Representation Theory/Exercises/Exercise Rep210 - Invariance and Nondegeneracy of the Killing Form|Rep210]] [S10, §7.8, Exercise 6(b), printed p. 194, PDF p. 201]. For a Cartan subalgebra $\mathfrak h=\mathfrak t_{\mathbb C}$ built from the compact real form, $X\in\mathfrak h$ implies $X^*\in\mathfrak h$, so the same test proves nondegeneracy on $\mathfrak h$ in the semisimple case.
 
 ## Structure Theory
 
 ### Cartan Subalgebra
 
-> [!info] Definition
-> For a finite-dimensional complex semisimple Lie algebra, a **Cartan subalgebra** $\mathfrak h\subset\mathfrak g$ may be characterized as a maximal abelian subalgebra consisting of semisimple elements. This simplified characterization is not the general definition for arbitrary Lie algebras or fields.
+> [!info] Definition 7.10 (Hall, §7.2) — Cartan subalgebra
+> For a complex semisimple Lie algebra, a Cartan subalgebra $\mathfrak h$ is commutative, equals its centralizer in $\mathfrak g$, and has $\operatorname{ad}_H$ diagonalizable for every $H\in\mathfrak h$. The first two conditions say that $\mathfrak h$ is maximal commutative [S10, printed pp. 174–175, PDF pp. 181–182].
+
+When $\mathfrak g=\mathfrak k_{\mathbb C}$ is complex semisimple with compact real form $\mathfrak k$, take any maximal commutative subalgebra $\mathfrak t\subseteq\mathfrak k$. Proposition 7.11 gives the Cartan subalgebra $\mathfrak h=\mathfrak t_{\mathbb C}$ used below [S10, §7.2, printed p. 175, PDF p. 182].
+
+Hall also applies the three tests outside the semisimple case, where they can fail to produce any Cartan subalgebra. In the complex Heisenberg algebra every adjoint operator squares to zero. A diagonalizable one must therefore vanish, and the center alone is too small to be maximal commutative. Under the alternative definition as a nilpotent self-normalizing subalgebra, the whole Heisenberg algebra qualifies.
 
 Properties:
 - $\mathfrak{h}$ is unique up to conjugation
@@ -66,18 +85,18 @@ Properties:
 
 ### Root Space Decomposition
 
-> [!abstract] Theorem
-> Every semisimple Lie algebra decomposes as:
+> [!abstract] Proposition 7.16 (Hall, §7.3) — Root decomposition
+> For a complex semisimple Lie algebra with Cartan subalgebra $\mathfrak h=\mathfrak t_{\mathbb C}$ as above, simultaneous diagonalization gives a direct sum of vector spaces [S10, Definition 7.15 and Proposition 7.16, printed p. 177, PDF p. 184].
 > $$
 > \mathfrak{g} = \mathfrak{h} \oplus \bigoplus_{\alpha \in \Phi} \mathfrak{g}_\alpha
 > $$
 >
-> where $\Phi \subset \mathfrak{h}^*$ is the root system and:
+> Here $\Phi \subset \mathfrak{h}^*$ is the [[06 - Representation Theory/Concepts/Root Systems|root system]] and
 > $$
 > \mathfrak{g}_\alpha = \{X \in \mathfrak{g} : [H, X] = \alpha(H)X \ \forall H \in \mathfrak{h}\}
 > $$
 
-Each root space $\mathfrak{g}_\alpha$ is one-dimensional.
+Here we use the functional $H\mapsto\langle\alpha,H\rangle$ in place of Hall's vector $\alpha$. Each root space is one-dimensional, and the only multiples of a root that are roots are its two signs [S10, §7.3, Theorem 7.23(1)–(2), printed p. 180, PDF p. 187].
 
 ### Bracket Relations
 
@@ -85,6 +104,10 @@ For $\alpha, \beta \in \Phi$:
 - $[\mathfrak{g}_\alpha, \mathfrak{g}_\beta] \subset \mathfrak{g}_{\alpha+\beta}$ if $\alpha + \beta \in \Phi$
 - $[\mathfrak{g}_\alpha, \mathfrak{g}_\beta] = 0$ if $\alpha + \beta \neq 0$ and $\alpha + \beta \notin \Phi$
 - $[\mathfrak{g}_\alpha, \mathfrak{g}_{-\alpha}] \subset \mathfrak{h}$
+
+These inclusions follow from Jacobi [S10, §7.3, Proposition 7.17, printed p. 177, PDF p. 184]. In the semisimple case Theorem 7.19 supplies opposite root vectors with nonzero bracket $H_\alpha$ [S10, (7.7), printed p. 178, PDF p. 185]. One-dimensionality then gives $[\mathfrak g_\alpha,\mathfrak g_{-\alpha}]=\mathbb C H_\alpha$.
+
+**A boundary case.** In the semidirect product $\mathfrak{sl}(2;\mathbb C)\ltimes\mathbb C^2$ with the standard action, $H=\operatorname{diag}(1,-1)$ in the first summand acts with weights $0,\pm2$ there and $\pm1$ on the column ideal. The zero eigenspace is $\mathbb C H$, so this line meets the three Cartan tests. Yet $1$ and $2$ both occur and the opposite column lines commute. The abelian column ideal prevents semisimplicity, as proved in [[06 - Representation Theory/Exercises/Exercise Rep212 - A Nonsemisimple Extension of sl2 by Its Standard Module|Rep212]] [S10, §7.8, Exercise 8, printed pp. 194–195, PDF pp. 201–202].
 
 ## Classification
 
@@ -116,6 +139,7 @@ For $\alpha, \beta \in \Phi$:
 > - $\mathfrak{so}_{2n}$: type $D_n$
 
 > [!example] Example 3: $\mathfrak{sp}_{2n}(\mathbb{C})$
+> Hall writes $\mathfrak{sp}(n;\mathbb C)$ for this complex Lie algebra of $2n\times2n$ matrices. Its compact real form is $\mathfrak{sp}(n)$ [S10, §7.7.4, printed p. 192, PDF p. 199].
 > - Simple for $n \geq 1$ (note: $\mathfrak{sp}_2 \cong \mathfrak{sl}_2$)
 > - Rank: $n$
 > - Dimension: $n(2n+1)$
@@ -202,4 +226,4 @@ WHERE contains(file.outlinks, this.file.link)
 
 Ten-source audit: Hall develops Cartan subalgebras, root-space decompositions, classical root systems, highest weights, PBW/Verma modules, and Casimir theory, and gives an algebraic proof that every finite-dimensional representation is completely reducible. [S10, Chs. 7–10; Thm. 10.9, printed pp. 275–276, PDF pp. 281–282] Hall also proves the Weyl character and dimension formulas. [S10, Thm. 10.14 and §§10.4–10.8, printed pp. 279–304, PDF pp. 285–310]
 
-The note is `partially-verified`. Hall defines a complex semisimple Lie algebra as the complexification of the Lie algebra of a compact matrix Lie group and explicitly does not prove equivalence with the usual zero-radical definition. [S10, Preface, printed p. xii, PDF p. 12] The radical criterion, Cartan's criterion in the generality stated here, and Levi decomposition therefore remain **External standard inputs**. Hall also states the final Dynkin classification without proof. [S10, §8.11, printed pp. 236–238, PDF pp. 243–245]
+**Chapter 7 verification.** Definition 7.1 requires both reductivity and zero center. Hall proves the decomposition into simple ideals and cites the converse externally. The trace calculation and five-dimensional example above are independent derivations of assigned exercises. The zero-radical characterization, the full Cartan criterion, the general nilpotent self-normalizing convention and Levi decomposition are external background. The earlier audit records the final Dynkin classification as stated without proof [S10, §8.11, printed pp. 236–238, PDF pp. 243–245].

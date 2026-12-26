@@ -58,6 +58,7 @@ created: 2026-08-23
 
 ## Related Concepts
 
+- [[09 - Set Theory and Foundations/Concepts/Fibers of a Map|Fibers of a Map]] — The determinant has $p-1$ nonempty fibers on $GL_2(\mathbb F_p)$, each a coset of $SL_2(\mathbb F_p)$.
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 - [[03 - Field Theory/Concepts/Finite Fields|Finite Fields]]
@@ -65,6 +66,7 @@ created: 2026-08-23
 
 ## Related Exercises
 
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA99 - Fibers of the Determinant over Fp|LA99]] — Extend the count to all matrices and compare the fiber over $0$ with the one over $1$.
 - [[01 - Group Theory/Exercises/Exercise G347 - Orders and Indices of Congruence Subgroups|G347]] — Extend both index computations from prime level to arbitrary level.
 - [[06 - Representation Theory/Exercises/Exercise Rep87 - Character Theory of PSL2 over F7|Rep87]] — Use the eight lines at $p=7$ to compute a permutation character.
 

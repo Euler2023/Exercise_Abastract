@@ -17,6 +17,7 @@ This topic collects proofs whose main tools are finite sets, induction, order re
 ## Core Concepts
 
 - [[Mathematical Induction and Peano Arithmetic|Induction and the natural numbers]]
+- [[09 - Set Theory and Foundations/Concepts/Fibers of a Map|Fibers of a Map]] — Group inputs by their common output to test surjectivity and count solutions.
 - [[Partially Ordered Sets and Zorns Lemma|Partial orders, maximal elements, and Zorn's lemma]]
 - [[Cardinality and Cardinal Arithmetic|Cardinality, finite products, and countable constructions]]
 

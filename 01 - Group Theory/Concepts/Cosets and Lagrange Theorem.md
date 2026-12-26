@@ -17,11 +17,17 @@ status: not-started
 
 > [!info] Definition (Left Coset)
 > Let $H \leq G$ and $g \in G$. The **left coset** of $H$ containing $g$ is:
-> $$gH = \{gh : h \in H\}$$
+> $$
+> gH = \{gh : h \in H\}
+> $$
 
 > [!info] Definition (Right Coset)
 > The **right coset** of $H$ containing $g$ is:
-> $$Hg = \{hg : h \in H\}$$
+> $$
+> Hg = \{hg : h \in H\}
+> $$
+
+The map $G\to G/H$ sending $g$ to $gH$ has [[09 - Set Theory and Foundations/Concepts/Fibers of a Map|fiber]] $gH$ over the point $gH$, since $xH=gH$ exactly when $x\in gH$. This works for every subgroup $H$ when $G/H$ denotes the set of left cosets.
 
 ## Properties of Cosets
 
@@ -29,7 +35,7 @@ status: not-started
 > 1. $gH = H \iff g \in H$
 > 2. $|gH| = |H|$ for all $g \in G$
 > 3. $aH = bH \iff a^{-1}b \in H \iff a \sim b$ (equivalence relation)
-> 4. Cosets partition $G$: $G = \bigsqcup_{g \in G/H} gH$
+> 4. The distinct left cosets partition $G$, so $G = \bigsqcup_{C \in G/H} C$.
 > 5. $gH = Hg$ for all $g$ $\iff$ $H \trianglelefteq G$
 
 ## Index
@@ -41,7 +47,9 @@ status: not-started
 
 > [!abstract] Lagrange's Theorem
 > If $G$ is a finite group and $H \leq G$, then:
-> $$|G| = |H| \cdot [G:H]$$
+> $$
+> |G| = |H| \cdot [G:H]
+> $$
 > In particular, $|H|$ divides $|G|$.
 
 ## Corollaries

@@ -51,6 +51,11 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Logarithms|Matrix Logarithms]]
 
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G379 - Center and Central Quotient of the Heisenberg Group|G379]] — The central entry $b$ absorbed by the coordinate correction $y=b-ac/2$ is exactly the entry discarded in the central quotient.
+- [[06 - Representation Theory/Exercises/Exercise Rep193 - Generating the Heisenberg Group from a Plane|Rep193]] — The polynomial inverse here allows every element to be recovered from exponentials along two noncentral directions and their commutators.
+
 ## Notes
 
 - **Source status:** The exercise was checked at 200 dpi on printed p. 75 / PDF p. 87. Hall supplies the group and Lie algebra coordinates, and the inverse formula above is independently derived.

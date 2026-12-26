@@ -18,10 +18,11 @@ created: 2026-11-12
 
 > [!question] Original Chapter 1, Exercise 18
 > Show that every continuous homomorphism $\Phi$ from $\mathbb R$ to $S^1$ is of the form $\Phi(x)=e^{iax}$ for some $a\in\mathbb R$.
->
-> *Hint:* Since $\Phi$ is continuous, there is some $\varepsilon>0$ such that if $|x|<\varepsilon$, then $\Phi(x)$ belongs to the right half of the unit circle.
 
 ## Hints
+
+> [!hint]- Printed hint
+> Since $\Phi$ is continuous, there is some $\varepsilon>0$ such that if $|x|<\varepsilon$, then $\Phi(x)$ belongs to the right half of the unit circle.
 
 > [!hint]- Hint 1
 > On the right half of the unit circle, choose the unique continuous argument in $(-\pi/2,\pi/2)$. Turn the homomorphism equation into local additivity of this argument.
@@ -86,6 +87,10 @@ created: 2026-11-12
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
 - [[06 - Representation Theory/Concepts/Characters|Characters]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep234 - Continuous Characters of a Torus|Rep234]] — Pulling a circle character back along $t\mapsto e^{it}$ gives $e^{iat}$ here, and its $2\pi$-periodicity forces $a\in\mathbb Z$.
 
 ## Notes
 

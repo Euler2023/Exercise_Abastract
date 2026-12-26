@@ -18,8 +18,6 @@ created: 2026-12-21
 
 > [!question] Original Chapter 4, Exercise 6
 > Prove Proposition 4.22.
->
-> *Hint:* There is a one-to-one correspondence between subspaces of $V$ and subspaces of $V^*$ as follows: For any subspace $W$ of $V$, the *annihilator* of $W$ is the subspace of all $\phi$ in $V^*$ such that $\phi$ is zero on $W$. See Sect. A.7.
 
 > [!info] Proposition 4.22 and the dual actions
 > For a finite-dimensional representation $\Pi$ of a matrix Lie group $G$ on $V$, prove both claims.
@@ -42,6 +40,9 @@ created: 2026-12-21
 > Taking annihilators gives a bijection between the subspaces of $V$ and those of $V^*$ [S10, §A.7, printed p. 416, PDF p. 420]. The solution proves these facts over both scalar fields.
 
 ## Hints
+
+> [!hint]- Printed hint
+> There is a one-to-one correspondence between subspaces of $V$ and subspaces of $V^*$ as follows: For any subspace $W$ of $V$, the *annihilator* of $W$ is the subspace of all $\phi$ in $V^*$ such that $\phi$ is zero on $W$. See Sect. A.7.
 
 > [!hint]- Hint 1
 > Extend a basis of $W$ to a basis of $V$. Which members of the dual basis span the annihilator $W^\circ$?
@@ -106,6 +107,11 @@ created: 2026-12-21
 - [[06 - Representation Theory/Concepts/Representations of Lie Algebras|Dual Lie Algebra Representations]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Dual Bases]]
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor|Linear Duals]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep198 - Weights of a Dual sl3 Representation|Rep198]] — Evaluating the dual Lie algebra action on a weight basis negates each weight and preserves its multiplicity.
+- [[06 - Representation Theory/Exercises/Exercise Rep233 - Highest Weights of Dual Representations|Rep233]] — The annihilator argument proves irreducibility of the dual before its highest weight is identified.
 
 ## Notes
 

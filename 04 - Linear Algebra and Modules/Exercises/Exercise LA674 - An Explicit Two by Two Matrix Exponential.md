@@ -21,10 +21,14 @@ created: 2026-11-17
 > $$
 > X=\begin{pmatrix}4&3\\-1&2\end{pmatrix}.
 > $$
->
-> *Hint:* Reduce the calculation to the trace-zero case.
+
+> [!info] The trace-zero formula
+> For a traceless $2\times2$ matrix $Y$, Exercise 6 asks for $Y^2=-\det(Y)I$ and $e^Y=\cos(r)I+(\sin(r)/r)Y$, where $r^2=\det Y$ and $\sin(r)/r$ is interpreted as $1$ at zero [S10, §2.6, (2.12), printed p. 47, PDF p. 59].
 
 ## Hints
+
+> [!hint]- Printed hint
+> Reduce the calculation to the trace-zero case.
 
 > [!hint]- Hint 1
 > Subtract one-half of the trace times the identity.

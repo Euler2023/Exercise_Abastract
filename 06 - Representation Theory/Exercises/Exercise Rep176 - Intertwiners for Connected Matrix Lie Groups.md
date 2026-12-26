@@ -69,6 +69,11 @@ created: 2026-12-21
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep190 - Surjectivity of the Universal Covering Map|Rep190]] — Factoring each target element into exponentials lets one lift it through a Lie algebra isomorphism.
+- [[06 - Representation Theory/Exercises/Exercise Rep240 - Intertwiners as Fixed Points in Hom|Rep240]] — The intertwiners form the fixed subspace of the induced action on $\operatorname{Hom}(V_1,V_2)$.
+
 ## Notes
 
 - Hall proves Point 1 and leaves Point 2 to Exercise 1 [S10, printed p. 80, PDF p. 91]. The argument above is an independent derivation using Proposition 4.4 and Corollary 3.47.

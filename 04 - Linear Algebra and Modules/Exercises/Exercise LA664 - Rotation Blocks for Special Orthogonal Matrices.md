@@ -45,10 +45,11 @@ created: 2026-11-12
 > \end{pmatrix}S^{-1}.
 > $$
 > That is, in a suitable orthonormal basis, $R$ is block diagonal with $2\times2$ blocks of the indicated form, with a single $1\times1$ block if $n$ is odd.
->
-> *Hint:* Show that the number of eigenvalues of $R$ equal to $-1$ is even.
 
 ## Hints
+
+> [!hint]- Printed hint
+> Show that the number of eigenvalues of $R$ equal to $-1$ is even.
 
 > [!hint]- Hint 1
 > Write $v=x+iy$ and $\lambda=a+ib$. Compare real and imaginary parts of $Rv=\lambda v$.

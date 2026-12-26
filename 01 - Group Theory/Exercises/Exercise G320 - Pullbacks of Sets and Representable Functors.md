@@ -60,6 +60,7 @@ created: 2026-08-28
 
 ## Related Concepts
 
+- [[09 - Set Theory and Foundations/Concepts/Fibers of a Map|Fibers of a Map]] — Taking $Y=\{z\}$ with its inclusion into $Z$ in part (a) recovers the fiber of $f$ over $z$.
 - [[04 - Linear Algebra and Modules/Concepts/Hom Functor|Hom Functor]]
 
 ## Related Exercises

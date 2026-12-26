@@ -92,6 +92,10 @@ These matrices form the real vector space $V$ of traceless self-adjoint $2\times
 - [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover|SU2 Quaternions and the Spin Cover]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G380 - Centers Distinguish SU2 and SO3|G380]] — The common centralizer calculation here gives exactly the two scalar matrices that form the center of $SU(2)$.
+
 ## Notes
 
 - **Source status:** Both parts and the relevant definitions were checked on the original 200 dpi page images. No hint is printed for this numbered exercise.

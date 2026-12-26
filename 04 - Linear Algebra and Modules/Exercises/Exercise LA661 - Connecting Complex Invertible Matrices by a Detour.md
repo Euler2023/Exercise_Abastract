@@ -22,6 +22,9 @@ created: 2026-11-12
 > [!warning] Source issue: endpoint order
 > The printed formula and endpoint values give $A(0)=B$ and $A(1)=A$. They therefore describe the path in the reverse direction to the phrase “connecting $A$ to $B$” if that phrase specifies an order. We preserve the formula and endpoint values, construct the resulting path, and reverse its parameter when a path from $A$ to $B$ is wanted.
 
+> [!info] The result being reproved
+> Proposition 1.11 states that $\mathrm{GL}(n;\mathbb C)$ is connected for every $n\ge1$. By Definition 1.9 this means that every pair of its elements can be joined by a continuous path in the group [S10, §1.3.2, printed p. 17, PDF p. 29].
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -75,6 +78,10 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Path Connectedness and Path Components|Path Connectedness and Path Components]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA677 - Every Invertible Complex Matrix Has a Logarithm|LA677]] — Once $A=e^X$ is known for every invertible complex matrix, $t\mapsto e^{tX}$ gives another path from $I$ to $A$.
 
 ## Notes
 

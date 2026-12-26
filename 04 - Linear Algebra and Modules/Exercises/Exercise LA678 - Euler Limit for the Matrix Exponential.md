@@ -21,9 +21,11 @@ created: 2026-11-17
 > $$
 > \lim_{m\to\infty}\left[I+\frac Xm\right]^m=e^X.
 > $$
-> *Hint:* Use the matrix logarithm.
 
 ## Hints
+
+> [!hint]- Printed hint
+> Use the matrix logarithm.
 
 > [!hint]- Hint 1
 > For large positive integers $m$, the logarithm of $I+X/m$ is defined by its convergent series.
@@ -88,6 +90,10 @@ created: 2026-11-17
 - [[04 - Linear Algebra and Modules/Concepts/Hilbert-Schmidt Norm|Hilbert–Schmidt Norm]]
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA668 - Submultiplicativity of the Hilbert-Schmidt Norm|LA668]] — Submultiplicativity gives $\|X^j\|\le\|X\|^j$ for $j\ge1$, the estimate needed to control the logarithm tail.
 
 ## Notes
 

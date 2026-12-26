@@ -33,6 +33,8 @@ Representation theory studies abstract algebraic structures by representing thei
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
 - [[06 - Representation Theory/Concepts/Borel Subgroups|Borel Subgroups]]
 - [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover|SU2, Quaternions, and the Spin Cover]]
+- [[06 - Representation Theory/Concepts/Fiber Bundles and Fibrations|Fiber Bundles and Fibrations]] — Local product charts and homotopy lifting for projections of matrix groups.
+- [[06 - Representation Theory/Concepts/Hopf Fibration|Hopf Fibration]] — Complex lines, circle bundles and the first column of a rotation.
 - [[06 - Representation Theory/Concepts/Lie Algebras|Lie Algebras]]
 - [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|Adjoint Representation and Invariant Trace Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Casimir Tensors and Invariant Elements|Casimir Tensors and Invariant Elements]]

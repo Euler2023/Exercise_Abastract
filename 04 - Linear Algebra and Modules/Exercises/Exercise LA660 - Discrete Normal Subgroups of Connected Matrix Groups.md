@@ -58,6 +58,10 @@ created: 2026-11-12
 - [[01 - Group Theory/Concepts/Discrete and Dense Subgroups|Discrete and Dense Subgroups]]
 - [[04 - Linear Algebra and Modules/Concepts/Path Connectedness and Path Components|Path Connectedness and Path Components]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA665 - The Kernel of the SU2 Rotation Homomorphism|LA665]] — The kernel $\{I,-I\}$ of the rotation homomorphism is a concrete discrete normal subgroup of the connected group $SU(2)$.
+
 ## Notes
 
 - **Source status:** The complete exercise was checked on the 200 dpi original page, printed p. 28 / PDF p. 40. The proof is independently supplied.

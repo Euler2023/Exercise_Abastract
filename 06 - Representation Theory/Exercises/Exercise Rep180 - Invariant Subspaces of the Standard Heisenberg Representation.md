@@ -71,6 +71,10 @@ created: 2026-12-21
 - [[06 - Representation Theory/Concepts/Representation Theory|Subrepresentations and Irreducibility]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Standard Basis and Coordinates]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep228 - A Reductive Lie Algebra with a Nonsemisimple Representation|Rep228]] — A single nilpotent operator likewise forces every nonzero invariant subspace to contain the first coordinate line, precluding an invariant complement.
+
 ## Notes
 
 - **Source status.** Hall states Exercise 5 on printed p. 105 / PDF p. 116. The subspace classification and proof are independent.

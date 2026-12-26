@@ -60,6 +60,11 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover|SU(2), Quaternions, and the Spin Cover]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep33 - Cross Product su2 and so3 as Lie Algebras|Rep33]] — Artin also identifies the cross-product bracket with the commutator on $\mathfrak{so}(3)$.
+- [[06 - Representation Theory/Exercises/Exercise Rep177 - The Adjoint and Standard Representations of SO3|Rep177]] — The map $v\mapsto(w\mapsto v\times w)$ identifies the standard and adjoint actions of $SO(3)$.
+
 ## Notes
 
 - **Source status.** The original exercise was checked at 200 dpi on printed p. 74 / PDF p. 86. The basis $E_j$ and its cyclic bracket table appear in Example 3.27 [S10, printed pp. 59–60, PDF pp. 71–72]. The calculation and the passage to the cross product are exhibited in the solution.

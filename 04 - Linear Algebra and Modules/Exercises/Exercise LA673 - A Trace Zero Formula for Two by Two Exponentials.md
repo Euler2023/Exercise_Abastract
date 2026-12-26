@@ -104,6 +104,10 @@ $$
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep42 - Elements of SL2R on One-Parameter Groups|Rep42]] — The trigonometric and hyperbolic cases of this formula constrain the trace of an exponential in $SL_2(\mathbb R)$.
+
 ## Notes
 
 - **Source status:** The complete exercise, the limiting note, and the matrix $X_1$ in Example 2.5 were checked on the original 200 dpi page images. The solution is independently derived.

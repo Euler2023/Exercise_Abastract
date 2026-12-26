@@ -19,6 +19,9 @@ created: 2026-11-17
 > [!question] Original Chapter 2, Exercise 2
 > Show that for $X\in M_n(\mathbb C)$ and any orthonormal basis $\{u_1,\ldots,u_n\}$ of $\mathbb C^n$, $\|X\|^2=\sum_{j,k=1}^{n}|\langle u_j,Xu_k\rangle|^2$, where $\|\cdot\|$ is as in Definition 2.2. Now show that if $v$ is an eigenvector for $X$ with eigenvalue $\lambda$, then $|\lambda|\le\|X\|$.
 
+> [!info] Norm and inner product
+> Definition 2.2 gives $\|X\|^2=\sum_{j,k=1}^n|X_{jk}|^2$ [S10, §2.1, printed p. 32, PDF p. 44]. Hall uses $\langle z,w\rangle=\sum_j\overline{z_j}w_j$, conjugate linear in the first variable [S10, §1.2, printed p. 7, PDF p. 19].
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -75,6 +78,10 @@ created: 2026-11-17
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA700 - Unitary Invariance of the Hilbert-Schmidt Inner Product|LA700]] — The cyclic trace argument also proves invariance of the full Hilbert–Schmidt inner product under unitary conjugation.
 
 ## Notes
 

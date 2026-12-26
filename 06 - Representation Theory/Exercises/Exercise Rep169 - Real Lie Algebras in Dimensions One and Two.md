@@ -64,6 +64,10 @@ created: 2026-11-25
 - [[04 - Linear Algebra and Modules/Concepts/Basis and Dimension|Basis and Dimension]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep26 - Jacobi Identity in Dimension Two|Rep26]] — In real dimension two every skew-symmetric bilinear bracket satisfies Jacobi, so the classification covers every possible choice of $[x,y]$.
+
 ## Notes
 
 - **Source status:** The classification request and both class counts were checked against the 200 dpi rendering of printed p. 73 / PDF p. 85. The matrix commutator construction was checked at printed p. 50 / PDF p. 62.

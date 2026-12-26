@@ -53,9 +53,14 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/Lie Algebras|Lie Algebras]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA680 - A Single Exponential in a Matrix Lie Group|LA680]] — A single return $e^X\in G$ need not place $X$ in the Lie algebra, even when the group consists only of the identity.
+
 ## Notes
 
 - **Source status:** The exercise was checked against the 200 dpi rendering of printed p. 74 / PDF p. 86. The inverse identity and the group-specific local theorem were checked at printed pp. 38 and 68 / PDF pp. 50 and 80.
 - **Local membership:** For each fixed matrix Lie group $G$, Theorem 3.42 provides a sufficiently small exponential neighborhood $V_\epsilon=\exp\{X:\|X\|<\epsilon\}$ on which membership in $G$ implies membership of the logarithm in $\mathfrak g$. Here $0<\epsilon<\log 2$ is chosen for the group. [S10, §3.7, printed p. 68, PDF p. 80]
+- **No uniform neighborhood.** Replacing $G$ by $\mu_m$ and $A$ by $A_m=e^{2\pi i/m}$ gives $\mathfrak g_m=0$ for every $m\ge2$ by the same connectedness argument. Yet $0<|A_m-1|=2\sin(\pi/m)\to0$. For all sufficiently large $m$ the series for $\log A_m$ converges and has nonzero sum since its exponential is $A_m\ne1$. Thus no single radius works for all groups, even in matrix size one.
 - **Routing:** The proof uses a scalar matrix norm and the local exponential–logarithm identity.
 - **Archive navigation:** [[00 - Home/Hall Lie Groups Exercise Archive|Hall Lie Groups Exercise Archive]].

@@ -80,6 +80,10 @@ created: 2026-11-17
 - [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|Linear Transformations]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA694 - Differentiating the Trace of a Matrix Exponential|LA694]] — Differentiating $(X+tY)^m$ inserts $Y$ once in each possible position before taking the trace.
+
 ## Notes
 
 - **Source status:** The complete numbered problem was checked on the original 200 dpi image, printed p. 46 / PDF p. 58. No hint is printed for this exercise. The solution is independently supplied.

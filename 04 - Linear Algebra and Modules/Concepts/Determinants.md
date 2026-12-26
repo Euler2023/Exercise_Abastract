@@ -17,12 +17,16 @@ status: not-started
 
 > [!info] Definition (Determinant)
 > The **determinant** is the unique function $\det: M_n(F) \to F$ satisfying:
-> 1. **Multilinear**: Linear in each row (or column)
-> 2. **Alternating**: Changes sign when two rows are swapped
-> 3. **Normalized**: $\det(I) = 1$
+> 1. **Multilinearity.** The determinant is linear in each row separately.
+> 2. **Alternation.** The determinant vanishes whenever two rows coincide.
+> 3. **Normalization.** $\det(I) = 1$.
+
+Artin requires vanishing for equal adjacent rows in Theorem 1.4.7(iii) and deduces the swap rule and vanishing for any two equal rows in Theorem 1.4.10(b,d) [S1, Ch. 1, §1.4, printed pp. 20–21, PDF pp. 32–33]. In characteristic $2$, the swap rule alone cannot force vanishing because $-1=1$.
 
 > [!info] Explicit Formula
-> $$\det(A) = \sum_{\sigma \in S_n} \text{sgn}(\sigma) \prod_{i=1}^n a_{i,\sigma(i)}$$
+> $$
+> \det(A) = \sum_{\sigma \in S_n} \text{sgn}(\sigma) \prod_{i=1}^n a_{i,\sigma(i)}
+> $$
 
 ## Key Properties
 
@@ -36,7 +40,9 @@ status: not-started
 ## Computation Methods
 
 ### Cofactor Expansion
-$$\det(A) = \sum_{j=1}^n (-1)^{i+j} a_{ij} M_{ij}$$
+$$
+\det(A) = \sum_{j=1}^n (-1)^{i+j} a_{ij} M_{ij}
+$$
 where $M_{ij}$ is the $(i,j)$-minor.
 
 ### Row Reduction
@@ -60,17 +66,23 @@ Use [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Elementary 
 
 > [!abstract] Cramer's Rule
 > For $Ax = b$ with $\det(A) \neq 0$:
-> $$x_i = \frac{\det(A_i)}{\det(A)}$$
+> $$
+> x_i = \frac{\det(A_i)}{\det(A)}
+> $$
 > where $A_i$ has column $i$ replaced by $b$.
 
 > [!abstract] Inverse Formula
-> $$A^{-1} = \frac{1}{\det(A)} \text{adj}(A)$$
+> $$
+> A^{-1} = \frac{1}{\det(A)} \text{adj}(A)
+> $$
 > where $\text{adj}(A)_{ij} = (-1)^{i+j} M_{ji}$.
 
 ## Examples
 
 > [!example] Example 1: 2×2 matrix
 > $\det\begin{pmatrix} a & b \\ c & d \end{pmatrix} = ad - bc$
+>
+> Fixing $t$ gives the equation $ad-bc=t$. Its solutions form the [[09 - Set Theory and Foundations/Concepts/Fibers of a Map#Counting matrices with a prescribed determinant|fiber]] over $t$. Over $\mathbb F_p$, the matrices with zero first column account for the entire excess in the fiber over $0$.
 
 > [!example] Example 2: 3×3 matrix
 > Using Sarrus' rule or cofactor expansion.
@@ -80,8 +92,12 @@ Use [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Elementary 
 
 ## Related to Eigenvalues
 
-$$\det(A) = \prod_{i=1}^n \lambda_i$$
-$$\text{tr}(A) = \sum_{i=1}^n \lambda_i$$
+$$
+\det(A) = \prod_{i=1}^n \lambda_i
+$$
+$$
+\text{tr}(A) = \sum_{i=1}^n \lambda_i
+$$
 
 ## Related Concepts
 

@@ -19,8 +19,6 @@ created: 2026-12-21
 
 > [!question] Original Chapter 4, Exercise 4
 > Define a vector space with basis $u_0,u_1,\ldots,u_m$. Now, define operators $\pi(H)$, $\pi(X)$, and $\pi(Y)$ by formula (4.16). Verify by direct computation that the operators defined by (4.16) satisfy the commutation relations (4.11) for $\mathfrak{sl}(2;\mathbb C)$.
->
-> *Hint:* When dealing with $\pi(Y)$, treat the case of $u_k$, $k<m$, separately from the case of $u_m$, and similarly for $\pi(X)$.
 
 > [!info] Operators in (4.16) and commutation relations in (4.11)
 > For an integer $m\geq 0$, take $V=\bigoplus_{k=0}^m\mathbb C u_k$. The operators in [S10, §4.6, printed p. 98, PDF p. 109] are
@@ -47,6 +45,9 @@ created: 2026-12-21
 > $$
 
 ## Hints
+
+> [!hint]- Printed hint
+> When dealing with $\pi(Y)$, treat the case of $u_k$, $k<m$, separately from the case of $u_m$, and similarly for $\pi(X)$.
 
 > [!hint]- Hint 1
 > For the two commutators involving $\pi(H)$, compare the weights before and after applying a shift. Check the vector killed by each shift separately.

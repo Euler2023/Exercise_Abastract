@@ -48,9 +48,16 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[01 - Group Theory/Concepts/Conjugacy Classes Centralizers and the Class Equation|Conjugacy Classes, Centralizers, and the Class Equation]]
 
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G141 - Center of the Special Orthogonal Group|G141]] — For $SO_n$, differentiating centrality gives commutation with every real skew-symmetric matrix.
+- [[06 - Representation Theory/Exercises/Exercise Rep168 - Centers and Kernels as Lie Ideals|Rep168]] — The infinitesimal counterpart identifies the Lie algebra center as the kernel of $X\mapsto\operatorname{ad}_X$.
+- [[06 - Representation Theory/Exercises/Exercise Rep174 - Adjoint Conjugation Is a Lie Algebra Automorphism|Rep174]] — Conjugation always defines an automorphism of the Lie algebra, even for disconnected groups.
+
 ## Notes
 
 - **Source status:** The original statement was checked at 200 dpi on printed p. 75 / PDF p. 87. The solution is independently derived from the named source inputs. Hall states that $\mathrm{Ad}$ is a homomorphism in Proposition 3.33, printed p. 63 / PDF p. 75.
+- **Factor order.** In the proof of Corollary 3.47, the estimate on $A(s)^{-1}A(t)$ follows by applying Lemma 3.48 to $s\mapsto A(s)^{-1}$. Applied directly to $A$, the lemma controls $A(s)A(t)^{-1}$ [S10, §3.8, printed pp. 71–72, PDF pp. 83–84].
 - **Role of connectedness:** For the finite group of $3\times3$ permutation matrices, $\mathfrak g=0$ because each path $t\mapsto e^{tX}$ in the group is constant. Every matrix fixes this Lie algebra, but the transpositions $(12)$ and $(23)$ give noncommuting elements. The implication from the adjoint identity to centrality uses connectedness.
 - **Routing:** The main object is the adjoint representation and its kernel. The interpretation uses the group-theoretic center.
 - **Archive navigation:** [[00 - Home/Hall Lie Groups Exercise Archive|Hall Lie Groups Exercise Archive]].

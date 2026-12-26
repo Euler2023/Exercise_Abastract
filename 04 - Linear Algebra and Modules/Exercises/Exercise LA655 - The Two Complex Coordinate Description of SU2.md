@@ -61,8 +61,12 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 - [[06 - Representation Theory/Concepts/SU2 Quaternions and the Spin Cover|SU2 Quaternions and the Spin Cover]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA712 - Polar Angles and Conjugacy in SU(2)|LA712]] — The first-column parametrization identifies $\mathrm{SU}(2)$ with $S^3$ and relates the polar angle to the trace.
+
 ## Notes
 
-- **Source status:** The complete numbered exercise and printed hints were checked on the original 200 dpi page image. The solution is independently supplied; the exercise statement is not a source-written proof.
+- **Source status:** The complete numbered exercise was checked on the original 200 dpi page image. No hint is printed for this exercise. The solution is independently supplied; the exercise statement is not a source-written proof.
 - **Consequence:** The parametrization is a homeomorphism from the unit sphere in $\mathbb C^2$ to $SU(2)$, since the formula and its inverse (taking the first column) are continuous. This consequence uses only the subspace topologies.
 - **Archive navigation:** [[00 - Home/Hall Lie Groups Exercise Archive|Hall Lie Groups Exercise Archive]].

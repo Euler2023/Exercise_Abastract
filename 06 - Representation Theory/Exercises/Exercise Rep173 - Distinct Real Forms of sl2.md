@@ -44,7 +44,7 @@ created: 2026-11-25
 > $$
 > f\operatorname{ad}_X f^{-1}=\operatorname{ad}_{f(X)}
 > $$
-> by preservation of brackets. Thus $q_\mathfrak g(X)=q_\mathfrak h(f(X))$ by invariance of trace under similarity.
+> by preservation of brackets. Thus $q_{\mathfrak g}(X)=q_{\mathfrak h}(f(X))$ by invariance of trace under similarity.
 >
 > The calculated cross-product model in Exercise 10 turns $\operatorname{ad}_X$ on $\operatorname{su}(2)$ into the map $T_x:y\mapsto x\times y$ on $\mathbb R^3$, where $x=\phi(X)$. This map is skew-symmetric in the Euclidean inner product, because $(x\times y)\cdot z=-y\cdot(x\times z)$ by skew-symmetry of the scalar triple product. In standard coordinates,
 > $$
@@ -68,6 +68,7 @@ created: 2026-11-25
 
 ## Related Exercises
 
+- [[06 - Representation Theory/Exercises/Exercise Rep210 - Invariance and Nondegeneracy of the Killing Form|Rep210]] — The trace invariant used here is the diagonal value $B(X,X)$ of the Killing form.
 - [[06 - Representation Theory/Exercises/Exercise Rep172 - The Cross Product Model of su2|Rep172]] — Use the cross-product bracket to test skew-adjointness on the compact real form.
 
 ## Notes

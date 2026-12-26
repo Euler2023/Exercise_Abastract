@@ -59,6 +59,10 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/Lie Algebras|Lie Algebras]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep175 - Kernel of the Adjoint Representation|Rep175]] — For a connected matrix Lie group, determining when this automorphism is the identity recovers the group center.
+
 ## Notes
 
 - **Source status.** The original exercise was checked at 200 dpi on printed p. 74 / PDF p. 86. Theorem 3.20(1) proves that conjugation preserves $\mathfrak g$ [S10, printed p. 56, PDF p. 68]. Proposition 3.33 gives the bracket identity [S10, printed p. 63, PDF p. 75]. The direct argument verifies the preservation, inverse, and bracket calculation explicitly.

@@ -42,6 +42,9 @@ tags:
 
    > [!question] Exercise 6.8
    > Determine the Lie algebra of $SP_{2n}$, using block form $M=\begin{pmatrix}A&B\\C&D\end{pmatrix}$.
+   
+   > [!info] Artin's symplectic group
+   > In [S1, §9.1, (9.1.4), printed p. 261, PDF p. 273], $SP_{2n}$ consists of the real invertible matrices $P$ with $P^{\mathsf T}SP=S$, where $S=\begin{pmatrix}0&I_n\\-I_n&0\end{pmatrix}$. This is the real symplectic group $Sp(2n,\mathbb R)$. The compact quaternionic group $Sp(n)$ is a different group.
 
 2. [ ] [[06 - Representation Theory/Exercises/Exercise Rep33 - Cross Product su2 and so3 as Lie Algebras|Exercise Rep33: Cross Product, su2, and so3 as Lie Algebras]] <!-- exercise-manager:systematic-unit aef7bf24f8647cf83fa16ee77a1dd6429b7cf9d29b47cb00c894419da0dfe63b -->
 
@@ -51,6 +54,9 @@ tags:
    > (a) Show that the vector cross product makes $\mathbb R^3$ into a Lie algebra $L_1$.
    >
    > (b) Let $L_2=\operatorname{Lie}(SU_2)$ and $L_3=\operatorname{Lie}(SO_3)$. Prove that $L_1,L_2,L_3$ are isomorphic.
+   
+   > [!info] Matrix model for the quaternions
+   > Artin writes a point on the equator of $SU_2$ in three real coordinates. Allowing all triples in (9.3.7) gives the space of traceless skew-Hermitian matrices [S1, §9.3, printed p. 267, PDF p. 279]. We use that order of coordinates so that the signs in the cross product are fixed.
 
 3. [ ] [[06 - Representation Theory/Exercises/Exercise Rep34 - Complex Lie Algebras of Dimension at Most Three|Exercise Rep34: Complex Lie Algebras of Dimension at Most Three]] <!-- exercise-manager:systematic-unit 28aba5aec5e4df979506e035b87bfc047a91588a8c7223620a56a4fbddb4a72c -->
 
@@ -58,6 +64,11 @@ tags:
 
    > [!question] Exercise 6.10
    > Classify complex Lie algebras of dimension $\le3$.
+   
+   > [!info] Background from Artin and Lang
+   > Artin defines a Lie bracket by bilinearity, skew-symmetry and the Jacobi identity, with $[A,B]=AB-BA$ as the matrix example. Definition 9.6.7 uses real scalars. Exercise 6.10 explicitly asks for complex scalars, so the bracket is complex-bilinear and the isomorphisms are complex-linear [S1, §9.6, (9.6.5)–(9.6.6) and Definition 9.6.7, printed pp. 276–277, PDF pp. 288–289].
+   >
+   > Lang asks the reader to show that $L_x(y)=[x,y]$ is a derivation and that $L_{[x,y]}=[L_x,L_y]$ [S2, Ch. XIII, Ex. 29(b)–(c), printed p. 548, PDF p. 563]. We write $L_x=\operatorname{ad}_x$ and derive both facts below.
 <!-- exercise-manager:systematic:end -->
 
 <!-- Continue the source in order here. This section is preserved on re-export. -->

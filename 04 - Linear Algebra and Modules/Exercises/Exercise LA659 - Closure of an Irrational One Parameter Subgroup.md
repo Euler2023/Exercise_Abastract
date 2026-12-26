@@ -26,10 +26,14 @@ created: 2026-11-12
 > \overline G=\left\{\begin{pmatrix}e^{i\theta}&0\\0&e^{i\phi}\end{pmatrix}\,\middle|\,\theta,\phi\in\mathbb R\right\},
 > $$
 > where $\overline G$ denotes the closure of the set $G$ inside the space of $2\times2$ matrices.
->
-> *Hint:* Use Exercise 9.
+
+> [!info] The circle density needed in the hint
+> Exercise 9 asks to show that for irrational $a\in\mathbb R$, the powers $e^{2\pi i n a}$ with $n\in\mathbb Z$ are dense in $S^1$ [S10, §1.6, printed p. 28, PDF p. 40]. The independent proof is in [[04 - Linear Algebra and Modules/Exercises/Exercise LA658 - Density of Irrational Circle Rotations|LA658]].
 
 ## Hints
+
+> [!hint]- Printed hint
+> Use Exercise 9.
 
 > [!hint]- Hint 1
 > The set of diagonal matrices whose diagonal entries have absolute value one is closed and contains $G$.
@@ -82,6 +86,7 @@ created: 2026-11-12
 
 ## Related Exercises
 
+- [[06 - Representation Theory/Exercises/Exercise Rep16 - One-Parameter Groups in U2|Rep16]] — This diagonal flow with frequencies $1$ and $a$ is one of the one-parameter groups in $U_2$ that Artin asks to classify.
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA658 - Density of Irrational Circle Rotations|LA658]] — Apply density of irrational rotations on a circle to the return times of the one-parameter flow.
 
 ## Notes

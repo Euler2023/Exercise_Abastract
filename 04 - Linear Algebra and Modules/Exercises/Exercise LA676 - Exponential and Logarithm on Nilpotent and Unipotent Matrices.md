@@ -24,8 +24,6 @@ created: 2026-11-17
 > (b) Show that if $X$ is nilpotent, then $e^X$ is unipotent.
 >
 > (c) Show that if $A$ is unipotent, then $\exp(\log A)=A$ and that if $X$ is nilpotent, then $\log(\exp X)=X$.
->
-> *Hint:* Let $A(t)=I+t(A-I)$. Show that $\exp(\log(A(t)))$ depends polynomially on $t$ and that $\exp(\log(A(t)))=A(t)$ for all sufficiently small $t$.
 
 Hall's Definition 2.7 uses the series
 
@@ -36,6 +34,9 @@ $$
 whenever it converges. [S10, Ch. 2, §2.3, Definition 2.7, printed p. 37, PDF p. 49]
 
 ## Hints
+
+> [!hint]- Printed hint
+> Let $A(t)=I+t(A-I)$. Show that $\exp(\log(A(t)))$ depends polynomially on $t$ and that $\exp(\log(A(t)))=A(t)$ for all sufficiently small $t$.
 
 > [!hint]- Hint 1
 > A polynomial in a nilpotent matrix with zero constant term is again nilpotent. Factor out one copy of that matrix and use commutativity of its powers.
@@ -50,7 +51,7 @@ whenever it converges. [S10, Ch. 2, §2.3, Definition 2.7, printed p. 37, PDF p.
 
 > [!success]- Solution
 > ### Approach
-> Substitute nilpotent matrices into the mutually inverse formal series, using truncation to justify both compositions.
+> Nilpotence makes both compositions polynomials in the scaling parameter. Prove the identities near zero by the local inverse theorem and extend them by polynomial identity.
 >
 > ### Proof
 > **Proof scope:** Independent derivation following the printed hint. The local inverse identities of Hall's Theorem 2.8 are named source inputs; the extension to all nilpotent and unipotent matrices is proved below.
@@ -114,6 +115,10 @@ whenever it converges. [S10, Ch. 2, §2.3, Definition 2.7, printed p. 37, PDF p.
 - [[04 - Linear Algebra and Modules/Concepts/Hilbert-Schmidt Norm|Hilbert–Schmidt Norm]]
 - [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form|Jordan Canonical Form]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA677 - Every Invertible Complex Matrix Has a Logarithm|LA677]] — After factoring out a nonzero eigenvalue, each generalized eigenvalue block becomes unipotent and admits this finite logarithm.
 
 ## Notes
 

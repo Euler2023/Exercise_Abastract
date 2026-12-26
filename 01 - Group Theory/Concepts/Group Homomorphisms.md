@@ -17,7 +17,9 @@ status: not-started
 
 > [!info] Definition (Group Homomorphism)
 > Let $(G, \cdot)$ and $(H, *)$ be groups. A function $\phi: G \to H$ is a **group homomorphism** if:
-> $$\phi(a \cdot b) = \phi(a) * \phi(b) \quad \text{for all } a, b \in G$$
+> $$
+> \phi(a \cdot b) = \phi(a) * \phi(b) \quad \text{for all } a, b \in G
+> $$
 
 ## Types of Homomorphisms
 
@@ -44,11 +46,17 @@ status: not-started
 
 > [!info] Definition (Kernel)
 > The **kernel** of $\phi: G \to H$ is:
-> $$\ker(\phi) = \{g \in G : \phi(g) = e_H\} = \phi^{-1}(\{e_H\})$$
+> $$
+> \ker(\phi) = \{g \in G : \phi(g) = e_H\} = \phi^{-1}(\{e_H\})
+> $$
+
+The kernel is the [[09 - Set Theory and Foundations/Concepts/Fibers of a Map|fiber over the identity]]. Once $\phi(g)=h$, all solutions of $\phi(x)=h$ form the left coset $g\ker(\phi)$ [S1, Artin, Ch. 2, §2.7, Proposition 2.7.15, printed p. 56, PDF p. 68].
 
 > [!info] Definition (Image)
 > The **image** of $\phi: G \to H$ is:
-> $$\text{im}(\phi) = \{\phi(g) : g \in G\} = \phi(G)$$
+> $$
+> \text{im}(\phi) = \{\phi(g) : g \in G\} = \phi(G)
+> $$
 
 > [!tip] Key Facts
 > - $\ker(\phi) \trianglelefteq G$ (kernel is a [[01 - Group Theory/Concepts/Normal Subgroups|normal subgroup]])
@@ -76,7 +84,9 @@ status: not-started
 
 > [!abstract] First Isomorphism Theorem
 > If $\phi: G \to H$ is a homomorphism, then:
-> $$G / \ker(\phi) \cong \text{im}(\phi)$$
+> $$
+> G / \ker(\phi) \cong \text{im}(\phi)
+> $$
 > The isomorphism is given by $g \cdot \ker(\phi) \mapsto \phi(g)$.
 
 ## Related Concepts

@@ -27,10 +27,11 @@ created: 2026-11-25
 > $$
 > X=C\begin{pmatrix}0&a\\-a&0\end{pmatrix}C^{-1}.
 > $$
->
-> *Hint:* Use $v$ and $\bar v$ to construct a real basis for $\mathbb R^2$, and determine the matrix $X$ in this basis.
 
 ## Hints
+
+> [!hint]- Printed hint
+> Use $v$ and $\bar v$ to construct a real basis for $\mathbb R^2$, and determine the matrix $X$ in this basis.
 
 > [!hint]- Hint 1
 > The characteristic polynomial has real coefficients and linear coefficient equal to zero.
@@ -67,6 +68,10 @@ created: 2026-11-25
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 - [[04 - Linear Algebra and Modules/Concepts/Diagonalization|Diagonalization]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA690 - Real Rotation Blocks in SL2R|LA690]] — For a real $2\times2$ matrix of determinant one with nonreal eigenvalues, the real and imaginary parts of an eigenvector give a rotation block.
 
 ## Notes
 

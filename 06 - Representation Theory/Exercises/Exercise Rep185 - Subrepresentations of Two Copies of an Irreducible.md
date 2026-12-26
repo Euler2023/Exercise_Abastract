@@ -44,6 +44,8 @@ created: 2026-12-21
 > Separate the vertical copy from graphs of intertwiners and use a complex eigenvalue to show that each graph map is scalar.
 >
 > ### Proof
+> Take $V\ne0$ throughout. Definition 4.1 explicitly requires $\dim V\ge1$ for a complex representation of a matrix Lie group [S10, §4.1, printed p. 77, PDF p. 88]. We use the same convention for irreducible Lie algebra representations. If one also allowed $V=0$, the requested implication would be vacuous and the parametrization below would fail, since every pair would give the zero subspace.
+>
 > Let $0\neq U\subsetneq V\oplus V$ be invariant. Write $p_i:U\to V$ for the restricted coordinate projections. The componentwise action gives $p_i(a\cdot u)=a\cdot p_i(u)$ for every group or Lie algebra element $a$. In particular, $p_1(U)$ is invariant, so it is either zero or all of $V$.
 >
 > If $p_1(U)=0$, then $U$ is a nonzero invariant subspace of $0\oplus V$. Irreducibility gives $U=0\oplus V$, corresponding to $(\lambda_1,\lambda_2)=(0,1)$.

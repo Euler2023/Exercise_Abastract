@@ -30,6 +30,9 @@ The preceding differential equation has real $t$ and $\mathbf v_0\in\mathbb R^2$
 > [!note] Time direction
 > The printed exercise does not specify the limiting direction of time. The assertions about going to infinity are proved below for $t\to+\infty$. For the first matrix, every trajectory instead approaches the origin as $t\to-\infty$.
 
+> [!info] The method in Exercises 6 and 7
+> Exercise 6 uses $Y^2=-\det(Y)I$ for traceless $2\times2$ matrices to sum the even and odd terms in $e^Y$. The hint to Exercise 7 asks for a reduction to this case [S10, §2.6, printed p. 47, PDF p. 59]. Here the reduction uses $e^{t(cI+Y)}=e^{tc}e^{tY}$ by Proposition 2.3(5) [S10, §2.1, printed p. 32, PDF p. 44].
+
 ## Hints
 
 > [!hint]- Hint 1

@@ -56,6 +56,10 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 
+## Related Exercises
+
+- [[01 - Group Theory/Exercises/Exercise G380 - Centers Distinguish SU2 and SO3|G380]] — The centers of $SU(2)$ and $SO(3)$ distinguish the groups despite their isomorphic Lie algebras, disproving the converse.
+
 ## Notes
 
 - **Source status.** The full original statement was checked at 200 dpi on printed p. 74 / PDF p. 86. The inverse-map argument is an independent application of Theorem 3.28. Hall also proves the general composition law in Proposition 3.30 [S10, printed p. 63, PDF p. 75].

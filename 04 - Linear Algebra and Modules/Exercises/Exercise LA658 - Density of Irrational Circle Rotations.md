@@ -18,10 +18,11 @@ created: 2026-11-12
 
 > [!question] Original Exercise 9
 > Suppose $a$ is an irrational real number. Show that the set $E_a$ of numbers of the form $e^{2\pi ina}$, $n\in\mathbb Z$, is dense in the unit circle $S^1$.
->
-> *Hint:* Show that if we divide $S^1$ into $N$ equally sized “bins” of length $2\pi/N$, there is at least one bin that contains infinitely many elements of $E_a$. Then use the fact that $E_a$ is a subgroup of $S^1$.
 
 ## Hints
+
+> [!hint]- Printed hint
+> Show that if we divide $S^1$ into $N$ equally sized “bins” of length $2\pi/N$, there is at least one bin that contains infinitely many elements of $E_a$. Then use the fact that $E_a$ is a subgroup of $S^1$.
 
 > [!hint]- Hint 1
 > Irrationality makes the points $e^{2\pi ina}$ pairwise distinct. Take the quotient of two distinct points in a sufficiently short arc.
@@ -64,6 +65,10 @@ created: 2026-11-12
 - [[01 - Group Theory/Concepts/Discrete and Dense Subgroups|Discrete and Dense Subgroups]]
 - [[01 - Group Theory/Concepts/Cyclic Groups|Cyclic Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA659 - Closure of an Irrational One Parameter Subgroup|LA659]] — Fixing one phase of a diagonal matrix leaves exactly this irrational rotation in the other coordinate.
 
 ## Notes
 

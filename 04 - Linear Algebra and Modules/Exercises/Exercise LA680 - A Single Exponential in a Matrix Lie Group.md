@@ -49,6 +49,10 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Logarithms|Matrix Logarithms]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA682 - A Convergent Matrix Logarithm Outside the Lie Algebra|LA682]] — The implication can fail even for $X=\log A$ defined by a convergent power series at $I$.
+
 ## Notes
 
 - **Source status:** The exercise was checked on the 200 dpi rendering of printed p. 73 / PDF p. 85. Hall points out the failure of the implication immediately after Definition 3.18. The example above verifies that failure directly.

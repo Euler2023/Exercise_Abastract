@@ -37,24 +37,32 @@ status: not-started
 
 > [!info] Definition (Kernel)
 > The **kernel** (or null space) of $T: V \to W$ is:
-> $$\ker(T) = \{v \in V : T(v) = 0\}$$
+> $$
+> \ker(T) = \{v \in V : T(v) = 0\}
+> $$
 > This is a subspace of $V$.
 
 > [!info] Definition (Image)
 > The **image** (or range) of $T: V \to W$ is:
-> $$\text{im}(T) = \{T(v) : v \in V\}$$
+> $$
+> \text{im}(T) = \{T(v) : v \in V\}
+> $$
 > This is a subspace of $W$.
 
 ## Fundamental Theorems
 
 > [!abstract] Rank-Nullity Theorem (Dimension Theorem)
 > For a linear transformation $T: V \to W$ with $V$ finite-dimensional:
-> $$\dim V = \dim(\ker T) + \dim(\text{im } T)$$
+> $$
+> \dim V = \dim(\ker T) + \dim(\text{im } T)
+> $$
 > Or equivalently: $\dim V = \text{nullity}(T) + \text{rank}(T)$
 
 > [!abstract] First Isomorphism Theorem
 > For linear $T: V \to W$:
-> $$V/\ker(T) \cong \text{im}(T)$$
+> $$
+> V/\ker(T) \cong \text{im}(T)
+> $$
 
 ## Types of Linear Transformations
 
@@ -73,7 +81,9 @@ status: not-started
 > Given ordered bases $\mathcal{B} = (v_1, \ldots, v_n)$ for $V$ and $\mathcal{C} = (w_1, \ldots, w_m)$ for $W$, the **[[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Definition|matrix]] of $T$** is the $m \times n$ matrix $[T]_\mathcal{B}^\mathcal{C}$ whose $j$-th column is $[T(v_j)]_\mathcal{C}$.
 
 > [!tip] Matrix-Vector Correspondence
-> $$[T(v)]_\mathcal{C} = [T]_\mathcal{B}^\mathcal{C} \cdot [v]_\mathcal{B}$$
+> $$
+> [T(v)]_\mathcal{C} = [T]_\mathcal{B}^\mathcal{C} \cdot [v]_\mathcal{B}
+> $$
 > See [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Why Linear Transformations Have Matrices|why the columns determine the map]] and [[04 - Linear Algebra and Modules/Concepts/Matrix Representation#Key Properties|how composition becomes matrix multiplication]].
 
 ## Examples
@@ -95,7 +105,9 @@ status: not-started
 
 > [!example] Example 4: Rotation in $\mathbb{R}^2$
 > $R_\theta: \mathbb{R}^2 \to \mathbb{R}^2$ rotating by angle $\theta$:
-> $$R_\theta = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}$$
+> $$
+> R_\theta = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}
+> $$
 > - Isomorphism (bijective)
 > - Preserves lengths and angles
 
@@ -103,12 +115,15 @@ status: not-started
 > $P: \mathbb{R}^3 \to \mathbb{R}^2$ defined by $P(x, y, z) = (x, y)$.
 > - Surjective but not injective
 > - $\ker(P) = \{(0, 0, z) : z \in \mathbb{R}\}$
+> - The [[09 - Set Theory and Foundations/Concepts/Fibers of a Map#Why fixing a column helps|fiber]] over $(a,b)$ is the vertical line $(a,b,0)+\ker(P)$.
 
 ## Eigenvalues and Eigenvectors
 
 > [!info] Definition
 > For $T: V \to V$, a scalar $\lambda$ is an **eigenvalue** if there exists nonzero $v$ with:
-> $$T(v) = \lambda v$$
+> $$
+> T(v) = \lambda v
+> $$
 > Such $v$ is called an **eigenvector** for $\lambda$.
 
 The eigenspace $E_\lambda = \ker(T - \lambda I)$ is the set of all eigenvectors for $\lambda$ (plus 0).

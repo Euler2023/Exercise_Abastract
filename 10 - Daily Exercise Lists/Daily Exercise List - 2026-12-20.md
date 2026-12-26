@@ -56,6 +56,9 @@ tags:
 
    > [!question] Exercise 7.3
    > Using the exponential, find all solutions near $I$ of the equation $P^2=I$.
+   
+   > [!info] Local exponential coordinates
+   > Artin's Lemma 9.7.5 gives neighborhoods $U$ of $0$ in the real matrix space and $V$ of $I$ in $GL_n(\mathbb R)$ on which $\exp\colon U\to V$ is a homeomorphism. Its inverse is the local matrix logarithm [S1, §9.7, printed p. 278, PDF p. 290].
 
 2. [ ] [[06 - Representation Theory/Exercises/Exercise Rep38 - A Path-Connected Nonabelian Two-Dimensional Matrix Group|Exercise Rep38: A Path-Connected Nonabelian Two-Dimensional Matrix Group]] <!-- exercise-manager:systematic-unit 1958575bb68c1c4dd873e063732dc4e8eca8e0873f0b1357b3b12a5d91b8fc9d -->
 
@@ -69,9 +72,12 @@ tags:
    **Source:** Michael Artin, Algebra, 2nd ed., Ch. 9, Section 7, Ex. 7.5, printed p. 287, PDF p. 299
 
    > [!question] Exercise 7.5
-   > (a) Prove that the exponential map defines a bijection between all Hermitian matrices and all positive definite Hermitian matrices.
+   > (a) Prove that the exponential map defines a bijection between the set of all Hermitian matrices and the set of all positive definite Hermitian matrices.
    >
    > (b) Describe the topological structure of $GL_2(\mathbb C)$ using the polar decomposition (Chapter 8, Exercise M.8) and (a).
+   
+   > [!info] Polar decomposition in Chapter 8, Exercise M.8
+   > For invertible complex $P$, the matrix $P^*P$ has a unique positive definite Hermitian square root $R$. Then $U=PR^{-1}$ is unitary and $P=UR$ is the unique factorization of this kind. The exercise also asks how the positive factor describes left unitary orbits [S1, Ch. 8, Ex. M.8, printed p. 259, PDF p. 271].
 <!-- exercise-manager:systematic:end -->
 
 <!-- Continue the source in order here. This section is preserved on re-export. -->

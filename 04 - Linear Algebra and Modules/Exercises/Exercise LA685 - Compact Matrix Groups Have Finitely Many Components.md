@@ -18,10 +18,11 @@ created: 2026-11-25
 
 > [!question] Original Chapter 3, Exercise 15
 > If $G$ is a matrix Lie group, a **component** of $G$ is the collection of all points that can be connected to a fixed $A\in G$ by a continuous path in $G$. Show that if $G$ is compact, $G$ has only finitely many components.
->
-> *Hint:* Suppose $G$ had infinitely many components and consider a sequence $A_j$ with each element of the sequence in a different component. Extract a convergent subsequence and $B_k=A_{j_k}$ and consider $B_k^{-1}B_{k+1}$.
 
 ## Hints
+
+> [!hint]- Printed hint
+> Suppose $G$ had infinitely many components and consider a sequence $A_j$ with each element of the sequence in a different component. Extract a convergent subsequence and $B_k=A_{j_k}$ and consider $B_k^{-1}B_{k+1}$.
 
 > [!hint]- Hint 1
 > The limits of both $B_k$ and $B_{k+1}$ lie in $G$, so their quotient converges to the identity.
@@ -54,6 +55,10 @@ created: 2026-11-25
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA682 - A Convergent Matrix Logarithm Outside the Lie Algebra|LA682]] — The groups of $m$th roots of unity show why the neighborhood used to join nearby elements must depend on the group.
 
 ## Notes
 

@@ -51,6 +51,11 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/Lie Algebras|Lie Algebras]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA696 - Termination of the BCH Series for Strictly Upper Triangular Matrices|LA696]] — The same superdiagonal bound forces all sufficiently long nested commutators in the Baker–Campbell–Hausdorff series to vanish.
+- [[06 - Representation Theory/Exercises/Exercise Rep211 - Vanishing of the Killing Form for Nilpotent Lie Algebras|Rep211]] — Termination of this series of ideals also forces the Killing form to vanish.
+
 ## Notes
 
 - **Source status:** The exercise was checked against the 200 dpi rendering of printed p. 73 / PDF p. 85. Hall does not name the scalar field here. The argument applies to both real and complex matrices.

@@ -45,7 +45,13 @@ tags:
    **Source:** Michael Artin, Algebra, 2nd ed., Ch. 9, Section 6, Ex. 6.11, printed p. 286, PDF p. 298
 
    > [!question] Exercise 6.11
-   > Let $B$ be a real $n\times n$ matrix, and let $(\ ,\ )$ be the bilinear form $X^{\mathsf T}BY$. The orthogonal group $G$ of this form is the group of matrices $P$ such that $P^{\mathsf T}BP=B$. Determine the one-parameter groups in $G$, and the Lie algebra of $G$.
+   > Let $B$ be a real $n\times n$ matrix, and let $\langle\ ,\ \rangle$ be the bilinear form $X^{\mathsf T}BY$. The orthogonal group $G$ of this form is defined to be the group of matrices $P$ such that $P^{\mathsf T}BP=B$. Determine the one-parameter groups in $G$, and the Lie algebra of $G$.
+   
+   > [!warning] Source clarification about invertibility
+   > The exercise allows arbitrary $B$. As in Artin's convention for linear groups [S1, §9.1, printed p. 261, PDF p. 273], take $G=\{P\in GL_n(\mathbb R):P^{\mathsf T}BP=B\}$. If $B$ is singular the equation alone need not force invertibility. For instance, $B=\operatorname{diag}(1,0)$ and $P=B$ satisfy the equation although $P$ has rank one.
+   
+   > [!info] One-parameter groups and tangent vectors
+   > By Artin's Theorem 9.5.2, every differentiable homomorphism $\phi$ from $(\mathbb R,+)$ to $GL_n(\mathbb R)$ has the form $\phi(t)=e^{tA}$ with $A=\phi'(0)$, and every real square matrix gives such a homomorphism [S1, §9.5, printed pp. 272–273, PDF pp. 284–285]. For $\operatorname{Lie}(G)$ we must also consider arbitrary differentiable paths through the identity [S1, §9.6, printed p. 275, PDF p. 287].
 
 2. [ ] [[04 - Linear Algebra and Modules/Exercises/Exercise LA292 - Path Connectedness of the Unitary Group|Exercise LA292: Path Connectedness of the Unitary Group]] <!-- exercise-manager:systematic-unit 1e571f1f107d7f189e3880ae8e9f005dd9a4e32a8320a149284a407c97de0d09 -->
 
@@ -59,7 +65,12 @@ tags:
    **Source:** Michael Artin, Algebra, 2nd ed., Ch. 9, Section 7, Ex. 7.2, printed p. 286, PDF p. 298
 
    > [!question] Exercise 7.2
-   > Determine the dimensions of (a) $U_n$, (b) $SU_n$, (c) $SO_n(\mathbb C)$, (d) $O_{3,1}$, and (e) $SP_{2n}$.
+   > Determine the dimensions of the following groups.
+   >
+   > (a) $U_n$, (b) $SU_n$, (c) $SO_n(\mathbb C)$, (d) $O_{3,1}$, (e) $SP_{2n}$.
+   
+   > [!info] Artin's dimension convention
+   > In §9.7 the dimension $d$ counts real local coordinates. Artin obtains such coordinates on $O_n$ by restricting the matrix exponential near zero to the skew-symmetric matrices, then translating the chart to other points [S1, Lemma 9.7.5 and Proposition 9.7.8, printed pp. 278–279, PDF pp. 290–291]. We use the same argument below. In part (e), $SP_{2n}$ denotes the real symplectic group [S1, §9.1, (9.1.4), printed p. 261, PDF p. 273].
 <!-- exercise-manager:systematic:end -->
 
 <!-- Continue the source in order here. This section is preserved on re-export. -->

@@ -19,6 +19,11 @@ created: 2026-11-12
 > [!question] Original Chapter 1, Exercise 7
 > Using Theorem 1.6, show that $Sp(n)$ is connected and that every element of $Sp(n)$ has determinant 1.
 
+> [!info] Both directions of Theorem 1.6
+> A matrix $U$ belongs to $Sp(n)$ exactly when it has an orthonormal eigenbasis $u_1,\ldots,u_n,v_1,\ldots,v_n$ with $v_j=Ju_j$, respective eigenvalues $e^{i\theta_j},e^{-i\theta_j}$ for real $\theta_j$, and pairings $\omega(u_j,u_k)=\omega(v_j,v_k)=0$, $\omega(u_j,v_k)=\delta_{jk}$. Here $J(\alpha,\beta)=(-\overline\beta,\overline\alpha)$ [S10, §1.2.8, printed p. 12, PDF p. 24 and Theorem 1.6, printed pp. 14–15, PDF pp. 26–27].
+>
+> Hall proves the forward implication on printed pp. 15–16 / PDF pp. 27–28 and assigns the converse to [[04 - Linear Algebra and Modules/Exercises/Exercise LA656 - The Converse Symplectic Eigenbasis Criterion|LA656]] [S10, §1.6, Exercise 6, printed p. 27, PDF p. 39].
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -36,9 +41,7 @@ created: 2026-11-12
 > ### Proof
 > **Proof scope:** Independent derivation.
 >
-> **Named source input:** The forward direction of Hall's Theorem 1.6 gives, for each $U\in Sp(n)$, an orthonormal basis $u_1,\ldots,u_n,v_1,\ldots,v_n$ with $Ju_j=v_j$, $\omega(u_j,v_k)=\delta_{jk}$, zero same-type pairings, and eigenvalues $e^{i\theta_j}$ on $u_j$ and $e^{-i\theta_j}$ on $v_j$. Hall proves this forward direction on printed pp. 15–16 / PDF pp. 27–28; the converse is proved in Exercise LA656.
->
-> Let $Q$ have this basis as columns. Set, for $0\le t\le1$,
+> For $U\in Sp(n)$, choose the basis furnished by Theorem 1.6 and let $Q$ have these vectors as columns. Set, for $0\le t\le1$,
 > $$
 > D(t)=\operatorname{diag}(e^{it\theta_1},\ldots,e^{it\theta_n},
 > e^{-it\theta_1},\ldots,e^{-it\theta_n}),\qquad U(t)=QD(t)Q^{-1}.
@@ -64,7 +67,7 @@ created: 2026-11-12
 
 ## Notes
 
-- **Source status:** The complete numbered exercise and printed hints were checked on the original 200 dpi page image. The solution is independently supplied; the exercise statement is not a source-written proof.
+- **Source status:** The complete numbered exercise was checked on the original 200 dpi page image. No hint is printed for this exercise. The solution is independently supplied; the exercise statement is not a source-written proof.
 - **Method boundary:** Theorem 1.6 is used as the exercise explicitly requests. The conclusion concerns compact $Sp(n)$; the noncompact real group $Sp(n;\mathbb R)$ requires a different connectedness argument.
 
 - **Archive navigation:** [[00 - Home/Hall Lie Groups Exercise Archive|Hall Lie Groups Exercise Archive]].

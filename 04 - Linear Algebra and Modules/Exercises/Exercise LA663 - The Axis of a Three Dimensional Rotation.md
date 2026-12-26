@@ -18,10 +18,11 @@ created: 2026-11-12
 
 > [!question] Original Chapter 1, Exercise 14
 > If $R$ is an element of $SO(3)$, show that $R$ must have an eigenvector $v$ with eigenvalue 1. Show that $R$ maps the plane orthogonal to $v$ into itself. Conclude that $R$ is a rotation by some angle $\theta$ around the “axis” $v$.
->
-> *Hint:* Since $SO(3)\subset SU(3)$, every (real or complex) eigenvalue of $R$ must have absolute value 1. Since, also, $R$ is real, any nonreal eigenvalues of $R$ come in conjugate pairs.
 
 ## Hints
+
+> [!hint]- Printed hint
+> Since $SO(3)\subset SU(3)$, every (real or complex) eigenvalue of $R$ must have absolute value 1. Since, also, $R$ is real, any nonreal eigenvalues of $R$ come in conjugate pairs.
 
 > [!hint]- Hint 1
 > Pair the nonreal eigenvalues. What contribution does each pair make to the determinant?
@@ -71,6 +72,10 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[01 - Group Theory/Concepts/Rotations Reflections and Glide Reflections|Rotations Reflections and Glide Reflections]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA654 - Rotation and Reflection Matrices in Dimension Two|LA654]] — The restriction to the invariant plane is a rotation by the two-dimensional determinant-one criterion.
 
 ## Notes
 

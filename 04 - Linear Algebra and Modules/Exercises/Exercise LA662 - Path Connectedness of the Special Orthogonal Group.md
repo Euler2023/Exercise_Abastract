@@ -84,10 +84,14 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Path Connectedness and Path Components|Path Connectedness and Path Components]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA664 - Rotation Blocks for Special Orthogonal Matrices|LA664]] — The orthogonal block decomposition gives a second path to the identity by shrinking all rotation angles to zero.
+
 ## Notes
 
 - **Source status:** The complete exercise and its outline were checked on the 200 dpi original page, printed p. 28 / PDF p. 40. The source's block notation is written with explicit zero off-diagonal blocks. No source figure is needed.
 - **Method boundary:** The proof constructs the needed paths separately for each vector and matrix. It does not assert that the choice of rotating plane varies continuously with $v$ over the entire sphere.
-- **Verification:** At $n=2$, the path $Q_t$ is the usual rotation through angle $t\theta$, with determinant $\cos^2(t\theta)+\sin^2(t\theta)=1$. At $v=-e_1$, the endpoint is a half-turn in the $(e_1,e_2)$-plane, so it still has determinant one.
+- **Verification:** For $n=2$ and $v\ne e_1$, the path $Q_t$ is rotation through $t\theta$ in the ordered basis $(v,u)$, with determinant $\cos^2(t\theta)+\sin^2(t\theta)=1$. At $v=-e_1$, the endpoint is a half-turn in the $(e_1,e_2)$-plane, so it still has determinant one.
 - **Routing:** The principal tools are orthonormal bases, plane rotations, invariant orthogonal complements, and finite-dimensional matrix topology.
 - **Archive navigation:** [[00 - Home/Hall Lie Groups Exercise Archive|Hall Lie Groups Exercise Archive]].

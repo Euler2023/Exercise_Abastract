@@ -27,6 +27,9 @@ created: 2026-11-12
 > $$
 > Show that a $(n+k)\times(n+k)$ real matrix $A$ belongs to $O(n;k)$ if and only if $gA^{\mathrm{tr}}g=A^{-1}$.
 
+> [!info] The form in (1.5)
+> For positive integers $n,k$, Hall defines $[x,y]_{n,k}=\sum_{j=1}^n x_jy_j-\sum_{j=n+1}^{n+k}x_jy_j$. The group $O(n;k)$ consists of the real matrices preserving this form for all $x,y$ [S10, §1.2.3, printed p. 8, PDF p. 20].
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -66,9 +69,13 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA683 - The Matrix Form of the Lorentz Lie Algebra|LA683]] — Differentiating preservation of the form with $n=3$ and $k=1$ gives the six-parameter Lorentz Lie algebra.
+
 ## Notes
 
-- **Source status:** The complete numbered exercise and printed hints were checked on the original 200 dpi page image. The solution is independently supplied; the exercise statement is not a source-written proof.
+- **Source status:** The complete numbered exercise was checked on the original 200 dpi page image. No hint is printed for this exercise. The solution is independently supplied; the exercise statement is not a source-written proof.
 - **Notation:** Hall writes $O(n;k)$ for the real group preserving a form of signature $(n,k)$. The transpose is denoted by $A^{\mathrm{tr}}$; no conjugation is involved.
 - **Routing:** Bilinear-form and matrix-inverse calculations determine the Linear Algebra placement.
 - **Archive navigation:** [[00 - Home/Hall Lie Groups Exercise Archive|Hall Lie Groups Exercise Archive]].

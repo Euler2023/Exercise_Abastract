@@ -27,9 +27,11 @@ created: 2026-11-12
 > \quad\text{or}\quad
 > A=\begin{pmatrix}\cos\theta&\sin\theta\\\sin\theta&-\cos\theta\end{pmatrix}.
 > $$
-> Hint: Recall that for $A$ to be in $O(2)$, the columns of $A$ must be orthonormal.
 
 ## Hints
+
+> [!hint]- Printed hint
+> Recall that for $A$ to be in $O(2)$, the columns of $A$ must be orthonormal.
 
 > [!hint]- Hint 1
 > Parametrize the first unit column by $(\cos\theta,\sin\theta)$.
@@ -57,6 +59,10 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Determinants|Determinants]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA663 - The Axis of a Three Dimensional Rotation|LA663]] — After a rotation in three dimensions fixes an axis, the restriction to the perpendicular plane has the determinant-one form found here.
 
 ## Notes
 

@@ -68,9 +68,14 @@ created: 2026-11-25
 - [[01 - Group Theory/Concepts/Normal Subgroups|Normal Subgroups]]
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA684 - The Binomial Formula for Iterated Matrix Commutators|LA684]] — The binomial commutator expansion proves the conjugation identity used to pass from invariance under $\operatorname{ad}_X$ to invariance under $e^X$.
+
 ## Notes
 
 - **Source status:** Both parts were checked against the 200 dpi rendering of printed p. 74 / PDF p. 86. Proposition 3.35 and Corollary 3.47 were checked separately on printed pp. 64 and 71 / PDF pp. 76 and 83.
+- **Source detail on factor order.** Lemma 3.48 controls $A(s)A(t)^{-1}$, while the proof of Corollary 3.47 multiplies increments $A(s)^{-1}A(t)$ [S10, §3.8, printed pp. 71–72, PDF pp. 83–84]. Applying the lemma to the continuous inverse path $B(s)=A(s)^{-1}$ gives exactly $B(s)B(t)^{-1}=A(s)^{-1}A(t)$. The neighboring increments then telescope in their printed order.
 - **Hypotheses:** Part (a) uses normality directly. Part (b) uses the connectedness of $H$ to generate its elements and the connectedness of $G$ to generate all conjugating matrices.
 - **Routing:** The mechanism is the passage from the adjoint action of the group to the adjoint action of its Lie algebra.
 - **Archive navigation:** [[00 - Home/Hall Lie Groups Exercise Archive|Hall Lie Groups Exercise Archive]].

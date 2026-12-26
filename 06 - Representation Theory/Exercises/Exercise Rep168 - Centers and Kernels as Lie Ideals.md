@@ -57,6 +57,10 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/Adjoint Representation and Invariant Trace Forms|Adjoint Representation and Invariant Trace Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Linear Transformations|Linear Transformations]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep175 - Kernel of the Adjoint Representation|Rep175]] — The Lie algebra center is $\ker(\operatorname{ad})$, and the corresponding group identity $Z(G)=\ker(\operatorname{Ad})$ uses connectedness.
+
 ## Notes
 
 - **Source status:** Both parts were checked against the 200 dpi rendering of printed p. 73 / PDF p. 85.

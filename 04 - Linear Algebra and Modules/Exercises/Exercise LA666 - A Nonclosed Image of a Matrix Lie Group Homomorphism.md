@@ -91,6 +91,11 @@ created: 2026-11-12
 - [[01 - Group Theory/Concepts/Group Homomorphisms|Group Homomorphisms]]
 - [[06 - Representation Theory/Concepts/Lie Groups|Lie Groups]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep195 - Closed Images from Compact Simply Connected Groups|Rep195]] — The image in the compact-source example is closed because it is the continuous image of a compact group in a Hausdorff space.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA659 - Closure of an Irrational One Parameter Subgroup|LA659]] — The same flow has closure equal to the entire diagonal torus, which identifies all the missing limit points.
+
 ## Notes
 
 - **Source status:** The complete numbered exercise was checked on the original 200 dpi page image. No hint is printed for this exercise. Hall defines a Lie group homomorphism here as a continuous group homomorphism. [S10, Definition 1.18, printed p. 22, PDF p. 34]

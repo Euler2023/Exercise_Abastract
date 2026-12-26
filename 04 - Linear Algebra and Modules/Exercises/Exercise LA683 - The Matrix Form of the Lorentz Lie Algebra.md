@@ -21,6 +21,9 @@ created: 2026-11-25
 > [!question] Original Chapter 3, Exercise 9
 > Write out explicitly the general form of a $4\times4$ real matrix in $\operatorname{so}(3;1)$ (see Proposition 3.25).
 
+> [!info] The matrix of the form
+> Set $n=3$, $k=1$ in Chapter 1, Exercise 1, and write $J=\operatorname{diag}(1,1,1,-1)$ for Hall's matrix $g$ [S10, §1.6, printed p. 26, PDF p. 38]. By Proposition 3.25, $\operatorname{so}(3;1)$ is the Lie algebra of both $O(3;1)$ and $SO(3;1)$, consisting of the real $X$ satisfying $JX^{\mathsf T}J=-X$ [S10, §3.4, printed p. 59, PDF p. 71].
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -36,21 +39,21 @@ created: 2026-11-25
 > Linearize the Lorentz form equation in spatial and temporal blocks and verify the converse along exponential curves.
 >
 > ### Proof
-> Hall uses the real form with matrix $J=\operatorname{diag}(1,1,1,-1)$ [S10, Ch. 1, §1.6, Ex. 1, printed p. 26, PDF p. 38]. Since $J^2=I$, the criterion in Proposition 3.25 is equivalent to $X^{\mathsf T}J+JX=0$ [S10, printed p. 59, PDF p. 71]. This criterion follows by differentiating $(e^{tX})^{\mathsf T}Je^{tX}=J$ at $t=0$. Conversely, if $X^{\mathsf T}J+JX=0$, the derivative of $(e^{tX})^{\mathsf T}Je^{tX}$ is
+> Since $J^2=I$, the criterion in Proposition 3.25 is equivalent to $X^{\mathsf T}J+JX=0$ [S10, printed p. 59, PDF p. 71]. This criterion follows by differentiating $(e^{tX})^{\mathsf T}Je^{tX}=J$ at $t=0$. Conversely, if $X^{\mathsf T}J+JX=0$, the derivative of $(e^{tX})^{\mathsf T}Je^{tX}$ is
 > $$
 > (e^{tX})^{\mathsf T}(X^{\mathsf T}J+JX)e^{tX}=0.
 > $$
 > Its value therefore stays equal to $J$ for every real $t$. Preservation of $J$ gives $(\det e^{tX})^2=1$, and continuity from $\det e^{0X}=1$ gives $\det e^{tX}=1$ for all real $t$. Thus $e^{tX}$ lies in $\operatorname{SO}(3;1)$ for every $t$.
 >
-> Write $X=\begin{pmatrix}B&v\\w^{\mathsf T}&d\end{pmatrix}$ with $B\in M_3(\mathbb R)$, $v,w\in\mathbb R^3$, and $d\in\mathbb R$. The condition becomes
+> Write $X=\begin{pmatrix}B&p\\q^{\mathsf T}&d\end{pmatrix}$ with $B\in M_3(\mathbb R)$, $p,q\in\mathbb R^3$, and $d\in\mathbb R$. The condition becomes
 > $$
 > X^{\mathsf T}J+JX
 > =\begin{pmatrix}
-> B^{\mathsf T}+B & v-w\\
-> (v-w)^{\mathsf T} & -2d
+> B^{\mathsf T}+B & p-q\\
+> (p-q)^{\mathsf T} & -2d
 > \end{pmatrix}=0.
 > $$
-> Therefore $B$ is skew-symmetric, $v=w$, and $d=0$. The general matrix is
+> Therefore $B$ is skew-symmetric, $p=q$, and $d=0$. Writing $p=(u,v,w)^{\mathsf T}$, the general matrix is
 > $$
 > X=\begin{pmatrix}
 > 0 & a & b & u\\
@@ -66,6 +69,12 @@ created: 2026-11-25
 - [[04 - Linear Algebra and Modules/Concepts/Classical Linear Groups|Classical Linear Groups]]
 - [[04 - Linear Algebra and Modules/Concepts/Bilinear and Hermitian Forms|Bilinear and Hermitian Forms]]
 - [[06 - Representation Theory/Concepts/Lie Algebras|Lie Algebras]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA651 - The Inverse Criterion for Indefinite Orthogonal Matrices|LA651]] — Differentiating the form-preservation criterion at the identity yields the condition $X^{\mathsf T}J+JX=0$.
+- [[06 - Representation Theory/Exercises/Exercise Rep31 - Lie Algebras of Four Classical Groups|Rep31]] — Part (c) computes the same Lie algebra using $O_{3,1}$, whose determinant-one subgroup has the same tangent space at the identity.
+- [[06 - Representation Theory/Exercises/Exercise Rep216 - The Lorentz Lie Algebra as Real sl2 of C|Rep216]] — The three skew entries and three independent off-diagonal entries here become the rotation and boost parameters.
 
 ## Notes
 

@@ -61,6 +61,10 @@ created: 2026-11-25
 - [[06 - Representation Theory/Concepts/Lie Algebras|Lie Algebras]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
 
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA659 - Closure of an Irrational One Parameter Subgroup|LA659]] — The full diagonal torus in the closure example is the block product $U(1)\times U(1)$, with two independent imaginary generators.
+
 ## Notes
 
 - **Source status:** The exercise was checked against the 200 dpi rendering of printed p. 74 / PDF p. 86. The matrix group Lie algebra convention uses real parameters $t$, even for complex block entries.

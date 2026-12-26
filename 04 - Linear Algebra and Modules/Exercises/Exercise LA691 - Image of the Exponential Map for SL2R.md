@@ -18,10 +18,16 @@ created: 2026-11-25
 
 > [!question] Original Chapter 3, Exercise 22
 > Show that the image of the exponential map for $SL(2;\mathbb R)$ consists of precisely those matrices $A\in SL(2;\mathbb R)$ such that $\operatorname{trace}(A)>-2$, together with the matrix $-I$ (which has trace $-2$). To do this, consider the possibilities for the eigenvalues of a matrix in the Lie algebra $\mathfrak{sl}(2;\mathbb R)$ and in the group $SL(2;\mathbb R)$. In the Lie algebra, show that the eigenvalues are of the form $(\lambda,-\lambda)$ or $(i\lambda,-i\lambda)$, with $\lambda$ real. In the group, show that the eigenvalues are of the form $(a,1/a)$ or $(-a,-1/a)$, with $a$ real and positive, or of the form $(e^{i\theta},e^{-i\theta})$, with $\theta$ real. The case of a repeated eigenvalue ($(0,0)$ in the Lie algebra and $(1,1)$ or $(-1,-1)$ in the group) will have to be treated separately using the Jordan canonical form (Sect. A.4).
+
+> [!info] Normal forms used in the hint
+> Theorem A.7 gives complex Jordan blocks with eigenvalue $\lambda$ on the diagonal and ones on the first superdiagonal [S10, §A.4, printed p. 413, PDF p. 417]. For real eigenvalues, the exercise also permits a real change of basis.
 >
-> *Hint:* You may assume that if a real matrix $X$ has real eigenvalues, then $X$ is similar *over the reals* to its Jordan canonical form. Then use the two previous exercises.
+> Write $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. For nonreal eigenvalues in dimension two, Exercises 20 and 21 ask for real similarity to $aJ$ with $a\ne0$ in the traceless case and to $(\cos\theta)I+(\sin\theta)J$ with $\theta\notin\pi\mathbb Z$ in the determinant-one case [S10, §3.9, printed p. 75, PDF p. 87].
 
 ## Hints
+
+> [!hint]- Printed hint
+> You may assume that if a real matrix $X$ has real eigenvalues, then $X$ is similar *over the reals* to its Jordan canonical form. Then use the two previous exercises.
 
 > [!hint]- Hint 1
 > The characteristic polynomial for $X\in\mathfrak{sl}(2;\mathbb R)$ has zero linear coefficient. The polynomial for $A\in SL(2;\mathbb R)$ has constant term one.
@@ -70,6 +76,8 @@ created: 2026-11-25
 
 ## Related Exercises
 
+- [[06 - Representation Theory/Exercises/Exercise Rep42 - Elements of SL2R on One-Parameter Groups|Rep42]] — Artin's one-parameter subgroup question gives the same criterion via the scalar square of a traceless matrix.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA698 - A Product with No Traceless Logarithm in Dimension Two|LA698]] — The nonscalar block $-I+E_{12}$ of trace $-2$ admits no traceless logarithm even over $\mathbb C$.
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA689 - Real Normal Form for a Trace Zero Matrix|LA689]] — Exponentiate the real normal forms of trace-zero matrices to constrain the image.
 - [[04 - Linear Algebra and Modules/Exercises/Exercise LA690 - Real Rotation Blocks in SL2R|LA690]] — Use the real rotation block to construct a logarithm in the nonreal eigenvalue case.
 

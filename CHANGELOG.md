@@ -2,6 +2,96 @@
 
 Complete change history for the Abstract Algebra Exercises vault, newest first. The [README](README.md#changelog) displays only the latest three entries.
 
+### 2026-12-26 (Hall, full-book review)
+
+- Reviewed all 170 statements, solutions and classifications against Hall’s second edition. Updated 62 exercise notes and recorded the findings in the Hall archive. Kept all original questions, source keys, filenames, topics and learning statuses. Matched the 11 page continuations, all 58 printed hint blocks and 13 figure crops. Moved 21 printed hints into separate collapsed callouts. Every exercise now has a verified related exercise, with 421 annotated links in all.
+- Clarified the real symplectic criterion, the orientation of a rotation block, extension of local logarithm identities and the order of factors in the proof of Corollary 3.47. Separated vector and scalar notation in the Lorentz algebra and repaired the trace-form subscripts. Made nonzero and finite-dimensional hypotheses explicit in the direct-sum and Schur arguments. Checked the circle generator, positive-root indexing, lifting of exponentials and local inverse charts.
+- Verified all 13 chapter rosters and both coverage scripts, with no missing, duplicate, unexpected or unparsed Hall keys. Rechecked the study filter, metadata, proof structure, links and formulas. Exact tests covered matrix identities, weight multiplicities, finite orders, dimension products, Weyl densities and closed alcoves. No historical review deck cited the affected exercises. Renders and tests ran in memory and left no temporary files.
+
+### 2026-12-26 (Hall, Chapter 13)
+
+- Archived all 15 exercises in §13.9 as LA716–LA722 and Rep244–Rep251. Kept the shared directions, both page continuations, printed hints and notes, and added independent proofs and 52 annotated exercise links. All 15 remain `not-started`. Matched all 170 Hall keys, sections and page ranges to the chapter tables, including 11 multi-page questions. Missing, duplicate, unexpected and unparsed mappings were all zero. The shared view reports 2,409/2,409 numbered exercises across all five books.
+- Documented the trace-zero restriction, block indices, references after Example 13.19, lifted path and spin cover, ambient reflection space, right angles in the extended diagrams and the center criterion. Embedded four direct crops of Figures 13.3–13.5 and 13.8. Connected periods, coroots, alcoves and boundary stabilizers in Lie Groups and Root Systems.
+- Checked the original pages, figure bounds, proofs, metadata, study filter, links, formulas and both coverage scripts. Exact checks included 31 classical coroot matrices and 18 rank-two grids for closed-alcove representatives. Preserved existing concept headings and study metadata. Removed the temporary audit notice. Renders and test scripts ran in memory with no temporary files left behind.
+
+### 2026-12-26 (Hall, Chapter 12)
+
+- Archived all nine exercises in §12.7 as Rep238–Rep243, LA714–LA715 and R474. Retained the English questions, all subparts, the note to Exercise 1 and the hints to Exercises 5, 7(a) and 9. Added independent proofs and annotated links. All remain `not-started`. Hall coverage reached 155/170 with no missing Chapter 12 labels, duplicate mappings, unexpected keys or unparsed locators. Only Chapter 13 remains.
+- Documented the reversed integrality implication, the domain after (12.25), the affine origin and repeated hyperplane labels, the function space in Conclusion 12.28 and the restricted determinant and strict index range for the Weyl density. Connected character orthogonality, matrix entries and invariant tensors in Characters and Representation Theory. Clarified when inverse and conjugate character values agree.
+- Verified the original pages, provenance, metadata, formulas, study filter, links and both coverage scripts. Exact examples checked equivariance, coefficient averages, affine division, coroot translations and the unitary density through dimension five. No exercise needed a figure. Renders and checks ran in memory with no temporary files left behind.
+
+### 2026-12-26 (Hall, Chapter 11)
+
+- Archived all ten exercises in §11.8 as LA708–LA713 and Rep234–Rep237. Preserved the English questions, all five printed hints, the note to Exercise 5 and both pages of Exercises 3 and 9. Added independent solutions and annotated links. All ten remain `not-started`. Hall coverage reached 146/170 with no missing Chapter 11 labels, duplicate mappings, unexpected keys or unparsed locators. Chapter 12 is next.
+- Documented the missing $i$ in Proposition 11.4, the ambient group after Theorem 11.36 and the real and complex coroot conventions in (11.19). Connected maximal tori, quotient charts and mapping degree in Lie Groups, clarified the low-rank classification limits and added the torus proof of surjectivity to Exponential Map.
+- Verified the original pages, provenance, study filter, formulas, links and both coverage scripts. Exact checks included the lattice basis, determinant corrections, diagonal signs, circle fibers, interval displacements and the rank-one reflection. No exercise required an image. Renders and checks ran in memory with no temporary files left behind.
+
+### 2026-12-26 (Hall, Chapter 10)
+
+- Archived all ten exercises in §10.9 as Rep228–Rep233, R472–R473, ST18 and LA707. Preserved the questions, five printed hints, the three parts of Exercise 10 and direct crops of Figures 8.6, 8.7 and 8.11. Added independent proofs and annotated links. All ten remain `not-started`. Hall coverage reached 136/170 with no missing Chapter 10 labels, duplicate mappings, unexpected keys or unparsed locators. Chapter 11 is next.
+- Clarified the nonempty hypothesis in the hint to Exercise 6 and the transposed indices in Proposition 10.38. Tested the extra $i$ in (10.39) in rank one and gave an infinite-dimensional counterexample to the unrestricted reading of Exercise 10(c). Updated Weights and Weight Spaces and Weyl Character Formula with the fundamental-weight indices, original result labels and denominator conditions.
+- Checked source pages, figure boundaries, provenance, metadata, formulas, links, study filters and both coverage scripts. Exact checks covered 243 labeled partial orders, the $B_2$ and $G_2$ dimension polynomials and type $A$ determinant signs. Page renders and checks ran in memory. No temporary files remain from this batch.
+
+### 2026-12-26 (Hall, Chapter 9)
+
+- Archived all seven exercises in §9.8 as R470–R471, LA705–LA706 and Rep225–Rep227. Preserved the original questions, four printed hints and the note to Exercise 5, with independent proofs and annotated links. All remain `not-started`. Hall coverage reached 126/170 with no missing Chapter 9 labels, duplicate mappings, unexpected keys or unparsed locators. Chapter 10 is next.
+- Clarified the indices in Theorem 9.10 and Exercise 4. Explained the conflicting module names in Exercise 5 and showed why the irreducible quotient cannot serve as the universal source. Corrected the PBW page references and connected the enveloping algebra, induced module and left ideal descriptions in Lie Algebras and Representations of Lie Algebras.
+- Checked the original pages, provenance, metadata, formulas, links, study filter and both coverage scripts. Exact checks covered PBW exponent tuples, the bracket identities in the counterexample and 100 multiplicities in type $A_2$. No exercise needed a figure. Renders and checks ran in memory with no temporary files left behind.
+
+### 2026-12-26 (Hall, Chapter 8)
+
+- Archived all 14 exercises in §8.12 as Rep217–Rep224, LA702–LA704 and G384–G386. The notes preserve the questions, six printed hints and Figures 7.1, 8.22 and 8.23, with independent solutions and annotated links. All remain `not-started`. Hall coverage reached 119/170 with no missing Chapter 8 labels, duplicate mappings, unexpected keys or unparsed locators. Chapter 9 is next.
+- Separated two readings of Exercise 4 because the variables occur only in the proof of Lemma 8.26. Explained why the hint in Exercise 5 needs the orthogonal complement of $V$ in $E$ and marked the missing words in Exercises 2, 3 and 10.
+- Checked the PDF, metadata, links, math delimiters, study filter and both coverage scripts. Exact checks covered root strings, Gram matrices, the alternating product, $BC_n$ through rank six and diagram automorphisms through rank eight. Only the three verified crops were saved. No temporary files remain.
+
+### 2026-12-26 (Hall, Chapter 7)
+
+- Archived all 14 exercises in §7.8 as Rep207–Rep216, LA700–LA701 and G382–G383. Preserved the original questions, five printed hints and three notes. Added independent solutions and annotated links. All remain `not-started`. Coverage reached 105/170 with no missing Chapter 7 labels, duplicate mappings, unexpected keys or unparsed locators. Chapter 8 is next.
+- Documented the quantifiers after (7.1), the coroot in (7.8) and the indices in §§7.7.3–7.7.4. Distinguished the conjugate factor in Exercise 12(a) and identified the external real-form theorem. Corrected the zero-center requirement in Semisimple Lie Algebras and explained the counterexample in Exercise 8.
+- Checked the source pages, metadata, links, math delimiters, study filter and both coverage scripts. Exact calculations checked the brackets, trace identities and ideal tests. Enumerated the reflection groups through rank six. Renders and checks ran in memory with no temporary files left behind.
+
+### 2026-12-26 (Hall, Chapter 6)
+
+- Archived all 12 exercises in §6.9 as Rep197–Rep206, LA699 and G381. The notes preserve the original questions, four printed hints and Figures 6.2–6.4, with independent solutions and annotated links. All remain `not-started`. Hall coverage reached 91/170 with no missing Chapter 6 labels, duplicate mappings, unexpected keys or unparsed locators. Chapter 7 is next.
+- Distinguished highest weight vectors from weights and checked two reversed entries in §6.5. Preserved the incomplete wording of Exercise 12(a) and identified its highest weight. Updated Weights and Weight Spaces with a reducible counterexample to the raising test and a derivation of tensor product multiplicities.
+- Checked the original PDF, source keys, links, formulas, study filter and both coverage scripts. Exact calculations checked the tensor actions, Weyl symmetries and all four multiplicities in Figure 6.4. Only the three verified figure crops were saved. No temporary files remain.
+
+### 2026-12-26 (Hall, Chapter 5)
+
+- Archived all 14 exercises in §5.11 as LA693–LA698 and Rep189–Rep196. Each note includes the original question, any printed hint, an independent solution and verified links. All remain `not-started`. Hall coverage reached 79/170 with no missing Chapter 5 labels, duplicates, unexpected keys or unreadable locators. Chapter 6 is next.
+- Explained the removable value in Exercise 5, the Step 4 reference and repeated midpoint in Exercise 7, and the group target in Exercise 14(b). Identified Ado's theorem as an assumption. Updated Exponential Map with Hall's local BCH formula, the left translation of the differential and a noncommuting example.
+- Checked the PDF pages, source keys, links, formulas, study filter and both coverage scripts. Exact calculations verified all cubic coefficients, path multiplication order, Heisenberg identities and the su(2) brackets. All renders and checks ran in memory and left no temporary files.
+
+### 2026-12-22 (Fiber Bundles and Fibrations)
+
+- Added a comparison of Hall's local trivializations and Hatcher's homotopy lifting property. Distinguished Serre and Hurewicz fibrations, supplied a lift for the triangle in §4.3 Exercise 9 and constructed local coordinates for the first-column map.
+- Linked the note from the Representation Theory hub, Hopf Fibration, Fibers of a Map, LA284 and LA289. Added local links to the verified double-page edition of Hatcher alongside the online copy.
+- Checked original pages, exercise integrity, metadata, links and formulas. Tested 3,645 rational lift cases and 1,800 frame coordinates. Confirmed the saved textbook's checksum and removed the temporary PDF. All page renders stayed in memory.
+
+### 2026-12-22 (Hopf Fibration)
+
+- Gave Hopf Fibration its own concept page using Hatcher's projective bundle, Hall's quotient and last-column projections, and Artin's spin representation. Compared the slope conventions, proved the obstruction to a global section and traced the homotopy calculation to Hatcher's Example 4.51.
+- Moved Hopf aliases to the new page and kept the original spin-cover heading. Linked the Representation Theory hub, Fibers of a Map, LA284 and LA289. Preserved both exercise solutions and study metadata.
+- Checked textbook page images, 624 coordinate tuples, 645 chart overlap samples, formula delimiters and links. Verified both exercise backlinks. Removed the temporary Hatcher PDF and confirmed that no task files remained in the scratch directory.
+
+### 2026-12-22 (The Hopf fibration and the first column of a rotation)
+
+- Reworked LA289 around Artin's spin homomorphism and retained the frame proof. Linked LA284, restored its missing sentence in part (b) and kept the printed typo visible. The December 7–13 review snapshot still uses the old coset terminology.
+- Added the Hopf fibration to SU2, Quaternions, and the Spin Cover. Matched Artin's quaternion basis, derived the change from stereographic coordinates and showed how the spin cover squares the circle parameter. Linked the section from Fibers of a Map and the Representation Theory hub.
+- Checked the original pages, 624 coordinate tuples, 4,368 phase cases, links, formulas, exercise backlinks and preserved study metadata. All renders and checks ran in memory and left no temporary files.
+
+### 2026-12-22 (Lang and Vakil on fibers)
+
+- Extended Fibers of a Map with Lang's quotient and orbit maps, pullbacks of sets and Vakil's topological and scheme fibers. Compared the four fibers of the parabola in Example 10.3.4 and identified the rational points counted in LA99.
+- Linked G320 and added return links from Group Actions, Linear Transformations and Morphisms of Schemes. Preserved the existing headings and study metadata. Verified textbook labels, links, formulas and four exercise backlinks.
+- Checked the determinant counts and row scalings for primes 2, 3, 5 and 7, the stabilizer cosets in S3 and the quadratic field example over the field of three elements. All PDF renders and checks ran in memory and left no temporary files.
+
+### 2026-12-22 (Fibers of a Map)
+
+- Added Fibers of a Map to Set Theory and Foundations using Artin's formula (2.7.11) and Proposition 2.7.15. Linked LA90, LA99 and LA289. Restored the wording of M.1 in LA99 and explained the extra matrices in the zero fiber by fixing the first column.
+- Clarified alternation in characteristic two and the indexing of left cosets. Corrected LA289's left coset terminology and flagged the same error in the unchanged December 7–13 review snapshot.
+- Checked the textbook pages and enumerated the determinant fibers for primes 2, 3, 5 and 7. Verified links, formulas, unchanged study metadata and the three exercise backlinks. All renders and checks ran in memory and left no temporary files.
+
 ### 2026-12-21 (Repeated roots and ramification)
 
 - Added an expanded note to Valuations and Places comparing the behaviour of 2 in two quadratic fields with the cusp and node. Linked it from the opening guide and connected all four cases through the order of the base uniformizer.

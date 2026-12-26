@@ -29,6 +29,9 @@ created: 2026-11-12
 >
 > Note: A similar analysis applies to $Sp(n;\mathbb C)$.
 
+> [!info] The form in (1.7) and the field of entries
+> Hall calls the form $B$ in the introductory sentence, then writes it as $\omega(x,y)=\sum_{j=1}^n(x_jy_{n+j}-x_{n+j}y_j)$ and takes $Sp(n;\mathbb R)$ to consist of the real matrices preserving it [S10, §1.2.4, printed p. 9, PDF p. 21]. Thus the equivalence concerns a **real** matrix $A$. For a complex matrix the same inverse formula tests membership in $Sp(n;\mathbb C)$, since $\omega$ extends bilinearly [S10, (1.8)–(1.9) and following discussion, printed p. 10, PDF p. 22]. For instance, $\operatorname{diag}(i,-i)$ satisfies the inverse formula in size two but has nonreal entries.
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -68,9 +71,14 @@ created: 2026-11-12
 - [[04 - Linear Algebra and Modules/Concepts/Skew-Symmetric Bilinear Forms|Skew-Symmetric Bilinear Forms]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep32 - Lie Algebra of the Symplectic Group|Rep32]] — Differentiating the same symplectic form equation gives the block conditions for the real symplectic Lie algebra.
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA651 - The Inverse Criterion for Indefinite Orthogonal Matrices|LA651]] — The parallel inverse criterion uses a symmetric matrix with $g^{-1}=g$, whereas $\Omega^{-1}=-\Omega$ accounts for the sign here.
+
 ## Notes
 
-- **Source status:** The complete numbered exercise and printed hints were checked on the original 200 dpi page image. The solution is independently supplied; the exercise statement is not a source-written proof.
-- **Notation:** Hall's $Sp(n;\mathbb R)$ equals Artin's $SP_{2n}(\mathbb R)$. It is distinct from compact $Sp(n)=Sp(n;\mathbb C)\cap U(2n)$.
+- **Source status:** The complete numbered exercise was checked on the original 200 dpi page image. No hint is printed for this exercise. The solution is independently supplied; the exercise statement is not a source-written proof.
+- **Notation:** Hall's $Sp(n;\mathbb R)$ is Artin's $SP_{2n}$, defined by $P^{\mathsf T}SP=S$ with $S=\Omega$ [S1, §9.1, (9.1.4), printed p. 261, PDF p. 273]. It is distinct from compact $Sp(n)=Sp(n;\mathbb C)\cap U(2n)$.
 - **Method boundary:** The determinant equation alone gives $(\det A)^2=1$; this exercise does not by itself establish $\det A=1$.
 - **Archive navigation:** [[00 - Home/Hall Lie Groups Exercise Archive|Hall Lie Groups Exercise Archive]].

@@ -18,10 +18,14 @@ created: 2026-11-17
 
 > [!question] Original Chapter 2, Exercise 4
 > Using Theorem A.4, show that every $n\times n$ complex matrix $A$ is the limit of a sequence of diagonalizable matrices.
->
-> *Hint:* If an $n\times n$ matrix has $n$ distinct eigenvalues, it is necessarily diagonalizable.
+
+> [!info] Triangularization over the complex numbers
+> Every complex square matrix is similar to an upper triangular matrix. This is the first assertion of Theorem A.4, which is stated without proof in the inspected appendix. [S10, Appendix A, §A.3, Theorem A.4, printed p. 412, PDF p. 416]
 
 ## Hints
+
+> [!hint]- Printed hint
+> If an $n\times n$ matrix has $n$ distinct eigenvalues, it is necessarily diagonalizable.
 
 > [!hint]- Hint 1
 > Put $A$ into upper triangular form. Perturb its diagonal while leaving its entries above the diagonal fixed.
@@ -37,8 +41,6 @@ created: 2026-11-17
 >
 > ### Proof
 > **Proof scope:** Independent approximation argument using the triangularization assertion in Hall's Theorem A.4 as a named linear algebra input.
->
-> **Named input.** Every complex square matrix is similar to an upper triangular matrix. This is the first assertion of Theorem A.4, which is stated without proof in the inspected appendix. [S10, Appendix A, Theorem A.4, printed p. 412, PDF p. 416]
 >
 > Accordingly, write $A=STS^{-1}$, where $S$ is invertible and $T$ is upper triangular with diagonal entries $\lambda_1,\ldots,\lambda_n$. Let
 > $$
@@ -85,6 +87,10 @@ created: 2026-11-17
 - [[04 - Linear Algebra and Modules/Concepts/Eigenvalues and Eigenvectors|Eigenvalues and Eigenvectors]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Centralizers and Similarity|Matrix Centralizers and Similarity]]
 - [[04 - Linear Algebra and Modules/Concepts/Topology of Matrix Groups|Topology of Matrix Groups]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA676 - Exponential and Logarithm on Nilpotent and Unipotent Matrices|LA676]] — Hall uses this approximation in the proof of Theorem 2.8, whose local inverse identities are then extended to nilpotent and unipotent matrices.
 
 ## Notes
 

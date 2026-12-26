@@ -18,8 +18,6 @@ created: 2026-12-21
 
 > [!question] Original Chapter 4, Exercise 7
 > Prove Theorem 4.14.
->
-> *Hints:* For existence, choose bases $\{e_j\}$ and $\{f_k\}$ for $U$ and $V$. Then define a space $W$ which has as a basis $\{w_{jk}\mid 1\leq j\leq n,1\leq k\leq m\}$. Define $\phi(e_j,f_k)=w_{jk}$ and extend by bilinearity. For uniqueness, use the universal property.
 
 > [!info] Definition 4.13 and Theorem 4.14
 > Let $U,V$ be finite-dimensional vector spaces over the same field $F=\mathbb R$ or $\mathbb C$. A tensor product is a vector space $W$ with a bilinear map $\phi:U\times V\to W$ such that every bilinear map $\psi:U\times V\to X$ to an $F$-vector space factors uniquely as $\psi=\widetilde\psi\circ\phi$ for a linear map $\widetilde\psi:W\to X$.
@@ -42,6 +40,9 @@ created: 2026-12-21
 > [S10, §4.3.2, Definition 4.13 and Theorem 4.14, printed pp. 85–86, PDF pp. 96–97.]
 
 ## Hints
+
+> [!hint]- Printed hints
+> For existence, choose bases $\{e_j\}$ and $\{f_k\}$ for $U$ and $V$. Then define a space $W$ which has as a basis $\{w_{jk}\mid 1\leq j\leq n,1\leq k\leq m\}$. Define $\phi(e_j,f_k)=w_{jk}$ and extend by bilinearity. For uniqueness, use the universal property.
 
 > [!hint]- Hint 1
 > In the proposed model, write $\phi(u,v)$ using the coordinates of $u$ and $v$. Which numbers multiply $w_{jk}$?

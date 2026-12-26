@@ -25,6 +25,13 @@ created: 2026-11-17
 > $$
 > Use this to verify that $\|XY\|\le\|X\|\|Y\|$ for all $X,Y\in M_n(\mathbb C)$, where $\|\cdot\|$ is the Hilbert–Schmidt norm in Definition 2.2.
 
+> [!info] The Hilbert–Schmidt norm
+> Hall's Definition 2.2 is
+> $$
+> \|X\|=\left(\sum_{j,k=1}^{n}|X_{jk}|^2\right)^{1/2}.
+> $$
+> [S10, Ch. 2, Definition 2.2, printed p. 32, PDF p. 44]
+
 ## Hints
 
 > [!hint]- Hint 1
@@ -41,12 +48,6 @@ created: 2026-11-17
 >
 > ### Proof
 > **Proof scope:** Independent derivation.
->
-> Hall's Definition 2.2 is
-> $$
-> \|X\|=\left(\sum_{j,k=1}^{n}|X_{jk}|^2\right)^{1/2}.
-> $$
-> [S10, Ch. 2, Definition 2.2, printed p. 32, PDF p. 44]
 >
 > For fixed $j,k$, matrix multiplication and the given Cauchy–Schwarz inequality give
 > $$
@@ -75,6 +76,10 @@ created: 2026-11-17
 - [[04 - Linear Algebra and Modules/Concepts/Hilbert-Schmidt Norm|Hilbert-Schmidt Norm]]
 - [[04 - Linear Algebra and Modules/Concepts/Inner Product Spaces|Inner Product Spaces]]
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
+
+## Related Exercises
+
+- [[04 - Linear Algebra and Modules/Exercises/Exercise LA678 - Euler Limit for the Matrix Exponential|LA678]] — Repeated application bounds every positive power of $X$ in the logarithmic remainder for the Euler limit.
 
 ## Notes
 

@@ -26,18 +26,19 @@ created: 2026-11-17
 > \exp\begin{pmatrix}a&b\\0&d\end{pmatrix}
 > =\begin{pmatrix}e^a&b\frac{e^a-e^d}{a-d}\\0&e^d\end{pmatrix}.
 > $$
->
-> *Hint:* Show that if $a\ne d$, then
+
+> [!warning] Source issue: the lower-right entry in the printed hint
+> The printed hint has $b^m$ in the lower-right entry. It must be $d^m$. Already for $m=1$, $a=0$, $b=1$, $d=2$, the printed right-hand matrix has lower-right entry 1 instead of 2. The original hint is preserved below in the first folded hint, and the proof uses the corrected power formula. The limiting coefficient in the statement is $e^d$, which equals $e^a$ when $a=d$.
+
+## Hints
+
+> [!hint]- Printed hint
+> Show that if $a\ne d$, then
 > $$
 > \begin{pmatrix}a&b\\0&d\end{pmatrix}^{m}
 > =\begin{pmatrix}a^m&b\frac{a^m-d^m}{a-d}\\0&b^m\end{pmatrix}
 > $$
 > for every positive integer $m$.
-
-> [!warning] Source issue: the lower-right entry in the printed hint
-> The printed hint has $b^m$ in the lower-right entry. It must be $d^m$. Already for $m=1$, $a=0$, $b=1$, $d=2$, the printed right-hand matrix has lower-right entry 1 instead of 2. The original hint is preserved above; the proof uses the corrected power formula. The limiting coefficient in the statement is $e^d$, which equals $e^a$ when $a=d$.
-
-## Hints
 
 > [!hint]- Hint 1
 > Compute the upper-right entry of the first few powers. It is $b$ times a finite geometric sum.
@@ -109,6 +110,10 @@ created: 2026-11-17
 - [[04 - Linear Algebra and Modules/Concepts/Matrix Representation|Matrix Representation]]
 - [[04 - Linear Algebra and Modules/Concepts/Jordan Canonical Form|Jordan Canonical Form]]
 - [[06 - Representation Theory/Concepts/Exponential Map|Exponential Map]]
+
+## Related Exercises
+
+- [[06 - Representation Theory/Exercises/Exercise Rep19 - One-Parameter Groups of the Positive Affine Group|Rep19]] — The generators of the positive affine group have $d=0$, so the repeated-diagonal case occurs precisely when $a=0$.
 
 ## Notes
 

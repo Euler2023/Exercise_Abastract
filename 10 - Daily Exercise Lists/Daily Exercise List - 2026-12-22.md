@@ -30,7 +30,9 @@ tags:
    **Source:** Michael Artin, Algebra, 2nd ed., Ch. 3, Miscellaneous Problems, Ex. M.1, printed p. 101, PDF p. 113
 
    > [!question] Exercise M.1
-   > For $F=\mathbb F_p$, consider $\det:F^{2\times2}\to F$. Show that it is surjective, that all nonzero determinant values occur equally often, and that more matrices have determinant $0$ than determinant $1$.
+   > Consider the determinant function $\det:F^{2\times2}\to F$, where $F=\mathbb F_p$ is the prime field of order $p$ and $F^{2\times2}$ is the space of $2\times2$ matrices. Show that this map is surjective, that all nonzero values of the determinant are taken on the same number of times, but that there are more matrices with determinant $0$ than with determinant $1$.
+   
+   **Terminology.** The [[09 - Set Theory and Foundations/Concepts/Fibers of a Map#Definition|fiber]] over $t$ is $F_t=\{A\in F^{2\times2}\mid\det A=t\}$. Its size is the number of times the value $t$ occurs [S1, Ch. 2, §2.7, (2.7.11), printed p. 55, PDF p. 67].
 <!-- exercise-manager:exercises:end -->
 
 ## Systematic Progress
